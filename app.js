@@ -109,7 +109,7 @@ function inline(t) {
   return esc(t)
     .replace(/\*\*\*(.+?)\*\*\*/g, '<b><i>$1</i></b>')
     .replace(/\*\*(.+?)\*\*/g, '<b>$1</b>')
-    .replace(/(^|[\s(«])\*(.+?)\*(?=[\s).,;:!?»]|$)/g, '$1<i>$2</i>')
+    .replace(/(^|[\s(«'’]|&#39;)\*(.+?)\*(?=[\s).,;:!?»]|$)/g, '$1<i>$2</i>')
     .replace(/\[([^\]]+)\]\(#([^)]+)\)/g, '<a href="#$2">$1</a>');
 }
 function md(src) {
@@ -177,7 +177,7 @@ function mdHist(src, c) {
     }
     return out;
   };
-  const rb = (b, first) => b.k === 'p' ? `<p${first ? ' class="hlead"' : ''}>${inline(b.x)}</p>`
+  const rb = (b, first) => b.k === 'p' ? (first ? `<p class="hlead">${inline(b.x).replace(/^([A-Za-zÀ-ÖØ-öø-ÿ])/, '<span class="dc">$1</span>')}</p>` : `<p>${inline(b.x)}</p>`)
     : b.k === 'pull' ? `<blockquote class="hpull">${inline(b.x)}</blockquote>`
     : b.k === 'ul' ? `<ul>${b.it.map(x => `<li>${inline(x)}</li>`).join('')}</ul>`
     : b.k === 'info' ? `<aside class="hsav"><span>${icon('bulb')}</span><div><b>${esc(b.t || 'Le saviez-vous ?')}</b><p>${inline(b.x)}</p></div></aside>`

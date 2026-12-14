@@ -1,0 +1,368 @@
+{
+  "slug": "mongols",
+  "citation": "Frappe, fuis, recommence : la steppe ne s'arrête jamais.",
+  "intro": "Civilisation du mouvement perpétuel et de la pression constante. Pas de maisons, pas de fermes, pas de murs, pas de donjons : tous les bâtiments se replient et se déplacent, la pierre de l'Ovoo sert à produire les unités par deux et le Khan accompagne l'armée dès la première minute. Plus abordable qu'elle n'en a l'air une fois les bases comprises, mais elle demande un bon multitâche.",
+  "variantes": [
+    "horde-or"
+  ],
+  "histoire": {
+    "titre": "L'empire né de la steppe (1206-1368)",
+    "resume": "En 1206, un qurultay proclame Temüjin Gengis Khan ; en un siècle et demi, ses armées décimales et ses archers montés bâtissent le plus vaste empire continu de l'histoire, de la Corée à la Hongrie, avant qu'il ne se divise en khanats et que les Yuan ne tombent en 1368.",
+    "saviez": "Le Yam, réseau de relais avec chevaux frais tous les 30 à 40 km, permettait à un messager de couvrir plusieurs centaines de kilomètres par jour : probablement le système de communication terrestre le plus rapide du Moyen Âge."
+  },
+  "forces": [
+    {
+      "t": "Mobilité totale",
+      "d": "Tous les bâtiments se replient et se redéploient ; les avant-postes donnent +15 % de vitesse à la cavalerie et aux marchands proches."
+    },
+    {
+      "t": "Agression dès l'Âge I",
+      "d": "Écurie dès l'Âge I, cavaliers produits 25 % plus vite, Khan présent dès le départ."
+    },
+    {
+      "t": "Ovoo et production double",
+      "d": "L'Ovoo extrait la pierre tout seul (70, 100, 140 puis 170 par minute selon l'âge) ; dans son influence, les unités sortent par deux contre de la pierre."
+    },
+    {
+      "t": "Le raid paie",
+      "d": "Incendier un bâtiment ennemi ou détruire un chantier rapporte +25 nourriture et +25 or."
+    },
+    {
+      "t": "Zéro maison",
+      "d": "Population maximale dès le départ."
+    },
+    {
+      "t": "Kheshigs boostés (17.1)",
+      "d": "La technologie Lanciers des steppes se recherche désormais dès l'Âge II."
+    }
+  ],
+  "faiblesses": [
+    {
+      "t": "Défense quasi inexistante",
+      "d": "Ni murs ni donjons : si le harcèlement échoue, aucun filet de sécurité face à une contre-attaque."
+    },
+    {
+      "t": "Dépendance à l'Ovoo",
+      "d": "Un seul à la fois : sans lui, plus de pierre, donc plus de production double ni de technologies améliorées."
+    },
+    {
+      "t": "Nourriture lente en fin de partie",
+      "d": "Pas de fermes : les pâturages produisent des moutons, plus vite près de l'Ovoo, mais l'économie tardive reste en retrait."
+    },
+    {
+      "t": "Multitâche exigeant",
+      "d": "Khan, raids, production double, bâtiments à déplacer : jouée passivement, la civ perd l'essentiel de sa force."
+    }
+  ],
+  "unites": [
+    {
+      "nom": "Khan",
+      "role": "Archer monté chef, Âge I",
+      "cap": "Gratuit, réapparaît s'il meurt. Flèches signal : +33 % de vitesse, +50 % de cadence ou +2 d'armure à l'armée proche. Faucon éclaireur."
+    },
+    {
+      "nom": "Mangudaï",
+      "role": "Archer monté de harcèlement",
+      "cap": "Tire en se déplaçant dans toutes les directions."
+    },
+    {
+      "nom": "Kheshig",
+      "role": "Cavalerie lourde, Âge II",
+      "cap": "Se soigne à chaque attaque ; Lanciers des steppes renforce soin et cadence."
+    },
+    {
+      "nom": "Chasseur de Khan",
+      "role": "Archer monté de soutien",
+      "cap": "Débloqué par les Pierres à cerf ; aura de portée pour les unités à distance proches."
+    },
+    {
+      "nom": "Cavalier",
+      "role": "Cavalerie légère, Âge I",
+      "cap": "Disponible dès l'Âge I et produit 25 % plus vite."
+    },
+    {
+      "nom": "Trébuchet à traction",
+      "role": "Siège",
+      "cap": "Plus mobile, plus rapide à installer et à tirer."
+    }
+  ],
+  "bonus": [
+    {
+      "t": "Grand dominion",
+      "d": "Bâtiments repliables et redéployables, pas de maisons, population maximale dès le départ."
+    },
+    {
+      "t": "Ger",
+      "d": "Dépôt unique pour nourriture, bois et or, avec les technologies de récolte."
+    },
+    {
+      "t": "Ovoo",
+      "d": "Sur un affleurement de pierre : extrait la pierre sans villageois et permet la production double et les versions améliorées des technologies. En construire un nouveau détruit l'ancien."
+    },
+    {
+      "t": "Pâturages",
+      "d": "Remplacent les fermes et produisent des moutons, plus vite sous l'influence de l'Ovoo."
+    },
+    {
+      "t": "Prime de raid",
+      "d": "+25 nourriture et +25 or pour chaque bâtiment ennemi incendié ou chantier détruit."
+    },
+    {
+      "t": "Route de la soie",
+      "d": "Avec 5, 10 puis 15 marchands actifs : +10 % de nourriture, puis de bois, puis d'or sur les échanges."
+    },
+    {
+      "t": "Transports renforcés",
+      "d": "Navires de transport +50 % de santé et +15 % de vitesse."
+    }
+  ],
+  "landmarks": [
+    {
+      "age": 2,
+      "nom": "Pierres à cerf",
+      "effet": "Débloque le Chasseur de Khan et recherche instantanément le Réseau du yam.",
+      "conseil": "Le choix le plus courant en 1 contre 1.",
+      "reco": true
+    },
+    {
+      "age": 2,
+      "nom": "L'arbre d'argent",
+      "effet": "Marché ; marchands produits 40 % plus vite et 40 % moins chers en or.",
+      "conseil": "En équipe ou avec des routes commerciales sûres.",
+      "reco": false
+    },
+    {
+      "age": 3,
+      "nom": "Qurultay",
+      "effet": "Aura : +1 PV par seconde et +20 % de dégâts pour les unités proches.",
+      "conseil": "Pour tenir une position ou préparer une grosse bataille près de chez soi.",
+      "reco": false
+    },
+    {
+      "age": 3,
+      "nom": "Redoute de la steppe",
+      "effet": "Sert de ger ; l'or déposé ici est augmenté de 50 %.",
+      "conseil": "Sur une mine d'or, pour financer mangudaï et kheshigs.",
+      "reco": true
+    },
+    {
+      "age": 4,
+      "nom": "Palais du khaganat",
+      "effet": "Génère automatiquement des armées gratuites de tout l'Empire mongol.",
+      "conseil": "Pression continue sans dépenser.",
+      "reco": false
+    },
+    {
+      "age": 4,
+      "nom": "Le stupa blanc",
+      "effet": "Ovoo qui produit 240 pierres par minute sans affleurement ; coût en pierre de la production double -50 %.",
+      "conseil": "Pour inonder la carte d'unités en double.",
+      "reco": true
+    },
+    {
+      "age": 4,
+      "nom": "Monument du grand khan",
+      "tag": "Merveille",
+      "effet": "Condition de victoire par merveille.",
+      "conseil": "Rarement le plan mongol, mais possible.",
+      "reco": false
+    }
+  ],
+  "phases": [
+    {
+      "age": 1,
+      "prio": "Ger, Ovoo, écurie, premiers cavaliers avec le Khan, repérage au faucon",
+      "focus": "Installation et premier harcèlement"
+    },
+    {
+      "age": 2,
+      "prio": "Pierres à cerf, mangudaï ou kheshigs en production double, primes de raid",
+      "focus": "Contrôle de la carte"
+    },
+    {
+      "age": 3,
+      "prio": "Redoute de la steppe ou Qurultay, trébuchets à traction",
+      "focus": "Étouffer l'économie adverse"
+    },
+    {
+      "age": 4,
+      "prio": "Stupa blanc ou Palais du khaganat, production déplacée près du front",
+      "focus": "Écrasement"
+    }
+  ],
+  "matchups": [
+    {
+      "type": "Défensives à archers",
+      "ex": [
+        "anglais",
+        "lancastre",
+        "ecossais"
+      ],
+      "eval": "-",
+      "comment": "Jamais de face contre une base fortifiée : villageois éloignés, puis trébuchets à traction."
+    },
+    {
+      "type": "Cavalerie lourde précoce",
+      "ex": [
+        "francais",
+        "jeanne",
+        "rus",
+        "templiers"
+      ],
+      "eval": "=",
+      "comment": "Les mangudaï fuient les chevaliers sans peine ; quelques lanciers près des pâturages et de l'Ovoo."
+    },
+    {
+      "type": "Économies lentes à démarrer",
+      "ex": [
+        "chinois",
+        "zhu-xi",
+        "delhi",
+        "abbassides"
+      ],
+      "eval": "+",
+      "comment": "Le terrain idéal : pression dès l'Âge I, ne pas les laisser atteindre leur fin de partie."
+    },
+    {
+      "type": "Anti-cavalerie spécialisée",
+      "ex": [
+        "ayyubides",
+        "maliens",
+        "saint-empire"
+      ],
+      "eval": "-",
+      "comment": "Plus de mangudaï et d'infanterie, éviter les combats au contact."
+    },
+    {
+      "type": "Forte infanterie",
+      "ex": [
+        "japonais",
+        "vikings",
+        "byzantins"
+      ],
+      "eval": "=",
+      "comment": "Les mangudaï usent l'infanterie lente ; attention aux arbalétriers et archers en nombre."
+    },
+    {
+      "type": "Miroir mobile",
+      "ex": [
+        "mongols",
+        "horde-or"
+      ],
+      "eval": "=",
+      "comment": "Viser l'Ovoo adverse et protéger le sien : qui perd sa pierre perd son rythme."
+    }
+  ],
+  "tips": [
+    {
+      "t": "Toujours de la pierre en réserve",
+      "d": "Dès que tu en as, lance la production double dans les bâtiments sous l'influence de l'Ovoo."
+    },
+    {
+      "t": "Déplace tes bâtiments à l'avance",
+      "d": "Rapprocher les écuries du front raccourcit énormément le trajet des renforts."
+    },
+    {
+      "t": "Le Yam est aussi offensif",
+      "d": "Un avant-poste sur ta route de raid accélère l'aller comme la fuite."
+    },
+    {
+      "t": "Le Khan ne coûte rien",
+      "d": "Il réapparaît s'il meurt : utilise ses flèches signal à chaque combat."
+    },
+    {
+      "t": "Feinte de retraite",
+      "d": "Recule avec les mangudaï pour attirer l'adversaire hors de sa base, puis reviens tirer."
+    },
+    {
+      "t": "Incendie les chantiers",
+      "d": "Un bâtiment détruit en construction rapporte la prime : camps avancés en priorité."
+    }
+  ],
+  "bo": [
+    {
+      "id": "pression-age-1",
+      "nom": "Pression cavalerie dès l'Âge I",
+      "niveau": 2,
+      "but": "agressif",
+      "objectif": "Harceler avant que l'adversaire ait la moindre défense.",
+      "quand": "l'adversaire part sur un boom ou une économie lente.",
+      "plan": [
+        {
+          "age": 1,
+          "items": [
+            "Ger près des moutons, Ovoo sur l'affleurement le plus proche",
+            "Écurie dès que possible, quelques cavaliers avec le Khan",
+            "Villageois isolés et chantiers en cible"
+          ]
+        },
+        {
+          "age": 2,
+          "items": [
+            "Pierres à cerf",
+            "Mangudaï ou kheshigs selon ce que l'adversaire produit"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "production-double",
+      "nom": "Production double à l'Âge II",
+      "niveau": 3,
+      "but": "agressif",
+      "objectif": "Garder la pierre de l'Ovoo pour doubler la production à l'Âge II et prendre la carte.",
+      "quand": "tu veux une armée qui grossit plus vite que celle d'en face.",
+      "plan": [
+        {
+          "age": 1,
+          "items": [
+            "Ovoo posé tôt pour accumuler de la pierre",
+            "Écurie et camp de tir dans l'influence de l'Ovoo"
+          ]
+        },
+        {
+          "age": 2,
+          "items": [
+            "Pierres à cerf",
+            "Mangudaï contre l'infanterie, kheshigs (avec Lanciers des steppes) contre les archers, en double"
+          ]
+        },
+        {
+          "age": 3,
+          "items": [
+            "Redoute de la steppe sur une mine d'or, trébuchets à traction"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "route-soie",
+      "nom": "Commerce et Route de la soie",
+      "niveau": 2,
+      "but": "eco",
+      "objectif": "En équipe ou sur carte fermée, une économie de marchands protégée par la mobilité.",
+      "quand": "les routes commerciales sont sûres.",
+      "plan": [
+        {
+          "age": 2,
+          "items": [
+            "L'arbre d'argent",
+            "Avant-postes le long de la route"
+          ]
+        },
+        {
+          "age": 3,
+          "items": [
+            "Viser 15 marchands actifs pour les trois paliers"
+          ]
+        },
+        {
+          "age": 4,
+          "items": [
+            "Le stupa blanc pour convertir l'économie en armée doublée"
+          ]
+        }
+      ]
+    }
+  ]
+}

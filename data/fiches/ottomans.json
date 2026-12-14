@@ -1,0 +1,365 @@
+{
+  "slug": "ottomans",
+  "citation": "Le fer, la poudre et le tambour : une armée qui se bâtit presque seule.",
+  "intro": "Civilisation d'agression militaire continue et de boule de neige. Les écoles militaires produisent des unités gratuites en continu, les forges et universités accélèrent la production autour d'elles, et le Conseil impérial offre des bonus à choisir au fil de la partie. Aucun bonus économique direct : toute la force est militaire, avec un début de partie à tenir.",
+  "variantes": [],
+  "histoire": {
+    "titre": "Du beylik d'Osman à Soliman le Magnifique (1299-1566)",
+    "resume": "Un petit beylik turcoman de Bithynie fondé vers 1299 passe en Europe en 1354, crée les janissaires, prend Constantinople en 1453 grâce aux bombardes d'Orban et atteint son apogée sous Soliman le Magnifique, mort en 1566.",
+    "saviez": "La Mehterhâne, fanfare militaire ottomane, est l'une des plus anciennes musiques militaires organisées : elle a inspiré les « marches turques » de Mozart et Beethoven."
+  },
+  "forces": [
+    {
+      "t": "Armée en partie gratuite",
+      "d": "Les écoles militaires produisent en continu une unité choisie, sans coût, à vitesse réduite : une pression qui ne pèse pas sur l'économie."
+    },
+    {
+      "t": "Conseil impérial",
+      "d": "Produire des unités et passer les âges donne de l'expérience de vizir ; jusqu'à 5 points (9 avec le Palais impérial d'Istanbul) à dépenser sur des bonus uniques."
+    },
+    {
+      "t": "Influence des forges et universités",
+      "d": "Les bâtiments militaires dans leur influence produisent plus vite, de plus en plus à chaque âge."
+    },
+    {
+      "t": "Janissaires dès l'Âge III",
+      "d": "Escopettiers d'élite un âge plus tôt que l'escopettier classique, bonus contre la cavalerie, réparent le siège."
+    },
+    {
+      "t": "Bâtiments moins chers",
+      "d": "Bâtiments militaires et technologiques à prix réduit."
+    },
+    {
+      "t": "Mehter renforcé (17.1)",
+      "d": "180 PV, 100 N 60 O, 25 s de production depuis le patch 17.1."
+    }
+  ],
+  "faiblesses": [
+    {
+      "t": "Aucun bonus économique",
+      "d": "Pas d'accélération de récolte : si l'armée cale, rien ne compense derrière."
+    },
+    {
+      "t": "Écoles militaires lentes",
+      "d": "Les unités gratuites arrivent au compte-goutte : il en faut plusieurs, bien placées."
+    },
+    {
+      "t": "Pas de sanglier",
+      "d": "Une source de nourriture de début de partie en moins."
+    },
+    {
+      "t": "Dépendance aux choix de vizir",
+      "d": "Le Conseil impérial ne vaut que si les points sont dépensés au bon moment."
+    },
+    {
+      "t": "Bas du classement (17.1)",
+      "d": "Environ 46 % de victoires en 1v1 au patch 17.1."
+    }
+  ],
+  "unites": [
+    {
+      "nom": "Mehter",
+      "role": "Soutien monté",
+      "cap": "Tambours de guerre : vitesse d'attaque, armure de mêlée ou armure à distance pour les unités proches."
+    },
+    {
+      "nom": "Sipahi",
+      "role": "Cavalerie légère",
+      "cap": "Remplace le cavalier. Fortitude : attaque plus vite mais encaisse plus de dégâts de mêlée."
+    },
+    {
+      "nom": "Janissaire",
+      "role": "Infanterie à poudre, Âge III",
+      "cap": "60 N 100 O. Bonus contre la cavalerie, répare les engins de siège."
+    },
+    {
+      "nom": "Akinji",
+      "role": "Cavalerie à distance",
+      "cap": "Tire deux flèches rapprochées ; débloqué par le Conseil impérial."
+    },
+    {
+      "nom": "Grande bombarde",
+      "role": "Siège lourd, Âge IV",
+      "cap": "450 B 800 O. La plus grosse pièce à poudre du jeu : longue portée, dégâts de zone, très vulnérable seule."
+    },
+    {
+      "nom": "Grande galère",
+      "role": "Navire de guerre",
+      "cap": "Peut se transformer en école militaire flottante."
+    }
+  ],
+  "bonus": [
+    {
+      "t": "Écoles militaires",
+      "d": "Produisent en continu un type d'unité choisi, gratuitement mais lentement."
+    },
+    {
+      "t": "Conseil impérial",
+      "d": "Expérience de vizir selon le coût des actions ; points à dépenser sur des bonus uniques ottomans."
+    },
+    {
+      "t": "Incitation militaire",
+      "d": "Bâtiments militaires et technologiques moins chers."
+    },
+    {
+      "t": "Influence",
+      "d": "Bâtiments militaires plus rapides dans l'influence d'une forge ou d'une université, de plus en plus à chaque âge."
+    },
+    {
+      "t": "Routes maritimes",
+      "d": "Navires marchands, bateaux de pêche et transports plus rapides."
+    },
+    {
+      "t": "Pas de sanglier",
+      "d": "Les villageois ne peuvent pas récolter le sanglier."
+    }
+  ],
+  "landmarks": [
+    {
+      "age": 2,
+      "nom": "Minarets jumeaux de Medrese",
+      "effet": "Moulin qui fait pousser 4 buissons de baies récoltés 50 % plus vite, repoussant 120 s après épuisement.",
+      "conseil": "Une nourriture stable sans sanglier.",
+      "reco": false
+    },
+    {
+      "age": 2,
+      "nom": "Réseau commercial Sultanhani",
+      "effet": "Marché livré avec 3 marchands en garnison ; +28 or par minute par marchand, jusqu'à 10.",
+      "conseil": "De l'or passif tôt, pour accélérer le Conseil impérial.",
+      "reco": true
+    },
+    {
+      "age": 3,
+      "nom": "Palais impérial d'Istanbul",
+      "effet": "Double l'expérience du Conseil impérial, +4 à la limite de points de vizir.",
+      "conseil": "La boule de neige généraliste.",
+      "reco": true
+    },
+    {
+      "age": 3,
+      "nom": "Armurerie impériale de Mehmed",
+      "effet": "Produit des engins de siège gratuitement, avec un temps d'entraînement plus long.",
+      "conseil": "Pour un siège gratuit en continu.",
+      "reco": false
+    },
+    {
+      "age": 4,
+      "nom": "Observatoire d'Istanbul",
+      "effet": "Université ; renforce l'influence des universités et forges, et la production de grandes galères.",
+      "conseil": "Combine avec les écoles déjà posées.",
+      "reco": true
+    },
+    {
+      "age": 4,
+      "nom": "Château de Seagate",
+      "effet": "Donjon avec grande bombarde gratuite ; structures défensives +20 % de dégâts ; aura des donjons pour les marchands (+30 % de vitesse, +8 d'armure).",
+      "conseil": "Sous pression ou sur carte d'eau.",
+      "reco": false
+    },
+    {
+      "age": 4,
+      "nom": "Mosquée bleue",
+      "tag": "Merveille",
+      "effet": "Condition de victoire par merveille.",
+      "conseil": "À défendre jusqu'au bout du compte à rebours.",
+      "reco": false
+    }
+  ],
+  "phases": [
+    {
+      "age": 1,
+      "prio": "Première école militaire, éclairage, choix du landmark féodal",
+      "focus": "Installation"
+    },
+    {
+      "age": 2,
+      "prio": "Harcèlement aux unités gratuites, marchands en garnison, premiers points de vizir",
+      "focus": "Pression et accumulation"
+    },
+    {
+      "age": 3,
+      "prio": "Palais impérial ou Armurerie, sipahis, janissaires et mehters",
+      "focus": "Montée en puissance"
+    },
+    {
+      "age": 4,
+      "prio": "Observatoire ou Seagate, grandes bombardes, tous les points de vizir dépensés",
+      "focus": "Écrasement"
+    }
+  ],
+  "matchups": [
+    {
+      "type": "Cavalerie lourde précoce",
+      "ex": [
+        "francais",
+        "jeanne",
+        "rus",
+        "templiers"
+      ],
+      "eval": "=",
+      "comment": "Leur pression arrive avant que les écoles tournent : lanciers, puis janissaires."
+    },
+    {
+      "type": "Civilisations très mobiles",
+      "ex": [
+        "mongols",
+        "horde-or"
+      ],
+      "eval": "-",
+      "comment": "Aucun bonus économique pour compenser les raids : villageois protégés, sipahis pour répondre."
+    },
+    {
+      "type": "Civilisations défensives",
+      "ex": [
+        "anglais",
+        "lancastre",
+        "ecossais",
+        "saint-empire"
+      ],
+      "eval": "=",
+      "comment": "Étaler l'armée face aux archers ; la grande bombarde finit par ouvrir les fortifications."
+    },
+    {
+      "type": "Économies qui explosent",
+      "ex": [
+        "chinois",
+        "zhu-xi",
+        "abbassides"
+      ],
+      "eval": "=",
+      "comment": "Course à la puissance ; attention aux chameaux abbassides contre les sipahis."
+    },
+    {
+      "type": "Armées coûteuses",
+      "ex": [
+        "byzantins",
+        "ordre-dragon"
+      ],
+      "eval": "+",
+      "comment": "Ton armée gratuite tient mieux la durée que leurs unités chères."
+    },
+    {
+      "type": "Vikings",
+      "ex": [
+        "vikings"
+      ],
+      "eval": "-",
+      "comment": "Économie gratuite et pression d'infanterie au Féodal, avant que tes écoles produisent assez : tenir, puis janissaires."
+    },
+    {
+      "type": "Éléphants",
+      "ex": [
+        "delhi",
+        "tughluq"
+      ],
+      "eval": "=",
+      "comment": "Janissaires bien placés et grande bombarde ; jamais les éléphants au corps-à-corps."
+    }
+  ],
+  "tips": [
+    {
+      "t": "Jamais une seule école",
+      "d": "Multiplie-les autour des forges et universités pour cumuler l'influence."
+    },
+    {
+      "t": "Dépense tes points de vizir",
+      "d": "Les garder ne sert à rien : défense sous pression, akinjis ou janissaires pour presser."
+    },
+    {
+      "t": "Le Mehter n'est pas optionnel",
+      "d": "Une armée ottomane sans tambours perd une grande partie de son potentiel."
+    },
+    {
+      "t": "Protège la grande bombarde",
+      "d": "Monstrueuse contre murs et bâtiments, elle meurt vite sans escorte."
+    },
+    {
+      "t": "Remplis Sultanhani",
+      "d": "10 marchands en garnison, c'est un revenu d'or passif qui finance tout le reste."
+    }
+  ],
+  "bo": [
+    {
+      "id": "ecole-militaire",
+      "nom": "Écoles militaires et pression féodale",
+      "niveau": 2,
+      "but": "agressif",
+      "objectif": "Une école militaire dès l'Âge I pour une pression gratuite pendant que l'économie se développe.",
+      "quand": "tu veux garder l'initiative sans sacrifier l'économie.",
+      "plan": [
+        {
+          "age": 1,
+          "items": [
+            "Économie standard, une école militaire dès que possible sur de l'infanterie",
+            "Éclaireur sur les axes d'attaque"
+          ]
+        },
+        {
+          "age": 2,
+          "items": [
+            "Sultanhani ou Minarets jumeaux",
+            "Deuxième école près d'une forge",
+            "Harcèlement continu, premiers points de vizir sur un bonus militaire"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sultanhani-conseil",
+      "nom": "Marchands et Conseil impérial",
+      "niveau": 3,
+      "but": "eco",
+      "objectif": "De l'or passif tôt pour faire grossir le Conseil impérial plus vite que l'adversaire.",
+      "quand": "la carte est calme.",
+      "plan": [
+        {
+          "age": 2,
+          "items": [
+            "Réseau commercial Sultanhani",
+            "Jusqu'à 10 marchands en garnison",
+            "Deuxième école militaire"
+          ]
+        },
+        {
+          "age": 3,
+          "items": [
+            "Palais impérial d'Istanbul",
+            "Sipahis, janissaires et mehters"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "siege-lourd",
+      "nom": "Siège lourd",
+      "niveau": 3,
+      "but": "tardif",
+      "objectif": "Tenir le début, puis écraser avec le siège gratuit et la grande bombarde.",
+      "quand": "la partie s'annonce longue.",
+      "plan": [
+        {
+          "age": 2,
+          "items": [
+            "Sécurité d'abord : murs, tours",
+            "Minarets jumeaux pour stabiliser la nourriture"
+          ]
+        },
+        {
+          "age": 3,
+          "items": [
+            "Armurerie impériale de Mehmed, siège gratuit en continu",
+            "Points de vizir sur le siège"
+          ]
+        },
+        {
+          "age": 4,
+          "items": [
+            "Observatoire d'Istanbul",
+            "Grandes bombardes, janissaires et mehters"
+          ]
+        }
+      ]
+    }
+  ]
+}

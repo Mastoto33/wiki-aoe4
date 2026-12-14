@@ -1,0 +1,357 @@
+{
+  "slug": "maliens",
+  "citation": "L'or qui ne s'épuise jamais, et l'embuscade qui ne pardonne pas.",
+  "intro": "Civilisation d'économie d'or, de bétail et d'infanterie d'embuscade. Pas de bonus de récolte classique, mais une mine à ciel ouvert qui produit de l'or sans jamais épuiser le filon, et une nourriture tirée du bétail. La difficulté vient de l'armée : presque toutes les unités sont uniques, chacune avec un rôle de contre précis, et il faut repérer l'adversaire pour sortir la bonne.",
+  "variantes": [],
+  "histoire": {
+    "titre": "L'Empire du Mali (vers 1235-XVIᵉ siècle)",
+    "resume": "Sundiata Keita unifie les royaumes mandingues après Kirina vers 1235 ; sous Mansa Moussa (1312-1337), l'or et le sel font du Mali l'un des États les plus riches du monde et de Tombouctou un foyer savant, avant que le Songhaï ne l'éclipse au XVᵉ siècle.",
+    "saviez": "En 1324, Mansa Moussa distribue tant d'or au Caire pendant son pèlerinage que, d'après le chroniqueur al-Umari, le cours de l'or y reste déprécié une douzaine d'années plus tard."
+  },
+  "forces": [
+    {
+      "t": "Or quasi illimité",
+      "d": "La mine à ciel ouvert produit de l'or sans épuiser le filon, et continue même sur un filon vide ; chaque maison ou camp de mineurs dans son influence augmente son rendement."
+    },
+    {
+      "t": "Bétail",
+      "d": "Produit aux moulins dès l'Âge I, récolté plus vite que par les autres civs, ou mis en garnison dans un ranch pour de la nourriture passive."
+    },
+    {
+      "t": "Unités de contre lisibles",
+      "d": "Donso contre la cavalerie, lanceur de javelot contre le tir, guerrière musofadi contre les unités lourdes."
+    },
+    {
+      "t": "Furtivité",
+      "d": "Guerrières et artilleuses musofadi deviennent invisibles pour tendre des embuscades."
+    },
+    {
+      "t": "Vétérans à moitié prix",
+      "d": "Technologies de vétéran de l'Âge III deux fois moins chères et deux fois plus rapides."
+    }
+  ],
+  "faiblesses": [
+    {
+      "t": "Unités fragiles",
+      "d": "Peu de santé et d'armure : les combats prolongés de face sont perdants."
+    },
+    {
+      "t": "Maisons à demi-capacité",
+      "d": "Moitié prix et deux fois plus rapides à bâtir, mais moitié moins de population."
+    },
+    {
+      "t": "Pas de sanglier",
+      "d": "Une source de nourriture de début de partie en moins."
+    },
+    {
+      "t": "Lecture de partie exigeante",
+      "d": "Sans repérage régulier, impossible de produire le bon contre au bon moment."
+    },
+    {
+      "t": "Bas du classement (17.1)",
+      "d": "Environ 46 % de victoires en 1v1 au patch 17.1, et un des matchups les plus durs face aux Vikings."
+    }
+  ],
+  "unites": [
+    {
+      "nom": "Donso",
+      "role": "Infanterie anti-cavalerie, Âge I",
+      "cap": "60 N 30 B. Remplace le lancier : plus de santé et d'armure de mêlée, lance un javelot avant le contact."
+    },
+    {
+      "nom": "Lanceur de javelot",
+      "role": "Infanterie anti-tir",
+      "cap": "80 N 40 O. Longue portée, spécialiste contre les unités à distance."
+    },
+    {
+      "nom": "Guerrière musofadi",
+      "role": "Infanterie d'embuscade",
+      "cap": "45 N 30 O. Rapide, efficace contre les unités lourdes, furtive."
+    },
+    {
+      "nom": "Sofa",
+      "role": "Cavalerie lourde",
+      "cap": "120 N 60 O. Plus rapide et moins chère qu'un chevalier, moins résistante."
+    },
+    {
+      "nom": "Éclaireur guerrier",
+      "role": "Cavalerie légère",
+      "cap": "Éclaireur améliorable en dégâts, vitesse, santé et régénération."
+    },
+    {
+      "nom": "Artilleuse musofadi",
+      "role": "Infanterie à poudre, Âge IV",
+      "cap": "110 N 130 O. Escopettière plus rapide, furtive."
+    }
+  ],
+  "bonus": [
+    {
+      "t": "Mine à ciel ouvert",
+      "d": "Sur un filon d'or dès l'Âge I ; génère de l'or sans épuiser le gisement, les villageois peuvent miner en même temps."
+    },
+    {
+      "t": "Communautés minières",
+      "d": "Maisons et camps de mineurs dans l'influence d'une mine augmentent sa production. Les forums coûtent de l'or au lieu de la pierre."
+    },
+    {
+      "t": "Bétail et ranchs",
+      "d": "Bétail produit aux moulins ; garnison dans un ranch pour de la nourriture au fil du temps."
+    },
+    {
+      "t": "Postes à péage",
+      "d": "Les marchands et navires de commerce qui passent rapportent un bonus immédiat (pas de cumul entre postes trop proches)."
+    },
+    {
+      "t": "Commerce de manuscrits",
+      "d": "L'or des marchands réduit le temps de recherche des technologies suivantes."
+    },
+    {
+      "t": "Pêche et débarquements",
+      "d": "Bateaux de pêche : 10 % de leur nourriture en or ; navires plus rapides près des ports, transports armés de javelots."
+    }
+  ],
+  "landmarks": [
+    {
+      "age": 2,
+      "nom": "Carrière de Mansa",
+      "effet": "75 or par minute, ou de la pierre à la place.",
+      "conseil": "Le choix le plus simple et le plus sûr.",
+      "reco": true
+    },
+    {
+      "age": 2,
+      "nom": "Réseau commercial saharien",
+      "effet": "Poste à péage avec javelots défensifs ; les marchands taxés ici rapportent aussi de la nourriture égale à l'or taxé (50 % aux autres postes).",
+      "conseil": "Si tu joues les marchands, surtout en équipe.",
+      "reco": false
+    },
+    {
+      "age": 3,
+      "nom": "Garnison de Farimba",
+      "effet": "Enrôle gratuitement une unité d'élite au choix (musofadi mansa, lanceur mansa ou guerrier né libre), les deux autres contre un coût.",
+      "conseil": "Pour presser au milieu de partie.",
+      "reco": true
+    },
+    {
+      "age": 3,
+      "nom": "Grand corral peul",
+      "effet": "Le bétail proche fournit 16 nourriture par minute.",
+      "conseil": "Pour une nourriture passive sur la durée.",
+      "reco": false
+    },
+    {
+      "age": 4,
+      "nom": "Fort de la Chasseresse",
+      "effet": "Donjon à flèches empoisonnées ; l'infanterie proche devient furtive 30 s ; les musofadi frappent plus fort en sortant de la furtivité.",
+      "conseil": "Pour tenir une position et tendre des pièges.",
+      "reco": false
+    },
+    {
+      "age": 4,
+      "nom": "Griot Bara",
+      "effet": "Festival à 300 or : bonus global à la récolte de nourriture, à la production ou aux dégâts de torche et de siège, un seul à la fois.",
+      "conseil": "Le choix généraliste qui s'adapte au moment.",
+      "reco": true
+    },
+    {
+      "age": 4,
+      "nom": "Grande Mosquée",
+      "tag": "Merveille",
+      "effet": "Condition de victoire par merveille.",
+      "conseil": "À défendre jusqu'au bout du compte à rebours.",
+      "reco": false
+    }
+  ],
+  "phases": [
+    {
+      "age": 1,
+      "prio": "Mine à ciel ouvert, bétail, repérage intensif",
+      "focus": "Installation et observation"
+    },
+    {
+      "age": 2,
+      "prio": "Carrière de Mansa, ranch, garde adaptée à la menace",
+      "focus": "Adaptation"
+    },
+    {
+      "age": 3,
+      "prio": "Farimba ou Grand corral, technologies de vétéran, armée de contre",
+      "focus": "Montée en puissance"
+    },
+    {
+      "age": 4,
+      "prio": "Griot Bara ou Fort de la Chasseresse, artilleuses musofadi",
+      "focus": "Exécution précise"
+    }
+  ],
+  "matchups": [
+    {
+      "type": "Cavalerie lourde",
+      "ex": [
+        "francais",
+        "jeanne",
+        "rus",
+        "templiers"
+      ],
+      "eval": "+",
+      "comment": "Donsos en nombre, guerrières musofadi contre les chevaliers ; protéger la mine."
+    },
+    {
+      "type": "Civilisations à archers",
+      "ex": [
+        "anglais",
+        "lancastre",
+        "japonais"
+      ],
+      "eval": "=",
+      "comment": "Lanceurs de javelot en première réponse, sofas pour attraper les archers isolés."
+    },
+    {
+      "type": "Infanterie lourde",
+      "ex": [
+        "saint-empire",
+        "ordre-dragon",
+        "byzantins"
+      ],
+      "eval": "=",
+      "comment": "Guerrières musofadi en embuscade ; éviter le choc frontal."
+    },
+    {
+      "type": "Vikings",
+      "ex": [
+        "vikings"
+      ],
+      "eval": "-",
+      "comment": "L'un de leurs meilleurs matchups au patch 17.1 : leur infanterie résistante encaisse tes unités fragiles. Jouer l'embuscade et le contre précis."
+    },
+    {
+      "type": "Civilisations très mobiles",
+      "ex": [
+        "mongols",
+        "horde-or"
+      ],
+      "eval": "-",
+      "comment": "Leur cavalerie dépasse ton infanterie : donsos près de l'économie, postes à péage en vigie."
+    },
+    {
+      "type": "Éléphants",
+      "ex": [
+        "delhi",
+        "tughluq"
+      ],
+      "eval": "-",
+      "comment": "Manque de dégâts bruts : donsos et artilleuses musofadi."
+    },
+    {
+      "type": "Embuscade rivale",
+      "ex": [
+        "ecossais"
+      ],
+      "eval": "=",
+      "comment": "Éclaireurs guerriers pour voir dans les forêts : tout se joue au repérage."
+    }
+  ],
+  "tips": [
+    {
+      "t": "Entoure la mine",
+      "d": "Chaque maison ou camp de mineurs dans son influence augmente son rendement."
+    },
+    {
+      "t": "Garde les mines vides",
+      "d": "Elles continuent de produire même quand le filon est épuisé."
+    },
+    {
+      "t": "Repère en continu",
+      "d": "Sans vision, tu joues à l'aveugle une civ qui ne pardonne pas l'improvisation."
+    },
+    {
+      "t": "Embuscade, pas bagarre",
+      "d": "Préfère les attaques éclair aux affrontements prolongés."
+    },
+    {
+      "t": "Attention aux détecteurs",
+      "d": "Forums principaux, avant-postes et éclaireurs repèrent les unités furtives."
+    }
+  ],
+  "bo": [
+    {
+      "id": "or-prioritaire",
+      "nom": "Économie d'or prioritaire",
+      "niveau": 2,
+      "but": "eco",
+      "objectif": "Une mine à ciel ouvert vite entourée de maisons pour un or qui ne tarit jamais.",
+      "quand": "la carte est calme.",
+      "plan": [
+        {
+          "age": 1,
+          "items": [
+            "Mine à ciel ouvert sur le filon le plus proche, maisons dans son influence",
+            "Bétail au moulin pour la nourriture"
+          ]
+        },
+        {
+          "age": 2,
+          "items": [
+            "Carrière de Mansa",
+            "Premier ranch, quelques donsos contre les raids",
+            "Repérage avant de choisir économie, défense ou attaque"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "embuscade-musofadi",
+      "nom": "Embuscade musofadi",
+      "niveau": 3,
+      "but": "agressif",
+      "objectif": "Harceler l'économie adverse avec des guerrières furtives financées par l'or.",
+      "quand": "l'adversaire disperse ses villageois.",
+      "plan": [
+        {
+          "age": 2,
+          "items": [
+            "Guerrières musofadi dès que possible, furtivité avant d'approcher",
+            "Villageois isolés en cible"
+          ]
+        },
+        {
+          "age": 3,
+          "items": [
+            "Garnison de Farimba",
+            "Sofas pour la mobilité, lanceurs de javelot contre les archers"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "contre-adapte",
+      "nom": "Défense et contre adaptés",
+      "niveau": 2,
+      "but": "defense",
+      "objectif": "Tenir le début, puis sortir exactement l'armée qui contre celle d'en face.",
+      "quand": "l'adversaire est agressif ou imprévisible.",
+      "plan": [
+        {
+          "age": 2,
+          "items": [
+            "Mine et ranch en priorité, éclaireur en vigie",
+            "Donsos contre la cavalerie, lanceurs contre les archers"
+          ]
+        },
+        {
+          "age": 3,
+          "items": [
+            "Technologies de vétéran à moitié prix",
+            "Grand corral peul"
+          ]
+        },
+        {
+          "age": 4,
+          "items": [
+            "Griot Bara, festival selon le besoin"
+          ]
+        }
+      ]
+    }
+  ]
+}

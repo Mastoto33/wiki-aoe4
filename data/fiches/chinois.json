@@ -1,0 +1,351 @@
+{
+  "slug": "chinois",
+  "citation": "La puissance ne vient pas de la force brute, mais de la maîtrise du temps et de la connaissance.",
+  "intro": "Civilisation de la gestion fine, de la croissance économique et de la fin de partie à la poudre. On collecte des impôts, on supervise ses bâtiments avec des officiers, on enchaîne les dynasties, puis on sort une armée de siège qui écrase la carte. Très puissante bien jouée, mais beaucoup de mécaniques à tenir en même temps, et un début de partie fragile.",
+  "variantes": [
+    "zhu-xi",
+    "jin"
+  ],
+  "histoire": {
+    "titre": "L'empire des dynasties (220-1644)",
+    "resume": "Des Trois Royaumes à la chute des Ming : réunification Sui, âge d'or Tang, révolution technologique Song (poudre, imprimerie, papier-monnaie), conquête mongole et dynastie Yuan, renaissance Ming avec la Cité interdite, la Grande Muraille et les flottes de Zheng He.",
+    "saviez": "La poudre a été découverte par des alchimistes taoïstes qui cherchaient un élixir d'immortalité : en chinois, on l'appelle encore huoyao, le « remède de feu »."
+  },
+  "forces": [
+    {
+      "t": "Impôts",
+      "d": "Chaque unité formée, technologie recherchée ou ressource déposée génère de l'or que les officiers impériaux viennent collecter."
+    },
+    {
+      "t": "Officiers impériaux",
+      "d": "En supervision : +150 % de vitesse de production ou de recherche, ou +20 % de ressources déposées sur un bâtiment économique."
+    },
+    {
+      "t": "Dynasties",
+      "d": "Les deux landmarks d'un même âge lancent une dynastie : bonus, bâtiment et unité uniques."
+    },
+    {
+      "t": "Construction express",
+      "d": "Défenses +50 % plus vite, autres bâtiments +100 % : murs et tours sortent en un instant sous pression."
+    },
+    {
+      "t": "Maîtres de la poudre",
+      "d": "Chimie gratuite dès l'Âge I ; nids d'abeilles, grenadiers et bombardes pour une fin de partie redoutable."
+    }
+  ],
+  "faiblesses": [
+    {
+      "t": "Beaucoup de mécaniques",
+      "d": "Impôts, officiers, dynasties, placement : en oublier une, c'est jouer la civ à moitié."
+    },
+    {
+      "t": "Début de partie fragile",
+      "d": "Une civ agressive peut frapper avant que la machine soit lancée."
+    },
+    {
+      "t": "Dynasties coûteuses",
+      "d": "Un second landmark par âge est un gros investissement ; mal placé dans le temps, il laisse sans armée."
+    },
+    {
+      "t": "En bas du classement (17.1)",
+      "d": "Dernière civ du ladder 1v1 au patch 17.1 (environ 45 % de victoires) malgré la refonte des impôts : à réserver à ceux qui aiment la macro."
+    }
+  ],
+  "unites": [
+    {
+      "nom": "Officier impérial",
+      "role": "Administration, Âge I",
+      "cap": "Collecte les impôts et supervise un bâtiment."
+    },
+    {
+      "nom": "Chu ko nu",
+      "role": "Infanterie légère à distance",
+      "cap": "Tir en rafale, excellent contre les unités légères. Débloqué par la dynastie Song."
+    },
+    {
+      "nom": "Garde du palais",
+      "role": "Infanterie lourde",
+      "cap": "Remplace l'homme d'armes : moins d'armure, plus de vitesse."
+    },
+    {
+      "nom": "Nid d'abeilles",
+      "role": "Siège anti-masse",
+      "cap": "Remplace le mangonneau : salve de roquettes en zone."
+    },
+    {
+      "nom": "Lancier de feu",
+      "role": "Cavalerie légère",
+      "cap": "Charge explosive contre le siège et les bâtiments, grande vision. Débloqué par la dynastie Yuan."
+    },
+    {
+      "nom": "Grenadier",
+      "role": "Infanterie à poudre",
+      "cap": "Grenades à dégâts de zone. Débloqué par la dynastie Ming."
+    }
+  ],
+  "bonus": [
+    {
+      "t": "Dynastie Tang (dès le départ)",
+      "d": "Vision des éclaireurs +30 % et accès au Village (+population)."
+    },
+    {
+      "t": "Dynastie Song",
+      "d": "Les deux landmarks de l'Âge II : villageois produits 33 % plus vite, Grenier et chu ko nu."
+    },
+    {
+      "t": "Dynastie Yuan",
+      "d": "Les deux landmarks de l'Âge III : villageois, officiers et armée +15 % de vitesse, Pagode et lancier de feu."
+    },
+    {
+      "t": "Dynastie Ming",
+      "d": "Les deux landmarks de l'Âge IV : unités militaires +15 % de santé, grenadier."
+    },
+    {
+      "t": "Changer de dynastie",
+      "d": "On perd le bonus de la précédente, mais on garde ses bâtiments et unités."
+    },
+    {
+      "t": "Port",
+      "d": "Les ports travaillent 10 % plus vite."
+    }
+  ],
+  "landmarks": [
+    {
+      "age": 2,
+      "nom": "Académie impériale",
+      "effet": "Bâtiments proches : +50 % d'impôts sur les dépôts, +100 % sur la production et la recherche. Officiers 15 % moins chers, dépôt d'impôts.",
+      "conseil": "Au cœur de la base, entourée de bâtiments de production.",
+      "reco": true
+    },
+    {
+      "age": 2,
+      "nom": "Barbacane du soleil",
+      "effet": "Tir de couleuvrine longue portée, archières en garnison, vision dans les forêts denses ; dépôt d'impôts.",
+      "conseil": "Sous pression, ou sur une ressource à protéger.",
+      "reco": false
+    },
+    {
+      "age": 3,
+      "nom": "Horloge astronomique",
+      "effet": "Atelier de siège ; engins de siège avec +50 % de santé.",
+      "conseil": "Quasi incontournable pour jouer le siège.",
+      "reco": true
+    },
+    {
+      "age": 3,
+      "nom": "Palais impérial",
+      "effet": "Vision de 28 cases, capacité Espions impériaux : révèle les travailleurs ennemis 15 s ; dépôt d'impôts.",
+      "conseil": "Le second, pour la dynastie Yuan et le harcèlement ciblé.",
+      "reco": false
+    },
+    {
+      "age": 4,
+      "nom": "Allée des esprits",
+      "effet": "Technologies de dynastie -50 % et +150 % plus rapides ; quand une unité de dynastie meurt, les voisines gagnent +20 % de vitesse d'attaque et +20 PV.",
+      "conseil": "Excellent avec chu ko nu, lanciers de feu et grenadiers.",
+      "reco": true
+    },
+    {
+      "age": 4,
+      "nom": "Porterie de la Grande Muraille",
+      "effet": "Sur un mur de pierre ; emplacement de nid d'abeilles, +25 % de dégâts à distance pour les unités sur les murs.",
+      "conseil": "Sur une carte à passages étroits, ou pour la dynastie Ming.",
+      "reco": false
+    },
+    {
+      "age": 4,
+      "nom": "Enclave de l'empereur",
+      "tag": "Merveille",
+      "effet": "Condition de victoire par merveille.",
+      "conseil": "À défendre jusqu'au bout du compte à rebours.",
+      "reco": false
+    }
+  ],
+  "phases": [
+    {
+      "age": 1,
+      "prio": "Éclaireur, officier impérial tôt, économie propre",
+      "focus": "Ne pas rater le départ"
+    },
+    {
+      "age": 2,
+      "prio": "Défense, dynastie Song, second forum ou chu ko nu",
+      "focus": "Croissance ou pression"
+    },
+    {
+      "age": 3,
+      "prio": "Horloge astronomique, nids d'abeilles, gardes du palais",
+      "focus": "Premier pic militaire"
+    },
+    {
+      "age": 4,
+      "prio": "Poudre, grenadiers, dynastie Ming, pagodes",
+      "focus": "Rouleau compresseur"
+    }
+  ],
+  "matchups": [
+    {
+      "type": "Cavalerie lourde précoce",
+      "ex": [
+        "francais",
+        "jeanne",
+        "rus",
+        "templiers"
+      ],
+      "eval": "-",
+      "comment": "Leur pression arrive avant ton siège : Barbacane, lanciers, murs construits très vite."
+    },
+    {
+      "type": "Civilisations très mobiles",
+      "ex": [
+        "mongols",
+        "horde-or"
+      ],
+      "eval": "-",
+      "comment": "Ils contournent le siège et visent les villageois : base compacte, murs, officiers jamais seuls."
+    },
+    {
+      "type": "Vikings",
+      "ex": [
+        "vikings"
+      ],
+      "eval": "-",
+      "comment": "Économie gratuite et pression d'infanterie dès l'Âge II : murs rapides et chu ko nu pour tenir."
+    },
+    {
+      "type": "Civilisations défensives",
+      "ex": [
+        "anglais",
+        "byzantins",
+        "delhi"
+      ],
+      "eval": "=",
+      "comment": "Course à la fin de partie : bombardes et nids d'abeilles pour ouvrir les positions."
+    },
+    {
+      "type": "Infanterie en formation",
+      "ex": [
+        "saint-empire",
+        "ordre-dragon",
+        "japonais"
+      ],
+      "eval": "+",
+      "comment": "Nids d'abeilles et grenadiers sont faits pour casser les blocs d'infanterie."
+    },
+    {
+      "type": "Artillerie rivale",
+      "ex": [
+        "ottomans",
+        "zhu-xi"
+      ],
+      "eval": "=",
+      "comment": "Duel de siège : protéger ses pièces, viser les leurs avec les lanciers de feu."
+    },
+    {
+      "type": "Économies comparables",
+      "ex": [
+        "abbassides",
+        "maliens",
+        "jin"
+      ],
+      "eval": "=",
+      "comment": "Celui qui lance ses mécaniques le plus proprement prend l'avantage."
+    }
+  ],
+  "tips": [
+    {
+      "t": "Un officier n'est jamais inactif",
+      "d": "S'il ne collecte pas et ne supervise pas, c'est de l'or et du temps perdus."
+    },
+    {
+      "t": "Place l'Académie avec soin",
+      "d": "Ses impôts bonus ne comptent que pour les bâtiments dans son influence : construis autour."
+    },
+    {
+      "t": "Song n'est pas obligatoire",
+      "d": "Très rentable si tu as le temps, mais face à un gros rush, survivre passe avant la dynastie."
+    },
+    {
+      "t": "Supervise au bon moment",
+      "d": "Un officier sur le camp de tir ou l'Horloge au moment d'une attaque peut retourner un combat."
+    },
+    {
+      "t": "Nids d'abeilles derrière",
+      "d": "Jamais devant : c'est ton assurance contre les masses d'unités."
+    }
+  ],
+  "bo": [
+    {
+      "id": "song-2-forums",
+      "nom": "Dynastie Song et deux forums",
+      "niveau": 3,
+      "but": "eco",
+      "objectif": "Lancer vite la dynastie Song puis un second forum pour une avance économique massive.",
+      "quand": "l'adversaire ne montre pas d'agression précoce.",
+      "plan": [
+        {
+          "age": 1,
+          "items": [
+            "Économie standard, un officier impérial tôt pour collecter et superviser"
+          ]
+        },
+        {
+          "age": 2,
+          "items": [
+            "Premier landmark selon la menace, second dans la foulée pour la dynastie Song",
+            "Second forum, greniers autour des fermes",
+            "Lanciers et archers en défense"
+          ]
+        },
+        {
+          "age": 3,
+          "items": [
+            "Horloge astronomique, nids d'abeilles"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "chateau-siege",
+      "nom": "Âge III rapide et siège",
+      "niveau": 3,
+      "but": "chateau",
+      "objectif": "Atteindre vite l'Âge III pour sortir un siège renforcé.",
+      "quand": "la carte est fermée ou l'adversaire défensif.",
+      "plan": [
+        {
+          "age": 2,
+          "items": [
+            "Barbacane du soleil en défense, peu d'armée, priorité nourriture et or"
+          ]
+        },
+        {
+          "age": 3,
+          "items": [
+            "Horloge astronomique",
+            "Nids d'abeilles et espringales derrière gardes du palais et arbalétriers",
+            "Officier en supervision sur l'Horloge"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "chu-ko-nu",
+      "nom": "Attaque aux chu ko nu",
+      "niveau": 2,
+      "but": "agressif",
+      "objectif": "Pression féodale difficile à gérer pour les civs fragiles.",
+      "quand": "l'adversaire joue des unités légères ou boome.",
+      "plan": [
+        {
+          "age": 2,
+          "items": [
+            "Les deux landmarks rapidement pour la dynastie Song",
+            "Chu ko nu en masse, camp de tir supervisé",
+            "Lanciers contre la cavalerie, béliers si l'avantage se confirme"
+          ]
+        }
+      ]
+    }
+  ]
+}

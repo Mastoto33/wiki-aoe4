@@ -1,0 +1,358 @@
+{
+  "slug": "abbassides",
+  "citation": "Le savoir est la plus solide des murailles.",
+  "intro": "Civilisation de la flexibilité, de la technologie et des chameaux. Pas de landmarks à choisir : une seule Maison de la sagesse, à laquelle on ajoute des ailes pour passer les âges sans bloquer de villageois. Chaque bâtiment construit autour rapproche de l'Âge d'or, et les chameaux font de cette civ le cauchemar des armées de cavalerie.",
+  "variantes": [
+    "ayyubides"
+  ],
+  "histoire": {
+    "titre": "L'âge d'or de l'islam (750-1258)",
+    "resume": "Les Abbassides renversent les Omeyyades en 750, fondent Bagdad en 762 et en font, avec la Maison de la sagesse et deux siècles de traductions, le carrefour intellectuel du monde ; fragmenté dès le IXᵉ siècle, le califat s'éteint quand les Mongols de Houlagou saccagent Bagdad en 1258.",
+    "saviez": "Le mot « algorithme » vient d'al-Khwarizmi, savant de la Maison de la sagesse, et « algèbre » du titre de son traité, al-jabr. Les chiffres « arabes », eux, venaient d'Inde."
+  },
+  "forces": [
+    {
+      "t": "Passer les âges sans villageois",
+      "d": "On ajoute une aile à la Maison de la sagesse : l'économie continue de tourner pendant que les autres bloquent des villageois sur leur landmark."
+    },
+    {
+      "t": "L'Âge d'or",
+      "d": "Chaque bâtiment dans l'influence de la Maison de la sagesse compte un point. Paliers 10, 20, 30, 50, 75 : récolte +15 %, construction +20 %, chameliers +20 % de dégâts, marchands +20 % d'or, infanterie de mêlée +10 % de dégâts."
+    },
+    {
+      "t": "Chameaux anti-cavalerie",
+      "d": "Les unités à chameau réduisent de 20 % les dégâts de la cavalerie à cheval ennemie proche."
+    },
+    {
+      "t": "Siège construit sur le terrain",
+      "d": "L'infanterie construit béliers, tours de siège, espringales et mangonneaux sans technologie préalable."
+    },
+    {
+      "t": "Vergers",
+      "d": "Un moulin près des baies crée un verger (+100 de nourriture), baies récoltées 25 % plus vite."
+    }
+  ],
+  "faiblesses": [
+    {
+      "t": "Base concentrée",
+      "d": "L'Âge d'or pousse à tout construire autour de la Maison de la sagesse : une attaque qui atteint ce quartier touche tout."
+    },
+    {
+      "t": "Pas de bombarde",
+      "d": "Le siège à poudre se limite à la couleuvrine : il faut des trébuchets pour abattre les fortifications."
+    },
+    {
+      "t": "Pas de sanglier",
+      "d": "Une source de nourriture de début de partie en moins."
+    },
+    {
+      "t": "Chameaux chers",
+      "d": "Archer sur chameau et chamelier coûtent nettement plus que leurs équivalents à cheval."
+    },
+    {
+      "t": "Bas du classement (17.1)",
+      "d": "Environ 45 % de victoires en 1v1 au patch 17.1 : la civ manque d'un vrai pic de puissance."
+    }
+  ],
+  "unites": [
+    {
+      "nom": "Archer sur chameau",
+      "role": "Cavalerie légère à distance, Âge II",
+      "cap": "170 N 60 B. Bonus contre l'infanterie légère de mêlée, aura anti-cavalerie."
+    },
+    {
+      "nom": "Chamelier",
+      "role": "Cavalerie légère anti-cavalerie, Âge III",
+      "cap": "Dégâts bonus contre toute la cavalerie."
+    },
+    {
+      "nom": "Ghulam",
+      "role": "Infanterie lourde, Âge III",
+      "cap": "110 N 30 O. Double frappe, remplace l'homme d'armes."
+    },
+    {
+      "nom": "Imam",
+      "role": "Religieux",
+      "cap": "Soigne, prend les reliques ; avec Prosélytisme, convertit une unité sans relique."
+    },
+    {
+      "nom": "Caravane marchande",
+      "role": "Marchand terrestre",
+      "cap": "33 % moins chère que le marchand classique."
+    }
+  ],
+  "bonus": [
+    {
+      "t": "Quête du savoir",
+      "d": "Les âges se passent en ajoutant jusqu'à 4 ailes à la Maison de la sagesse, qui contient aussi les technologies uniques."
+    },
+    {
+      "t": "Âge d'or",
+      "d": "Les bâtiments dans l'influence de la Maison de la sagesse gagnent +5 d'armure contre le feu et comptent pour les paliers."
+    },
+    {
+      "t": "Combattants à chameau",
+      "d": "-20 % de dégâts pour la cavalerie à cheval ennemie proche d'un chameau."
+    },
+    {
+      "t": "Experts du siège",
+      "d": "L'infanterie construit le siège sur le terrain."
+    },
+    {
+      "t": "Grands vergers",
+      "d": "Moulin près des baies : +100 de nourriture par buisson, récolte +25 %, +3 de capacité de transport."
+    },
+    {
+      "t": "Économie de commerce",
+      "d": "Marchands terrestres -33 %, ports -50 % de bois."
+    }
+  ],
+  "landmarks": [
+    {
+      "age": 2,
+      "nom": "Maison de la sagesse",
+      "tag": "Seul landmark",
+      "effet": "Construite à l'Âge I ; chaque aile ajoutée fait passer à l'âge suivant et débloque des technologies.",
+      "conseil": "Au centre de la future base, pour l'Âge d'or.",
+      "reco": true
+    },
+    {
+      "age": 2,
+      "nom": "Aile économique",
+      "tag": "Aile",
+      "effet": "Technologies de récolte et de coût, comme Croissant fertile (bâtiments économiques et maisons -30 %) ou Aliments frais (villageois -40 %).",
+      "conseil": "L'ouverture la plus sûre pour un jeu de croissance.",
+      "reco": true
+    },
+    {
+      "age": 2,
+      "nom": "Aile militaire",
+      "tag": "Aile",
+      "effet": "Technologies d'armée : Camp d'entraînement (+15 % de santé pour l'infanterie), Arcs composites (archers +33 % de cadence), Chameaux de soutien.",
+      "conseil": "En premier pour une agression féodale.",
+      "reco": false
+    },
+    {
+      "age": 3,
+      "nom": "Aile culturelle",
+      "tag": "Aile",
+      "effet": "Savoir préservé (technologies et passages d'âge -20 %), Bibliothèques publiques.",
+      "conseil": "Rentable tôt : la réduction s'applique à tout ce qui suit.",
+      "reco": true
+    },
+    {
+      "age": 4,
+      "nom": "Aile commerciale",
+      "tag": "Aile",
+      "effet": "Caravanes blindées, Grand bazar (les marchands rapportent une seconde ressource).",
+      "conseil": "Si le commerce est possible et sûr, ou en équipe.",
+      "reco": false
+    },
+    {
+      "age": 4,
+      "nom": "Salle de prière d'Oqba",
+      "tag": "Merveille",
+      "effet": "Condition de victoire par merveille.",
+      "conseil": "À défendre jusqu'au bout du compte à rebours.",
+      "reco": false
+    }
+  ],
+  "phases": [
+    {
+      "age": 1,
+      "prio": "Verger, Maison de la sagesse bien placée, premiers bâtiments sous influence",
+      "focus": "Installation"
+    },
+    {
+      "age": 2,
+      "prio": "Première aile, paliers 10 et 20 de l'Âge d'or, défense légère",
+      "focus": "Croissance ou pression"
+    },
+    {
+      "age": 3,
+      "prio": "Deuxième aile, chameliers et ghulams, palier 30",
+      "focus": "Montée en puissance"
+    },
+    {
+      "age": 4,
+      "prio": "Troisième puis quatrième aile, paliers 50 et 75, trébuchets",
+      "focus": "Écrasement"
+    }
+  ],
+  "matchups": [
+    {
+      "type": "Cavalerie lourde",
+      "ex": [
+        "francais",
+        "jeanne",
+        "rus",
+        "templiers"
+      ],
+      "eval": "+",
+      "comment": "Chameliers et archers sur chameau : l'aura de -20 % retourne les combats de cavalerie."
+    },
+    {
+      "type": "Civilisations très mobiles",
+      "ex": [
+        "mongols",
+        "horde-or"
+      ],
+      "eval": "-",
+      "comment": "Leurs raids visent ta base concentrée et ton début lent : palissades tôt, chameaux pour reprendre la carte."
+    },
+    {
+      "type": "Défensives à archers",
+      "ex": [
+        "anglais",
+        "lancastre",
+        "ecossais"
+      ],
+      "eval": "=",
+      "comment": "Ne pas attaquer de face : croissance, ghulams, puis trébuchets."
+    },
+    {
+      "type": "Infanterie lourde",
+      "ex": [
+        "saint-empire",
+        "ordre-dragon",
+        "japonais",
+        "vikings"
+      ],
+      "eval": "=",
+      "comment": "Archers avec Arcs composites puis arbalétriers ; les chameaux servent moins ici."
+    },
+    {
+      "type": "Fortifications lourdes",
+      "ex": [
+        "byzantins",
+        "delhi",
+        "chinois"
+      ],
+      "eval": "-",
+      "comment": "Sans bombarde, les sièges sont longs : trébuchets en nombre et pression économique."
+    },
+    {
+      "type": "Miroir",
+      "ex": [
+        "abbassides",
+        "ayyubides"
+      ],
+      "eval": "=",
+      "comment": "Les chameaux s'annulent : tout se joue sur l'infanterie et la vitesse de l'Âge d'or."
+    }
+  ],
+  "tips": [
+    {
+      "t": "Densifie dès l'Âge I",
+      "d": "Chaque bâtiment dans l'influence compte pour l'Âge d'or, maisons comprises."
+    },
+    {
+      "t": "Moulin collé aux baies",
+      "d": "Le verger compense largement l'absence de sanglier."
+    },
+    {
+      "t": "Béliers sans technologie",
+      "d": "Ton infanterie construit le siège sur place : peu de joueurs s'y attendent au Féodal."
+    },
+    {
+      "t": "Chameaux au contact",
+      "d": "L'aura ne sert que près de la cavalerie ennemie : ne les laisse pas derrière."
+    },
+    {
+      "t": "Savoir préservé tôt",
+      "d": "-20 % sur toutes les technologies et passages d'âge, rentable toute la partie."
+    }
+  ],
+  "bo": [
+    {
+      "id": "age-dor",
+      "nom": "Croissance et Âge d'or",
+      "niveau": 2,
+      "but": "eco",
+      "objectif": "Atteindre vite les premiers paliers de l'Âge d'or et poser un second forum.",
+      "quand": "la carte est calme.",
+      "plan": [
+        {
+          "age": 1,
+          "items": [
+            "Moulin collé aux baies pour le verger",
+            "Maison de la sagesse au centre, maisons et camps dans son influence"
+          ]
+        },
+        {
+          "age": 2,
+          "items": [
+            "Aile économique, Croissant fertile et Aliments frais",
+            "Viser 10 puis 20 bâtiments sous influence, second forum",
+            "Lanciers, archers et palissades sur les accès"
+          ]
+        },
+        {
+          "age": 3,
+          "items": [
+            "Aile culturelle, puis chameliers et ghulams"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "pression-feodale",
+      "nom": "Pression féodale",
+      "niveau": 2,
+      "but": "agressif",
+      "objectif": "Attaquer au Féodal avec une infanterie renforcée et du siège construit sur place.",
+      "quand": "l'adversaire part sur un boom.",
+      "plan": [
+        {
+          "age": 1,
+          "items": [
+            "Économie standard, caserne tôt"
+          ]
+        },
+        {
+          "age": 2,
+          "items": [
+            "Aile militaire, Camp d'entraînement",
+            "Lanciers et archers, béliers construits par l'infanterie devant la base adverse",
+            "Archers sur chameau si l'adversaire sort de la cavalerie"
+          ]
+        },
+        {
+          "age": 3,
+          "items": [
+            "Arcs composites, chameliers contre les chevaliers"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "anti-cavalerie",
+      "nom": "Chameaux et ghulams",
+      "niveau": 3,
+      "but": "defense",
+      "objectif": "Neutraliser une civ de cavalerie lourde.",
+      "quand": "tu affrontes Français, Rus', Templiers ou Jeanne d'Arc.",
+      "plan": [
+        {
+          "age": 2,
+          "items": [
+            "Tenir avec des lanciers, quelques archers sur chameau en soutien"
+          ]
+        },
+        {
+          "age": 3,
+          "items": [
+            "Chameliers en nombre avec Boucliers de chamelier et Dressage de chameaux, ghulams devant",
+            "Chameaux au contact de la cavalerie ennemie pour l'aura"
+          ]
+        },
+        {
+          "age": 4,
+          "items": [
+            "Chameaux de soutien, trébuchets et couleuvrines pour finir"
+          ]
+        }
+      ]
+    }
+  ]
+}

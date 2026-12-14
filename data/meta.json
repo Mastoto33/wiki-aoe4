@@ -219,8 +219,8 @@
    "but": "eco"
   },
   {
-   "t": "Lanciers des steppes dès le Féodal",
-   "d": "Nouveauté du 17.1 pour les Mongols : disponibles à l'Âge II et bien moins chers (100 N, 250 O). À surveiller.",
+   "t": "Kheshig et Lanciers des steppes dès le Féodal",
+   "d": "Nouveauté du 17.1 : la technologie Lanciers des steppes (soin par attaque et cadence des kheshigs) se recherche dès l'Âge II, pour 100 N 250 O. Les kheshigs deviennent une vraie option de pression féodale.",
    "civ": "mongols",
    "but": "agressif"
   },
@@ -246,7 +246,7 @@
   {
    "civ": "mongols",
    "ton": "up",
-   "t": "Lanciers des steppes dès l'Âge II, à 100 N 250 O ; amélioration à 350 pierre."
+   "t": "Technologie Lanciers des steppes (kheshigs : +1 PV par attaque, +10 % de cadence) disponible dès l'Âge II pour 100 N 250 O ; version améliorée à 350 pierre."
   },
   {
    "civ": "ecossais",

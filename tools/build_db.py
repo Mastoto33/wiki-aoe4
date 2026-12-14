@@ -10,6 +10,7 @@ img/db/<civ>.webp (planche d'icônes, 64 px, 16 par ligne).
 Données : AoE4 World (MIT), contenu du jeu © Microsoft, Game Content Usage Rules.
 """
 import json
+import re
 import os
 import sys
 from datetime import date
@@ -52,11 +53,22 @@ def load(p):
 L = load('locales/fr.json')
 
 
-def loc(kind, *ids):
-    for i in ids:
-        if i and i in L.get(kind, {}):
-            return L[kind][i]
-    return {}
+NUM = re.compile(r'\d+(?:[.,]\d+)?')
+
+
+def loc(kind, *ids, en=''):
+    """Entrée française. La locale n'a qu'une entrée par id alors que les
+    variantes de civ (Delhi/Tughluq, Byzantins/Macédoniens...) partagent les
+    mêmes id : on garde le candidat dont les nombres collent au texte anglais."""
+    cands = [L[kind][i] for i in ids if i and i in L.get(kind, {})]
+    if len(cands) < 2 or not en:
+        return cands[0] if cands else {}
+    ref = set(NUM.findall(en))
+
+    def score(c):
+        got = set(n.replace(',', '.') for n in NUM.findall(c.get('description') or ''))
+        return len(ref & got) - 0.5 * len(got - ref)
+    return max(cands, key=score)
 
 
 def cible(t):
@@ -110,7 +122,7 @@ def build(civ, src):
     names = {}
     for kind, key, lk in (('units', 'unites', 'units'), ('buildings', 'batiments', 'buildings'), ('technologies', 'technos', 'technologies')):
         for x in load(f'{kind}/{src}-optimized.json')['data']:
-            base = loc(lk, x['id'] + f"-{x.get('minAge', 1)}", x['id'])
+            base = loc(lk, x['id'] + f"-{x.get('minAge', 1)}", x['id'], en=x.get('description') or '')
             e = {'id': x['id'], 'n': base.get('name') or x['name'], 'd': (base.get('description') or x.get('description') or '').strip(),
                  'cl': (base.get('displayClasses') or x.get('displayClasses') or [''])[0], 'a': x.get('minAge') or x.get('age') or 1,
                  'u': bool(x.get('unique')), 'i': add_icon(x.get('icon'))}

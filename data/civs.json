@@ -38,7 +38,9 @@
       "style": "Infanterie lourde + religion + défense",
       "diff": 2,
       "notion": "https://app.notion.com/p/364752acd46a80b3945dfc6329c261bf",
-      "dlc": "base"
+      "dlc": "base",
+      "fiche": true,
+      "histoire": true
     },
     {
       "slug": "rus",
@@ -49,7 +51,9 @@
       "style": "Chasse + cavalerie rapide + défense en bois",
       "diff": 2,
       "notion": "https://app.notion.com/p/365752acd46a80499431e9f2764baa36",
-      "dlc": "base"
+      "dlc": "base",
+      "fiche": true,
+      "histoire": true
     },
     {
       "slug": "byzantins",
@@ -60,7 +64,9 @@
       "style": "Défense + feu grégeois + mercenaires + aqueducs",
       "diff": 3,
       "notion": "https://app.notion.com/p/413752acd46a81f69059e5192404f45f",
-      "dlc": "sultans-ascend"
+      "dlc": "sultans-ascend",
+      "fiche": true,
+      "histoire": true
     },
     {
       "slug": "chinois",
@@ -71,7 +77,9 @@
       "style": "Dynasties + poudre à canon + taxes et siège",
       "diff": 3,
       "notion": "https://app.notion.com/p/35d752acd46a80b8a168c48ff14762ce",
-      "dlc": "base"
+      "dlc": "base",
+      "fiche": true,
+      "histoire": true
     },
     {
       "slug": "japonais",
@@ -96,7 +104,9 @@
       "style": "Agressivité + cavalerie + nomadisme",
       "diff": 3,
       "notion": "https://app.notion.com/p/367752acd46a8091b5a3f26c43f318eb",
-      "dlc": "base"
+      "dlc": "base",
+      "fiche": true,
+      "histoire": true
     },
     {
       "slug": "delhi",
@@ -104,11 +114,13 @@
       "court": "Delhi",
       "type": "principale",
       "origine": "Asie",
-      "periode": "879-1526",
+      "periode": "1206-1526",
       "style": "Technologies gratuites + défense + éléphants de guerre",
       "diff": 3,
       "notion": "https://app.notion.com/p/367752acd46a805ab84fdbd33c0d838c",
-      "dlc": "base"
+      "dlc": "base",
+      "fiche": true,
+      "histoire": true
     },
     {
       "slug": "abbassides",
@@ -120,7 +132,9 @@
       "style": "Maison de la Sagesse + chameaux + commerce",
       "diff": 2,
       "notion": "https://app.notion.com/p/367752acd46a80abad12f233088acc6e",
-      "dlc": "base"
+      "dlc": "base",
+      "fiche": true,
+      "histoire": true
     },
     {
       "slug": "ottomans",
@@ -131,7 +145,9 @@
       "style": "Militaire gratuit + siège + poudre à canon",
       "diff": 2,
       "notion": "https://app.notion.com/p/413752acd46a811cbfb5e4b9ab3fa3e5",
-      "dlc": "base"
+      "dlc": "base",
+      "fiche": true,
+      "histoire": true
     },
     {
       "slug": "maliens",
@@ -142,7 +158,9 @@
       "style": "Mines à puits + embuscades + commerce",
       "diff": 3,
       "notion": "https://app.notion.com/p/413752acd46a81a9bfd3d148edef0ac1",
-      "dlc": "base"
+      "dlc": "base",
+      "fiche": true,
+      "histoire": true
     },
     {
       "slug": "vikings",

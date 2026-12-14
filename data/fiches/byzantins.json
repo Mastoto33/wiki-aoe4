@@ -1,0 +1,363 @@
+{
+  "slug": "byzantins",
+  "citation": "Mille ans d'Empire romain survivant, une citerne et un contrat de mercenaires à la fois.",
+  "intro": "Civilisation d'infrastructure, de polyvalence et de feu grégeois. Les citernes boostent la collecte puis, au choix, la production militaire, la recherche ou la défense ; l'huile d'olive paie des mercenaires venus de tout le jeu. Énorme potentiel d'adaptation, mais l'une des civs les plus exigeantes : elle ne pardonne pas le pilotage automatique.",
+  "variantes": [
+    "macedonienne"
+  ],
+  "histoire": {
+    "titre": "L'Empire romain d'Orient (330-1453)",
+    "resume": "Constantinople, fondée en 330, survit mille ans à la chute de Rome : âge d'or de Justinien, feu grégeois contre les flottes arabes, crise iconoclaste, sac de 1204 par les croisés, puis chute face à Mehmed II le 29 mai 1453.",
+    "saviez": "Les Byzantins ne se sont jamais appelés ainsi : ils se disaient Rhômaioi, des Romains. Le mot « byzantin » a été popularisé par des historiens occidentaux, un siècle après la chute de la ville."
+  },
+  "forces": [
+    {
+      "t": "Polyvalence",
+      "d": "Selon le mode choisi, les citernes accélèrent la production militaire, la recherche ou protègent les bâtiments : on adapte la base à la phase de jeu."
+    },
+    {
+      "t": "L'arsenal de tout le jeu",
+      "d": "Les mercenaires donnent accès à des unités uniques d'autres civilisations pour contrer presque n'importe quelle composition."
+    },
+    {
+      "t": "Pierre gratuite",
+      "d": "Chaque bâtiment construit rapporte de la pierre selon sa taille : citernes, aqueducs et fortifications se financent en partie tout seuls."
+    },
+    {
+      "t": "Huile d'olive sans effort",
+      "d": "Produite en plus de la nourriture sur les baies, les oliveraies et la pêche, sans ralentir la collecte."
+    },
+    {
+      "t": "Départ plus confortable (17.1)",
+      "d": "200 de bois au départ depuis le patch 17.1."
+    }
+  ],
+  "faiblesses": [
+    {
+      "t": "Complexité de décision",
+      "d": "Combien de citernes, où, sur quel mode, quel contrat : trois étoiles de difficulté, et les mauvais choix coûtent cher."
+    },
+    {
+      "t": "Lente à se mettre en place",
+      "d": "Avant que citernes et mercenaires tournent, une agression précoce bien menée fait très mal."
+    },
+    {
+      "t": "Contrat de mercenaires définitif",
+      "d": "Le contrat choisi engage pour toute la partie : un mauvais choix précoce limite les options militaires."
+    }
+  ],
+  "unites": [
+    {
+      "nom": "Limitanei",
+      "role": "Infanterie anti-cavalerie",
+      "cap": "Remplace le lancier. Mur de boucliers : plus d'armure à distance au prix de la vitesse."
+    },
+    {
+      "nom": "Garde varègue",
+      "role": "Infanterie lourde d'élite",
+      "cap": "Remplace l'homme d'armes. Fureur guerrière : plus de dégâts, moins d'armure. Construit les navires de transport."
+    },
+    {
+      "nom": "Cataphractaire",
+      "role": "Cavalerie lourde",
+      "cap": "Remplace le chevalier. Piétinement : une charge qui blesse tout ce qui se trouve sur sa trajectoire."
+    },
+    {
+      "nom": "Cheirosiphon",
+      "role": "Bélier incendiaire",
+      "cap": "Attaque au feu grégeois à courte portée, laisse un sol brûlant."
+    },
+    {
+      "nom": "Dromon",
+      "role": "Navire de guerre",
+      "cap": "Remplace le navire à espringale, équipé de feu grégeois."
+    },
+    {
+      "nom": "Mercenaires",
+      "role": "Tous rôles",
+      "cap": "Unités uniques d'autres civs, payées en huile d'olive à la Maison des mercenaires."
+    }
+  ],
+  "bonus": [
+    {
+      "t": "Citernes et aqueducs",
+      "d": "Aura de collecte pour les villageois, plus un mode au choix pour les bâtiments proches : Conscriptio (production militaire), Dialecticus (recherche) ou Praesidium (défense des bâtiments). Relier les citernes par des aqueducs fait monter le niveau d'eau et les bonus."
+    },
+    {
+      "t": "Défense akrite",
+      "d": "Arme temporairement les villageois dans la zone d'une citerne pour repousser un raid."
+    },
+    {
+      "t": "Huile d'olive",
+      "d": "Les villageois en produisent l'équivalent de 50 % de la nourriture des baies, 15 % des oliveraies et 10 % de la pêche au bord ; 20 % pour les bateaux de pêche et les échanges des marchands."
+    },
+    {
+      "t": "Pierres des champs",
+      "d": "Chaque bâtiment construit rapporte de la pierre, d'autant plus qu'il est grand."
+    },
+    {
+      "t": "Maison des mercenaires",
+      "d": "Contrats d'Orient, d'Occident ou de la route de la soie, plus les comptoirs neutres de la carte : chacun ouvre des unités d'autres civs."
+    },
+    {
+      "t": "Défenses",
+      "d": "Postes avancés et donjons peuvent recevoir des mangonneaux ; les tours en pierre en ont à la place des espringales."
+    }
+  ],
+  "landmarks": [
+    {
+      "age": 2,
+      "nom": "Hippodrome impérial",
+      "effet": "Écurie. Capacité Triomphe payée en points de ravitaillement : +dégâts de mêlée, vitesse et régénération pour la cavalerie. 10 points au départ, 1 toutes les 25 s, plus en tuant des ennemis.",
+      "conseil": "Pour un plan cataphractaires agressif.",
+      "reco": false
+    },
+    {
+      "age": 2,
+      "nom": "Grand vignoble",
+      "effet": "Moulin et monastère : +60 % d'huile d'olive sur les baies et oliveraies proches ; les reliques donnent de l'huile au lieu de l'or.",
+      "conseil": "Le choix économique pour financer les mercenaires.",
+      "reco": true
+    },
+    {
+      "age": 3,
+      "nom": "Tour de la Corne d'Or",
+      "effet": "Produit périodiquement et gratuitement les mercenaires débloqués.",
+      "conseil": "Une pression constante sans y penser.",
+      "reco": true
+    },
+    {
+      "age": 3,
+      "nom": "Citerne de la Première colline",
+      "effet": "Citerne qui débloque les Gourdes de pèlerin : +25 PV/s pendant 6 s, recharge toutes les 30 s, jusqu'à 20 gourdes.",
+      "conseil": "Pour prolonger les combats d'infanterie.",
+      "reco": false
+    },
+    {
+      "age": 4,
+      "nom": "Société d'ingénierie étrangère",
+      "effet": "Nids d'abeilles, huihui pao et canons royaux contre de l'huile d'olive ; technologies uniques pour les mercenaires.",
+      "conseil": "Fin de partie orientée siège lourd.",
+      "reco": false
+    },
+    {
+      "age": 4,
+      "nom": "École palatine",
+      "effet": "30 % de chance qu'un limitanei, garde varègue, cataphractaire ou cheirosiphon entraîné en fasse apparaître un second gratuit ici.",
+      "conseil": "Pour faire boule de neige avec les unités uniques.",
+      "reco": true
+    },
+    {
+      "age": 4,
+      "nom": "Cathédrale de la Sagesse divine",
+      "tag": "Merveille",
+      "effet": "Condition de victoire par merveille.",
+      "conseil": "À défendre jusqu'au bout du compte à rebours.",
+      "reco": false
+    }
+  ],
+  "phases": [
+    {
+      "age": 1,
+      "prio": "Première citerne près des ressources, économie classique",
+      "focus": "Installation"
+    },
+    {
+      "age": 2,
+      "prio": "Vignoble ou Hippodrome, Maison des mercenaires et contrat",
+      "focus": "Mise en place des mécaniques"
+    },
+    {
+      "age": 3,
+      "prio": "Tour de la Corne d'Or ou Citerne de la Première colline, cataphractaires, limitanei et mercenaires",
+      "focus": "Montée en puissance"
+    },
+    {
+      "age": 4,
+      "prio": "École palatine ou Société d'ingénierie, armée mixte et siège",
+      "focus": "Écrasement polyvalent"
+    }
+  ],
+  "matchups": [
+    {
+      "type": "Agression précoce à cheval",
+      "ex": [
+        "rus",
+        "francais",
+        "jeanne",
+        "templiers"
+      ],
+      "eval": "-",
+      "comment": "Ils frappent avant que citernes et mercenaires tournent : limitanei en mur de boucliers, citernes en Praesidium, Akritai sur les raids."
+    },
+    {
+      "type": "Civilisations très mobiles",
+      "ex": [
+        "mongols",
+        "horde-or"
+      ],
+      "eval": "-",
+      "comment": "Leur harcèlement teste une civ lente à lancer ses mécaniques : base compacte autour des citernes."
+    },
+    {
+      "type": "Civilisations à archers",
+      "ex": [
+        "anglais",
+        "lancastre",
+        "ecossais"
+      ],
+      "eval": "=",
+      "comment": "Choisir le contrat en conséquence ; cataphractaires pour aller chercher les archers."
+    },
+    {
+      "type": "Civilisations patientes",
+      "ex": [
+        "chinois",
+        "abbassides",
+        "saint-empire",
+        "japonais"
+      ],
+      "eval": "=",
+      "comment": "Partie longue : la polyvalence des citernes et des mercenaires permet de s'adapter."
+    },
+    {
+      "type": "Infanterie légère de raid",
+      "ex": [
+        "maliens"
+      ],
+      "eval": "+",
+      "comment": "Leurs unités fragiles encaissent mal limitanei et cataphractaires."
+    },
+    {
+      "type": "Vikings",
+      "ex": [
+        "vikings"
+      ],
+      "eval": "-",
+      "comment": "La civ la plus forte du patch 17.1 et son économie gratuite démarre bien plus vite : tenir l'Âge II sans perdre de villageois."
+    },
+    {
+      "type": "Éléphants et siège lourd",
+      "ex": [
+        "delhi",
+        "tughluq",
+        "ottomans"
+      ],
+      "eval": "=",
+      "comment": "Mercenaires adaptés et feu grégeois ; la Société d'ingénierie répond à leur siège."
+    }
+  ],
+  "tips": [
+    {
+      "t": "Choisis ton contrat avec soin",
+      "d": "Il engage pour toute la partie : pense à la composition adverse probable avant de valider."
+    },
+    {
+      "t": "Change de mode selon la phase",
+      "d": "Dialecticus pendant les recherches, Conscriptio avant une offensive, Praesidium en défense."
+    },
+    {
+      "t": "Relie tes citernes",
+      "d": "Chaque niveau d'eau gagné renforce fortement les auras : un réseau vaut bien plus que des citernes isolées."
+    },
+    {
+      "t": "Pense aux baies",
+      "d": "Elles donnent la moitié de leur nourriture en huile d'olive en plus : c'est le carburant des mercenaires."
+    },
+    {
+      "t": "Gourdes en automatique",
+      "d": "Avec la Citerne de la Première colline, laisse les gourdes en mode automatique."
+    }
+  ],
+  "bo": [
+    {
+      "id": "citernes-vignoble",
+      "nom": "Citernes et Vignoble",
+      "niveau": 3,
+      "but": "eco",
+      "objectif": "Réseau de citernes dès le début, huile d'olive à flot et grosse armée de mercenaires au milieu de partie.",
+      "quand": "la carte est calme et riche en baies.",
+      "plan": [
+        {
+          "age": 1,
+          "items": [
+            "Économie standard, première citerne près des baies et du bois",
+            "L'huile d'olive arrive toute seule avec les baies"
+          ]
+        },
+        {
+          "age": 2,
+          "items": [
+            "Grand vignoble",
+            "Maison des mercenaires, contrat selon l'adversaire",
+            "Citernes en Dialecticus pendant les recherches"
+          ]
+        },
+        {
+          "age": 3,
+          "items": [
+            "Tour de la Corne d'Or, citernes basculées en Conscriptio pour l'armée"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cavalerie-hippodrome",
+      "nom": "Cataphractaires et Hippodrome",
+      "niveau": 2,
+      "but": "agressif",
+      "objectif": "Pression cavalerie avec la capacité Triomphe.",
+      "quand": "l'adversaire joue lent ou à l'infanterie légère.",
+      "plan": [
+        {
+          "age": 2,
+          "items": [
+            "Hippodrome impérial, quelques citernes en Conscriptio"
+          ]
+        },
+        {
+          "age": 3,
+          "items": [
+            "Cataphractaires, Triomphe avant chaque gros engagement",
+            "Mercenaires de cavalerie en complément selon le contrat"
+          ]
+        },
+        {
+          "age": 4,
+          "items": [
+            "École palatine pour doubler une partie de la production"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "feu-gregeois",
+      "nom": "Feu grégeois et siège lourd",
+      "niveau": 3,
+      "but": "tardif",
+      "objectif": "Base solide en Praesidium, puis écraser avec cheirosiphons et siège mercenaire.",
+      "quand": "la partie s'annonce longue.",
+      "plan": [
+        {
+          "age": 2,
+          "items": [
+            "Économie, citernes en Dialecticus pour les technologies"
+          ]
+        },
+        {
+          "age": 3,
+          "items": [
+            "Citernes en Praesidium, limitanei en défense",
+            "Citerne de la Première colline pour soutenir l'infanterie"
+          ]
+        },
+        {
+          "age": 4,
+          "items": [
+            "Société d'ingénierie étrangère, nids d'abeilles et huihui pao derrière les cheirosiphons"
+          ]
+        }
+      ]
+    }
+  ]
+}

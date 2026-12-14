@@ -1,0 +1,339 @@
+{
+  "slug": "delhi",
+  "citation": "Le savoir ne coûte rien, il demande seulement du temps.",
+  "intro": "Civilisation de la recherche, du contrôle de la carte et des éléphants de guerre. Toutes les technologies sont gratuites mais beaucoup plus lentes : tout repose sur les érudits, à produire et à mettre en garnison pour accélérer. Bien gérés, ils transforment ce délai en avantage ; oubliés, ils en font un handicap. Fin de partie avec les unités les plus massives du jeu.",
+  "variantes": [
+    "tughluq"
+  ],
+  "histoire": {
+    "titre": "Le sultanat indo-musulman (1206-1526)",
+    "resume": "Fondé en 1206 par un ancien esclave militaire, Qutb ud-Din Aibak, le sultanat s'étend sous les Khalji et les Tughlaq, s'appuie sur ses madrasas et ses éléphants, encaisse le sac de Timur en 1398 et tombe en 1526 à Panipat face aux canons de Babur.",
+    "saviez": "Au pied du Qutub Minar se dresse un pilier de fer du IVᵉ ou Vᵉ siècle qui n'a presque pas rouillé en plus de 1 500 ans : les métallurgistes l'étudient encore."
+  },
+  "forces": [
+    {
+      "t": "Technologies gratuites",
+      "d": "Aucune ne coûte de ressources, et la recherche se met en pause et se reprend : en fin de partie, une armée entièrement améliorée sans avoir dépensé un or en recherche."
+    },
+    {
+      "t": "Érudits dès l'Âge I",
+      "d": "Mosquée, érudits et technologies religieuses dès le départ ; plus il y a d'érudits en garnison, plus toutes les recherches vont vite."
+    },
+    {
+      "t": "Lieux sacrés avant tout le monde",
+      "d": "Avec Sainteté, les érudits capturent les lieux sacrés dès l'Âge II."
+    },
+    {
+      "t": "Éléphants",
+      "d": "Éléphant de guerre (800 PV, attaque de siège) et éléphant avec tour (tir en mouvement) : énormes et capables d'attaquer les murs."
+    },
+    {
+      "t": "L'infanterie fortifie",
+      "d": "Elle construit des palissades, puis des murs de pierre avec l'Enceinte du défenseur."
+    }
+  ],
+  "faiblesses": [
+    {
+      "t": "Lente sans érudits",
+      "d": "Les négliger, c'est jouer longtemps avec des unités non améliorées."
+    },
+    {
+      "t": "Début de partie fragile",
+      "d": "Une agression féodale bien menée frappe avant que les technologies gratuites fassent la différence."
+    },
+    {
+      "t": "Éléphants très chers",
+      "d": "400 N et 350 O (guerre) ou 600 O (tour) pièce : une économie perturbée retarde toute la montée en puissance."
+    },
+    {
+      "t": "Pas de sanglier",
+      "d": "Les villageois ne peuvent pas chasser le sanglier."
+    }
+  ],
+  "unites": [
+    {
+      "nom": "Érudit",
+      "role": "Religieux de soutien, Âge I",
+      "cap": "135 O. En garnison dans une mosquée, une madrasa ou un port, accélère la recherche ; soigne, prend reliques et lieux sacrés."
+    },
+    {
+      "nom": "Pilleur ghazi",
+      "role": "Cavalerie légère",
+      "cap": "110 N 30 B. Cavalier rapide à la masse d'armes, meilleur contre les unités lourdes que le cavalier classique."
+    },
+    {
+      "nom": "Éléphant de guerre",
+      "role": "Cavalerie lourde de mêlée, Âge III",
+      "cap": "400 N 350 O. Monté par un lancier, santé énorme, forte attaque de siège."
+    },
+    {
+      "nom": "Éléphant avec tour",
+      "role": "Cavalerie lourde à distance, Âge III",
+      "cap": "400 N 600 O. Deux archers qui tirent en mouvement."
+    },
+    {
+      "nom": "Éléphant avec tour d'élite du sultan",
+      "role": "Unité de landmark",
+      "cap": "Produit automatiquement par le Palais du sultan."
+    }
+  ],
+  "bonus": [
+    {
+      "t": "Réussite scolastique",
+      "d": "Toutes les technologies sont gratuites mais beaucoup plus lentes ; pause et reprise possibles."
+    },
+    {
+      "t": "Culture savante",
+      "d": "Mosquée, érudits et technologies religieuses dès l'Âge I."
+    },
+    {
+      "t": "Influence des érudits",
+      "d": "Les érudits en garnison dans une mosquée, une madrasa ou un port accélèrent la recherche des bâtiments dans leur influence, selon le nombre total d'érudits en garnison."
+    },
+    {
+      "t": "Fortifications frontalières",
+      "d": "L'infanterie construit des palissades."
+    },
+    {
+      "t": "Jardins généreux",
+      "d": "Un moulin près des baies crée un verger (+100 de nourriture par buisson) ; baies récoltées 25 % plus vite, +3 de capacité de transport."
+    },
+    {
+      "t": "Pêcheurs armés",
+      "d": "Bateaux de pêche avec attaque à distance et +50 % de santé."
+    }
+  ],
+  "landmarks": [
+    {
+      "age": 2,
+      "nom": "Dôme de la foi",
+      "effet": "Sert de mosquée ; érudits produits avec 55 O de réduction.",
+      "conseil": "Le choix standard : plus d'érudits, plus vite.",
+      "reco": true
+    },
+    {
+      "age": 2,
+      "nom": "Tour de la victoire",
+      "effet": "Sert de forge ; l'infanterie produite dans l'influence de la tour, d'une mosquée ou d'une madrasa gagne +20 % de vitesse d'attaque.",
+      "conseil": "Pour une pression d'infanterie à l'Âge II.",
+      "reco": false
+    },
+    {
+      "age": 3,
+      "nom": "Enceinte du défenseur",
+      "effet": "L'infanterie construit murs, portes et tours en pierre ; pierre des bâtiments et emplacements -35 % ; technologies défensives sans prérequis.",
+      "conseil": "Pour verrouiller la base ou une position avancée.",
+      "reco": false
+    },
+    {
+      "age": 3,
+      "nom": "Maison du savoir",
+      "effet": "Aucun bonus immédiat, mais de nombreuses technologies uniques.",
+      "conseil": "Rentable si tu as assez d'érudits pour les rechercher vite.",
+      "reco": true
+    },
+    {
+      "age": 4,
+      "nom": "Académie d'Hisar",
+      "effet": "Sert de madrasa ; +12 nourriture par minute pour chaque technologie recherchée.",
+      "conseil": "Pour une partie très longue où tu recherches tout.",
+      "reco": false
+    },
+    {
+      "age": 4,
+      "nom": "Palais du sultan",
+      "effet": "Produit automatiquement des éléphants avec tour d'élite ; jusqu'à 4 érudits en garnison pour accélérer.",
+      "conseil": "Des éléphants gratuits en continu.",
+      "reco": true
+    },
+    {
+      "age": 4,
+      "nom": "Grand palais d'Agra",
+      "tag": "Merveille",
+      "effet": "Condition de victoire par merveille.",
+      "conseil": "À défendre jusqu'au bout du compte à rebours.",
+      "reco": false
+    }
+  ],
+  "phases": [
+    {
+      "age": 1,
+      "prio": "Verger, mosquée, premières recherches gratuites",
+      "focus": "Installation"
+    },
+    {
+      "age": 2,
+      "prio": "Dôme de la foi, érudits en garnison, Sainteté et lieux sacrés",
+      "focus": "Contrôle de la carte"
+    },
+    {
+      "age": 3,
+      "prio": "Technologies uniques ou murs de pierre, premiers éléphants",
+      "focus": "Montée en puissance"
+    },
+    {
+      "age": 4,
+      "prio": "Éléphants améliorés, toutes les recherches terminées",
+      "focus": "Écrasement"
+    }
+  ],
+  "matchups": [
+    {
+      "type": "Cavalerie lourde précoce",
+      "ex": [
+        "francais",
+        "jeanne",
+        "rus",
+        "templiers"
+      ],
+      "eval": "-",
+      "comment": "Lanciers et palissades dès l'Âge II ; survivre jusqu'aux éléphants de guerre."
+    },
+    {
+      "type": "Civilisations très mobiles",
+      "ex": [
+        "mongols",
+        "horde-or"
+      ],
+      "eval": "-",
+      "comment": "Ils punissent le début lent : palissades de l'infanterie, érudits jamais sans escorte."
+    },
+    {
+      "type": "Civilisations à archers",
+      "ex": [
+        "anglais",
+        "lancastre"
+      ],
+      "eval": "=",
+      "comment": "Les éléphants craignent les tirs massés et les arbalétriers : toujours une escorte."
+    },
+    {
+      "type": "Civilisations religieuses rivales",
+      "ex": [
+        "saint-empire",
+        "ordre-dragon",
+        "japonais"
+      ],
+      "eval": "=",
+      "comment": "Course aux reliques et aux lieux sacrés : Sainteté donne une longueur d'avance."
+    },
+    {
+      "type": "Économies qui explosent",
+      "ex": [
+        "chinois",
+        "zhu-xi",
+        "abbassides"
+      ],
+      "eval": "=",
+      "comment": "Deux fins de partie fortes : celui qui tient la carte au milieu de partie l'emporte."
+    },
+    {
+      "type": "Infanterie légère",
+      "ex": [
+        "maliens",
+        "ecossais"
+      ],
+      "eval": "+",
+      "comment": "Peu d'outils contre des éléphants soutenus par des défenses en pierre."
+    },
+    {
+      "type": "Vikings",
+      "ex": [
+        "vikings"
+      ],
+      "eval": "-",
+      "comment": "Leur économie gratuite et leur pression d'infanterie arrivent avant tes éléphants : tenir derrière les palissades."
+    }
+  ],
+  "tips": [
+    {
+      "t": "Érudits en permanence",
+      "d": "Chaque érudit en garnison accélère toutes les recherches : n'arrête jamais d'en produire."
+    },
+    {
+      "t": "Pause et reprise",
+      "d": "Si une priorité change, mets la recherche en pause : le temps investi n'est pas perdu."
+    },
+    {
+      "t": "Recherche tout",
+      "d": "C'est gratuit, et l'Académie d'Hisar transforme chaque technologie en nourriture."
+    },
+    {
+      "t": "Murs offensifs",
+      "d": "L'infanterie peut enfermer une ressource adverse ou bloquer un passage pendant une attaque."
+    },
+    {
+      "t": "Jamais d'éléphants seuls",
+      "d": "Vulnérables aux lanciers et aux arbalétriers en nombre : toujours avec de l'infanterie ou des ghazis."
+    }
+  ],
+  "bo": [
+    {
+      "id": "erudits-lieux-sacres",
+      "nom": "Érudits et lieux sacrés",
+      "niveau": 3,
+      "but": "eco",
+      "objectif": "Installer tôt le réseau d'érudits et prendre les lieux sacrés avant l'adversaire.",
+      "quand": "la carte a des lieux sacrés accessibles.",
+      "plan": [
+        {
+          "age": 1,
+          "items": [
+            "Moulin collé aux baies (verger), première mosquée",
+            "Lancer tout de suite les technologies économiques gratuites"
+          ]
+        },
+        {
+          "age": 2,
+          "items": [
+            "Dôme de la foi, érudits en garnison",
+            "Sainteté, puis lieux sacrés avec une escorte de lanciers et d'archers",
+            "Palissades de l'infanterie autour des lieux tenus"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "pression-infanterie",
+      "nom": "Pression d'infanterie à l'Âge II",
+      "niveau": 2,
+      "but": "agressif",
+      "objectif": "Tour de la victoire et améliorations gratuites pour attaquer tôt.",
+      "quand": "l'adversaire part sur un boom.",
+      "plan": [
+        {
+          "age": 2,
+          "items": [
+            "Tour de la victoire, casernes et camps de tir dans son influence",
+            "Lanciers, archers et pilleurs ghazis, forge gratuite en continu",
+            "Érudits en garnison pour que les améliorations arrivent à temps"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "elephants",
+      "nom": "Éléphants en fin de partie",
+      "niveau": 3,
+      "but": "tardif",
+      "objectif": "Tenir, tout rechercher gratuitement, puis écraser avec les éléphants.",
+      "quand": "la partie s'annonce longue.",
+      "plan": [
+        {
+          "age": 3,
+          "items": [
+            "Enceinte du défenseur ou Maison du savoir",
+            "Premiers éléphants de guerre avec de l'infanterie"
+          ]
+        },
+        {
+          "age": 4,
+          "items": [
+            "Palais du sultan avec 4 érudits en garnison",
+            "Améliorations d'éléphants, escopettiers en soutien"
+          ]
+        }
+      ]
+    }
+  ]
+}

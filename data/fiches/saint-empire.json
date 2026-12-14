@@ -1,0 +1,346 @@
+{
+  "slug": "saint-empire",
+  "citation": "La foi n'est pas une armure, c'est une arme.",
+  "intro": "Civilisation d'infanterie rapide, d'économie religieuse et de défenses solides. Des prélats qui inspirent les villageois, une infanterie plus rapide que les autres, et des reliques qui rapportent de l'or tout en renforçant les bâtiments défensifs. Prudente au démarrage, monstrueuse si on la laisse prospérer. Le point délicat : prendre les reliques au bon moment.",
+  "variantes": [
+    "ordre-dragon"
+  ],
+  "histoire": {
+    "titre": "La mosaïque impériale (962-1517)",
+    "resume": "D'Otton Iᵉʳ, couronné à Rome en 962 pour ressusciter l'héritage de Charlemagne, à la veille de la Réforme : un empire élu, tiraillé entre l'empereur, le pape (Canossa, 1077), les princes, les évêques et les villes libres, que la Bulle d'or de 1356 finit par organiser autour de sept princes électeurs.",
+    "saviez": "Le Saint-Empire n'était pas un État moderne mais un enchevêtrement de centaines d'entités qui a pourtant tenu plus de huit siècles, jusqu'en 1806."
+  },
+  "forces": [
+    {
+      "t": "Prélats dès l'Âge I",
+      "d": "Formés au forum, ils soignent et inspirent les villageois : +40 % de récolte pendant 30 s. Une économie plus rapide dès les premières minutes, si le prélat tourne."
+    },
+    {
+      "t": "L'infanterie la plus rapide du jeu",
+      "d": "+5 % de vitesse à l'Âge I, +10 % ensuite ; homme d'armes primitif dès l'Âge II."
+    },
+    {
+      "t": "Reliques à double usage",
+      "d": "80 or par minute chacune (doublé par la Cathédrale de Regnitz) ; dans un avant-poste, une tour ou un donjon, +25 % d'armure, de dégâts et de portée."
+    },
+    {
+      "t": "Défense solide",
+      "d": "Emplacements 20 % moins chers, avant-postes qui voient plus loin, Réparations d'urgence près des forums."
+    },
+    {
+      "t": "Villageois costauds",
+      "d": "Ils transportent 40 % de ressources en plus."
+    }
+  ],
+  "faiblesses": [
+    {
+      "t": "Dépendance aux reliques",
+      "d": "Si l'adversaire les prend ou bloque les prélats, la civ perd son moteur d'or."
+    },
+    {
+      "t": "Mobilité limitée",
+      "d": "Une armée d'infanterie, même rapide, ne rattrape pas la cavalerie : dur de répondre aux raids sur plusieurs fronts."
+    },
+    {
+      "t": "Peu de harcèlement tôt",
+      "d": "Pas de cavalerie unique : les attaques arrivent plus tard que chez les civs de cavalerie."
+    },
+    {
+      "t": "Le prélat demande de l'attention",
+      "d": "Un prélat immobile, c'est l'avantage économique qui dort."
+    }
+  ],
+  "unites": [
+    {
+      "nom": "Prélat",
+      "role": "Religieux de soutien, Âge I",
+      "cap": "100 O. Inspire les villageois (+40 % de récolte, 30 s), soigne, prend reliques et sites sacrés à l'Âge III ; avec Guerriers inspirés, renforce l'armée."
+    },
+    {
+      "nom": "Homme d'armes primitif",
+      "role": "Infanterie lourde, Âge II",
+      "cap": "Disponible un âge plus tôt."
+    },
+    {
+      "nom": "Lansquenet",
+      "role": "Infanterie de choc, Âge III",
+      "cap": "50 N, 100 O. Épée à deux mains qui frappe en zone (+25 % de zone avec Forlorn Hope au 17.1) ; fragile face aux archers."
+    },
+    {
+      "nom": "Cavalier noir",
+      "role": "Cavalerie à poudre, Âge IV",
+      "cap": "150 N, 150 O. Arquebusier monté très blindé ; 6 par donjon, 8 avec le Palais d'Elzbach."
+    }
+  ],
+  "bonus": [
+    {
+      "t": "Zèle religieux",
+      "d": "Relique dans un avant-poste, une tour ou un donjon : +25 % d'armure, de dégâts et de portée, +20 % de vision ; 80 or par minute par relique. Dans un port : +5 % de vitesse d'attaque des navires par relique (max +25 %)."
+    },
+    {
+      "t": "Armée de l'Empire",
+      "d": "Infanterie +5 % puis +10 % de vitesse, homme d'armes primitif dès l'Âge II."
+    },
+    {
+      "t": "Inspiration divine",
+      "d": "Les prélats soignent et inspirent les villageois dès l'Âge I."
+    },
+    {
+      "t": "Architecture défensive",
+      "d": "Emplacements -20 %, vision des avant-postes +20 %."
+    },
+    {
+      "t": "Réparations d'urgence",
+      "d": "Les bâtiments dans l'influence d'un forum se réparent de 150 PV par seconde pendant 20 s."
+    },
+    {
+      "t": "Charrettes",
+      "d": "Les villageois transportent +40 % de ressources."
+    },
+    {
+      "t": "Bourses universitaires",
+      "d": "Chaque université donne +30 de population ; ses technologies coûtent 10 % de moins."
+    }
+  ],
+  "landmarks": [
+    {
+      "age": 2,
+      "nom": "Chapelle d'Aix-la-Chapelle",
+      "effet": "Inspire les villageois dans un large rayon tant qu'un prélat y est en garnison ; dépôt de toutes les ressources. Inspire aussi les guerriers depuis le 17.1.",
+      "conseil": "Le choix standard : à placer entre plusieurs ressources.",
+      "reco": true
+    },
+    {
+      "age": 2,
+      "nom": "Palais de Meinwerk",
+      "effet": "Sert de forge ; technologies 50 % moins chères et 50 % plus rapides, technologies exclusives.",
+      "conseil": "Pour une armée féodale bien améliorée et une attaque tôt.",
+      "reco": false
+    },
+    {
+      "age": 3,
+      "nom": "Cathédrale de Regnitz",
+      "effet": "Sert de monastère ; les reliques y génèrent +100 % d'or.",
+      "conseil": "Le meilleur choix dès que tu peux prendre des reliques.",
+      "reco": true
+    },
+    {
+      "age": 3,
+      "nom": "Palais du Burgrave",
+      "effet": "Caserne qui produit 400 % plus vite ; +50 % de dégâts de charge pour l'infanterie.",
+      "conseil": "S'il ne reste plus de reliques, ou pour une attaque massive.",
+      "reco": false
+    },
+    {
+      "age": 4,
+      "nom": "Palais d'Elzbach",
+      "effet": "Donjon +50 % de santé ; bâtiments proches -25 % de dégâts subis ; 8 cavaliers noirs par donjon.",
+      "conseil": "Défensif : une base presque imprenable.",
+      "reco": false
+    },
+    {
+      "age": 4,
+      "nom": "Palais de Souabe",
+      "effet": "Sert de forum ; villageois 200 % plus vite et 66 % moins chers.",
+      "conseil": "Pour reconstruire ou gonfler l'économie très vite.",
+      "reco": true
+    },
+    {
+      "age": 4,
+      "nom": "Grand palais de Flensburg",
+      "tag": "Merveille",
+      "effet": "Condition de victoire par merveille.",
+      "conseil": "À défendre jusqu'au bout du compte à rebours.",
+      "reco": false
+    }
+  ],
+  "phases": [
+    {
+      "age": 1,
+      "prio": "Prélat actif, repérage des reliques",
+      "focus": "Installation"
+    },
+    {
+      "age": 2,
+      "prio": "Chapelle d'Aix-la-Chapelle, hommes d'armes primitifs, défense légère",
+      "focus": "Économie et contrôle"
+    },
+    {
+      "age": 3,
+      "prio": "Reliques et Cathédrale de Regnitz, ou vague du Burgrave",
+      "focus": "Montée en puissance"
+    },
+    {
+      "age": 4,
+      "prio": "Infanterie d'élite, cavaliers noirs, Elzbach ou Souabe",
+      "focus": "Écrasement"
+    }
+  ],
+  "matchups": [
+    {
+      "type": "Cavalerie lourde précoce",
+      "ex": [
+        "francais",
+        "jeanne",
+        "rus",
+        "templiers"
+      ],
+      "eval": "-",
+      "comment": "Leur cavalerie chasse les prélats et bloque les reliques : lanciers, palissades, pas d'Âge III sans défense."
+    },
+    {
+      "type": "Civs très mobiles",
+      "ex": [
+        "mongols",
+        "horde-or"
+      ],
+      "eval": "=",
+      "comment": "Tours près des zones de récolte, escorte pour chaque prélat."
+    },
+    {
+      "type": "Civs défensives à archers",
+      "ex": [
+        "anglais",
+        "lancastre",
+        "ecossais"
+      ],
+      "eval": "=",
+      "comment": "Hommes d'armes blindés et béliers ; ne pas leur laisser les reliques."
+    },
+    {
+      "type": "Anti-infanterie spécialisée",
+      "ex": [
+        "maliens",
+        "chinois",
+        "byzantins"
+      ],
+      "eval": "-",
+      "comment": "Dégâts de zone et javelots : étaler l'armée, ajouter siège et cavalerie."
+    },
+    {
+      "type": "Économies lentes à démarrer",
+      "ex": [
+        "abbassides",
+        "delhi"
+      ],
+      "eval": "+",
+      "comment": "Croissance propre avec la Chapelle, puis reliques avant eux."
+    },
+    {
+      "type": "Miroir",
+      "ex": [
+        "saint-empire",
+        "ordre-dragon"
+      ],
+      "eval": "=",
+      "comment": "La course aux reliques décide souvent de la partie."
+    }
+  ],
+  "tips": [
+    {
+      "t": "Fais tourner ton prélat",
+      "d": "Jamais immobile : d'un groupe de villageois à l'autre, là où il y a le plus de monde."
+    },
+    {
+      "t": "Place bien la Chapelle",
+      "d": "Nourriture et or dans son rayon, et toujours un prélat en garnison."
+    },
+    {
+      "t": "Les reliques valent plus que des mines",
+      "d": "Avec la Cathédrale de Regnitz, deux ou trois reliques assurent un or sûr et permanent."
+    },
+    {
+      "t": "Lansquenets derrière la ligne",
+      "d": "Ils frappent en zone mais fondent sous les flèches : toujours derrière des hommes d'armes."
+    },
+    {
+      "t": "Réparations d'urgence au bon moment",
+      "d": "Garde-les pour un landmark ou un bâtiment clé sur le point de tomber."
+    }
+  ],
+  "bo": [
+    {
+      "id": "reliques-regnitz",
+      "nom": "Reliques et Cathédrale de Regnitz",
+      "niveau": 2,
+      "but": "eco",
+      "objectif": "Passer vite à l'Âge III, prendre un maximum de reliques et doubler leur or.",
+      "quand": "la carte a des reliques accessibles et l'adversaire ne presse pas fort au Féodal.",
+      "plan": [
+        {
+          "age": 1,
+          "items": [
+            "Premier prélat au forum dès que possible, inspiration en boucle sur la nourriture puis l'or",
+            "Éclaireur pour repérer les reliques"
+          ]
+        },
+        {
+          "age": 2,
+          "items": [
+            "Chapelle d'Aix-la-Chapelle au milieu des ressources, un prélat en garnison",
+            "Défense légère (lanciers, tours), priorité à l'or"
+          ]
+        },
+        {
+          "age": 3,
+          "items": [
+            "Cathédrale de Regnitz, deux ou trois prélats escortés sur les reliques",
+            "Reliques en plus dans les donjons et tours clés"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "burgrave",
+      "nom": "Vague d'infanterie du Burgrave",
+      "niveau": 3,
+      "but": "agressif",
+      "objectif": "Une attaque massive à l'Âge III grâce à la production du Palais du Burgrave.",
+      "quand": "il n'y a pas de reliques faciles, ou l'adversaire boome derrière des défenses.",
+      "plan": [
+        {
+          "age": 2,
+          "items": [
+            "Palais de Meinwerk pour les améliorations à moitié prix",
+            "Hommes d'armes primitifs et lanciers pour tenir la carte"
+          ]
+        },
+        {
+          "age": 3,
+          "items": [
+            "Palais du Burgrave, production continue d'hommes d'armes et de lansquenets",
+            "Guerriers inspirés, béliers pour ouvrir la base"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "croissance-iv",
+      "nom": "Croissance jusqu'à l'Âge IV",
+      "niveau": 2,
+      "but": "tardif",
+      "objectif": "Jouer la fin de partie avec une économie de reliques et le Palais de Souabe.",
+      "quand": "la carte est calme et la partie va durer.",
+      "plan": [
+        {
+          "age": 2,
+          "items": [
+            "Chapelle d'Aix-la-Chapelle, 2e forum si la carte est calme"
+          ]
+        },
+        {
+          "age": 3,
+          "items": [
+            "Cathédrale de Regnitz avec au moins deux reliques"
+          ]
+        },
+        {
+          "age": 4,
+          "items": [
+            "Palais de Souabe, hommes d'armes d'élite, lansquenets, cavaliers noirs et artillerie"
+          ]
+        }
+      ]
+    }
+  ]
+}

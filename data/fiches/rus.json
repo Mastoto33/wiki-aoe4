@@ -1,0 +1,362 @@
+{
+  "slug": "rus",
+  "citation": "La forêt nourrit, la forêt protège, la forêt tue.",
+  "intro": "Civilisation du territoire, de la chasse et de la cavalerie. Chaque animal chassé rapporte de l'or, chaque cabane de chasse posée dans les arbres en génère toute seule, et les forteresses en bois boostent les bûcherons. Côté armée : des chevaliers un âge plus tôt, des moines-guerriers qui renforcent toute l'armée, puis les Streltsy. Excellente sur les cartes riches en forêts et en animaux.",
+  "variantes": [],
+  "histoire": {
+    "titre": "De la Rus' de Kiev à la Moscovie (882-1552)",
+    "resume": "Kiev, carrefour des Varègues, des Slaves et de Byzance, se convertit à l'orthodoxie en 988 ; l'invasion mongole de 1237-1240 brise la Rus' en principautés vassales de la Horde d'Or ; Moscou se relève, Ivan III rompt avec la Horde en 1480 et Ivan IV devient le premier tsar en 1547.",
+    "saviez": "« Kremlin » désigne toute citadelle au cœur d'une ville russe : il y en a à Novgorod, Kazan ou Nijni Novgorod. Celui de Moscou a été rebâti en brique sous Ivan III par des architectes italiens."
+  },
+  "forces": [
+    {
+      "t": "L'or vient de la nature",
+      "d": "Chasser rapporte de l'or (prime de chasse), et les cabanes de chasse en génèrent selon le nombre d'arbres autour : un revenu presque passif, difficile à couper."
+    },
+    {
+      "t": "Chevalier dès l'Âge II",
+      "d": "Une fenêtre d'attaque sur les villageois adverses avant qu'ils n'aient une vraie réponse."
+    },
+    {
+      "t": "Défenses en bois très solides",
+      "d": "Palissades fortifiées (+100 % de santé) et forteresses en bois (+100 % de santé, +3 places) pour très peu de ressources."
+    },
+    {
+      "t": "Bonus de bois",
+      "d": "+20 % de bois déposé sous l'influence d'une forteresse en bois."
+    },
+    {
+      "t": "Moines-guerriers",
+      "d": "Quand ils attaquent, les unités proches gagnent +1 d'armure et +2 de dégâts."
+    },
+    {
+      "t": "Streltsy en fin de partie",
+      "d": "Infanterie à poudre moins chère que l'escopettier, plus rapide au tir à l'arrêt."
+    }
+  ],
+  "faiblesses": [
+    {
+      "t": "Dépendance à la carte",
+      "d": "Peu d'animaux ou de forêts, et l'avantage économique fond : nettement moins forts sur les cartes ouvertes et arides."
+    },
+    {
+      "t": "Pas de murs de pierre sans landmark",
+      "d": "Seule la Tour Spasskaïa (Âge IV) débloque les fortifications en pierre."
+    },
+    {
+      "t": "Chevaliers féodaux coûteux",
+      "d": "S'ils meurent sans faire de dégâts, le retard est dur à rattraper."
+    },
+    {
+      "t": "Beaucoup de petits systèmes",
+      "d": "Chasse, cabanes, zones d'influence : chaque oubli coûte un peu d'économie."
+    }
+  ],
+  "unites": [
+    {
+      "nom": "Chevalier primitif",
+      "role": "Cavalerie lourde, Âge II",
+      "cap": "Disponible un âge plus tôt que la normale."
+    },
+    {
+      "nom": "Moine-guerrier",
+      "role": "Religieux à cheval, Âge III",
+      "cap": "40 N, 200 O. Bénédiction : +1 armure et +2 dégâts aux unités proches ; soigne, convertit, prend les reliques."
+    },
+    {
+      "nom": "Archer de cavalerie",
+      "role": "Cavalerie légère à distance, Âge III",
+      "cap": "80 N, 40 B. Très mobile, efficace contre la mêlée lente."
+    },
+    {
+      "nom": "Streltsy",
+      "role": "Infanterie à poudre, Âge IV",
+      "cap": "90 N, 90 O. Tire plus vite à l'arrêt, bonne attaque de mêlée."
+    },
+    {
+      "nom": "Hallebardier de milice",
+      "role": "Infanterie d'urgence",
+      "cap": "Levé par le Kremlin ; perd de la santé avec le temps."
+    },
+    {
+      "nom": "Lodya",
+      "role": "Navires polyvalents",
+      "cap": "Convertibles d'un type à l'autre contre un coût."
+    }
+  ],
+  "bonus": [
+    {
+      "t": "Prime de chasse",
+      "d": "Chasser rapporte de l'or et fait monter la prime. Paliers 100 (+10 % de nourriture, +10 % d'or des cabanes), 400 (+15 %, +25 %), 1 000 (+20 %, +40 %)."
+    },
+    {
+      "t": "Cabane de chasse",
+      "d": "Remplace le moulin : dépôt de nourriture, produit des éclaireurs, voit dans les forêts, génère de l'or selon les arbres proches (un arbre ne compte que pour une cabane)."
+    },
+    {
+      "t": "Forteresse en bois",
+      "d": "Remplace l'avant-poste : +100 % de santé, +3 places, +20 % de bois déposé dans sa zone."
+    },
+    {
+      "t": "Palissade fortifiée",
+      "d": "+100 % de santé, construction plus rapide."
+    },
+    {
+      "t": "Lodya",
+      "d": "Navires convertibles ; les bateaux de pêche n'ont pas besoin de rentrer au port."
+    }
+  ],
+  "landmarks": [
+    {
+      "age": 2,
+      "nom": "Kremlin",
+      "effet": "Forteresse en bois déjà équipée ; lève des miliciens au forum principal toutes les 80 s.",
+      "conseil": "Si tu attends une agression précoce.",
+      "reco": false
+    },
+    {
+      "age": 2,
+      "nom": "La Porte dorée",
+      "effet": "Échange de ressources à taux avantageux, un échange de plus toutes les 50 s.",
+      "conseil": "Le choix le plus courant : tes surplus deviennent ce qui te manque.",
+      "reco": true
+    },
+    {
+      "age": 3,
+      "nom": "Abbaye de la Trinité",
+      "effet": "Sert de monastère ; moines-guerriers -50 %, technologies religieuses uniques.",
+      "conseil": "Si ton armée tourne autour des moines-guerriers.",
+      "reco": false
+    },
+    {
+      "age": 3,
+      "nom": "Haute maison de commerce",
+      "effet": "Génère de l'or comme une cabane à +400 % sans arbres ; fait apparaître un cerf toutes les 60 s.",
+      "conseil": "Pour une partie longue ou une carte peu boisée.",
+      "reco": true
+    },
+    {
+      "age": 4,
+      "nom": "Haut arsenal",
+      "effet": "Siège -20 % dans les ateliers proches, technologies de siège uniques.",
+      "conseil": "Pour finir au siège.",
+      "reco": true
+    },
+    {
+      "age": 4,
+      "nom": "Tour Spasskaïa",
+      "effet": "Donjon armé et plus solide ; débloque murs, portes et tours en pierre.",
+      "conseil": "Pour tenir : le seul accès aux fortifications en pierre.",
+      "reco": false
+    },
+    {
+      "age": 4,
+      "nom": "Cathédrale du tsar",
+      "tag": "Merveille",
+      "effet": "Condition de victoire par merveille.",
+      "conseil": "À défendre jusqu'au bout du compte à rebours.",
+      "reco": false
+    }
+  ],
+  "phases": [
+    {
+      "age": 1,
+      "prio": "Chasse immédiate, première cabane au cœur des arbres, palier 100",
+      "focus": "Installation"
+    },
+    {
+      "age": 2,
+      "prio": "Chevaliers primitifs en harcèlement, cabanes et forteresses en bois",
+      "focus": "Pression et croissance"
+    },
+    {
+      "age": 3,
+      "prio": "Moines-guerriers, archers de cavalerie, landmark selon le plan",
+      "focus": "Montée en puissance"
+    },
+    {
+      "age": 4,
+      "prio": "Streltsy, siège du Haut arsenal ou murs de la Tour Spasskaïa",
+      "focus": "Écrasement"
+    }
+  ],
+  "matchups": [
+    {
+      "type": "Civs défensives à archers",
+      "ex": [
+        "anglais",
+        "lancastre",
+        "ecossais"
+      ],
+      "eval": "=",
+      "comment": "Les chevaliers contournent les archers pour viser les villageois ; éviter les bases fortifiées de face."
+    },
+    {
+      "type": "Cavalerie lourde rivale",
+      "ex": [
+        "francais",
+        "jeanne",
+        "templiers"
+      ],
+      "eval": "-",
+      "comment": "Ils ont aussi des chevaliers tôt avec une économie qui suit : lanciers en défense, faire payer chaque échange."
+    },
+    {
+      "type": "Civs très mobiles",
+      "ex": [
+        "mongols",
+        "horde-or"
+      ],
+      "eval": "-",
+      "comment": "Leurs raids visent cabanes et bûcherons : forteresses en bois sur les zones de récolte."
+    },
+    {
+      "type": "Infanterie lourde lente",
+      "ex": [
+        "saint-empire",
+        "ordre-dragon",
+        "vikings"
+      ],
+      "eval": "+",
+      "comment": "Chevaliers et archers de cavalerie harcèlent sans se faire rattraper."
+    },
+    {
+      "type": "Économies explosives tardives",
+      "ex": [
+        "chinois",
+        "zhu-xi",
+        "delhi"
+      ],
+      "eval": "=",
+      "comment": "Rentabiliser la fenêtre de l'Âge II : sans dégâts tôt, leur fin de partie est supérieure."
+    },
+    {
+      "type": "Anti-cavalerie spécialisée",
+      "ex": [
+        "abbassides",
+        "ayyubides",
+        "maliens"
+      ],
+      "eval": "-",
+      "comment": "Moins de cavalerie, plus d'infanterie, d'archers et de moines-guerriers."
+    }
+  ],
+  "tips": [
+    {
+      "t": "Regarde la carte avant tout",
+      "d": "Sur terrain ouvert et aride, l'avantage économique s'évapore : joue plus agressif."
+    },
+    {
+      "t": "Chasse dès les premières secondes",
+      "d": "Chaque animal rapproche des paliers de prime."
+    },
+    {
+      "t": "Cabanes au cœur des forêts",
+      "d": "Plus d'arbres dans le rayon, plus d'or ; ne superpose pas deux cabanes."
+    },
+    {
+      "t": "Forteresses en bois à double usage",
+      "d": "Elles défendent et boostent le bois : couvre bûcherons et flancs en même temps."
+    },
+    {
+      "t": "Moines-guerriers en groupe",
+      "d": "Bien plus rentables à plusieurs, surtout avec l'Abbaye de la Trinité."
+    },
+    {
+      "t": "Streltsy immobiles",
+      "d": "Ils tirent plus vite à l'arrêt : derrière la cavalerie."
+    }
+  ],
+  "bo": [
+    {
+      "id": "chevaliers-feodaux",
+      "nom": "Chevaliers féodaux",
+      "niveau": 2,
+      "but": "agressif",
+      "objectif": "Profiter du chevalier primitif pour harceler l'économie adverse dès l'Âge II.",
+      "quand": "l'adversaire joue de l'infanterie lente ou ouvre sur un boom.",
+      "plan": [
+        {
+          "age": 1,
+          "items": [
+            "Chasser tout de suite (moutons, cerfs, sanglier) pour la prime",
+            "Première cabane au milieu des arbres, pas en bordure"
+          ]
+        },
+        {
+          "age": 2,
+          "items": [
+            "Porte dorée, ou Kremlin selon la menace",
+            "Écurie, 2 à 4 chevaliers sur les villageois isolés",
+            "Les replier dès que les lanciers arrivent"
+          ]
+        },
+        {
+          "age": 3,
+          "items": [
+            "Moines-guerriers et archers de cavalerie"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "boom-chasse",
+      "nom": "Boom chasse et cabanes",
+      "niveau": 2,
+      "but": "eco",
+      "objectif": "Atteindre vite les paliers de prime et couvrir la carte de cabanes pour un or passif maximal.",
+      "quand": "la carte est riche en animaux et en forêts.",
+      "plan": [
+        {
+          "age": 1,
+          "items": [
+            "Éclaireurs en plus depuis la cabane pour ramener cerfs et moutons",
+            "Palier 100 avant l'Âge II"
+          ]
+        },
+        {
+          "age": 2,
+          "items": [
+            "Porte dorée, cabanes dans les zones boisées, forteresses près des bûcherons",
+            "2e forum si la carte est calme"
+          ]
+        },
+        {
+          "age": 3,
+          "items": [
+            "Haute maison de commerce, puis chevaliers, moines-guerriers et siège"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "armee-benie",
+      "nom": "Armée bénie : moines-guerriers",
+      "niveau": 3,
+      "but": "tardif",
+      "objectif": "Construire le milieu de partie autour de la Bénédiction du saint.",
+      "quand": "la partie s'installe et la carte a des reliques.",
+      "plan": [
+        {
+          "age": 2,
+          "items": [
+            "Économie standard, quelques chevaliers pour tenir la carte"
+          ]
+        },
+        {
+          "age": 3,
+          "items": [
+            "Abbaye de la Trinité, plusieurs moines-guerriers, technologie Passion",
+            "Reliques au passage"
+          ]
+        },
+        {
+          "age": 4,
+          "items": [
+            "Streltsy derrière la cavalerie, bombardes"
+          ]
+        }
+      ]
+    }
+  ]
+}
