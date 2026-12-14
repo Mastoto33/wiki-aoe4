@@ -1,0 +1,328 @@
+{
+ "maj": "2026-12-14",
+ "patch": {
+  "nom": "Patch 17.1",
+  "build": "17.1.12388 (+ correctif 17.1.12465)",
+  "date": "2026-12-01",
+  "url": "https://www.ageofempires.com/news/age-of-empires-iv-17-1-12388/"
+ },
+ "source": {
+  "nom": "AoE4 World",
+  "url": "https://aoe4world.com/stats/rm_solo",
+  "detail": "Classé 1v1 solo, tous niveaux, depuis le patch 17.1"
+ },
+ "stats": [
+  {
+   "civ": "vikings",
+   "wr": 55.4,
+   "pr": 10.7,
+   "n": 28234
+  },
+  {
+   "civ": "jin",
+   "wr": 54.5,
+   "pr": 2.7,
+   "n": 7376
+  },
+  {
+   "civ": "zhu-xi",
+   "wr": 53.3,
+   "pr": 3.8,
+   "n": 10379
+  },
+  {
+   "civ": "ordre-dragon",
+   "wr": 52.2,
+   "pr": 3.8,
+   "n": 10475
+  },
+  {
+   "civ": "horde-or",
+   "wr": 52.0,
+   "pr": 1.8,
+   "n": 4912
+  },
+  {
+   "civ": "macedonienne",
+   "wr": 51.6,
+   "pr": 1.8,
+   "n": 5068
+  },
+  {
+   "civ": "templiers",
+   "wr": 51.5,
+   "pr": 7.0,
+   "n": 18763
+  },
+  {
+   "civ": "japonais",
+   "wr": 51.3,
+   "pr": 4.0,
+   "n": 10980
+  },
+  {
+   "civ": "ecossais",
+   "wr": 50.2,
+   "pr": 6.4,
+   "n": 17090
+  },
+  {
+   "civ": "saint-empire",
+   "wr": 50.1,
+   "pr": 5.8,
+   "n": 15638
+  },
+  {
+   "civ": "lancastre",
+   "wr": 49.9,
+   "pr": 3.0,
+   "n": 8227
+  },
+  {
+   "civ": "mongols",
+   "wr": 49.5,
+   "pr": 4.2,
+   "n": 11324
+  },
+  {
+   "civ": "francais",
+   "wr": 49.4,
+   "pr": 9.6,
+   "n": 25612
+  },
+  {
+   "civ": "tughluq",
+   "wr": 48.9,
+   "pr": 1.5,
+   "n": 4064
+  },
+  {
+   "civ": "jeanne",
+   "wr": 48.7,
+   "pr": 1.3,
+   "n": 3566
+  },
+  {
+   "civ": "ayyubides",
+   "wr": 48.7,
+   "pr": 1.1,
+   "n": 3160
+  },
+  {
+   "civ": "rus",
+   "wr": 48.1,
+   "pr": 3.4,
+   "n": 9400
+  },
+  {
+   "civ": "anglais",
+   "wr": 47.3,
+   "pr": 13.1,
+   "n": 34065
+  },
+  {
+   "civ": "delhi",
+   "wr": 47.1,
+   "pr": 1.5,
+   "n": 4172
+  },
+  {
+   "civ": "byzantins",
+   "wr": 46.7,
+   "pr": 2.7,
+   "n": 7333
+  },
+  {
+   "civ": "ottomans",
+   "wr": 46.4,
+   "pr": 3.0,
+   "n": 8137
+  },
+  {
+   "civ": "sengoku",
+   "wr": 45.9,
+   "pr": 1.2,
+   "n": 3345
+  },
+  {
+   "civ": "maliens",
+   "wr": 45.8,
+   "pr": 2.1,
+   "n": 5803
+  },
+  {
+   "civ": "abbassides",
+   "wr": 45.3,
+   "pr": 1.6,
+   "n": 4465
+  },
+  {
+   "civ": "chinois",
+   "wr": 44.6,
+   "pr": 3.0,
+   "n": 8122
+  }
+ ],
+ "tendances": [
+  {
+   "t": "Les Vikings écrasent le ladder",
+   "d": "Meilleur taux de victoire (55 %) et 2e civ la plus jouée. La force vient surtout des villageois gratuits du forum, doublés avec un 2e forum. Le patch 17.1 les a nerfés à la marge (3 moutons au départ, Bondi plus cher en nourriture), sans changer la tendance.",
+   "civs": [
+    "vikings"
+   ],
+   "ton": "up"
+  },
+  {
+   "t": "Zhu Xi, le contre des Vikings",
+   "d": "Plus de 53 % de victoires et le pire matchup des Vikings. Les joueurs se plaignent des unités bonus débloquées pour presque rien ; le 17.1 a raboté les taxes du forum mais renforcé les grenadiers.",
+   "civs": [
+    "zhu-xi"
+   ],
+   "ton": "up"
+  },
+  {
+   "t": "Les variantes récentes en forme",
+   "d": "Jin, Ordre du Dragon, Horde d'Or et Macédoniens sont tous au-dessus de 51 %, malgré des nerfs ciblés au 17.1 (villageois à cheval Jin plus chers, améliorations macédoniennes plus chères).",
+   "civs": [
+    "jin",
+    "ordre-dragon",
+    "horde-or",
+    "macedonienne"
+   ],
+   "ton": "up"
+  },
+  {
+   "t": "Les Anglais : la civ la plus jouée, mais pas la plus forte",
+   "d": "13 % des parties pour 47 % de victoires. Le 17.1 les renforce un peu (Salle du conseil -10 % sur toutes ses unités, feux de camp +15 % de chasse).",
+   "civs": [
+    "anglais"
+   ],
+   "ton": "mid"
+  },
+  {
+   "t": "Le bas du classement attend du soutien",
+   "d": "Chinois, Abbassides, Maliens et Sengoku sont sous 46 %. Le 17.1 aide les Sengoku (domaines de daimyo moins chers, Temple de l'Égalité) et les Maliens (poison plus long).",
+   "civs": [
+    "chinois",
+    "abbassides",
+    "maliens",
+    "sengoku"
+   ],
+   "ton": "down"
+  }
+ ],
+ "strats": [
+  {
+   "t": "Le boom à 2 forums des Vikings",
+   "d": "Villageois gratuits + 2e forum tôt : l'avance économique se transforme en armée plus grosse vers l'Âge III.",
+   "civ": "vikings",
+   "but": "eco"
+  },
+  {
+   "t": "Lanciers des steppes dès le Féodal",
+   "d": "Nouveauté du 17.1 pour les Mongols : disponibles à l'Âge II et bien moins chers (100 N, 250 O). À surveiller.",
+   "civ": "mongols",
+   "but": "agressif"
+  },
+  {
+   "t": "Pression écossaise",
+   "d": "Les pillards des frontières du Mustering Hall restent forts, même après le nerf du 17.1 (10 au lieu de 12 par rassemblement, -1 armure à distance au Château).",
+   "civ": "ecossais",
+   "but": "agressif"
+  },
+  {
+   "t": "Mehter ottomans",
+   "d": "Moins chers (60 or), plus résistants et l'aura de vitesse profite à toutes les unités autour : les compos ottomanes mobiles gagnent en intérêt.",
+   "civ": "ottomans",
+   "but": "tardif"
+  }
+ ],
+ "patchnotes": [
+  {
+   "civ": "vikings",
+   "ton": "down",
+   "t": "3 moutons au départ (au lieu de 5), bonus Longhouse 45 %, Bondi 85 N 15 B, Hirdman Féodal -1 armure de mêlée, Pierres de soleil plus chères."
+  },
+  {
+   "civ": "mongols",
+   "ton": "up",
+   "t": "Lanciers des steppes dès l'Âge II, à 100 N 250 O ; amélioration à 350 pierre."
+  },
+  {
+   "civ": "ecossais",
+   "ton": "mid",
+   "t": "Rassemblement de pillards 12 → 10, pillards -1 armure à distance au Château ; bétail moins cher et mieux récolté, bassin à poissons 45 or/min."
+  },
+  {
+   "civ": "jin",
+   "ton": "mid",
+   "t": "Prairies constructibles librement dès le Féodal (plus de poteaux) ; villageois à cheval 70 N 50 O ; plus d'émissaire offert par le Pavillon du Dragon ; Hall de la montagne retravaillé."
+  },
+  {
+   "civ": "tughluq",
+   "ton": "mid",
+   "t": "Éléphant de combat moins de vie et de dégâts ; éléphant soigneur 120 N ; éléphant à baliste 3 pop et plus solide ; technologies de vannerie moins chères."
+  },
+  {
+   "civ": "sengoku",
+   "ton": "up",
+   "t": "Domaines de daimyo moins chers (100/100, 200/200, 400/400), Château du corbeau +20 % de dégâts de siège, Ikko-ikki en 25 s."
+  },
+  {
+   "civ": "ottomans",
+   "ton": "up",
+   "t": "Mehter 180 PV, 100 N 60 O, 25 s ; école militaire 72 ressources/min."
+  },
+  {
+   "civ": "chinois",
+   "ton": "mid",
+   "t": "Taxes du forum sur production, recherche et dépôts ; remise des officiels 15 % ; grenadiers 13 dégâts."
+  },
+  {
+   "civ": "zhu-xi",
+   "ton": "mid",
+   "t": "Mêmes taxes que les Chinois ; Jardins de méditation plus courts mais plus forts ; grenadiers 13 dégâts."
+  },
+  {
+   "civ": "anglais",
+   "ton": "up",
+   "t": "Salle du conseil -10 % sur toutes ses unités ; feux de camp +15 % de chasse."
+  },
+  {
+   "civ": "byzantins",
+   "ton": "up",
+   "t": "200 bois au départ (au lieu de 150)."
+  },
+  {
+   "civ": "macedonienne",
+   "ton": "down",
+   "t": "Soudage de motifs et Incrustation de lame plus chers (200 / 400 / 800 argent)."
+  },
+  {
+   "civ": "saint-empire",
+   "ton": "up",
+   "t": "Nouvelle techno Forlorn Hope (+25 % de zone pour les lansquenets)."
+  },
+  {
+   "civ": "templiers",
+   "ton": "down",
+   "t": "Navire de pèlerins plus lent, aura de vie du port 10 %."
+  },
+  {
+   "civ": "maliens",
+   "ton": "up",
+   "t": "Poison 8 s au lieu de 6, mine à ciel ouvert 1750 PV."
+  },
+  {
+   "civ": "francais",
+   "ton": "mid",
+   "t": "Ressources des marchands réglées au marché et au port, plusieurs à la fois."
+  }
+ ],
+ "general": [
+  "Nouveau sélecteur de civilisations en jeu",
+  "Loups supprimés des cartes, tanières sur 5 cartes",
+  "Pause possible en solo",
+  "Minuterie de charge visible sur les chevaliers"
+ ]
+}

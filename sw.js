@@ -1,8 +1,8 @@
 /* Codex AoE IV — service worker : l'appli marche hors ligne une fois ouverte.
    Réseau d'abord (pour recevoir les mises à jour du wiki), cache si hors ligne. */
-const V = 'codex-v5';
+const V = 'codex-v6';
 const CORE = ['./', 'index.html', 'app.js', 'site.webmanifest', 'favicon.svg', 'icon-192.png', 'apple-touch-icon.png',
-  'data/civs.json', 'data/matchups.json', 'data/guides.json',
+  'data/civs.json', 'data/matchups.json', 'data/guides.json', 'data/meta.json',
   'img/flags/francais.png', 'img/flags/japonais.png', 'img/flags/ecossais.png',
   'data/fiches/ayyubides.json', 'data/fiches/ecossais.json', 'data/fiches/francais.json', 'data/fiches/horde-or.json', 'data/fiches/japonais.json', 'data/fiches/jeanne.json', 'data/fiches/jin.json', 'data/fiches/lancastre.json', 'data/fiches/macedonienne.json', 'data/fiches/ordre-dragon.json', 'data/fiches/sengoku.json', 'data/fiches/templiers.json', 'data/fiches/tughluq.json', 'data/fiches/zhu-xi.json',
   'data/histoire/ayyubides.md', 'data/histoire/ecossais.md', 'data/histoire/francais.md', 'data/histoire/horde-or.md', 'data/histoire/japonais.md', 'data/histoire/jeanne.md', 'data/histoire/jin.md', 'data/histoire/lancastre.md', 'data/histoire/macedonienne.md', 'data/histoire/ordre-dragon.md', 'data/histoire/sengoku.md', 'data/histoire/templiers.md', 'data/histoire/tughluq.md', 'data/histoire/zhu-xi.md'];
