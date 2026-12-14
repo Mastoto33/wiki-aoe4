@@ -1,0 +1,90 @@
+{
+  "slug": "macedonienne",
+  "citation": "La loyauté ne s'achète pas avec des titres, mais avec de l'argent sonnant et des chaînes de fer.",
+  "intro": "Variante des Byzantins construite autour de deux idées : l'argent, une ressource en plus que tes villageois extraient en minant l'or et la pierre, et les Varègues, une armée d'élite venue du Nord. L'argent paie des améliorations militaires qui montent plus haut que chez n'importe qui d'autre (six niveaux au lieu de trois). Joue-la si tu aimes une armée de qualité qui devient de plus en plus forte.",
+  "variantes": [],
+  "change": [
+    {"t": "L'argent remplace l'huile d'olive", "d": "Ressource spéciale ; pas de mercenaires."},
+    {"t": "Arsenal varègue", "d": "À la place de la forge et de l'université, avec six niveaux d'amélioration par catégorie."},
+    {"t": "Unités varègues", "d": "Atgeirmaðr (lancier), bogmaðr (archer), garde varègue (homme d'armes), riddari (cavalerie)."},
+    {"t": "Camp de guerre varègue", "d": "Des renforts gratuits après des pertes."},
+    {"t": "Landmarks en partie différents", "d": "Hippodrome impérial et Grand vignoble adaptés ; École palatine et Société d'ingénierie étrangère se paient en argent."}
+  ],
+  "histoire": {
+    "titre": "De la garde varègue à l'apogée de Basile II (867-1025)",
+    "resume": "Dès 867, sous Basile Ier, des guerriers scandinaves et russes, les Varègues, s'engagent comme mercenaires à Byzance. Basile II, qui se méfie de sa propre noblesse, forme vers 988 la garde varègue impériale. À sa mort en 1025, l'empire est à son apogée territorial.",
+    "saviez": "Les Varègues n'avaient aucun enjeu politique local, seulement leur solde : contrairement aux généraux byzantins, souvent tentés par l'usurpation, leur loyauté est restée célèbre."
+  },
+  "forces": [
+    {"t": "Des améliorations sans plafond habituel", "d": "Chaque amélioration de l'arsenal se recherche deux fois par âge, six niveaux au total : plus de dégâts et d'armure que les équivalents adverses."},
+    {"t": "De l'argent en minant", "d": "40 % de l'or ou de la pierre minés sont aussi extraits en argent."},
+    {"t": "Des renforts gratuits", "d": "Après assez de pertes, le camp de guerre varègue envoie gratuitement l'unité varègue choisie."},
+    {"t": "Une garde varègue dès l'Âge II", "d": "80 N, 40 O, avec la Fureur (plus de dégâts contre moins d'armure)."},
+    {"t": "Le feu grégeois", "d": "Cheirosiphons, dromons, espringales et trébuchets améliorés laissent des flammes au sol."}
+  ],
+  "faiblesses": [
+    {"t": "Dépendance aux mines", "d": "Sans or ni pierre à miner, plus d'argent : les gisements deviennent des objectifs."},
+    {"t": "Cinq ressources à équilibrer", "d": "L'argent s'ajoute aux quatre autres ; il faut penser à le dépenser."},
+    {"t": "Une montée en puissance progressive", "d": "La force vient des niveaux accumulés : un adversaire qui frappe tôt te prend avant."},
+    {"t": "Pas de mercenaires ni de citernes byzantines", "d": "Moins de souplesse que les Byzantins sur la composition."}
+  ],
+  "unites": [
+    {"nom": "Atgeirmaðr", "role": "Lancier varègue, Âge I", "cap": "70 N, 20 B. Attaque plus vite près d'autres Varègues."},
+    {"nom": "Bogmaðr", "role": "Archer varègue, Âge II", "cap": "40 N, 50 B. Peut ignorer l'armure en échange de vitesse de déplacement."},
+    {"nom": "Garde varègue", "role": "Infanterie lourde, Âge II", "cap": "80 N, 40 O. Fureur : plus de dégâts, moins d'armure."},
+    {"nom": "Riddari", "role": "Cavalerie lourde, Âge III", "cap": "130 N, 110 O. Lance des haches à distance."},
+    {"nom": "Cheirosiphon", "role": "Engin à feu grégeois, Âge III", "cap": "200 B, 60 O. Transporte l'infanterie ; n'attaque que les bâtiments."},
+    {"nom": "Cataphractaire", "role": "Cavalerie très lourde, Âge IV", "cap": "260 argent. Produit par lots à l'École palatine."}
+  ],
+  "bonus": [
+    {"t": "Récolte de galène", "d": "Argent extrait en minant l'or et la pierre."},
+    {"t": "Frappe de l'argent", "d": "Les camps de mineurs et forums proches d'un arsenal varègue génèrent aussi de l'argent passivement."},
+    {"t": "Citadelle varègue", "d": "200 bois : produit toutes les unités varègues et se défend à l'arc."},
+    {"t": "Pierres runiques", "d": "Après assez d'ennemis vaincus par des Varègues, une pierre gravée donne des bonus de combat aux Varègues proches."},
+    {"t": "Emplacements de mangonneau", "d": "Sur les avant-postes, donjons et tours de mur."}
+  ],
+  "landmarks": [
+    {"age": 2, "nom": "Grand vignoble", "effet": "Sert de moulin et de monastère ; nourriture +35 % dans sa zone ; les reliques y rapportent 100 argent.", "conseil": "Le choix économique.", "reco": false},
+    {"age": 2, "nom": "Hippodrome impérial", "effet": "Sert d'écurie ; forme gratuitement un éclaireur, un cavalier et un riddari champions, qui renforcent les unités proches.", "conseil": "Le choix agressif.", "reco": true},
+    {"age": 3, "nom": "Citerne de la Première colline", "effet": "4 charges pour accélérer un bâtiment militaire ou de recherche, ou gagner 160 ressources en 60 s sur un bâtiment économique.", "conseil": "Très souple : économie ou production selon le moment.", "reco": true},
+    {"age": 3, "nom": "Tour de la Corne d'Or", "effet": "Tour défensive à arbalètes ; produit gratuitement des lots d'arbalétriers ; détecte les unités furtives.", "conseil": "Si tu manques de tireurs ou si tu es sous pression.", "reco": false},
+    {"age": 4, "nom": "Société d'ingénierie étrangère", "effet": "Produit nids d'abeilles, huihui pao et canons royaux contre de l'argent.", "conseil": "Pour finir au siège.", "reco": false},
+    {"age": 4, "nom": "École palatine", "effet": "Produit rapidement des cataphractaires d'élite par lots, contre de l'argent.", "conseil": "Si tu as une grosse réserve d'argent.", "reco": true},
+    {"age": 4, "nom": "Cathédrale de la Sagesse divine", "tag": "Merveille", "effet": "Condition de victoire par merveille.", "conseil": "À défendre jusqu'au bout du compte à rebours.", "reco": false}
+  ],
+  "phases": [
+    {"age": 1, "prio": "Citadelle varègue, or", "focus": "Préparer l'argent"},
+    {"age": 2, "prio": "Arsenal varègue, premières améliorations, garde varègue", "focus": "Pression ou éco"},
+    {"age": 3, "prio": "Niveaux 3 et 4, riddari, camp de guerre", "focus": "Armée de qualité"},
+    {"age": 4, "prio": "Niveaux 5 et 6, landmark à argent", "focus": "Conclure"}
+  ],
+  "matchups": [
+    {"type": "Civs défensives", "ex": ["saint-empire", "byzantins", "anglais"], "eval": "+", "comment": "Prendre l'avantage en améliorations, puis feu grégeois sur les bâtiments."},
+    {"type": "Civs lentes à démarrer", "ex": ["delhi", "chinois", "lancastre"], "eval": "+", "comment": "Garde varègue précoce et champions de l'Hippodrome."},
+    {"type": "Cavalerie lourde", "ex": ["francais", "jeanne", "templiers"], "eval": "=", "comment": "Atgeirmaðr groupés avec d'autres Varègues, Tour de la Corne d'Or pour les arbalétriers."},
+    {"type": "Civs très mobiles", "ex": ["mongols", "horde-or"], "eval": "=", "comment": "Protéger les camps de mineurs : c'est ton argent."},
+    {"type": "Économies très rapides", "ex": ["zhu-xi", "ayyubides"], "eval": "=", "comment": "Frapper avant qu'elles ne s'installent, garder le rythme des améliorations."}
+  ],
+  "tips": [
+    {"t": "Un arsenal près de chaque camp de mineurs", "d": "Il génère de l'argent en plus de celui extrait par les villageois."},
+    {"t": "Dépense ton argent en continu", "d": "Une amélioration recherchée tôt sert toute la partie."},
+    {"t": "Garde tes Varègues groupés", "d": "Les atgeirmaðr attaquent plus vite près d'eux, et les pierres runiques ne profitent qu'aux Varègues proches."},
+    {"t": "Choisis l'unité de renfort du camp de guerre", "d": "Prends celle qui te manque le plus, elle arrive gratuitement."},
+    {"t": "La pierre donne aussi de l'argent", "d": "Ne mine pas seulement l'or."},
+    {"t": "Civ récente", "d": "Régulièrement ajustée par les patchs : vérifie son niveau du moment avant de la jouer en classé."}
+  ],
+  "bo": [
+    {"id": "garde-varegue", "nom": "Garde varègue à l'Âge II", "niveau": 2, "but": "agressif", "objectif": "Presser avec une infanterie lourde précoce et améliorée.", "quand": "l'adversaire démarre lentement ou joue des archers au Féodal.", "plan": [
+      {"age": 1, "items": ["Citadelle varègue, or tôt (il donne aussi de l'argent)"]},
+      {"age": 2, "items": ["Arsenal varègue près du camp de mineurs, gardes varègues précoces", "Premiers niveaux de Soudage de motifs et de Cotte de mailles boutonnée", "Bogmaðr en soutien, camp de guerre pour les renforts"]}
+    ]},
+    {"id": "hippodrome", "nom": "Hippodrome et cavalerie", "niveau": 2, "but": "agressif", "objectif": "Harceler avec les champions gratuits.", "quand": "la carte est ouverte et que l'éco adverse est exposée.", "plan": [
+      {"age": 2, "items": ["Hippodrome impérial, champions sur les villageois adverses, Incrustation de lame pour la cavalerie"]},
+      {"age": 3, "items": ["Riddari en nombre, Citerne de la Première colline pour accélérer la production"]}
+    ]},
+    {"id": "argent", "nom": "L'argent en action", "niveau": 3, "but": "tardif", "objectif": "Six niveaux d'amélioration et une armée payée en argent.", "quand": "tu tiens plusieurs gisements et que la partie s'allonge.", "plan": [
+      {"age": 3, "items": ["Plusieurs arsenaux près des camps de mineurs, pierre et or minés en parallèle"]},
+      {"age": 4, "items": ["École palatine ou Société d'ingénierie étrangère, derniers niveaux d'amélioration, feu grégeois sur le siège"]}
+    ]}
+  ]
+}

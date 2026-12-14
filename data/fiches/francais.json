@@ -2,68 +2,257 @@
   "slug": "francais",
   "citation": "La noblesse ne se défend pas, elle charge.",
   "intro": "Civilisation de cavalerie lourde, d'arbalétriers et de commerce. À jouer si tu aimes agresser vite et maintenir la pression pendant que ton économie tourne plus vite que celle d'en face. Fonctionnement simple et linéaire : idéal pour débuter, mais tout repose sur des attaques bien menées.",
-  "variantes": ["jeanne", "templiers"],
+  "variantes": [
+    "jeanne",
+    "templiers"
+  ],
   "histoire": {
     "titre": "La puissance qui invente le royaume moderne (1066–1559)",
     "resume": "D'un roi capétien qui ne tient que l'Île-de-France à une grande puissance européenne : Philippe Auguste et Bouvines (1214), Saint Louis, la guerre de Cent Ans (Crécy, Poitiers, Azincourt, puis Jeanne d'Arc et l'artillerie des frères Bureau), et enfin les guerres d'Italie jusqu'au traité du Cateau-Cambrésis (1559).",
     "saviez": "Les arbalétriers français se protégeaient derrière une pavise, grand bouclier planté au sol, le temps de recharger. Le jeu reprend l'idée avec le pavois de l'arbalétrier."
   },
   "forces": [
-    {"t": "Chevalier royal dès l'Âge II", "d": "Cavalerie lourde un âge plus tôt que la normale, +3 dégâts pendant 5 s après une charge."},
-    {"t": "Économie rapide et pas chère", "d": "Forum qui produit plus vite (+15 % à +25 % selon l'âge), dépôts −50 %, technos éco −35 %."},
-    {"t": "Forge gratuite pour la mêlée", "d": "Les technos de dégâts de mêlée sont offertes à chaque passage d'âge."},
-    {"t": "Donjons qui financent l'armée", "d": "Unités des camps de tir et écuries sous leur influence −20 %."},
-    {"t": "Commerce flexible", "d": "Marchands qui rapportent Nourriture, Bois ou Or au choix."}
+    {
+      "t": "Chevalier royal dès l'Âge II",
+      "d": "Cavalerie lourde un âge plus tôt que la normale, +3 dégâts pendant 5 s après une charge."
+    },
+    {
+      "t": "Économie rapide et pas chère",
+      "d": "Forum qui produit plus vite (+15 % à +25 % selon l'âge), dépôts −50 %, technos éco −35 %."
+    },
+    {
+      "t": "Forge gratuite pour la mêlée",
+      "d": "Les technos de dégâts de mêlée sont offertes à chaque passage d'âge."
+    },
+    {
+      "t": "Donjons qui financent l'armée",
+      "d": "Unités des camps de tir et écuries sous leur influence −20 %."
+    },
+    {
+      "t": "Commerce flexible",
+      "d": "Marchands qui rapportent Nourriture, Bois ou Or au choix."
+    }
   ],
   "faiblesses": [
-    {"t": "Fragile face aux archers protégés", "d": "Charger de front un mur d'archers couvert par des lanciers, c'est rejouer Azincourt."},
-    {"t": "Cavalerie chère", "d": "140 N + 100 O le chevalier : les perdre sans faire de dégâts coûte la partie."},
-    {"t": "Infanterie sans éclat", "d": "Aucune infanterie de mêlée unique : meilleure en attaque qu'en défense."},
-    {"t": "Plan lisible", "d": "Tout le monde attend les chevaliers au Féodal et prépare lanciers et palissades."}
+    {
+      "t": "Fragile face aux archers protégés",
+      "d": "Charger de front un mur d'archers couvert par des lanciers, c'est rejouer Azincourt."
+    },
+    {
+      "t": "Cavalerie chère",
+      "d": "140 N + 100 O le chevalier : les perdre sans faire de dégâts coûte la partie."
+    },
+    {
+      "t": "Infanterie sans éclat",
+      "d": "Aucune infanterie de mêlée unique : meilleure en attaque qu'en défense."
+    },
+    {
+      "t": "Plan lisible",
+      "d": "Tout le monde attend les chevaliers au Féodal et prépare lanciers et palissades."
+    }
   ],
   "unites": [
-    {"nom": "Chevalier royal", "role": "Cavalerie lourde (Âge II)", "cap": "+3 dégâts 5 s après une charge (+10 avec Selles à troussequin). 140 N, 100 O."},
-    {"nom": "Arbalétrier", "role": "Tir anti-blindés (Âge III)", "cap": "Pavois : +5 armure à distance et +1 portée pendant 30 s. 80 N, 40 O."},
-    {"nom": "Canon", "role": "Siège à poudre (Âge IV)", "cap": "Remplace la bombarde, tire sans se déployer."},
-    {"nom": "Canon et ribaudequin royaux", "role": "Siège d'élite", "cap": "École d'artillerie : +30 % dégâts, 25 % d'or en moins."},
-    {"nom": "Galéasse", "role": "Navire (Âge III)", "cap": "Bombarde à l'avant, longue portée, efficace contre les bâtiments."}
+    {
+      "nom": "Chevalier royal",
+      "role": "Cavalerie lourde (Âge II)",
+      "cap": "+3 dégâts 5 s après une charge (+10 avec Selles à troussequin). 140 N, 100 O."
+    },
+    {
+      "nom": "Arbalétrier",
+      "role": "Tir anti-blindés (Âge III)",
+      "cap": "Pavois : +5 armure à distance et +1 portée pendant 30 s. 80 N, 40 O."
+    },
+    {
+      "nom": "Canon",
+      "role": "Siège à poudre (Âge IV)",
+      "cap": "Remplace la bombarde, tire sans se déployer."
+    },
+    {
+      "nom": "Canon et ribaudequin royaux",
+      "role": "Siège d'élite",
+      "cap": "École d'artillerie : +30 % dégâts, 25 % d'or en moins."
+    },
+    {
+      "nom": "Galéasse",
+      "role": "Navire (Âge III)",
+      "cap": "Bombarde à l'avant, longue portée, efficace contre les bâtiments."
+    }
   ],
   "bonus": [
-    {"t": "Étalons royaux", "d": "Chevalier royal dès l'Âge II ; Chevalerie, Selles à troussequin, Lignées royales (+35 % PV cavalerie)."},
-    {"t": "Économie du continent", "d": "Forum plus rapide à chaque âge, dépôts −50 %, technos éco −35 %."},
-    {"t": "Grâce du forgeron", "d": "Technos de dégâts de mêlée gratuites après chaque passage d'âge."},
-    {"t": "Influence des donjons", "d": "Donjons −10 % ; unités des camps de tir et écuries sous influence −20 %."},
-    {"t": "Économie de commerce", "d": "Marchands à ressource au choix, navires de commerce +20 %."}
+    {
+      "t": "Étalons royaux",
+      "d": "Chevalier royal dès l'Âge II ; Chevalerie, Selles à troussequin, Lignées royales (+35 % PV cavalerie)."
+    },
+    {
+      "t": "Économie du continent",
+      "d": "Forum plus rapide à chaque âge, dépôts −50 %, technos éco −35 %."
+    },
+    {
+      "t": "Grâce du forgeron",
+      "d": "Technos de dégâts de mêlée gratuites après chaque passage d'âge."
+    },
+    {
+      "t": "Influence des donjons",
+      "d": "Donjons −10 % ; unités des camps de tir et écuries sous influence −20 %."
+    },
+    {
+      "t": "Économie de commerce",
+      "d": "Marchands à ressource au choix, navires de commerce +20 %."
+    }
   ],
   "landmarks": [
-    {"age": 2, "nom": "École de cavalerie", "effet": "Sert d'écurie ; toutes les écuries produisent 20 % plus vite.", "conseil": "Le choix standard : chevaliers royaux tout de suite.", "reco": true},
-    {"age": 2, "nom": "Chambre de commerce", "effet": "Sert de marché ; un marchand gratuit par techno éco recherchée.", "conseil": "Carte fermée avec un comptoir bien placé."},
-    {"age": 3, "nom": "Institut royal", "effet": "Technos uniques −30 %, sans condition d'âge.", "conseil": "Pour frapper fort à l'Âge III.", "reco": true},
-    {"age": 3, "nom": "Hall de guilde", "effet": "Génère et stocke une ressource au choix ; le stock grossit de plus en plus vite.", "conseil": "Pour une partie longue."},
-    {"age": 4, "nom": "Palais rouge", "effet": "Donjon à arbalètes lourdes ; arbalète sur tous les donjons et forums.", "conseil": "Le meilleur choix la plupart du temps.", "reco": true},
-    {"age": 4, "nom": "École d'artillerie", "effet": "Canons et ribaudequins royaux, production et recherche 50 % plus rapides.", "conseil": "Pour casser des défenses solides."}
+    {
+      "age": 2,
+      "nom": "École de cavalerie",
+      "effet": "Sert d'écurie ; toutes les écuries produisent 20 % plus vite.",
+      "conseil": "Le choix standard : chevaliers royaux tout de suite.",
+      "reco": true
+    },
+    {
+      "age": 2,
+      "nom": "Chambre de commerce",
+      "effet": "Sert de marché ; un marchand gratuit par techno éco recherchée.",
+      "conseil": "Carte fermée avec un comptoir bien placé."
+    },
+    {
+      "age": 3,
+      "nom": "Institut royal",
+      "effet": "Technos uniques −30 %, sans condition d'âge.",
+      "conseil": "Pour frapper fort à l'Âge III.",
+      "reco": true
+    },
+    {
+      "age": 3,
+      "nom": "Hall de guilde",
+      "effet": "Génère et stocke une ressource au choix ; le stock grossit de plus en plus vite.",
+      "conseil": "Pour une partie longue."
+    },
+    {
+      "age": 4,
+      "nom": "Palais rouge",
+      "effet": "Donjon à arbalètes lourdes ; arbalète sur tous les donjons et forums.",
+      "conseil": "Le meilleur choix la plupart du temps.",
+      "reco": true
+    },
+    {
+      "age": 4,
+      "nom": "École d'artillerie",
+      "effet": "Canons et ribaudequins royaux, production et recherche 50 % plus rapides.",
+      "conseil": "Pour casser des défenses solides."
+    }
   ],
   "phases": [
-    {"age": 1, "prio": "Villageois en continu, passage d'âge rapide", "focus": "Installation"},
-    {"age": 2, "prio": "École de cavalerie, chevaliers royaux, forge, 2e forum", "focus": "Pression"},
-    {"age": 3, "prio": "Institut royal ou Hall de guilde, arbalétriers, donjons avancés", "focus": "Montée en puissance"},
-    {"age": 4, "prio": "Canons, Palais rouge, commerce", "focus": "Écrasement"}
+    {
+      "age": 1,
+      "prio": "Villageois en continu, passage d'âge rapide",
+      "focus": "Installation"
+    },
+    {
+      "age": 2,
+      "prio": "École de cavalerie, chevaliers royaux, forge, 2e forum",
+      "focus": "Pression"
+    },
+    {
+      "age": 3,
+      "prio": "Institut royal ou Hall de guilde, arbalétriers, donjons avancés",
+      "focus": "Montée en puissance"
+    },
+    {
+      "age": 4,
+      "prio": "Canons, Palais rouge, commerce",
+      "focus": "Écrasement"
+    }
   ],
   "matchups": [
-    {"type": "Civs défensives à archers", "ex": ["anglais", "lancastre", "ecossais"], "eval": "=", "comment": "Faire des dégâts au Féodal, avant les fortifications ; ensuite attaquer par les flancs, jamais de face."},
-    {"type": "Économies lentes à démarrer", "ex": ["chinois", "zhu-xi", "delhi"], "eval": "+", "comment": "Harcèlement permanent : ils ont besoin de temps, ne leur en donne pas."},
-    {"type": "Infanterie dépendante des reliques", "ex": ["saint-empire", "ordre-dragon"], "eval": "+", "comment": "Les chevaliers chassent les prélats et bloquent les reliques."},
-    {"type": "Anti-cavalerie spécialisée", "ex": ["abbassides", "ayyubides", "maliens"], "eval": "-", "comment": "Ton identité est contrée : plus d'arbalétriers et de siège, moins de cavalerie pure."},
-    {"type": "Civs très mobiles", "ex": ["mongols", "horde-or"], "eval": "=", "comment": "Survivre au début, puis punir leur éco exposée ; protéger le commerce."},
-    {"type": "Cavalerie lourde rivale", "ex": ["rus", "templiers", "jeanne"], "eval": "=", "comment": "Duel de chevalerie : charges bien gérées et éco du forum font la différence."},
-    {"type": "Fortifications lourdes", "ex": ["byzantins", "japonais"], "eval": "-", "comment": "Ne pas s'empaler sur leurs positions : plusieurs fronts, puis canons."}
+    {
+      "type": "Civs défensives à archers",
+      "ex": [
+        "anglais",
+        "lancastre",
+        "ecossais"
+      ],
+      "eval": "=",
+      "comment": "Faire des dégâts au Féodal, avant les fortifications ; ensuite attaquer par les flancs, jamais de face."
+    },
+    {
+      "type": "Économies lentes à démarrer",
+      "ex": [
+        "chinois",
+        "zhu-xi",
+        "delhi"
+      ],
+      "eval": "+",
+      "comment": "Harcèlement permanent : ils ont besoin de temps, ne leur en donne pas."
+    },
+    {
+      "type": "Infanterie dépendante des reliques",
+      "ex": [
+        "saint-empire",
+        "ordre-dragon"
+      ],
+      "eval": "+",
+      "comment": "Les chevaliers chassent les prélats et bloquent les reliques."
+    },
+    {
+      "type": "Anti-cavalerie spécialisée",
+      "ex": [
+        "abbassides",
+        "ayyubides",
+        "maliens"
+      ],
+      "eval": "-",
+      "comment": "Ton identité est contrée : plus d'arbalétriers et de siège, moins de cavalerie pure."
+    },
+    {
+      "type": "Civs très mobiles",
+      "ex": [
+        "mongols",
+        "horde-or"
+      ],
+      "eval": "=",
+      "comment": "Survivre au début, puis punir leur éco exposée ; protéger le commerce."
+    },
+    {
+      "type": "Cavalerie lourde rivale",
+      "ex": [
+        "rus",
+        "templiers",
+        "jeanne"
+      ],
+      "eval": "=",
+      "comment": "Duel de chevalerie : charges bien gérées et éco du forum font la différence."
+    },
+    {
+      "type": "Fortifications lourdes",
+      "ex": [
+        "byzantins",
+        "japonais"
+      ],
+      "eval": "-",
+      "comment": "Ne pas s'empaler sur leurs positions : plusieurs fronts, puis canons."
+    }
   ],
   "tips": [
-    {"t": "Charge, recule, recharge", "d": "Ne laisse pas tes chevaliers collés en mêlée : chaque nouvelle charge relance le bonus de dégâts."},
-    {"t": "Ne coupe jamais les villageois", "d": "Ton forum va plus vite que les autres, l'avantage se cumule toute la partie."},
-    {"t": "Pavois au bon moment", "d": "Active-le juste avant les tirs adverses."},
-    {"t": "Production près d'un donjon", "d": "Écuries et camps de tir sous influence : unités −20 %."},
-    {"t": "Marchands sur ce qui manque", "d": "En fin de partie, règle-les sur Bois ou Nourriture si besoin plutôt que sur l'Or."}
+    {
+      "t": "Charge, recule, recharge",
+      "d": "Ne laisse pas tes chevaliers collés en mêlée : chaque nouvelle charge relance le bonus de dégâts."
+    },
+    {
+      "t": "Ne coupe jamais les villageois",
+      "d": "Ton forum va plus vite que les autres, l'avantage se cumule toute la partie."
+    },
+    {
+      "t": "Pavois au bon moment",
+      "d": "Active-le juste avant les tirs adverses."
+    },
+    {
+      "t": "Production près d'un donjon",
+      "d": "Écuries et camps de tir sous influence : unités −20 %."
+    },
+    {
+      "t": "Marchands sur ce qui manque",
+      "d": "En fin de partie, règle-les sur Bois ou Nourriture si besoin plutôt que sur l'Or."
+    }
   ],
   "bo": [
     {
@@ -73,21 +262,117 @@
       "objectif": "Passer vite à l'Âge II avec l'École de cavalerie et harceler l'éco adverse avec des chevaliers royaux en continu.",
       "detail": true,
       "etapes": [
-        {"age": 1, "pop": 6, "vils": [6,0,0,0], "txt": "6 villageois sur les moutons. Éclaireur : ramène des moutons sous le forum. Forum : villageois en continu (ne s'arrête jamais)."},
-        {"age": 1, "pop": 8, "vils": [6,2,0,0], "txt": "Villageois 7 : une maison, puis camp de bûcherons. Villageois 7-8 au bois."},
-        {"age": 1, "pop": 11, "vils": [6,2,3,0], "txt": "Villageois 9-11 : camp de mineurs sur l'or le plus proche."},
-        {"age": 1, "pop": 13, "vils": [8,2,3,0], "txt": "Villageois 12-13 : moulin sur les baies (ou encore moutons s'il en reste). Une 2e maison avant d'être bloqué."},
-        {"age": 1, "t": "≈ 3:00", "pop": 13, "vils": [8,2,3,0], "txt": "Dès 400 N + 200 O : 2 bûcherons construisent l'École de cavalerie près du forum.", "cle": true},
-        {"age": 1, "pop": 16, "vils": [9,3,4,0], "txt": "Pendant le passage : nouveaux villageois au bois et à l'or. Recherche Sylviculture/Scie si le bois manque."},
-        {"age": 2, "t": "≈ 4:00", "pop": 17, "vils": [9,4,4,0], "txt": "Âge II : chevalier royal en continu depuis l'École. Forge construite tôt (mêlée gratuite à chaque âge)."},
-        {"age": 2, "pop": 22, "vils": [11,5,6,0], "txt": "Équilibre l'or : ≈ 6 sur l'or pour tenir la production de chevaliers. Maisons en avance."},
-        {"age": 2, "t": "≈ 6:00", "pop": 26, "vils": [13,6,7,0], "txt": "4-5 chevaliers : va sur l'éco adverse (or, bois isolé). Charge, recule, recharge. Ensuite : 2e forum ou fermes selon les dégâts faits."}
+        {
+          "age": 1,
+          "pop": 6,
+          "vils": [
+            6,
+            0,
+            0,
+            0
+          ],
+          "txt": "6 villageois sur les moutons. Éclaireur : ramène des moutons sous le forum. Forum : villageois en continu (ne s'arrête jamais)."
+        },
+        {
+          "age": 1,
+          "pop": 8,
+          "vils": [
+            6,
+            2,
+            0,
+            0
+          ],
+          "txt": "Villageois 7 : une maison, puis camp de bûcherons. Villageois 7-8 au bois."
+        },
+        {
+          "age": 1,
+          "pop": 11,
+          "vils": [
+            6,
+            2,
+            3,
+            0
+          ],
+          "txt": "Villageois 9-11 : camp de mineurs sur l'or le plus proche."
+        },
+        {
+          "age": 1,
+          "pop": 13,
+          "vils": [
+            8,
+            2,
+            3,
+            0
+          ],
+          "txt": "Villageois 12-13 : moulin sur les baies (ou encore moutons s'il en reste). Une 2e maison avant d'être bloqué."
+        },
+        {
+          "age": 1,
+          "t": "≈ 3:00",
+          "pop": 13,
+          "vils": [
+            8,
+            2,
+            3,
+            0
+          ],
+          "txt": "Dès 400 N + 200 O : 2 bûcherons construisent l'École de cavalerie près du forum.",
+          "cle": true
+        },
+        {
+          "age": 1,
+          "pop": 16,
+          "vils": [
+            9,
+            3,
+            4,
+            0
+          ],
+          "txt": "Pendant le passage : nouveaux villageois au bois et à l'or. Recherche Sylviculture/Scie si le bois manque."
+        },
+        {
+          "age": 2,
+          "t": "≈ 4:00",
+          "pop": 17,
+          "vils": [
+            9,
+            4,
+            4,
+            0
+          ],
+          "txt": "Âge II : chevalier royal en continu depuis l'École. Forge construite tôt (mêlée gratuite à chaque âge)."
+        },
+        {
+          "age": 2,
+          "pop": 22,
+          "vils": [
+            11,
+            5,
+            6,
+            0
+          ],
+          "txt": "Équilibre l'or : ≈ 6 sur l'or pour tenir la production de chevaliers. Maisons en avance."
+        },
+        {
+          "age": 2,
+          "t": "≈ 6:00",
+          "pop": 26,
+          "vils": [
+            13,
+            6,
+            7,
+            0
+          ],
+          "txt": "4-5 chevaliers : va sur l'éco adverse (or, bois isolé). Charge, recule, recharge. Ensuite : 2e forum ou fermes selon les dégâts faits."
+        }
       ],
       "conseils": [
         "Si tu vois des lanciers en masse en face : ne force pas, va frapper ailleurs et passe à l'éco (2e forum).",
         "Ne perds pas tes chevaliers sous un forum ou une tour : 240 ressources l'unité.",
         "Timings indicatifs pour un débutant/intermédiaire : l'important est de ne jamais couper le forum."
-      ]
+      ],
+      "but": "agressif",
+      "quand": "tu veux ta valeur sûre : ça marche contre presque tout le monde, surtout les civs lentes à démarrer (Chinois, Delhi, Abbassides)."
     },
     {
       "id": "deux-forums",
@@ -95,9 +380,23 @@
       "niveau": 2,
       "objectif": "Quelques chevaliers pour occuper l'adversaire pendant qu'un 2e forum fait grossir l'économie.",
       "plan": [
-        {"age": 2, "items": ["Landmark : École de cavalerie, 3-4 chevaliers royaux en harcèlement", "2e forum, technos éco (−35 %) dès qu'elles sont dispo"]},
-        {"age": 3, "items": ["Landmark : Hall de guilde", "Donjon avancé avec écurie et camp de tir sous son influence, arbalétriers contre les blindés"]}
-      ]
+        {
+          "age": 2,
+          "items": [
+            "Landmark : École de cavalerie, 3-4 chevaliers royaux en harcèlement",
+            "2e forum, technos éco (−35 %) dès qu'elles sont dispo"
+          ]
+        },
+        {
+          "age": 3,
+          "items": [
+            "Landmark : Hall de guilde",
+            "Donjon avancé avec écurie et camp de tir sous son influence, arbalétriers contre les blindés"
+          ]
+        }
+      ],
+      "but": "eco",
+      "quand": "l'adversaire se défend bien (lanciers, tours) : tu gardes un peu de pression pendant que ton économie prend de l'avance."
     },
     {
       "id": "commerce",
@@ -105,10 +404,29 @@
       "niveau": 2,
       "objectif": "En équipe ou sur carte fermée, vivre du commerce et choisir la ressource rapportée.",
       "plan": [
-        {"age": 2, "items": ["Landmark : Chambre de commerce, un marchand gratuit par techno éco", "Protéger la route avec des tours et quelques chevaliers"]},
-        {"age": 3, "items": ["Marchands réglés sur la ressource qui manque"]},
-        {"age": 4, "items": ["Guildes des marchands : chaque marchand actif génère de l'or", "Landmark : Palais rouge pour sécuriser la base"]}
-      ]
+        {
+          "age": 2,
+          "items": [
+            "Landmark : Chambre de commerce, un marchand gratuit par techno éco",
+            "Protéger la route avec des tours et quelques chevaliers"
+          ]
+        },
+        {
+          "age": 3,
+          "items": [
+            "Marchands réglés sur la ressource qui manque"
+          ]
+        },
+        {
+          "age": 4,
+          "items": [
+            "Guildes des marchands : chaque marchand actif génère de l'or",
+            "Landmark : Palais rouge pour sécuriser la base"
+          ]
+        }
+      ],
+      "but": "tardif",
+      "quand": "tu joues en équipe ou sur une carte fermée, et la partie va durer."
     }
   ]
 }

@@ -1,0 +1,87 @@
+{
+  "slug": "ordre-dragon",
+  "citation": "Peu d'hommes, mais chacun vaut une armée.",
+  "intro": "Variante du Saint-Empire qui mise tout sur la qualité : ses unités dorées ont presque le double de vie et frappent bien plus fort que les unités classiques, mais coûtent beaucoup plus cher et prennent deux places de population. Les villageois dorés récoltent plus vite, et les reliques rapportent de l'or dans n'importe quel bâtiment défensif. Joue-la si tu préfères diriger une petite armée d'élite plutôt qu'une masse.",
+  "variantes": [],
+  "change": [
+    {"t": "Toute l'infanterie et la cavalerie en version dorée", "d": "Plus fortes, plus chères, deux places de population."},
+    {"t": "Villageois dorés", "d": "Récolte +27 %, transport +40 %, construction +20 %, mais 60 nourriture au lieu de 50."},
+    {"t": "Reliques dans les avant-postes, tours et donjons", "d": "+80 or par minute chacune, en plus des bonus défensifs."},
+    {"t": "Mêmes landmarks que le Saint-Empire", "d": "Avec des valeurs ajustées (Palais du Burgrave : unités 35 % plus vite et 35 % moins cher)."},
+    {"t": "Guerriers inspirés", "d": "Âge III : les prélats renforcent aussi les unités militaires (+1 armure, +10 % de dégâts)."}
+  ],
+  "histoire": {
+    "titre": "Sigismond de Luxembourg et l'ordre de 1408",
+    "resume": "L'Ordre du Dragon s'inspire de l'ordre chevaleresque fondé en 1408 par Sigismond de Luxembourg, futur empereur du Saint-Empire (1433-1437), pour rassembler l'élite de la noblesse face à la menace ottomane.",
+    "saviez": "Vlad II de Valachie, admis dans l'ordre vers 1431, en tira son surnom de « Dracul » (le Dragon). Son fils Vlad III, « Dracula », est donc littéralement le « fils du Dragon »."
+  },
+  "forces": [
+    {"t": "Des unités hors norme", "d": "Chaque unité dorée a presque le double de vie d'une unité classique et frappe nettement plus fort : à nombre égal, tu gagnes tous les combats."},
+    {"t": "Des villageois très efficaces", "d": "Récolte +27 % et transport +40 % : moins de villageois à produire pour la même économie."},
+    {"t": "Des reliques qui rapportent partout", "d": "+80 or par minute par relique dans un avant-poste, une tour ou un donjon, qui gagne aussi +25 % d'armure, de dégâts et de portée."},
+    {"t": "Des bâtiments qui se réparent", "d": "Réparations d'urgence : +150 vie par seconde pendant 20 s près d'un forum."}
+  ],
+  "faiblesses": [
+    {"t": "Chaque perte coûte double", "d": "Une unité dorée perdue, c'est le prix et la population de deux unités."},
+    {"t": "Peu d'unités, donc peu de présence", "d": "Difficile de défendre plusieurs endroits ou de raider en parallèle."},
+    {"t": "Vulnérable aux dégâts de zone et au siège", "d": "Une armée compacte et chère est une cible idéale pour les mangonneaux."},
+    {"t": "Démarrage plus lent", "d": "Villageois plus chers, premières unités très coûteuses."}
+  ],
+  "unites": [
+    {"nom": "Homme d'armes doré", "role": "Infanterie lourde, Âge II", "cap": "180 N, 40 O. Cuirasse d'or : -20 % de dégâts subis sous 20 % de vie."},
+    {"nom": "Lancier doré", "role": "Anti-cavalerie, Âge I", "cap": "120 N, 40 B. Torches lourdes : dégâts de zone à la torche."},
+    {"nom": "Archer doré", "role": "Tireur, Âge II", "cap": "60 N, 100 B. Portée et cadence supérieures."},
+    {"nom": "Chevalier doré", "role": "Cavalerie lourde, Âge III", "cap": "280 N, 200 O. Destriers : -25 % de dégâts subis en charge."},
+    {"nom": "Lansquenet doré", "role": "Infanterie de zone, Âge III", "cap": "100 N, 200 O. Zornhau : fait saigner (2 dégâts par seconde pendant 10 s)."},
+    {"nom": "Arbalétrier doré", "role": "Anti-armure, Âge III", "cap": "160 N, 80 O. Longue portée ; Carreaux bodkin : +20 dégâts contre le siège."}
+  ],
+  "bonus": [
+    {"t": "Zèle religieux", "d": "Reliques dans les avant-postes, tours de pierre et donjons (bonus défensifs et +80 or par minute). Dans les ports : +5 % de vitesse d'attaque des navires par relique."},
+    {"t": "Charrettes à bras", "d": "Les villageois transportent +40 % de ressources."},
+    {"t": "Architecture défensive", "d": "Améliorations d'emplacements à -20 %, vision des avant-postes +20 %."},
+    {"t": "Guerriers inspirés", "d": "Âge III : les prélats inspirent les unités militaires (+1 armure, +10 % de dégâts)."}
+  ],
+  "landmarks": [
+    {"age": 2, "nom": "Chapelle d'Aix-la-Chapelle", "effet": "Inspire les villageois dans un large rayon (+15 % de récolte) ; dépôt pour toutes les ressources.", "conseil": "Le choix économique, à poser entre plusieurs ressources.", "reco": true},
+    {"age": 2, "nom": "Palais de Meinwerk", "effet": "Sert de forge ; technologies à -50 % et 50 % plus rapides.", "conseil": "Le choix militaire : des unités dorées encore mieux équipées.", "reco": false},
+    {"age": 3, "nom": "Palais du Burgrave", "effet": "Caserne qui produit 35 % plus vite et 35 % moins cher.", "conseil": "La meilleure réponse au prix de l'infanterie dorée.", "reco": true},
+    {"age": 3, "nom": "Cathédrale de Regnitz", "effet": "Sert de monastère ; toutes les reliques rapportent +100 % d'or.", "conseil": "Si tu tiens déjà plusieurs reliques.", "reco": false},
+    {"age": 4, "nom": "Palais d'Elzbach", "effet": "Donjon à +50 % de vie ; bâtiments sous influence -25 % de dégâts subis.", "conseil": "Si tu es sous pression.", "reco": false},
+    {"age": 4, "nom": "Palais de Souabe", "effet": "Sert de forum ; villageois 200 % plus vite et à -66 %.", "conseil": "Pour relancer ton économie vers l'Âge IV.", "reco": true},
+    {"age": 4, "nom": "Grand palais de Flensburg", "tag": "Merveille", "effet": "Condition de victoire par merveille.", "conseil": "À défendre jusqu'au bout du compte à rebours.", "reco": false}
+  ],
+  "phases": [
+    {"age": 1, "prio": "Villageois dorés, éclaireur sur les reliques", "focus": "Économie"},
+    {"age": 2, "prio": "Premier landmark, quelques unités dorées, tours", "focus": "Tenir sans perdre d'unités"},
+    {"age": 3, "prio": "Prélats, reliques, Burgrave ou Regnitz", "focus": "Or des reliques et armée"},
+    {"age": 4, "prio": "Chevaliers et escopettiers dorés, améliorations", "focus": "Conclure"}
+  ],
+  "matchups": [
+    {"type": "Armées de masse bon marché", "ex": ["horde-or", "maliens", "vikings"], "eval": "=", "comment": "Lansquenets dorés pour les dégâts de zone, ne pas se laisser encercler."},
+    {"type": "Civs défensives", "ex": ["byzantins", "rus", "chinois"], "eval": "+", "comment": "Prendre les reliques et gagner les combats rangés."},
+    {"type": "Agression très précoce", "ex": ["francais", "jeanne", "mongols"], "eval": "-", "comment": "Lanciers dorés et tours tôt : ton économie met du temps à payer."},
+    {"type": "Siège et dégâts de zone", "ex": ["ottomans", "jin", "zhu-xi"], "eval": "-", "comment": "Cavalerie sur le siège en priorité, armée étalée."},
+    {"type": "Autres armées de qualité", "ex": ["saint-empire", "sengoku", "templiers"], "eval": "=", "comment": "La collecte des reliques et le soin des prélats décident."}
+  ],
+  "tips": [
+    {"t": "Ne perds jamais d'unités gratuitement", "d": "Recule et soigne au prélat plutôt que de finir un combat perdu."},
+    {"t": "Une relique dans une tour vaut 80 or par minute", "d": "Pas besoin d'attendre un monastère."},
+    {"t": "Lanciers dorés dès l'Âge I", "d": "C'est ta seule unité militaire dorée avant l'Âge II."},
+    {"t": "Palais du Burgrave si tu joues infanterie", "d": "-35 % sur des unités aussi chères, c'est considérable."},
+    {"t": "Compte en unités dorées", "d": "La limite de population arrive bien plus vite : compte en unités dorées, pas en nombre de soldats."}
+  ],
+  "bo": [
+    {"id": "chateau-reliques", "nom": "Montée rapide à l'Âge III", "niveau": 1, "but": "chateau", "objectif": "Atteindre vite les prélats, les reliques et le Palais du Burgrave.", "quand": "l'adversaire n'attaque pas fort au Féodal : c'est le plan le plus naturel de la civ.", "plan": [
+      {"age": 1, "items": ["Villageois dorés en continu, or tôt"]},
+      {"age": 2, "items": ["Chapelle d'Aix-la-Chapelle, quelques lanciers dorés pour tenir, passage à l'Âge III"]},
+      {"age": 3, "items": ["Prélats sur les reliques, reliques dans les avant-postes et tours, infanterie dorée au Burgrave"]}
+    ]},
+    {"id": "hommes-armes-dores", "nom": "Hommes d'armes dorés à l'Âge II", "niveau": 2, "but": "agressif", "objectif": "Gagner les premiers combats avec peu d'unités.", "quand": "l'adversaire joue de l'infanterie légère ou des archers au Féodal.", "plan": [
+      {"age": 2, "items": ["Palais de Meinwerk, hommes d'armes dorés primitifs et archers dorés", "Améliorations de forge à moitié prix", "Petite armée groupée, tours avancées pour contrôler la carte"]}
+    ]},
+    {"id": "elite-complete", "nom": "L'élite complète", "niveau": 3, "but": "tardif", "objectif": "Une armée dorée complète et améliorée en fin de partie.", "quand": "la partie s'installe et que tes reliques financent l'armée.", "plan": [
+      {"age": 3, "items": ["Lansquenets et arbalétriers dorés, Guerriers inspirés, Zornhau"]},
+      {"age": 4, "items": ["Chevaliers dorés avec Destriers, escopettiers dorés, Palais de Souabe pour l'économie"]}
+    ]}
+  ]
+}

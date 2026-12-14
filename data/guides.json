@@ -6,11 +6,26 @@
       "niveau": "Débutant",
       "intro": "La plupart des parties se perdent sur l'économie, pas sur les combats. Ces cinq réflexes valent plus qu'un build parfait.",
       "points": [
-        {"t": "Le forum ne s'arrête jamais", "d": "Garde 1 ou 2 villageois en file d'attente en permanence, jusqu'à 100-120 villageois. Un forum vide 30 secondes, c'est 1 villageois de perdu, et ça se cumule."},
-        {"t": "Pas de ressources qui dorment", "d": "Si tu as plus de 400-500 d'une ressource en stock sans projet, c'est de l'armée ou de l'éco qui n'existe pas. Dépense, ou ajoute un bâtiment de production."},
-        {"t": "Maisons en avance", "d": "Construis la maison suivante quand il te reste 4-5 places, pas quand tu es bloqué. À partir du Féodal, construis-en deux d'un coup."},
-        {"t": "Villageois inactifs : zéro", "d": "Vérifie l'icône des villageois inactifs à chaque fois que tu reviens à la base. Pose des points de ralliement sur les ressources."},
-        {"t": "Regarde la carte", "d": "Un coup d'œil à la minicarte toutes les 10-15 secondes. La plupart des raids qui font mal sont des raids qu'on n'a pas vus venir."}
+        {
+          "t": "Le forum ne s'arrête jamais",
+          "d": "Garde 1 ou 2 villageois en file d'attente en permanence, jusqu'à 100-120 villageois. Un forum vide 30 secondes, c'est 1 villageois de perdu, et ça se cumule."
+        },
+        {
+          "t": "Pas de ressources qui dorment",
+          "d": "Si tu as plus de 400-500 d'une ressource en stock sans projet, c'est de l'armée ou de l'éco qui n'existe pas. Dépense, ou ajoute un bâtiment de production."
+        },
+        {
+          "t": "Maisons en avance",
+          "d": "Construis la maison suivante quand il te reste 4-5 places, pas quand tu es bloqué. À partir du Féodal, construis-en deux d'un coup."
+        },
+        {
+          "t": "Villageois inactifs : zéro",
+          "d": "Vérifie l'icône des villageois inactifs à chaque fois que tu reviens à la base. Pose des points de ralliement sur les ressources."
+        },
+        {
+          "t": "Regarde la carte",
+          "d": "Un coup d'œil à la minicarte toutes les 10-15 secondes. La plupart des raids qui font mal sont des raids qu'on n'a pas vus venir."
+        }
       ]
     },
     {
@@ -19,11 +34,26 @@
       "niveau": "Débutant",
       "intro": "Un build order, c'est une recette d'ouverture : il te dit quoi faire pendant les 6-10 premières minutes pour ne pas avoir à réfléchir.",
       "points": [
-        {"t": "Un seul build à la fois", "d": "Choisis UN build pour ta civ et joue-le 10 parties d'affilée. Changer à chaque partie, c'est ne jamais l'automatiser."},
-        {"t": "D'abord contre l'IA", "d": "3-4 parties contre l'IA facile pour mémoriser l'ordre, puis contre l'IA difficile pour le faire sous pression."},
-        {"t": "Le mode partie de l'app", "d": "Mets l'app sur ton téléphone ou un 2e écran et avance étape par étape (flèches ou espace sur PC)."},
-        {"t": "Note ton timing clé", "d": "À la fin de la partie, regarde dans le résumé à quelle minute tu es passé Féodal ou Château. C'est ton indicateur de progrès."},
-        {"t": "Le build s'adapte", "d": "Si l'adversaire attaque, défends d'abord. Un build n'est pas une prison : il sert de base quand rien ne se passe."}
+        {
+          "t": "Un seul build à la fois",
+          "d": "Choisis UN build pour ta civ et joue-le 10 parties d'affilée. Changer à chaque partie, c'est ne jamais l'automatiser."
+        },
+        {
+          "t": "D'abord contre l'IA",
+          "d": "3-4 parties contre l'IA facile pour mémoriser l'ordre, puis contre l'IA difficile pour le faire sous pression."
+        },
+        {
+          "t": "L'app sur un 2e écran",
+          "d": "Garde le tableau du build ouvert sur ton téléphone ou un 2e écran : un coup d'œil à la population et aux villageois par ressource suffit pour savoir où tu en es."
+        },
+        {
+          "t": "Note ton timing clé",
+          "d": "À la fin de la partie, regarde dans le résumé à quelle minute tu es passé Féodal ou Château. C'est ton indicateur de progrès."
+        },
+        {
+          "t": "Le build s'adapte",
+          "d": "Si l'adversaire attaque, défends d'abord. Un build n'est pas une prison : il sert de base quand rien ne se passe."
+        }
       ]
     },
     {
@@ -32,11 +62,31 @@
       "niveau": "Débutant → Intermédiaire",
       "intro": "Ordres de grandeur pour se situer, en 1v1 sur une carte terrestre. Ce n'est pas un objectif à atteindre coûte que coûte.",
       "tableau": [
-        ["Repère", "Débutant", "Intermédiaire"],
-        ["Passage Féodal (Âge II)", "5:00-6:00", "4:00-4:45"],
-        ["20 villageois", "≈ 6:00", "≈ 5:00"],
-        ["Passage Château (Âge III)", "13:00-15:00", "10:00-12:00 (8-10 en château rapide)"],
-        ["Villageois à 15 min", "40-50", "60-70"]
+        [
+          "Repère",
+          "Débutant",
+          "Intermédiaire"
+        ],
+        [
+          "Passage Féodal (Âge II)",
+          "5:00-6:00",
+          "4:00-4:45"
+        ],
+        [
+          "20 villageois",
+          "≈ 6:00",
+          "≈ 5:00"
+        ],
+        [
+          "Passage Château (Âge III)",
+          "13:00-15:00",
+          "10:00-12:00 (8-10 en château rapide)"
+        ],
+        [
+          "Villageois à 15 min",
+          "40-50",
+          "60-70"
+        ]
       ]
     },
     {
@@ -44,11 +94,26 @@
       "titre": "Les erreurs qui coûtent la partie",
       "niveau": "Intermédiaire",
       "points": [
-        {"t": "Se battre sous un forum ou une tour", "d": "Les bâtiments font énormément de dégâts. Attire l'armée adverse dehors."},
-        {"t": "Oublier les technos éco", "d": "Scie, outils de minage, technos agricoles : chacune rapporte plus qu'elle ne coûte en moins de 5 minutes."},
-        {"t": "Tout envoyer, tout perdre", "d": "Recule quand le combat tourne mal. Une armée qui survit vaut mieux qu'un combat « pour voir »."},
-        {"t": "Ne pas reproduire après un combat", "d": "Gagner un combat puis ne plus rien avoir 2 minutes après, c'est laisser l'adversaire revenir."},
-        {"t": "Une seule source de production", "d": "Une caserne ne suffit pas au Château. Vise 2-3 bâtiments militaires qui tournent en continu."}
+        {
+          "t": "Se battre sous un forum ou une tour",
+          "d": "Les bâtiments font énormément de dégâts. Attire l'armée adverse dehors."
+        },
+        {
+          "t": "Oublier les technos éco",
+          "d": "Scie, outils de minage, technos agricoles : chacune rapporte plus qu'elle ne coûte en moins de 5 minutes."
+        },
+        {
+          "t": "Tout envoyer, tout perdre",
+          "d": "Recule quand le combat tourne mal. Une armée qui survit vaut mieux qu'un combat « pour voir »."
+        },
+        {
+          "t": "Ne pas reproduire après un combat",
+          "d": "Gagner un combat puis ne plus rien avoir 2 minutes après, c'est laisser l'adversaire revenir."
+        },
+        {
+          "t": "Une seule source de production",
+          "d": "Une caserne ne suffit pas au Château. Vise 2-3 bâtiments militaires qui tournent en continu."
+        }
       ]
     },
     {
@@ -57,11 +122,26 @@
       "niveau": "Débutant",
       "intro": "La règle de base de tous les matchups.",
       "points": [
-        {"t": "Lanciers / piquiers", "d": "battent la cavalerie (surtout lourde). Perdent contre les archers et l'infanterie lourde."},
-        {"t": "Archers", "d": "battent l'infanterie légère (lanciers). Perdent contre la cavalerie et les unités blindées."},
-        {"t": "Cavalerie légère / lourde", "d": "bat les archers et les unités de siège. Perd contre les lanciers et les chameaux."},
-        {"t": "Arbalétriers", "d": "battent les unités blindées (hommes d'armes, chevaliers). Lents et fragiles au contact."},
-        {"t": "Hommes d'armes", "d": "battent les archers légers et l'infanterie légère. Perdent contre les arbalétriers."}
+        {
+          "t": "Lanciers / piquiers",
+          "d": "battent la cavalerie (surtout lourde). Perdent contre les archers et l'infanterie lourde."
+        },
+        {
+          "t": "Archers",
+          "d": "battent l'infanterie légère (lanciers). Perdent contre la cavalerie et les unités blindées."
+        },
+        {
+          "t": "Cavalerie légère / lourde",
+          "d": "bat les archers et les unités de siège. Perd contre les lanciers et les chameaux."
+        },
+        {
+          "t": "Arbalétriers",
+          "d": "battent les unités blindées (hommes d'armes, chevaliers). Lents et fragiles au contact."
+        },
+        {
+          "t": "Hommes d'armes",
+          "d": "battent les archers légers et l'infanterie légère. Perdent contre les arbalétriers."
+        }
       ]
     }
   ]

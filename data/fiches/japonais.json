@@ -2,70 +2,261 @@
   "slug": "japonais",
   "citation": "La discipline forge l'acier, la discipline forge l'empire.",
   "intro": "Civilisation d'infanterie variée, d'économie agricole et de porte-bannières. Économie simple à installer (bâtiments à double fonction, pierre bonus sur l'or, forums qui dopent les fermes) et une armée qui se renforce par ses auras.",
-  "variantes": ["sengoku"],
+  "variantes": [
+    "sengoku"
+  ],
   "histoire": {
     "titre": "Un empire qui se fragmente, puis se reforge (794–1616)",
     "resume": "De la cour raffinée de Heian-kyō à la guerre de Genpei, puis les shogunats de Kamakura et Ashikaga, les invasions mongoles repoussées par les kamikaze, le Sengoku Jidai, et l'unification par Oda Nobunaga, Toyotomi Hideyoshi et Tokugawa Ieyasu (Sekigahara, 1600).",
     "saviez": "Les Onna-Bugeisha étaient des femmes de la classe guerrière, formées au combat, souvent à la naginata. La plus célèbre : Tomoe Gozen, liée à la guerre de Genpei."
   },
   "forces": [
-    {"t": "Samouraïs dès l'Âge I", "d": "Infanterie lourde avec Armure déflectrice, qui bloque périodiquement une attaque."},
-    {"t": "Porte-bannières", "d": "Aura : +15 % dégâts infanterie, +10 % cavalerie. La bannière reste au sol un moment à leur mort."},
-    {"t": "Forums Daimyo", "d": "Trois améliorations : fermes voisines +20/40/60 %, +1 porte-bannière, défenses, un villageois gratuit à chaque fois."},
-    {"t": "Économie simple", "d": "Maison de ferme (pop + dépôt Nourriture), forge (dépôt or/pierre), 20 % de pierre bonus sur l'or déposé."},
-    {"t": "Mêlée renforcée", "d": "Une amélioration de mêlée en plus dès l'Âge I, puis une à chaque âge."}
+    {
+      "t": "Samouraïs dès l'Âge I",
+      "d": "Infanterie lourde avec Armure déflectrice, qui bloque périodiquement une attaque."
+    },
+    {
+      "t": "Porte-bannières",
+      "d": "Aura : +15 % dégâts infanterie, +10 % cavalerie. La bannière reste au sol un moment à leur mort."
+    },
+    {
+      "t": "Forums Daimyo",
+      "d": "Trois améliorations : fermes voisines +20/40/60 %, +1 porte-bannière, défenses, un villageois gratuit à chaque fois."
+    },
+    {
+      "t": "Économie simple",
+      "d": "Maison de ferme (pop + dépôt Nourriture), forge (dépôt or/pierre), 20 % de pierre bonus sur l'or déposé."
+    },
+    {
+      "t": "Mêlée renforcée",
+      "d": "Une amélioration de mêlée en plus dès l'Âge I, puis une à chaque âge."
+    }
   ],
   "faiblesses": [
-    {"t": "Porte-bannières ciblés", "d": "Tout adversaire qui connaît la civ vise les bannières : garde-les derrière la ligne."},
-    {"t": "Choix religieux définitif", "d": "Le landmark de l'Âge III tranche entre shinto et bouddhisme, sans retour."},
-    {"t": "Samouraïs lents", "d": "Contrés par les chevaliers et les arbalétriers, incapables de rattraper une armée mobile."},
-    {"t": "Beaucoup de technos", "d": "Un mauvais ordre de recherche te laisse en retard malgré les bonus."}
+    {
+      "t": "Porte-bannières ciblés",
+      "d": "Tout adversaire qui connaît la civ vise les bannières : garde-les derrière la ligne."
+    },
+    {
+      "t": "Choix religieux définitif",
+      "d": "Le landmark de l'Âge III tranche entre shinto et bouddhisme, sans retour."
+    },
+    {
+      "t": "Samouraïs lents",
+      "d": "Contrés par les chevaliers et les arbalétriers, incapables de rattraper une armée mobile."
+    },
+    {
+      "t": "Beaucoup de technos",
+      "d": "Un mauvais ordre de recherche te laisse en retard malgré les bonus."
+    }
   ],
   "unites": [
-    {"nom": "Samouraï", "role": "Infanterie lourde (Âge I)", "cap": "Remplace l'homme d'armes ; Armure déflectrice. 90 N, 30 O."},
-    {"nom": "Porte-bannière", "role": "Soutien (Âge II)", "cap": "Aura de dégâts selon le type (katana, yumi, uma)."},
-    {"nom": "Ashigaru à yumi", "role": "Archer léger (Âge II)", "cap": "Plus rapide et moins cher que l'archer. 30 N, 35 B."},
-    {"nom": "Onna-bugeisha", "role": "Infanterie légère (Âge II)", "cap": "Rapide, frappe de loin pour de la mêlée ; faible contre les lourds."},
-    {"nom": "Samouraï monté", "role": "Cavalerie lourde (Âge III)", "cap": "Armure déflectrice. 140 N, 110 O."},
-    {"nom": "Onna-musha", "role": "Archère montée (Âge III)", "cap": "Remplace l'arbalétrier ; bonus contre les unités lourdes. 80 N, 60 O."},
-    {"nom": "Shinobi", "role": "Espion (Âge II)", "cap": "Se déguise en villageois ennemi, sabote, assassine."},
-    {"nom": "Ozutsu", "role": "Poudre lourde (Âge IV)", "cap": "Dégâts de zone et de siège."}
+    {
+      "nom": "Samouraï",
+      "role": "Infanterie lourde (Âge I)",
+      "cap": "Remplace l'homme d'armes ; Armure déflectrice. 90 N, 30 O."
+    },
+    {
+      "nom": "Porte-bannière",
+      "role": "Soutien (Âge II)",
+      "cap": "Aura de dégâts selon le type (katana, yumi, uma)."
+    },
+    {
+      "nom": "Ashigaru à yumi",
+      "role": "Archer léger (Âge II)",
+      "cap": "Plus rapide et moins cher que l'archer. 30 N, 35 B."
+    },
+    {
+      "nom": "Onna-bugeisha",
+      "role": "Infanterie légère (Âge II)",
+      "cap": "Rapide, frappe de loin pour de la mêlée ; faible contre les lourds."
+    },
+    {
+      "nom": "Samouraï monté",
+      "role": "Cavalerie lourde (Âge III)",
+      "cap": "Armure déflectrice. 140 N, 110 O."
+    },
+    {
+      "nom": "Onna-musha",
+      "role": "Archère montée (Âge III)",
+      "cap": "Remplace l'arbalétrier ; bonus contre les unités lourdes. 80 N, 60 O."
+    },
+    {
+      "nom": "Shinobi",
+      "role": "Espion (Âge II)",
+      "cap": "Se déguise en villageois ennemi, sabote, assassine."
+    },
+    {
+      "nom": "Ozutsu",
+      "role": "Poudre lourde (Âge IV)",
+      "cap": "Dégâts de zone et de siège."
+    }
   ],
   "bonus": [
-    {"t": "Daimyo", "d": "Forum → Manoir Daimyo → Palais Daimyo → Château du Shogunat."},
-    {"t": "Samouraïs hatamoto", "d": "Porte-bannières : +15 % dégâts infanterie, +10 % cavalerie."},
-    {"t": "Mines d'argent", "d": "Déposer de l'or donne 20 % de pierre en plus, et inversement."},
-    {"t": "Quartiers des samouraïs", "d": "Casernes 50 % moins chères."},
-    {"t": "Forteresse d'Oda", "d": "À l'Âge IV, châteaux plus solides avec emplacements de roquettes."}
+    {
+      "t": "Daimyo",
+      "d": "Forum → Manoir Daimyo → Palais Daimyo → Château du Shogunat."
+    },
+    {
+      "t": "Samouraïs hatamoto",
+      "d": "Porte-bannières : +15 % dégâts infanterie, +10 % cavalerie."
+    },
+    {
+      "t": "Mines d'argent",
+      "d": "Déposer de l'or donne 20 % de pierre en plus, et inversement."
+    },
+    {
+      "t": "Quartiers des samouraïs",
+      "d": "Casernes 50 % moins chères."
+    },
+    {
+      "t": "Forteresse d'Oda",
+      "d": "À l'Âge IV, châteaux plus solides avec emplacements de roquettes."
+    }
   ],
   "landmarks": [
-    {"age": 2, "nom": "Entrepôt Kura", "effet": "Dépôt universel ; crée une ferme autour de lui toutes les 50 s.", "conseil": "Le choix dans la grande majorité des cas. Place-le sous le forum.", "reco": true},
-    {"age": 2, "nom": "Commune de Kôka", "effet": "Produit des shinobis ; le premier est gratuit.", "conseil": "Harcèlement, sabotage de ports sur carte d'eau."},
-    {"age": 3, "nom": "Porte flottante", "effet": "Un prêtre shinto avec yorishiro toutes les 2 min (le 1er tout de suite) ; jusqu'à 4 yorishiro à déposer dans des bâtiments.", "conseil": "Éco et reliques. Le choix le plus fréquent.", "reco": true},
-    {"age": 3, "nom": "Temple de l'Égalité", "effet": "Moines bouddhistes qui affaiblissent l'ennemi et renforcent en convertissant.", "conseil": "Contre des armées lourdes et chères."},
-    {"age": 4, "nom": "Forgeron d'armes de Tanegashima", "effet": "Stocks toutes les 30 s pour produire instantanément de la poudre ; ozutsu.", "conseil": "Le plus souvent choisi.", "reco": true},
-    {"age": 4, "nom": "Château du corbeau", "effet": "Sert de château ; caravanes au trésor depuis les comptoirs neutres.", "conseil": "Pour sécuriser une zone clé."}
+    {
+      "age": 2,
+      "nom": "Entrepôt Kura",
+      "effet": "Dépôt universel ; crée une ferme autour de lui toutes les 50 s.",
+      "conseil": "Le choix dans la grande majorité des cas. Place-le sous le forum.",
+      "reco": true
+    },
+    {
+      "age": 2,
+      "nom": "Commune de Kôka",
+      "effet": "Produit des shinobis ; le premier est gratuit.",
+      "conseil": "Harcèlement, sabotage de ports sur carte d'eau."
+    },
+    {
+      "age": 3,
+      "nom": "Porte flottante",
+      "effet": "Un prêtre shinto avec yorishiro toutes les 2 min (le 1er tout de suite) ; jusqu'à 4 yorishiro à déposer dans des bâtiments.",
+      "conseil": "Éco et reliques. Le choix le plus fréquent.",
+      "reco": true
+    },
+    {
+      "age": 3,
+      "nom": "Temple de l'Égalité",
+      "effet": "Moines bouddhistes qui affaiblissent l'ennemi et renforcent en convertissant.",
+      "conseil": "Contre des armées lourdes et chères."
+    },
+    {
+      "age": 4,
+      "nom": "Forgeron d'armes de Tanegashima",
+      "effet": "Stocks toutes les 30 s pour produire instantanément de la poudre ; ozutsu.",
+      "conseil": "Le plus souvent choisi.",
+      "reco": true
+    },
+    {
+      "age": 4,
+      "nom": "Château du corbeau",
+      "effet": "Sert de château ; caravanes au trésor depuis les comptoirs neutres.",
+      "conseil": "Pour sécuriser une zone clé."
+    }
   ],
   "phases": [
-    {"age": 1, "prio": "Maisons de ferme, forge, quelques samouraïs si menace", "focus": "Installation"},
-    {"age": 2, "prio": "Entrepôt Kura, Manoir Daimyo, premiers porte-bannières", "focus": "Éco et pression"},
-    {"age": 3, "prio": "Choix religieux, Palais Daimyo, samouraïs montés et onna-musha", "focus": "Montée en puissance"},
-    {"age": 4, "prio": "Château du Shogunat, ozutsu, châteaux à roquettes", "focus": "Écrasement"}
+    {
+      "age": 1,
+      "prio": "Maisons de ferme, forge, quelques samouraïs si menace",
+      "focus": "Installation"
+    },
+    {
+      "age": 2,
+      "prio": "Entrepôt Kura, Manoir Daimyo, premiers porte-bannières",
+      "focus": "Éco et pression"
+    },
+    {
+      "age": 3,
+      "prio": "Choix religieux, Palais Daimyo, samouraïs montés et onna-musha",
+      "focus": "Montée en puissance"
+    },
+    {
+      "age": 4,
+      "prio": "Château du Shogunat, ozutsu, châteaux à roquettes",
+      "focus": "Écrasement"
+    }
   ],
   "matchups": [
-    {"type": "Civs à archers", "ex": ["anglais", "lancastre"], "eval": "+", "comment": "L'Armure déflectrice absorbe les premiers tirs ; attaque avant leurs fortifications."},
-    {"type": "Cavalerie lourde", "ex": ["francais", "jeanne", "rus", "templiers"], "eval": "-", "comment": "Les chevaliers contrent les samouraïs : lanciers en masse, porte-bannière à katana, onna-musha à l'Âge III."},
-    {"type": "Civs très mobiles", "ex": ["mongols", "horde-or"], "eval": "-", "comment": "Protège forums et fermes ; samouraïs montés et porte-bannière à uma contre les raids."},
-    {"type": "Infanterie lourde", "ex": ["saint-empire", "ordre-dragon"], "eval": "=", "comment": "Duel d'infanterie : bannières et Odachi font pencher la balance."},
-    {"type": "Artillerie de fin de partie", "ex": ["chinois", "zhu-xi", "ottomans"], "eval": "=", "comment": "Leurs armes de zone punissent les formations serrées ; gagne du terrain avant l'Âge IV."},
-    {"type": "Miroir", "ex": ["japonais", "sengoku"], "eval": "=", "comment": "Vise les porte-bannières adverses et protège les tiens."}
+    {
+      "type": "Civs à archers",
+      "ex": [
+        "anglais",
+        "lancastre"
+      ],
+      "eval": "+",
+      "comment": "L'Armure déflectrice absorbe les premiers tirs ; attaque avant leurs fortifications."
+    },
+    {
+      "type": "Cavalerie lourde",
+      "ex": [
+        "francais",
+        "jeanne",
+        "rus",
+        "templiers"
+      ],
+      "eval": "-",
+      "comment": "Les chevaliers contrent les samouraïs : lanciers en masse, porte-bannière à katana, onna-musha à l'Âge III."
+    },
+    {
+      "type": "Civs très mobiles",
+      "ex": [
+        "mongols",
+        "horde-or"
+      ],
+      "eval": "-",
+      "comment": "Protège forums et fermes ; samouraïs montés et porte-bannière à uma contre les raids."
+    },
+    {
+      "type": "Infanterie lourde",
+      "ex": [
+        "saint-empire",
+        "ordre-dragon"
+      ],
+      "eval": "=",
+      "comment": "Duel d'infanterie : bannières et Odachi font pencher la balance."
+    },
+    {
+      "type": "Artillerie de fin de partie",
+      "ex": [
+        "chinois",
+        "zhu-xi",
+        "ottomans"
+      ],
+      "eval": "=",
+      "comment": "Leurs armes de zone punissent les formations serrées ; gagne du terrain avant l'Âge IV."
+    },
+    {
+      "type": "Miroir",
+      "ex": [
+        "japonais",
+        "sengoku"
+      ],
+      "eval": "=",
+      "comment": "Vise les porte-bannières adverses et protège les tiens."
+    }
   ],
   "tips": [
-    {"t": "Protège tes porte-bannières", "d": "Derrière la ligne, jamais devant."},
-    {"t": "Manoir Daimyo dès que possible", "d": "+20 % sur les fermes voisines et un villageois offert : retour sur investissement très rapide."},
-    {"t": "La pierre arrive toute seule", "d": "Elle monte en minant l'or : prévois tes améliorations de forum sans villageois sur la pierre."},
-    {"t": "Kura sous le forum", "d": "Ses fermes gratuites profitent de l'aura Daimyo et de la protection du forum."},
-    {"t": "Accumule les stocks", "d": "Laisse monter les stocks du Forgeron d'armes avant d'attaquer."}
+    {
+      "t": "Protège tes porte-bannières",
+      "d": "Derrière la ligne, jamais devant."
+    },
+    {
+      "t": "Manoir Daimyo dès que possible",
+      "d": "+20 % sur les fermes voisines et un villageois offert : retour sur investissement très rapide."
+    },
+    {
+      "t": "La pierre arrive toute seule",
+      "d": "Elle monte en minant l'or : prévois tes améliorations de forum sans villageois sur la pierre."
+    },
+    {
+      "t": "Kura sous le forum",
+      "d": "Ses fermes gratuites profitent de l'aura Daimyo et de la protection du forum."
+    },
+    {
+      "t": "Accumule les stocks",
+      "d": "Laisse monter les stocks du Forgeron d'armes avant d'attaquer."
+    }
   ],
   "bo": [
     {
@@ -75,22 +266,128 @@
       "objectif": "Kura au Féodal pour l'éco, tenir avec peu d'unités, Château vers 9-10 min avec la Porte flottante, puis frapper en Castle (samouraïs montés / onna-musha). Le plan qui colle à ton jeu : solide en défense, et tu sautes la phase Féodal où tu te fais déborder.",
       "detail": true,
       "etapes": [
-        {"age": 1, "pop": 6, "vils": [6,0,0,0], "txt": "6 villageois sur les moutons. Éclaireur : ramène des moutons. Forum : villageois en continu."},
-        {"age": 1, "pop": 8, "vils": [6,2,0,0], "txt": "Villageois 7 : maison de ferme près des baies (pop + dépôt Nourriture). Villageois 7-8 au bois."},
-        {"age": 1, "pop": 12, "vils": [6,2,4,0], "txt": "Villageois 9-12 : forge sur l'or (elle sert de camp de mineurs). Pas de villageois sur la pierre : elle vient avec l'or."},
-        {"age": 1, "pop": 14, "vils": [8,2,4,0], "txt": "Villageois 13-14 : baies autour de la maison de ferme quand les moutons s'épuisent."},
-        {"age": 1, "t": "≈ 4:00", "pop": 15, "vils": [9,2,4,0], "txt": "Dès 400 N + 200 O : 2 villageois construisent l'Entrepôt Kura sous le forum.", "cle": true},
-        {"age": 2, "pop": 20, "vils": [9,5,6,0], "txt": "Âge II : villageois au bois puis à l'or. Manoir Daimyo dès que la pierre le permet (+20 % fermes, villageois gratuit)."},
-        {"age": 2, "pop": 24, "vils": [10,6,8,0], "txt": "Défense minimale : 3-4 lanciers (ou une tour) si tu vois de la cavalerie. Contre Français : lanciers obligatoires. Technos éco (Scie, Chariots)."},
-        {"age": 2, "t": "≈ 8:30", "pop": 28, "vils": [12,6,10,0], "txt": "Dès 1200 N + 600 O : construis la Porte flottante, dans ta base, près de bâtiments à booster.", "cle": true},
-        {"age": 3, "pop": 32, "vils": [14,8,10,0], "txt": "Âge III : 1er prêtre gratuit → reliques. Yorishiro dans un bâtiment clé (forum ou bâtiment militaire). Palais Daimyo, 2e forum quand c'est stable."},
-        {"age": 3, "pop": 40, "vils": [16,10,12,2], "txt": "Armée Castle : samouraïs montés + onna-musha (anti-chevaliers) + porte-bannière à uma. Attaque une fois 10-12 unités réunies, pas avant."}
+        {
+          "age": 1,
+          "pop": 6,
+          "vils": [
+            6,
+            0,
+            0,
+            0
+          ],
+          "txt": "6 villageois sur les moutons. Éclaireur : ramène des moutons. Forum : villageois en continu."
+        },
+        {
+          "age": 1,
+          "pop": 8,
+          "vils": [
+            6,
+            2,
+            0,
+            0
+          ],
+          "txt": "Villageois 7 : maison de ferme près des baies (pop + dépôt Nourriture). Villageois 7-8 au bois."
+        },
+        {
+          "age": 1,
+          "pop": 12,
+          "vils": [
+            6,
+            2,
+            4,
+            0
+          ],
+          "txt": "Villageois 9-12 : forge sur l'or (elle sert de camp de mineurs). Pas de villageois sur la pierre : elle vient avec l'or."
+        },
+        {
+          "age": 1,
+          "pop": 14,
+          "vils": [
+            8,
+            2,
+            4,
+            0
+          ],
+          "txt": "Villageois 13-14 : baies autour de la maison de ferme quand les moutons s'épuisent."
+        },
+        {
+          "age": 1,
+          "t": "≈ 4:00",
+          "pop": 15,
+          "vils": [
+            9,
+            2,
+            4,
+            0
+          ],
+          "txt": "Dès 400 N + 200 O : 2 villageois construisent l'Entrepôt Kura sous le forum.",
+          "cle": true
+        },
+        {
+          "age": 2,
+          "pop": 20,
+          "vils": [
+            9,
+            5,
+            6,
+            0
+          ],
+          "txt": "Âge II : villageois au bois puis à l'or. Manoir Daimyo dès que la pierre le permet (+20 % fermes, villageois gratuit)."
+        },
+        {
+          "age": 2,
+          "pop": 24,
+          "vils": [
+            10,
+            6,
+            8,
+            0
+          ],
+          "txt": "Défense minimale : 3-4 lanciers (ou une tour) si tu vois de la cavalerie. Contre Français : lanciers obligatoires. Technos éco (Scie, Chariots)."
+        },
+        {
+          "age": 2,
+          "t": "≈ 8:30",
+          "pop": 28,
+          "vils": [
+            12,
+            6,
+            10,
+            0
+          ],
+          "txt": "Dès 1200 N + 600 O : construis la Porte flottante, dans ta base, près de bâtiments à booster.",
+          "cle": true
+        },
+        {
+          "age": 3,
+          "pop": 32,
+          "vils": [
+            14,
+            8,
+            10,
+            0
+          ],
+          "txt": "Âge III : 1er prêtre gratuit → reliques. Yorishiro dans un bâtiment clé (forum ou bâtiment militaire). Palais Daimyo, 2e forum quand c'est stable."
+        },
+        {
+          "age": 3,
+          "pop": 40,
+          "vils": [
+            16,
+            10,
+            12,
+            2
+          ],
+          "txt": "Armée Castle : samouraïs montés + onna-musha (anti-chevaliers) + porte-bannière à uma. Attaque une fois 10-12 unités réunies, pas avant."
+        }
       ],
       "conseils": [
         "Le piège de ce build : rester passif après le Château. Fixe-toi une première attaque vers 13-14 min.",
         "Contre Français : les chevaliers arrivent vers 5 min. Lanciers sous le forum et villageois en garnison si besoin.",
         "Si l'adversaire ne fait rien au Féodal, ajoute un 2e forum avant le Château."
-      ]
+      ],
+      "but": "chateau",
+      "quand": "l'adversaire attaque au Féodal (Français, Anglais, Rus') : tu tiens avec peu d'unités, puis tu frappes plus fort à l'Âge III."
     },
     {
       "id": "kura-daimyo",
@@ -98,10 +395,31 @@
       "niveau": 1,
       "objectif": "Construire une économie agricole sûre et la doper avec les améliorations de forum.",
       "plan": [
-        {"age": 1, "items": ["Maisons de ferme près de la nourriture, forge sur l'or", "2-3 samouraïs si l'adversaire est agressif"]},
-        {"age": 2, "items": ["Landmark : Entrepôt Kura, sous le forum", "Manoir Daimyo dès que la pierre le permet", "Premier porte-bannière à katana"]},
-        {"age": 3, "items": ["Landmark : Porte flottante, prêtres sur les reliques", "Palais Daimyo, 2e forum"]}
-      ]
+        {
+          "age": 1,
+          "items": [
+            "Maisons de ferme près de la nourriture, forge sur l'or",
+            "2-3 samouraïs si l'adversaire est agressif"
+          ]
+        },
+        {
+          "age": 2,
+          "items": [
+            "Landmark : Entrepôt Kura, sous le forum",
+            "Manoir Daimyo dès que la pierre le permet",
+            "Premier porte-bannière à katana"
+          ]
+        },
+        {
+          "age": 3,
+          "items": [
+            "Landmark : Porte flottante, prêtres sur les reliques",
+            "Palais Daimyo, 2e forum"
+          ]
+        }
+      ],
+      "but": "eco",
+      "quand": "tu apprends la civ, ou tu joues une carte fermée où personne n'attaque tôt."
     },
     {
       "id": "pression-samourais",
@@ -109,9 +427,22 @@
       "niveau": 2,
       "objectif": "Attaquer dès l'Âge II avec des samouraïs soutenus par un porte-bannière.",
       "plan": [
-        {"age": 1, "items": ["Caserne (moitié prix) tôt, techno Tatara à la forge (+1 dégâts mêlée)"]},
-        {"age": 2, "items": ["Samouraïs et ashigaru à yumi, porte-bannière à katana derrière la ligne", "Béliers pour menacer les bâtiments ; Manoir Daimyo pour un 2e porte-bannière"]}
-      ]
+        {
+          "age": 1,
+          "items": [
+            "Caserne (moitié prix) tôt, techno Tatara à la forge (+1 dégâts mêlée)"
+          ]
+        },
+        {
+          "age": 2,
+          "items": [
+            "Samouraïs et ashigaru à yumi, porte-bannière à katana derrière la ligne",
+            "Béliers pour menacer les bâtiments ; Manoir Daimyo pour un 2e porte-bannière"
+          ]
+        }
+      ],
+      "but": "agressif",
+      "quand": "l'adversaire est lent à démarrer ou part sur un gros boom."
     },
     {
       "id": "poudre",
@@ -119,9 +450,22 @@
       "niveau": 3,
       "objectif": "Tenir jusqu'à l'Âge IV et frapper avec les stocks du Forgeron d'armes.",
       "plan": [
-        {"age": 3, "items": ["Samouraïs montés et onna-musha pour la mobilité, techno Odachi contre l'infanterie"]},
-        {"age": 4, "items": ["Landmark : Forgeron d'armes de Tanegashima ; laisser les stocks s'accumuler", "Ozutsu et ribaudequins, Tactique d'Oda, Château du Shogunat"]}
-      ]
+        {
+          "age": 3,
+          "items": [
+            "Samouraïs montés et onna-musha pour la mobilité, techno Odachi contre l'infanterie"
+          ]
+        },
+        {
+          "age": 4,
+          "items": [
+            "Landmark : Forgeron d'armes de Tanegashima ; laisser les stocks s'accumuler",
+            "Ozutsu et ribaudequins, Tactique d'Oda, Château du Shogunat"
+          ]
+        }
+      ],
+      "but": "tardif",
+      "quand": "la partie s'annonce longue face à un adversaire défensif."
     }
   ]
 }

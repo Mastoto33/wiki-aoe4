@@ -1,0 +1,90 @@
+{
+  "slug": "tughluq",
+  "citation": "Un royaume se gouverne autant par la plume que par l'épée.",
+  "intro": "Variante du Sultanat de Delhi qui inverse sa règle la plus connue : les technologies coûtent plus cher mais se recherchent presque instantanément. Autour de ça, des forts de Tughlaqabad dès l'Âge II, chacun avec un gouverneur qui donne des bonus, et des éléphants pour tout faire : transporter, raider, soigner, tirer. Joue-la si tu aimes les éléphants et une civ où tes choix de gouverneurs dessinent ta partie.",
+  "variantes": [],
+  "change": [
+    {"t": "Recherche inversée", "d": "Payante et plus chère, mais quasi instantanée (Delhi : gratuite mais lente)."},
+    {"t": "Forts de Tughlaqabad", "d": "À la place des donjons, dès l'Âge II, avec un gouverneur par fort."},
+    {"t": "Éléphants de trait", "d": "Dépôts de ressources mobiles, sans coût de population."},
+    {"t": "Nouveaux éléphants", "d": "Éléphant de combat (raid) dès l'Âge II, éléphant soigneur, éléphant à baliste."},
+    {"t": "Landmarks entièrement différents", "d": "Et l'infanterie construit des palissades."}
+  ],
+  "histoire": {
+    "titre": "La restauration de l'ordre par Ghiyasuddin Tughluq (1320-1325)",
+    "resume": "Ghiyasuddin Tughluq prend le pouvoir en 1320 et restaure l'ordre dans le Sultanat de Delhi : réforme fiscale, armée renforcée, fonctionnaires corrompus punis, et construction du fort monumental de Tughluqabad, avant sa mort en 1325.",
+    "saviez": "Le fort de Tughluqabad, aujourd'hui en ruines près de Delhi, montre la rapidité avec laquelle Ghiyasuddin a voulu reconsolider le pouvoir après des décennies d'instabilité."
+  },
+  "forces": [
+    {"t": "Des technologies immédiates", "d": "Tu paies plus, mais l'amélioration est active tout de suite : tu réponds à une composition adverse en quelques secondes."},
+    {"t": "Des dépôts qui suivent tes villageois", "d": "L'éléphant de trait sert de dépôt universel et donne un bonus sur les ressources déposées."},
+    {"t": "Des forts dès l'Âge II", "d": "400 pierre, améliorables, avec un gouverneur au choix parmi six (économie, rythme, militaire, recherche, religion)."},
+    {"t": "Des éléphants plus tôt et pour tous les rôles", "d": "Éléphant de combat à l'Âge II, capable de piétiner pour traverser une ligne ennemie."}
+  ],
+  "faiblesses": [
+    {"t": "Une économie mise à rude épreuve", "d": "Technologies plus chères, éléphants très chers : il faut beaucoup de nourriture et d'or."},
+    {"t": "Les éléphants craignent lanciers et arbalétriers", "d": "Une masse de lanciers bien placée annule ton investissement."},
+    {"t": "Dépendance à la pierre", "d": "Sans pierre, pas de forts, donc pas de gouverneurs."},
+    {"t": "Pas de chasse au sanglier", "d": "Comme Delhi : baies +30 %, mais sangliers interdits."}
+  ],
+  "unites": [
+    {"nom": "Éléphant de trait", "role": "Dépôt mobile", "cap": "25 N, 50 B. Aucune population, 20 maximum ; bonus sur les ressources déposées."},
+    {"nom": "Éléphant de combat", "role": "Éléphant rapide, Âge II", "cap": "180 N, 40 B. Raid et anti-tireurs ; Piétinement pour traverser les unités."},
+    {"nom": "Éléphant soigneur", "role": "Soutien", "cap": "150 N, 220 O. Deux imams qui soignent ; plus de dégâts près de l'infanterie de mêlée."},
+    {"nom": "Éléphant à baliste", "role": "Tir perforant, Âge III", "cap": "250 N, 350 O. Touche plusieurs cibles, bonus contre la mêlée."},
+    {"nom": "Éléphant de guerre", "role": "Cavalerie très lourde, Âge III", "cap": "400 N, 350 O. Contre cavalerie, siège, murs et bâtiments."},
+    {"nom": "Imam", "role": "Religieux", "cap": "150 O. Soigne, convertit, prend les reliques et les sites sacrés."}
+  ],
+  "bonus": [
+    {"t": "Compagnons de travail", "d": "Centres-villes, éléphants de trait et ports donnent un bonus sur les ressources déposées."},
+    {"t": "Érudition", "d": "Recherches plus chères mais quasi instantanées."},
+    {"t": "Forts légendaires", "d": "Chaque amélioration d'un fort renforce aussi son gouverneur. Un gouverneur actif par fort."},
+    {"t": "Vannerie", "d": "Baies récoltées 30 % plus vite, +3 de capacité de transport."},
+    {"t": "Bateaux de pêche armés", "d": "Attaque à distance et +50 % de vie."}
+  ],
+  "landmarks": [
+    {"age": 2, "nom": "Dôme de la foi", "effet": "Sert de mosquée ; éléphants soigneurs plus tôt ; imams et éléphants soigneurs à -65 or.", "conseil": "Pour un jeu religieux (sites sacrés) et une armée qui se soigne.", "reco": false},
+    {"age": 2, "nom": "Tour de la victoire", "effet": "+20 % de vitesse d'attaque pour les éléphants produits dans sa zone.", "conseil": "Le choix agressif : écuries à côté.", "reco": true},
+    {"age": 3, "nom": "Enceinte du défenseur", "effet": "Bâtiments à -25 % de pierre ; une amélioration de plus pour chaque fort (vie et gouverneur renforcés).", "conseil": "Si tu multiplies les forts.", "reco": true},
+    {"age": 3, "nom": "Maison du savoir", "effet": "Pas de bonus immédiat, mais de nombreuses technologies uniques.", "conseil": "Pour profiter de la recherche instantanée.", "reco": false},
+    {"age": 4, "nom": "Académie d'Hisar", "effet": "Sert de madrasa ; 70 nourriture et 70 or par minute par gouverneur actif.", "conseil": "Plus tu as de gouverneurs, plus elle rapporte.", "reco": true},
+    {"age": 4, "nom": "Palais du sultan", "effet": "Accueille un gouverneur et donne tout de suite son bonus de quatrième niveau.", "conseil": "Pour un gros pic de puissance immédiat.", "reco": false},
+    {"age": 4, "nom": "Grand palais d'Agra", "tag": "Merveille", "effet": "Condition de victoire par merveille.", "conseil": "À défendre jusqu'au bout du compte à rebours.", "reco": false}
+  ],
+  "phases": [
+    {"age": 1, "prio": "Éléphants de trait, baies", "focus": "Économie fluide"},
+    {"age": 2, "prio": "Premier landmark, premier fort, éléphants de combat", "focus": "Pression ou gouverneur"},
+    {"age": 3, "prio": "Forts supplémentaires, éléphants lourds, technologies", "focus": "Armée et bonus"},
+    {"age": 4, "prio": "Académie ou Palais, améliorations finales", "focus": "Conclure"}
+  ],
+  "matchups": [
+    {"type": "Défenses solides tôt", "ex": ["rus", "anglais", "ecossais"], "eval": "-", "comment": "Éviter de charger sous les tours ; éléphants de guerre contre les bâtiments plus tard."},
+    {"type": "Anti-gros points de vie", "ex": ["sengoku", "japonais"], "eval": "-", "comment": "Les samouraïs à kanabo visent tes éléphants : tireurs et éléphants à baliste en soutien."},
+    {"type": "Lanciers en masse", "ex": ["saint-empire", "ordre-dragon"], "eval": "=", "comment": "Éléphants à baliste et archers contre les lanciers avant d'engager."},
+    {"type": "Cavalerie et chameaux", "ex": ["francais", "ayyubides", "abbassides"], "eval": "=", "comment": "Éléphants de guerre contre la cavalerie, attention aux chameaux."},
+    {"type": "Civs à archers", "ex": ["lancastre", "chinois"], "eval": "+", "comment": "Éléphants de combat sur les tireurs, piétinement pour atteindre l'arrière."}
+  ],
+  "tips": [
+    {"t": "Déplace tes éléphants de trait avec tes villageois", "d": "Un dépôt collé à la ressource, c'est du temps de marche en moins toute la partie."},
+    {"t": "Garde des ressources pour les technologies", "d": "Elles sont instantanées : les lancer au début d'un combat suffit."},
+    {"t": "Un fort sans gouverneur est à moitié utilisé", "d": "Choisis-en un dès la construction."},
+    {"t": "N'envoie jamais d'éléphants seuls", "d": "Lanciers ou archers autour pour les protéger des lanciers adverses."},
+    {"t": "Utilise le Piétinement", "d": "L'éléphant de combat traverse la première ligne pour atteindre les tireurs."},
+    {"t": "Petite carte = éléphants plus forts", "d": "L'adversaire a moins de temps pour préparer des lanciers."}
+  ],
+  "bo": [
+    {"id": "elephants-combat", "nom": "Éléphants de combat à l'Âge II", "niveau": 2, "but": "agressif", "objectif": "Raider tôt avec une unité que l'adversaire n'attend pas si vite.", "quand": "l'adversaire joue des archers ou laisse son économie exposée.", "plan": [
+      {"age": 1, "items": ["Éléphant de trait sur le bois et les baies, or pour le landmark"]},
+      {"age": 2, "items": ["Tour de la victoire, écurie dans sa zone, éléphants de combat sur les villageois et les tireurs", "Lanciers en soutien contre la cavalerie adverse"]}
+    ]},
+    {"id": "forts-gouverneurs", "nom": "Forts et gouverneurs", "niveau": 2, "but": "eco", "objectif": "Installer une économie soutenue par les gouverneurs.", "quand": "la carte est calme et que tu as de la pierre à portée.", "plan": [
+      {"age": 2, "items": ["Pierre tôt, premier fort de Tughlaqabad avec un gouverneur économique"]},
+      {"age": 3, "items": ["Enceinte du défenseur, deuxième et troisième forts, améliorations de forts"]},
+      {"age": 4, "items": ["Académie d'Hisar"]}
+    ]},
+    {"id": "armee-elephants", "nom": "Fin de partie : l'armée d'éléphants", "niveau": 3, "but": "tardif", "objectif": "Une armée d'éléphants complète et soignée.", "quand": "la partie s'allonge et que ton économie tient la nourriture et l'or.", "plan": [
+      {"age": 3, "items": ["Éléphants de guerre et à baliste", "Gardiens d'éléphants (régénération), Cornacs (+10 % de vitesse), Dommages collatéraux (+30 % de dégâts bonus)"]},
+      {"age": 4, "items": ["Bêtes blindées (+20 % de vie, +4 d'armure à distance), éléphants soigneurs élite"]}
+    ]}
+  ]
+}

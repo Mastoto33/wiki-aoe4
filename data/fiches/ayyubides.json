@@ -1,0 +1,91 @@
+{
+  "slug": "ayyubides",
+  "citation": "La sagesse et l'épée marchent ensemble, ou ne marchent pas du tout.",
+  "intro": "Variante des Abbassides où chaque passage d'âge est un choix : tu ajoutes une aile à la Maison de la sagesse, et chaque aile donne tout de suite un gros bonus (villageois, ressources, unités gratuites, technologies offertes). Plus l'aile est construite tard, plus son bonus est fort. Autour de ça : un Âge d'or à cinq paliers, des chameaux, et une infanterie capable de construire le siège sur le terrain. Joue-la si tu aimes adapter ton plan à chaque partie.",
+  "variantes": [],
+  "change": [
+    {"t": "Les ailes donnent des bonus immédiats", "d": "Au lieu de débloquer des technologies à rechercher, avec deux choix par aile."},
+    {"t": "Âge d'or à cinq paliers", "d": "10, 20, 30, 50 et 75 bâtiments, au lieu de trois."},
+    {"t": "Unités propres", "d": "Pilleur du désert, lancier chamelier, derviche, manjaniq, tour du Sultan, atabeg, unités bédouines."},
+    {"t": "Siège construit par l'infanterie", "d": "Sans technologie préalable."},
+    {"t": "Commerce", "d": "Marchands terrestres à -33 %, ports à -50 %."}
+  ],
+  "histoire": {
+    "titre": "Saladin et la dynastie ayyubide (1171)",
+    "resume": "Dynastie fondée par Saladin en 1171, qui réunifie l'Égypte et une grande partie du Levant, écrase les croisés à Hattin et reprend Jérusalem en 1187, puis résiste à la Troisième Croisade. Elle s'éteint en 1250 avec l'arrivée des Mamelouks.",
+    "saviez": "Le blason reprend la bannière jaune ayyubide frappée de l'Aigle de Saladin. La civ devait s'appeler « Sultan's Army » avant d'être renommée après les retours de la communauté."
+  },
+  "forces": [
+    {"t": "Des passages d'âge qui rapportent tout de suite", "d": "Villageois offerts, bois et pierre, pilleurs du désert gratuits, technologies de forge automatiques : chaque aile est un coup d'accélérateur."},
+    {"t": "Pas de villageois mobilisés pour monter d'âge", "d": "La Maison de la sagesse construit ses ailes seule."},
+    {"t": "Des chameaux contre la cavalerie", "d": "La cavalerie ennemie proche de tes chameaux inflige 20 % de dégâts en moins."},
+    {"t": "Une nourriture de baies très rentable", "d": "Vergers (+100 nourriture par buisson avec un moulin), récolte des baies +25 %."}
+  ],
+  "faiblesses": [
+    {"t": "Pas de sanglier", "d": "La contrepartie du bonus sur les baies."},
+    {"t": "Une base à regrouper", "d": "L'Âge d'or ne compte que les bâtiments dans la zone de la Maison de la sagesse."},
+    {"t": "Un seul landmark", "d": "La Maison de la sagesse concentre tout : la perdre est très lourd."},
+    {"t": "Des choix d'ailes définitifs", "d": "Une aile mal choisie se paie tout le reste de la partie."}
+  ],
+  "unites": [
+    {"nom": "Pilleur du désert", "role": "Chamelier polyvalent, Âge II", "cap": "80 N, 50 B, 50 O. Bascule entre tir (contre l'infanterie légère) et mêlée (contre la cavalerie)."},
+    {"nom": "Lancier chamelier", "role": "Chameau lourd, Âge III", "cap": "130 N, 110 O. Charge très puissante, plus mobile qu'un lancier."},
+    {"nom": "Derviche", "role": "Religieux monté, Âge II", "cap": "60 N, 140 O. Soin de masse, rapide."},
+    {"nom": "Ghulam", "role": "Infanterie lourde, Âge III", "cap": "110 N, 30 O. Deux attaques rapides d'affilée."},
+    {"nom": "Manjaniq", "role": "Mangonneau unique, Âge III", "cap": "400 B, 200 O. Mode incendiaire : zone de dégâts très élargie."},
+    {"nom": "Tour du Sultan", "role": "Tour de siège géante, Âge III", "cap": "650 B, 350 O. Transporte l'infanterie, tire des flèches, attaque bâtiments et murs."}
+  ],
+  "bonus": [
+    {"t": "Aile Économie", "d": "Croissance : 3 / 7 / 10 villageois offerts selon l'âge. Ou Industrie : jusqu'à 2000 bois et 1000 pierre, construction +30 à +50 %."},
+    {"t": "Aile Militaire", "d": "Maîtres forgerons : technologies de forge gratuites à chaque âge. Ou Renforts : 1 / 3 / 7 pilleurs du désert, puis autant toutes les 2 minutes."},
+    {"t": "Aile Commerce", "d": "Conseillers : 3 / 5 / 7 atabegs (+25 % de vie aux unités formées). Ou Bazar : une caravane propose quatre échanges avantageux toutes les 3 minutes."},
+    {"t": "Aile Culture", "d": "Avancement : passage d'âge 20 % plus rapide et moins cher. Ou Logistique : 2 / 3 / 4 derviches offerts, soin amélioré."},
+    {"t": "L'Âge d'or", "d": "Bâtiments dans la zone : 10 = récolte +10 %, 20 = recherche +25 %, 30 = production +20 %, 50 = siège -20 %, 75 = chameaux +20 % de vitesse d'attaque."}
+  ],
+  "landmarks": [
+    {"age": 2, "nom": "Maison de la sagesse", "tag": "Seul landmark", "effet": "50 bois. Chaque aile construite fait passer à l'âge suivant et donne son bonus.", "conseil": "Au centre de ta base, pour l'Âge d'or.", "reco": true},
+    {"age": 2, "nom": "Aile Économie : Croissance", "tag": "Aile", "effet": "Villageois offerts (3 / 7 / 10 selon l'âge).", "conseil": "Le premier choix par défaut si personne ne t'attaque.", "reco": true},
+    {"age": 2, "nom": "Aile Militaire : Renforts", "tag": "Aile", "effet": "Pilleurs du désert gratuits, puis autant toutes les 2 minutes.", "conseil": "En premier si tu es agressé tôt.", "reco": false},
+    {"age": 3, "nom": "Aile Militaire : Maîtres forgerons", "tag": "Aile", "effet": "Technologies de dégâts et d'armure de la forge gratuites à chaque nouvel âge.", "conseil": "Pour une armée de chameaux et de ghulams améliorée.", "reco": true},
+    {"age": 3, "nom": "Aile Commerce : Conseillers", "tag": "Aile", "effet": "Atabegs : +25 % de vie aux unités formées dans le bâtiment.", "conseil": "Dans les bâtiments qui produisent le plus.", "reco": false},
+    {"age": 4, "nom": "Aile Économie : Industrie", "tag": "Aile", "effet": "2000 bois et 1000 pierre à l'Âge IV, construction +50 %.", "conseil": "Pour financer siège et défenses en fin de partie.", "reco": true},
+    {"age": 4, "nom": "Aile Commerce : Bazar", "tag": "Aile", "effet": "Une caravane propose quatre échanges avantageux toutes les 3 minutes.", "conseil": "Si tu manques d'une ressource précise.", "reco": false},
+    {"age": 4, "nom": "Salle de prière d'Oqba", "tag": "Merveille", "effet": "Condition de victoire par merveille.", "conseil": "À défendre jusqu'au bout du compte à rebours.", "reco": false}
+  ],
+  "phases": [
+    {"age": 1, "prio": "Maison de la sagesse, baies, bâtiments dans la zone", "focus": "Âge d'or palier 1"},
+    {"age": 2, "prio": "Première aile, deuxième forum ou pression", "focus": "Choisir sa voie"},
+    {"age": 3, "prio": "Deuxième aile, chameaux, ghulams", "focus": "Armée complète"},
+    {"age": 4, "prio": "Troisième aile, siège, paliers 4 et 5", "focus": "Conclure"}
+  ],
+  "matchups": [
+    {"type": "Cavalerie lourde", "ex": ["francais", "jeanne", "templiers"], "eval": "+", "comment": "Chameaux et lanciers : leur cavalerie perd 20 % de dégâts près de tes chameaux."},
+    {"type": "Civs défensives", "ex": ["rus", "chinois", "byzantins"], "eval": "+", "comment": "Croissance puis siège construit sur place."},
+    {"type": "Civs à archers", "ex": ["anglais", "lancastre"], "eval": "=", "comment": "Pilleurs du désert en mêlée sur les archers, derviches pour soigner."},
+    {"type": "Éléphants et grosses unités", "ex": ["tughluq", "delhi"], "eval": "-", "comment": "Lanciers avec Phalange, arbalétriers, éviter la mêlée de chameaux."},
+    {"type": "Civs très mobiles", "ex": ["horde-or", "mongols"], "eval": "-", "comment": "Base regroupée, aile militaire tôt."},
+    {"type": "Anti-gros points de vie", "ex": ["sengoku"], "eval": "=", "comment": "Tireurs devant, ne pas engager les chameaux dans leur infanterie lourde."}
+  ],
+  "tips": [
+    {"t": "Construis dans la zone de la Maison de la sagesse", "d": "Maisons, moulins, forges : tout compte pour l'Âge d'or."},
+    {"t": "Un moulin par buisson de baies", "d": "Le verger ajoute 100 de nourriture."},
+    {"t": "Place tes atabegs là où tu produis le plus", "d": "+25 % de vie sur chaque unité formée."},
+    {"t": "Change le mode du pilleur du désert", "d": "Tir contre l'infanterie légère, mêlée contre la cavalerie."},
+    {"t": "Regarde l'adversaire avant de monter d'âge", "d": "La meilleure aile dépend du moment."}
+  ],
+  "bo": [
+    {"id": "croissance", "nom": "Croissance et économie", "niveau": 1, "but": "eco", "objectif": "Prendre de l'avance en villageois.", "quand": "l'adversaire n'attaque pas au Féodal : villageois gratuits, puis tu choisis.", "plan": [
+      {"age": 1, "items": ["Maison de la sagesse, moulin sur les baies (verger), maisons dans la zone pour l'Âge d'or"]},
+      {"age": 2, "items": ["Aile Économie (Croissance), deuxième forum, premier palier d'Âge d'or"]},
+      {"age": 3, "items": ["Aile au choix selon l'adversaire"]}
+    ]},
+    {"id": "renforts", "nom": "Renforts : pilleurs du désert gratuits", "niveau": 2, "but": "agressif", "objectif": "Une pression continue sans dépenser.", "quand": "l'adversaire joue lent ou que tu dois défendre tôt.", "plan": [
+      {"age": 2, "items": ["Aile Militaire (Renforts), un pilleur toutes les 2 minutes, lanciers avec Phalange en soutien"]},
+      {"age": 3, "items": ["Lanciers chameliers et ghulams, siège construit sur place par l'infanterie"]}
+    ]},
+    {"id": "chameaux-siege", "nom": "Chameaux et siège", "niveau": 3, "but": "tardif", "objectif": "Atteindre les derniers paliers de l'Âge d'or.", "quand": "la partie s'allonge et que ta base est compacte.", "plan": [
+      {"age": 3, "items": ["Mamelouks du sultan (infanterie +25 % dégâts après une élimination), manjaniqs"]},
+      {"age": 4, "items": ["50 puis 75 bâtiments dans la zone, tours du Sultan, Soutien de l'infanterie (+3 d'armure aux chameaux proches)"]}
+    ]}
+  ]
+}

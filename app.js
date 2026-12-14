@@ -50,6 +50,59 @@ function mono(c) {
 const badge = (c, cls = '') => `<img class="flag ${cls}" src="img/flags/${c.slug}.png" alt="" loading="lazy" onerror="this.replaceWith(Object.assign(document.createElement('span'),{className:'badge ${cls}',textContent:'${esc(mono(c))}'}))">`;
 const stars = n => `<span class="stars" title="Difficulté officielle : ${n}/3">${[1, 2, 3].map(k => icon('starf', k > n ? 'off' : '')).join('')}</span>`;
 const hic = (id, cls = '') => icon(id, 'h-ic ' + cls);
+const cover = slug => `img/covers/${slug}.webp`;
+function dlcTag(c) {
+  if (!c.dlc) return '';
+  return c.dlc === 'base' ? '<span class="pill dlc">Jeu de base</span>'
+    : `<span class="pill dlc" title="Extension ${esc(D.dlcs[c.dlc])}"><img src="img/dlc/${c.dlc}.png" alt="">${esc(D.dlcs[c.dlc])}</span>`;
+}
+const BUTS = { agressif: ['Attaque tôt', 'target'], eco: ['Économie, boom', 'up'], chateau: ['Château rapide', 'castle'], defense: ['Défendre puis contrer', 'helmet'], tardif: ['Fin de partie', 'clock'] };
+const butTag = b => BUTS[b.but] ? `<span class="pill but-${b.but}">${icon(BUTS[b.but][1])}${BUTS[b.but][0]}</span>` : '';
+
+/* ---------- mécaniques (bonus) façon fiche lisible ---------- */
+const hl = t => esc(t).replace(/((?<![\w:])[+\-−]\s?\d+(?:[,.]\d+)?(?:\s?%)?(?:\/[+\-−]?\d+(?:\s?%)?)*|(?<![\w:\-])\d+(?:[,.]\d+)?\s?%)/g, '<b class="num">$1</b>');
+const THEMES = [
+  ['eco', 'Économie', 'up', /villageois|récolt|nourriture|bois|\bor\b|pierre|ferme|moulin|forum|dépôt|économ|marchand|commerc|bétail|mine|ressource|pêche|agricult|chasse|baies|moutons/i],
+  ['mil', 'Armée', 'helmet', /unité|cavalerie|infanterie|archer|chevalier|lancier|dégât|armure|attaqu|siège|militaire|armée|combat|santé|soign|vitesse de déplacement|guerri/i],
+  ['bat', 'Bâtiments et défense', 'castle', /bâtiment|donjon|tour|mur|fortif|construi|monument|landmark|palissade|garnison|merveille/i],
+];
+function theme(t) {
+  let best = ['autre', 'Particularités', 'bulb'], score = 0;
+  for (const th of THEMES) { const n = (t.match(new RegExp(th[3].source, 'gi')) || []).length; if (n > score) { score = n; best = th; } }
+  return best;
+}
+function gameIcon(civ, txt) {
+  const d = D.db[civ]; if (!d) return '';
+  const t = norm(txt);
+  let hit = null;
+  for (const type of ['unites', 'batiments', 'technos']) for (const x of d[type]) {
+    const n = norm(x.n);
+    if (n.length > 3 && t.includes(n) && (!hit || n.length > norm(hit.n).length)) hit = x;
+  }
+  return hit ? ico(civ, hit.i) : '';
+}
+function meca(civ, items) {
+  return `<div class="meca">${items.map(x => {
+    const th = theme((x.t || '') + ' ' + x.d);
+    const gi = gameIcon(civ, (x.t || '') + ' ' + x.d);
+    return `<div class="mc">${gi || `<span class="mi ${th[0]}">${icon(th[2])}</span>`}<div>${x.t ? `<b>${esc(x.t)}</b>` : ''}<p>${hl(x.d)}</p></div></div>`;
+  }).join('')}</div>`;
+}
+function officielItems(db) {
+  const out = [];
+  db.bonus.forEach(b => { if (b.l) b.l.forEach(l => out.push({ d: l })); if (b.d) out.push({ t: b.t, d: b.d }); });
+  return out;
+}
+function officielGroupes(civ, db) {
+  const it = officielItems(db);
+  const named = it.filter(x => x.t), lines = it.filter(x => !x.t);
+  const groups = {};
+  lines.forEach(x => { const th = theme(x.d); (groups[th[0]] ||= { th, l: [] }).l.push(x); });
+  return `${named.length ? `<div class="sec-title"><h2>${hic('starf', 'gold')}Mécaniques uniques</h2><span class="muted" style="font-size:13px">texte officiel du jeu</span></div>${meca(civ, named)}` : ''}
+    <div class="sec-title"><h2>${hic('scroll')}Bonus de civilisation</h2><span class="muted" style="font-size:13px">texte officiel du jeu</span></div>
+    <div class="bgroups">${['eco', 'mil', 'bat', 'autre'].filter(k => groups[k]).map(k => `<div class="bg"><h3 class="bt ${k}">${icon(groups[k].th[2])}${groups[k].th[1]}</h3>${meca(civ, groups[k].l)}</div>`).join('')}</div>`;
+}
+
 
 /* ---------- rendu du contenu rédigé (Markdown simplifié) ---------- */
 function inline(t) {
@@ -125,14 +178,24 @@ function dbModal(civ, type, id) {
     ${body}</div>`;
   document.body.append(m); document.body.style.overflow = 'hidden';
 }
-function closeModal() { $('[data-modal]')?.remove(); if (!$('#play').innerHTML) document.body.style.overflow = ''; }
+function closeModal() { $('[data-modal]')?.remove(); document.body.style.overflow = ''; }
 async function viewDB(civ, type) {
-  civ = D.bySlug[civ] ? civ : (store.get('maCiv') || 'francais'); type = DBT.some(t => t[0] === type) ? type : 'unites';
+  if (!D.bySlug[civ]) {
+    const mine = store.get('maCiv') && D.bySlug[store.get('maCiv')];
+    const tile = c => `<a class="gcard sm" href="#/db/${c.slug}/unites"><div class="gc" style="background-image:url(${cover(c.slug)})">${badge(c, 'gf')}</div><div class="gb"><b>${esc(c.nom)}</b></div></a>`;
+    return `<h1 style="font-size:34px">Base de données</h1>
+    <p class="lead">Unités, bâtiments et technologies de chaque civilisation, avec les noms officiels du jeu, les coûts et les stats par âge. Choisis la civilisation à consulter.</p>
+    ${mine ? `<div class="sec-title"><h2>Ma civ</h2></div><div class="gallery small">${tile(mine)}</div>` : ''}
+    <div class="sec-title"><h2>Civilisations principales</h2></div><div class="gallery small">${D.civs.filter(c => c.type === 'principale').map(tile).join('')}</div>
+    <div class="sec-title"><h2>Variantes</h2></div><div class="gallery small">${D.civs.filter(c => c.type === 'variante').map(tile).join('')}</div>`;
+  }
+  type = DBT.some(t => t[0] === type) ? type : 'unites';
   await dbCiv(civ);
   const d = D.db[civ];
-  return `<h1 style="font-size:34px">Base de données</h1>
-  <p class="lead">Unités, bâtiments et technologies de chaque civilisation, avec les noms officiels du jeu, les coûts et les stats par âge. Données extraites du jeu (patch du ${esc(d.maj)}).</p>
-  <div class="dbcivs" style="margin-top:14px">${D.civs.map(c => `<a href="#/db/${c.slug}/${type}" class="${c.slug === civ ? 'on' : ''}"><img src="img/flags/${c.slug}.png" alt="" loading="lazy">${esc(nomCourt(c))}</a>`).join('')}</div>
+  const c = D.bySlug[civ];
+  return `<div class="dbhead" style="background-image:url(${cover(civ)})"><div>${badge(c, 'lg')}<div><div class="k">Base de données</div><h1>${esc(c.nom)}</h1><span>${d.unites.length} unités · ${d.batiments.length} bâtiments · ${d.technos.length} technologies · données du jeu au ${esc(d.maj)}</span></div></div></div>
+  <div class="sec-title" style="margin-top:14px"><h2 style="font-size:15px" class="muted">Changer de civilisation</h2><a href="#/db">Toutes les civs →</a></div>
+  <div class="dbcivs">${D.civs.map(c => `<a href="#/db/${c.slug}/${type}" class="${c.slug === civ ? 'on' : ''}"><img src="img/flags/${c.slug}.png" alt="" loading="lazy">${esc(nomCourt(c))}</a>`).join('')}</div>
   ${dbBlock(civ, type, '#/db/' + civ)}`;
 }
 function dbBlock(civ, type, base) {
@@ -149,9 +212,9 @@ const legend = `<div class="legend">${RES.map(([k, n]) => `<span><i style="backg
 
 function civCard(c) {
   const base = c.base ? D.bySlug[c.base] : null;
-  return `<a class="gcard" href="#/civ/${c.slug}"><div class="gc" style="background-image:url(img/flags/${c.slug}.png)">${c.fiche ? '<span class="dot" title="Fiche complète et build orders">Fiche complète</span>' : ''}</div>
+  return `<a class="gcard" href="#/civ/${c.slug}"><div class="gc" style="background-image:url(${cover(c.slug)})">${c.fiche ? '<span class="dot" title="Fiche complète et build orders">Fiche complète</span>' : ''}${badge(c, 'gf')}</div>
     <div class="gb"><b>${esc(c.nom)}</b><p>${esc(c.style)}</p>
-    <div class="meta">${stars(c.diff)}${base ? `<span class="pill">Variante · ${esc(nomCourt(base))}</span>` : `<span class="pill" data-o="${esc(c.origine)}">${esc(c.origine)}</span>`}</div></div></a>`;
+    <div class="meta">${stars(c.diff)}${base ? `<span class="pill">Variante · ${esc(nomCourt(base))}</span>` : `<span class="pill" data-o="${esc(c.origine)}">${esc(c.origine)}</span>`}${dlcTag(c)}</div></div></a>`;
 }
 
 /* ---------- navigation ---------- */
@@ -196,7 +259,7 @@ function setupSearch() {
     box.addEventListener('click', e => { if (e.target.closest('a')) { input.value = ''; close(); } });
   });
   document.addEventListener('keydown', e => {
-    if (e.key === '/' && !/INPUT|SELECT|TEXTAREA/.test(document.activeElement.tagName) && !$('#play').innerHTML) {
+    if (e.key === '/' && !/INPUT|SELECT|TEXTAREA/.test(document.activeElement.tagName)) {
       const inp = $$('[data-search] input').find(i => i.offsetParent);
       if (inp) { e.preventDefault(); inp.focus(); }
     }
@@ -209,13 +272,13 @@ function viewHome() {
   const c = mine && D.bySlug[mine];
   const fiches = D.civs.filter(x => x.fiche);
   return `
-  <div class="flagstrip" aria-hidden="true">${D.civs.map(x => `<img src="img/flags/${x.slug}.png" alt="" loading="lazy">`).join('')}</div>
+  <div class="homecover" aria-hidden="true"><i style="background-image:url(${cover(c ? c.slug : 'francais')})"></i></div>
   <div class="hero">
     <div class="card">
       <h1>Codex AoE IV</h1>
       <p class="lead">Ton compagnon de partie : la fiche d'une civ en deux secondes, des build orders à suivre étape par étape, quoi jouer contre qui, et toutes les unités et bâtiments du jeu.</p>
       <div style="display:flex;gap:10px;flex-wrap:wrap;margin-top:16px">
-        <a class="btn primary" href="#/bo">${icon('play')}Lancer un build order</a>
+        <a class="btn primary" href="#/bo">${icon('bo')}Choisir un build order</a>
         <a class="btn" href="#/matchups">Préparer un matchup</a>
       </div>
     </div>
@@ -244,19 +307,21 @@ function viewHome() {
 }
 
 function viewCivs(params) {
-  const f = Object.assign({ type: 'tout', origine: 'tout', diff: 0 }, store.get('filtres', {}), params);
-  const list = D.civs.filter(c => (f.type === 'tout' || c.type === f.type) && (f.origine === 'tout' || c.origine === f.origine) && (!f.diff || c.diff === f.diff));
+  const f = Object.assign({ origine: 'tout', diff: 0, dlc: 'tout' }, store.get('filtres', {}), params);
+  const ok = c => (f.origine === 'tout' || c.origine === f.origine) && (!f.diff || c.diff === f.diff) && (f.dlc === 'tout' || c.dlc === f.dlc);
   const chip = (k, v, l) => `<button class="chip ${f[k] === v ? 'on' : ''}" data-filter="${k}" data-v="${v}">${l}</button>`;
+  const sep = '<span style="width:1px;background:var(--line);margin:0 4px"></span>';
+  const princ = D.civs.filter(c => c.type === 'principale' && ok(c)), vars = D.civs.filter(c => c.type === 'variante' && ok(c));
   return `<h1 style="font-size:34px">Civilisations</h1>
-  <p class="lead">Les ${D.civs.length} civilisations du jeu. Chaque fiche contient l'aperçu et la base de données de la civ ; celles marquées <span class="dot" style="position:static">Fiche complète</span> ont en plus leurs build orders, landmarks, matchups et leur histoire.</p>
+  <p class="lead">Les ${D.civs.length} civilisations du jeu : ${D.civs.filter(c => c.type === 'principale').length} principales et ${D.civs.filter(c => c.type === 'variante').length} variantes. Une variante reprend une civ principale et change une partie de ses unités, bonus et monuments. Les fiches marquées <span class="dot" style="position:static">Fiche complète</span> ont aussi leurs build orders détaillés.</p>
   <div class="filters">
-    ${chip('type', 'tout', 'Toutes')}${chip('type', 'principale', 'Principales')}${chip('type', 'variante', 'Variantes')}
-    <span style="width:1px;background:var(--line);margin:0 4px"></span>
     ${['tout', 'Europe', 'Asie', 'Moyen-Orient', 'Afrique'].map(o => chip('origine', o, o === 'tout' ? 'Toutes origines' : o)).join('')}
-    <span style="width:1px;background:var(--line);margin:0 4px"></span>
-    ${[0, 1, 2, 3].map(d => `<button class="chip ${f.diff === d ? 'on' : ''}" data-filter="diff" data-v="${d}">${d ? stars(d) : 'Toute difficulté'}</button>`).join('')}
+    ${sep}${[0, 1, 2, 3].map(d => `<button class="chip ${f.diff === d ? 'on' : ''}" data-filter="diff" data-v="${d}">${d ? stars(d) : 'Toute difficulté'}</button>`).join('')}
   </div>
-  <div class="gallery">${list.map(civCard).join('') || '<p class="muted">Aucune civ avec ces filtres.</p>'}</div>`;
+  <div class="filters" style="margin-top:-6px">${chip('dlc', 'tout', 'Toutes les extensions')}${Object.entries(D.dlcs).map(([k, l]) => `<button class="chip ${f.dlc === k ? 'on' : ''}" data-filter="dlc" data-v="${k}">${k === 'base' ? '' : `<img class="dlci" src="img/dlc/${k}.png" alt="">`}${esc(l)}</button>`).join('')}</div>
+  ${princ.length ? `<div class="sec-title"><h2>Civilisations principales</h2><span class="muted" style="font-size:13px">${princ.length}</span></div><div class="gallery">${princ.map(civCard).join('')}</div>` : ''}
+  ${vars.length ? `<div class="sec-title"><h2>Variantes</h2><span class="muted" style="font-size:13px">${vars.length}</span></div><div class="gallery">${vars.map(civCard).join('')}</div>` : ''}
+  ${princ.length + vars.length ? '' : '<p class="muted">Aucune civ avec ces filtres.</p>'}`;
 }
 
 async function viewCiv(slug, tab = 'apercu') {
@@ -270,9 +335,9 @@ async function viewCiv(slug, tab = 'apercu') {
   const tabs = [['apercu', 'Aperçu'], ...(f ? [['bo', `Build orders (${f.bo.length})`], ['landmarks', 'Landmarks'], ['matchups', 'Matchups']] : []), ['unites', 'Unités & bâtiments'], ...(hist || f ? [['histoire', 'Histoire']] : [])];
   if (!isDb && !tabs.some(t => t[0] === tab)) tab = 'apercu';
 
-  const head = `<div class="cover" aria-hidden="true"><i style="background-image:url(img/flags/${c.slug}.png)"></i></div><div class="civhead">${badge(c, 'lg')}<div>
+  const head = `<div class="cover"><i style="background-image:url(${cover(c.slug)})"></i></div><div class="civhead">${badge(c, 'lg')}<div>
       <h1>${esc(c.nom)}</h1>
-      <div class="meta">${stars(c.diff)}<span class="pill" data-o="${esc(c.origine)}">${esc(c.origine)}</span><span class="pill">${esc(c.periode)}</span>${base ? `<a class="pill acc" href="#/civ/${base.slug}" style="text-decoration:none">Variante de ${esc(nomCourt(base))}</a>` : ''}</div>
+      <div class="meta">${stars(c.diff)}<span class="pill" data-o="${esc(c.origine)}">${esc(c.origine)}</span><span class="pill">${esc(c.periode)}</span>${base ? `<a class="pill acc" href="#/civ/${base.slug}" style="text-decoration:none">Variante de ${esc(nomCourt(base))}</a>` : ''}${dlcTag(c)}</div>
     </div>
     <div class="acts">
       <button class="btn sm" data-set-mine="${mine ? '' : slug}">${icon('star')}${mine ? 'Ma civ ✓' : 'Définir comme ma civ'}</button>
@@ -286,7 +351,7 @@ async function viewCiv(slug, tab = 'apercu') {
 
   const aside = `<aside class="aside">
     <div class="card"><h3>À retenir</h3><p style="margin:0">${esc(c.retenir || c.style)}</p></div>
-    <div class="card"><h3>Landmarks conseillés</h3><ul class="list">${[2, 3, 4].map(a => { const l = f.landmarks.find(x => x.age === a && x.reco); return l ? `<li><span class="muted" style="font-size:12px">${AGE_SHORT[a]}</span><b>${esc(l.nom)}</b></li>` : ''; }).join('')}</ul></div>
+    <div class="card"><h3>Landmarks conseillés</h3><ul class="list">${[1, 2, 3, 4].map(a => { const l = f.landmarks.find(x => x.age === a && x.reco); return l ? `<li><span class="muted" style="font-size:12px">${AGE_SHORT[a]}</span><b>${esc(l.nom)}</b></li>` : ''; }).join('')}</ul></div>
     <div class="card"><h3>Matchups</h3><ul class="list">${f.matchups.map(m => `<li style="display:flex;justify-content:space-between;gap:8px;align-items:center"><span style="color:var(--ink);font-size:14px">${esc(m.type)}</span><span class="ev ${EVAL[m.eval][0]}">${EVAL[m.eval][1]}</span></li>`).join('')}</ul></div>
     ${f.variantes.length ? `<div class="card"><h3>Variantes</h3><div class="exs">${f.variantes.map(civLink).join('')}</div></div>` : ''}
   </aside>`;
@@ -294,6 +359,7 @@ async function viewCiv(slug, tab = 'apercu') {
   let body = '';
   if (tab === 'apercu') {
     body = `<p class="lead" style="margin-top:0">${esc(f.intro)}</p>
+      ${f.change?.length && base ? `<div class="sec-title"><h2>${hic('compass')}Ce qui change par rapport aux ${esc(nomCourt(base))}</h2><a href="#/civ/${base.slug}">Fiche ${esc(nomCourt(base))} →</a></div>${meca(slug, f.change)}` : ''}
       <div class="grid g2" style="margin-top:18px">
         <div class="card"><h2 style="font-size:16px;margin-bottom:12px">${hic("up","good")}Forces</h2><ul class="list">${f.forces.map(x => `<li class="fb"><b>${esc(x.t)}</b><span>${esc(x.d)}</span></li>`).join('')}</ul></div>
         <div class="card"><h2 style="font-size:16px;margin-bottom:12px">${hic("down","bad")}Faiblesses</h2><ul class="list">${f.faiblesses.map(x => `<li class="fb bad"><b>${esc(x.t)}</b><span>${esc(x.d)}</span></li>`).join('')}</ul></div>
@@ -301,18 +367,19 @@ async function viewCiv(slug, tab = 'apercu') {
       <div class="sec-title"><h2>${hic("clock")}Stratégie par âge</h2></div>
       <div class="tw"><table><tr><th>Âge</th><th>Priorités</th><th>Focus</th></tr>${f.phases.map(p => `<tr><td><b>${AGE_SHORT[p.age]}</b></td><td>${esc(p.prio)}</td><td><span class="pill">${esc(p.focus)}</span></td></tr>`).join('')}</table></div>
       <div class="sec-title"><h2>${hic("helmet")}Unités clés</h2></div>
-      <div class="tw"><table><tr><th>Unité</th><th>Rôle</th><th>Particularité</th></tr>${f.unites.map(u => `<tr><td><b>${esc(u.nom)}</b></td><td>${esc(u.role)}</td><td class="muted">${esc(u.cap)}</td></tr>`).join('')}</table></div>
-      ${db ? officiel(db) : ''}
-      <div class="sec-title"><h2>${hic("gift")}Bonus uniques</h2></div>
-      <div class="grid g2">${f.bonus.map(b => `<div class="card tip"><b>${esc(b.t)}</b><div class="muted" style="font-size:14px;margin-top:4px">${esc(b.d)}</div></div>`).join('')}</div>
+      <div class="meca">${f.unites.map(u => `<div class="mc">${gameIcon(slug, u.nom) || `<span class="mi mil">${icon('helmet')}</span>`}<div><b>${esc(u.nom)}</b> <span class="muted" style="font-size:13px">${esc(u.role)}</span><p>${hl(u.cap)}</p></div></div>`).join('')}</div>
+      <div class="sec-title"><h2>${hic("gift")}Mécaniques clés</h2></div>
+      ${meca(slug, f.bonus)}
+      ${db ? `<details class="offi"><summary>${icon('scroll')}Texte officiel du jeu (bonus détaillés)</summary>${officielGroupes(slug, db)}</details>` : ''}
       <div class="sec-title"><h2>${hic("bulb")}Pro tips</h2></div>
       <div class="grid g2">${f.tips.map(t => `<div class="card tip"><b>${esc(t.t)}</b><div style="font-size:14px;margin-top:4px">${esc(t.d)}</div></div>`).join('')}</div>`;
   } else if (tab === 'bo') {
-    body = `<p class="lead" style="margin-top:0">Lance le <b>mode partie</b> pour suivre un build étape par étape (flèches ou espace sur PC, gros boutons sur mobile).</p>
+    body = `<p class="lead" style="margin-top:0">Choisis le build selon ce que tu veux faire de ta partie, puis suis le tableau étape par étape : population, villageois par ressource et action à faire.</p>
       <div class="grid g2" style="margin-top:14px">${f.bo.map(b => boCard(c, b)).join('')}</div>
       ${f.bo.map(b => boDetail(c, b)).join('')}`;
   } else if (tab === 'landmarks') {
-    body = [2, 3, 4].map(a => `<div class="sec-title" style="${a === 2 ? 'margin-top:0' : ''}"><h2>${AGES[a]}</h2></div>
+    const lAges = [1, 2, 3, 4].filter(a => f.landmarks.some(l => l.age === a));
+    body = lAges.map((a, k) => `<div class="sec-title" style="${k === 0 ? 'margin-top:0' : ''}"><h2>${AGES[a]}</h2></div>
       <div class="grid g2">${f.landmarks.filter(l => l.age === a).map(l => `<div class="card" style="${l.reco ? 'border-color:var(--accent)' : ''}">
         <div style="display:flex;justify-content:space-between;gap:8px;align-items:center"><h3 style="font-size:16px">${esc(l.nom)}</h3>${l.reco ? '<span class="pill acc">Conseillé</span>' : l.tag ? `<span class="pill">${esc(l.tag)}</span>` : ''}</div>
         <p style="margin:8px 0;font-size:14px">${esc(l.effet)}</p><p class="muted" style="margin:0;font-size:13.5px">→ ${esc(l.conseil)}</p></div>`).join('')}</div>`).join('');
@@ -327,10 +394,6 @@ async function viewCiv(slug, tab = 'apercu') {
   return head + tabsHtml + `<div class="layout"><div>${body}</div>${aside}</div>`;
 }
 
-function officiel(db) {
-  return `<div class="sec-title"><h2>${hic("scroll")}Bonus officiels</h2><span class="muted" style="font-size:13px">texte du jeu</span></div>
-    <div class="grid g2">${db.bonus.map(b => `<div class="card tip"><b>${esc(b.t)}</b>${b.d ? `<div class="muted" style="font-size:14px;margin-top:4px">${esc(b.d)}</div>` : ''}${b.l ? `<ul class="blist">${b.l.map(x => `<li>${esc(x)}</li>`).join('')}</ul>` : ''}</div>`).join('')}</div>`;
-}
 function viewCivLight(c, db) {
   const vs = D.matchups.civs[c.slug] || D.matchups.civs[c.base];
   const vNote = D.matchups.variantes[c.slug];
@@ -339,7 +402,7 @@ function viewCivLight(c, db) {
   return `<div class="layout"><div>
     <p class="lead" style="margin-top:0">${esc(db?.resume || c.style)}</p>
     <div class="card" style="margin-top:16px"><h2 style="font-size:16px;margin-bottom:8px">${hic("target")}Style de jeu</h2><p style="margin:0">${esc(c.style)}</p></div>
-    ${db ? officiel(db) : ''}
+    ${db ? officielGroupes(c.slug, db) : ''}
     ${vs ? `<div class="sec-title"><h2>${hic("compass")}L'affronter</h2>${c.base ? `<span class="muted" style="font-size:13px">d'après la fiche ${esc(nomCourt(D.bySlug[c.base]))}</span>` : ''}</div>
       <div class="card"><dl class="kv">
         <dt>Son plan</dt><dd>${esc(vs.plan)}</dd><dt>La menace</dt><dd>${esc(vs.menace)}</dd>
@@ -357,16 +420,13 @@ function viewCivLight(c, db) {
 
 const lvl = n => `<span class="pill">${['', 'Débutant', 'Intermédiaire', 'Avancé'][n]}</span>`;
 function boCard(c, b) {
-  return `<div class="card bocard">
-    <div style="display:flex;gap:8px;align-items:center;flex-wrap:wrap">${badge(c, 'sm')}<span class="muted" style="font-size:13px">${esc(nomCourt(c))}</span>${lvl(b.niveau)}${b.detail ? '<span class="pill acc">Pas à pas</span>' : '<span class="pill">Plan de jeu</span>'}</div>
+  return `<a class="card bocard" href="#/civ/${c.slug}/bo" data-scroll="bo-${b.id}">
+    <div style="display:flex;gap:6px;align-items:center;flex-wrap:wrap">${butTag(b)}${lvl(b.niveau)}${b.detail ? '<span class="pill acc">Pas à pas</span>' : ''}</div>
     <h3>${esc(b.nom)}</h3><p>${esc(b.objectif)}</p>
-    <div style="display:flex;gap:8px;margin-top:4px;flex-wrap:wrap">
-      ${b.detail ? `<a class="btn primary sm" href="#/partie/${c.slug}/${b.id}">${icon('play')}Mode partie</a>` : ''}
-      <a class="btn sm" href="#/civ/${c.slug}/bo" data-scroll="bo-${b.id}">Détail</a>
-    </div></div>`;
+    ${b.quand ? `<p class="quand"><b>À jouer si</b> ${esc(b.quand)}</p>` : ''}</a>`;
 }
 function boDetail(c, b) {
-  let html = `<div class="sec-title" id="bo-${b.id}"><h2>${esc(b.nom)}</h2>${b.detail ? `<a href="#/partie/${c.slug}/${b.id}">▶ Mode partie</a>` : ''}</div><p class="muted" style="margin:-4px 0 12px">${esc(b.objectif)}</p>`;
+  let html = `<div class="sec-title" id="bo-${b.id}"><h2>${esc(b.nom)}</h2>${butTag(b)}</div><p class="muted" style="margin:-4px 0 6px">${esc(b.objectif)}</p>${b.quand ? `<p class="quand" style="margin:0 0 12px"><b>À jouer si</b> ${esc(b.quand)}</p>` : ''}`;
   if (b.detail) {
     html += legend + '<div class="steps">';
     let age = 0;
@@ -382,17 +442,19 @@ function boDetail(c, b) {
   return html;
 }
 
-async function viewBO() {
+async function viewBO(but) {
   const withF = D.civs.filter(c => c.fiche);
   await Promise.all(withF.map(c => fiche(c.slug)));
   const mine = store.get('maCiv');
   withF.sort((a, b) => (b.slug === mine) - (a.slug === mine));
+  but = BUTS[but] ? but : '';
+  const list = c => D.fiches[c.slug].bo.filter(b => !but || b.but === but);
   return `<h1 style="font-size:34px">Build orders</h1>
-  <p class="lead">Les builds <b style="color:var(--accent)">pas à pas</b> se suivent en mode partie, avec la répartition des villageois à chaque étape. Les <b>plans de jeu</b> donnent la direction par âge.</p>
-  <div class="callout" style="margin:16px 0">Version 1 : les étapes sont basées sur les plans de ton wiki et les ouvertures standard de la communauté. Les timings sont indicatifs (niveau débutant/intermédiaire) : à caler en jeu, puis on ajuste ensemble.</div>
-  ${withF.map(c => `<div class="sec-title"><h2 style="display:flex;gap:10px;align-items:center">${badge(c, 'sm')}${esc(c.nom)}</h2><a href="#/civ/${c.slug}/bo">Voir le détail →</a></div>
-    <div class="grid g3">${D.fiches[c.slug].bo.map(b => boCard(c, b)).join('')}</div>`).join('')}
-  <p class="muted" style="margin-top:26px">Pour les autres civs, les build orders minute par minute sont sur <a href="https://jeandogaming.com/fr" target="_blank" rel="noopener">Jeando Gaming</a> et <a href="https://aoe4guides.com/" target="_blank" rel="noopener">AOE4 Guides</a>.</p>`;
+  <p class="lead">Un build order, c'est une recette d'ouverture. Commence par te demander <b>ce que tu veux faire de ta partie</b>, puis prends le build qui va avec.</p>
+  <div class="buts">${Object.entries(BUTS).map(([k, [l, i]]) => `<a class="butc but-${k} ${but === k ? 'on' : ''}" href="#/bo${but === k ? '' : '/' + k}">${icon(i)}<b>${l}</b><span>${{ agressif: "Frapper l'éco adverse dès l'Âge II", eco: 'Grossir plus vite que l\'adversaire', chateau: "Sauter le Féodal et arriver fort à l'Âge III", defense: 'Encaisser la pression, puis contre-attaquer', tardif: "Tenir jusqu'à l'Âge IV et gagner sur la durée" }[k]}</span></a>`).join('')}</div>
+  ${withF.filter(c => list(c).length).map(c => `<div class="sec-title"><h2 style="display:flex;gap:10px;align-items:center">${badge(c, 'sm')}${esc(c.nom)}</h2><a href="#/civ/${c.slug}/bo">Voir le détail →</a></div>
+    <div class="grid g3">${list(c).map(b => boCard(c, b)).join('')}</div>`).join('') || '<p class="muted" style="margin-top:20px">Aucun build pour cet objectif dans les fiches complètes pour l\'instant.</p>'}
+  <div class="callout" style="margin-top:22px">Les étapes sont tirées de ton wiki et des ouvertures standard. Les timings sont indicatifs (débutant, intermédiaire) : l'important, c'est de ne jamais couper la production de villageois.</div>`;
 }
 
 function viewMatchups(me, them) {
@@ -415,7 +477,7 @@ function viewMatchups(me, them) {
       ${me && !f ? `<p class="muted" style="margin-top:14px">Pas encore de fiche app pour ${esc(nomCourt(D.bySlug[me]))} : seuls les conseils génériques s'affichent.</p>` : ''}
     </div><aside class="aside">
       ${vs ? `<div class="card"><h3>En bref</h3><ul class="list"><li><span>À jouer</span><b style="color:var(--good)">${esc(vs.jouer)}</b></li><li><span>À éviter</span><b style="color:var(--bad)">${esc(vs.eviter)}</b></li></ul></div>` : ''}
-      <div class="card"><a class="btn" style="width:100%" href="#/civ/${them}">Fiche ${esc(nomCourt(t))}</a></div>
+      <a class="gcard" href="#/civ/${them}"><div class="gc" style="background-image:url(${cover(them)})">${badge(t, 'gf')}</div><div class="gb"><b>Fiche ${esc(nomCourt(t))}</b><p>${esc(t.style)}</p></div></a>
     </aside></div>`;
   }
   return `<h1 style="font-size:34px">Matchups</h1>
@@ -427,83 +489,75 @@ function viewMatchups(me, them) {
   </div>
   ${res}
   ${!them ? `<div class="sec-title"><h2>${hic("compass")}Les 6 règles qui valent contre tout le monde</h2></div><ol class="rules">${M.regles.map(r => `<li>${r}</li>`).join('')}</ol>
-  <div class="sec-title"><h2>${hic("bo")}Résumé express</h2></div>
-  <div class="tw"><table><tr><th>Adversaire</th><th>À jouer</th><th>À éviter</th></tr>${Object.entries(M.civs).map(([s, v]) => `<tr><td>${civLink(s)}</td><td>${esc(v.jouer)}</td><td class="muted">${esc(v.eviter)}</td></tr>`).join('')}</table></div>` : ''}`;
+  <div class="sec-title"><h2>${hic("bo")}Résumé express</h2><span class="muted" style="font-size:13px">clique sur une civ pour préparer le matchup</span></div>
+  <div class="mutiles">${Object.entries(M.civs).map(([s, v]) => { const c = D.bySlug[s]; return `<a class="mut" href="#/matchups/${me || '_'}/${s}"><div class="mc-c" style="background-image:url(${cover(s)})">${badge(c, 'gf')}</div><div class="mc-b"><b>${esc(c.nom)}</b><p class="ok">${icon('up')}${esc(v.jouer)}</p><p class="ko">${icon('down')}${esc(v.eviter)}</p></div></a>`; }).join('')}</div>` : ''}`;
 }
 
-function viewGuide() {
+const GICO = {
+  'Le forum ne s\'arrête jamais': ['Villageois'], 'Pas de ressources qui dorment': ['res:food', 'res:wood', 'res:gold'], 'Maisons en avance': ['Habitation'],
+  'Villageois inactifs : zéro': ['Villageois'], 'Regarde la carte': ['Éclaireur'], 'Un seul build à la fois': ['Forum'], "D'abord contre l'IA": ['Caserne'],
+  "Le build s'adapte": ['Palissade'], 'Se battre sous un forum ou une tour': ['Tour en pierre'], 'Oublier les technos éco': ['Moulin'],
+  'Tout envoyer, tout perdre': ['Chevalier royal'], 'Ne pas reproduire après un combat': ['Caserne'], 'Une seule source de production': ['Écurie', "Camp de tir à l'arc"],
+};
+function gi(name) {
+  if (name.startsWith('res:')) return `<img class="resi" src="img/res/${name.slice(4)}.png" alt="">`;
+  const d = D.db.francais; const x = d && [...d.unites, ...d.batiments].find(y => y.n === name);
+  return x ? ico('francais', x.i) : '';
+}
+const TRI = [['Lancier', 'Lanciers'], ['Archer', 'Archers'], ['Cavalier', 'Cavalerie'], ['Arbalétrier français', 'Arbalétriers'], ["Homme d'armes", "Hommes d'armes"]];
+function triangle() {
+  const u = n => gi(n);
+  return `<div class="tri">
+    <svg viewBox="0 0 300 260" class="tri-svg" aria-hidden="true"><defs><marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 10 5 0 10z" fill="currentColor"/></marker></defs>
+      <g stroke="currentColor" stroke-width="2.5" fill="none" marker-end="url(#ah)"><path d="M135 52 70 170"/><path d="M95 205h110"/><path d="M228 172 165 52"/></g></svg>
+    <div class="tn t1">${u('Lancier')}<b>Lanciers</b></div><div class="tn t2">${u('Archer')}<b>Archers</b></div><div class="tn t3">${u('Cavalier')}<b>Cavalerie</b></div>
+    <p class="tl l1">bat</p><p class="tl l2">bat</p><p class="tl l3">bat</p>
+  </div>
+  <div class="tri-x"><div class="mc">${u('Arbalétrier français')}<div><b>Arbalétriers</b><p>battent les unités <b class="num">blindées</b> : hommes d'armes, chevaliers.</p></div></div>
+  <div class="mc">${u("Homme d'armes")}<div><b>Hommes d'armes</b><p>battent les <b class="num">archers</b> et les lanciers, perdent contre les arbalétriers.</p></div></div></div>`;
+}
+function timeline(rows) {
+  const toMin = s => { const m = s.match(/(\d+):(\d+)/g); if (!m) return null; const v = m.map(x => { const [a, b] = x.split(':'); return +a + b / 60; }); return [Math.min(...v), Math.max(...v)]; };
+  const R = rows.slice(1).map(r => [r[0], toMin(r[1]), toMin(r[2]), r[1], r[2]]).filter(r => r[1] && r[2]);
+  const max = 16, pct = x => (x / max * 100).toFixed(1) + '%';
+  const bar = (v, cls, lab) => `<div class="tb ${cls}" style="left:${pct(v[0])};width:max(${pct(v[1] - v[0])},10px)" title="${esc(lab)}"><span>${esc(lab)}</span></div>`;
+  return `<div class="tline">${R.map(r => `<div class="tr"><b>${esc(r[0])}</b><div class="tt">${bar(r[1], 'deb', r[3])}${bar(r[2], 'int', r[4])}</div></div>`).join('')}
+    <div class="tr axis"><b></b><div class="tt">${[0, 4, 8, 12, 16].map(m => `<i style="left:${pct(m)}">${m} min</i>`).join('')}</div></div>
+    <div class="legend"><span><i style="background:var(--mid)"></i>Débutant</span><span><i style="background:var(--good)"></i>Intermédiaire</span></div></div>`;
+}
+async function viewGuide() {
+  await dbCiv('francais');
   const G = D.guides;
+  const SIC = { macro: 'clock', 'apprendre-bo': 'bo', reperes: 'target', erreurs: 'down', triangle: 'vs' };
+  const point = (p, n, s) => `<div class="gp ${s.id === 'erreurs' ? 'bad' : ''}"><div class="gpi">${(GICO[p.t] || []).map(gi).join('') || `<span class="nb">${n + 1}</span>`}</div><div><b>${esc(p.t)}</b><p>${hl(p.d)}</p></div></div>`;
   return `<h1 style="font-size:34px">Bien jouer</h1>
   <p class="lead">Les fondamentaux pour progresser de débutant à intermédiaire. Pas besoin de micro de fou : la macro fait gagner la majorité des parties à ce niveau.</p>
-  <div class="filters">${G.sections.map(s => `<a class="chip" href="#/guide" data-scroll="g-${s.id}" style="text-decoration:none">${esc(s.titre)}</a>`).join('')}</div>
-  ${G.sections.map(s => `<div class="sec-title" id="g-${s.id}"><h2>${esc(s.titre)}</h2><span class="pill">${esc(s.niveau)}</span></div>
-    ${s.intro ? `<p class="muted" style="margin:-4px 0 12px">${esc(s.intro)}</p>` : ''}
-    ${s.points ? `<div class="grid g2">${s.points.map(p => `<div class="card tip"><b>${esc(p.t)}</b><div style="font-size:14px;margin-top:4px">${esc(p.d)}</div></div>`).join('')}</div>` : ''}
-    ${s.tableau ? `<div class="tw"><table>${s.tableau.map((r, i) => `<tr>${r.map(x => i ? `<td>${esc(x)}</td>` : `<th>${esc(x)}</th>`).join('')}</tr>`).join('')}</table></div>` : ''}`).join('')}`;
+  <div class="gnav">${G.sections.map(s => `<a href="#/guide" data-scroll="g-${s.id}">${icon(SIC[s.id] || 'bulb')}<b>${esc(s.titre)}</b><span>${esc(s.niveau)}</span></a>`).join('')}</div>
+  ${G.sections.map(s => `<section class="gsec" id="g-${s.id}"><div class="sec-title"><h2>${hic(SIC[s.id] || 'bulb', s.id === 'erreurs' ? 'bad' : '')}${esc(s.titre)}</h2><span class="pill">${esc(s.niveau)}</span></div>
+    ${s.intro ? `<p class="muted" style="margin:-4px 0 14px">${esc(s.intro)}</p>` : ''}
+    ${s.id === 'triangle' ? triangle() : ''}
+    ${s.points && s.id !== 'triangle' ? `<div class="gps">${s.points.map((p, n) => point(p, n, s)).join('')}</div>` : ''}
+    ${s.tableau ? timeline(s.tableau) + `<div class="tw" style="margin-top:12px"><table>${s.tableau.map((r, i) => `<tr>${r.map(x => i ? `<td>${esc(x)}</td>` : `<th>${esc(x)}</th>`).join('')}</tr>`).join('')}</table></div>` : ''}</section>`).join('')}`;
 }
 
 const viewNotFound = () => `<h1>Page introuvable</h1><p><a href="#/">Retour à l'accueil</a></p>`;
 
-/* ---------- mode partie ---------- */
-const play = { b: null, c: null, i: 0, t0: 0, acc: 0, run: false, tick: null, lock: null };
-function openPlay(slug, id) {
-  const c = D.bySlug[slug], b = D.fiches[slug]?.bo.find(x => x.id === id);
-  if (!c || !b?.detail) { location.hash = '#/bo'; return; }
-  Object.assign(play, { b, c, i: 0, acc: 0, run: false });
-  drawPlay();
-  try { navigator.wakeLock?.request('screen').then(l => play.lock = l).catch(() => {}); } catch { /* pas de wake lock */ }
+/* ---------- retour ---------- */
+let navN = 0;
+addEventListener('hashchange', () => navN++);
+function parentOf() {
+  const [r = '', a] = location.hash.replace(/^#\/?/, '').split('/');
+  return r === 'civ' ? '#/civs' : r === 'db' && a ? '#/db' : r === 'matchups' && a ? '#/matchups' : r === 'bo' && a ? '#/bo' : '#/';
 }
-function closePlay() {
-  clearInterval(play.tick); play.run = false;
-  play.lock?.release?.(); play.lock = null;
-  $('#play').innerHTML = '';
-  document.body.style.overflow = '';
+function goBack() {
+  if (navN > 0) { navN -= 2; history.back(); } else location.hash = parentOf();
 }
-const fmt = ms => { const s = Math.floor(ms / 1000); return `${Math.floor(s / 60)}:${String(s % 60).padStart(2, '0')}`; };
-const elapsed = () => play.acc + (play.run ? Date.now() - play.t0 : 0);
-function drawPlay() {
-  const { b, c, i } = play, s = b.etapes[i], n = b.etapes.length;
-  document.body.style.overflow = 'hidden';
-  $('#play').innerHTML = `<div class="play" role="dialog" aria-label="Mode partie">
-    <header>${badge(c, 'sm')}<h2>${esc(b.nom)}</h2>
-      <button class="btn sm" data-p="timer">${play.run ? 'Pause' : elapsed() ? 'Reprendre' : 'Chrono'}</button>
-      <span class="timer" data-p="clock">${fmt(elapsed())}</span>
-      <button class="btn sm" data-p="close" aria-label="Fermer">${icon('x')}</button></header>
-    <div class="body">
-      <div class="now">
-        <div class="k">${AGES[s.age]} · étape ${i + 1}/${n} · ${s.pop} pop${s.t ? ' · ' + esc(s.t) : ''}</div>
-        <div class="txt">${esc(s.txt)}</div>
-        ${vils(s.vils)}
-        ${b.etapes[i + 1] ? `<div class="muted" style="font-size:15px"><b>Ensuite :</b> ${esc(b.etapes[i + 1].txt)}</div>` : `<div class="callout">${(b.conseils || []).map(esc).join('<br>')}</div>`}
-      </div>
-      <div class="next">${b.etapes.map((x, k) => `<div class="it ${k === i ? 'on' : k < i ? 'done' : ''}" data-go="${k}"><b>${x.pop}</b> · ${esc(x.txt.length > 90 ? x.txt.slice(0, 88) + '…' : x.txt)}</div>`).join('')}</div>
-    </div>
-    <footer>
-      <button class="btn" data-p="prev" ${i ? '' : 'disabled'}>← Précédent</button>
-      <div class="prog" aria-hidden="true"><i style="width:${((i + 1) / n) * 100}%"></i></div>
-      <button class="btn primary" data-p="next">${i < n - 1 ? 'Suivant →' : 'Terminer'}</button>
-    </footer>
-    <div class="kbd" style="text-align:center;padding:0 0 8px">Espace / → : suivant · ← : précédent · C : chrono · Échap : quitter</div>
-  </div>`;
-}
-function playAction(a) {
-  const n = play.b.etapes.length;
-  const back = () => { location.hash = `#/civ/${play.c.slug}/bo`; };
-  if (a === 'next') { if (play.i < n - 1) play.i++; else return back(); }
-  else if (a === 'prev') { if (play.i > 0) play.i--; }
-  else if (a === 'close') return back();
-  else if (a === 'timer') {
-    if (play.run) { play.acc += Date.now() - play.t0; play.run = false; clearInterval(play.tick); }
-    else { play.t0 = Date.now(); play.run = true; play.tick = setInterval(() => { const el = $('[data-p="clock"]'); if (el) el.textContent = fmt(elapsed()); }, 250); }
-  }
-  drawPlay();
-}
+const backBtn = `<button class="back" data-back>${icon('back')}Retour</button>`;
 
 /* ---------- routeur ---------- */
 async function route() {
   const parts = location.hash.replace(/^#\/?/, '').split('/').map(decodeURIComponent);
   const [r = '', a, b] = parts;
-  if (r !== 'partie' && $('#play').innerHTML) closePlay();
   closeModal();
   renderNav(r);
   const view = $('#view');
@@ -512,16 +566,18 @@ async function route() {
     if (r === '') html = viewHome();
     else if (r === 'civs') html = viewCivs();
     else if (r === 'civ') html = await viewCiv(a, b);
-    else if (r === 'bo') html = await viewBO();
+    else if (r === 'bo') html = await viewBO(a);
     else if (r === 'matchups') { const me = a === '_' ? '' : (a || store.get('maCiv')); if (me) await fiche(me); html = viewMatchups(a, b); }
-    else if (r === 'guide') html = viewGuide();
+    else if (r === 'guide') html = await viewGuide();
     else if (r === 'db') html = await viewDB(a, b);
-    else if (r === 'partie') { await fiche(a); if (!$('#view').innerHTML) view.innerHTML = await viewCiv(a, 'bo'); openPlay(a, b); return; }
+    else if (r === 'partie') { location.replace(`#/civ/${a}/bo`); return; }
     else html = viewNotFound();
   } catch (e) {
     console.error(e);
     html = `<h1>Oups</h1><p>Impossible de charger les données (${esc(e.message)}). Vérifie ta connexion et recharge.</p>`;
   }
+  if (r !== '') html = html.includes('<div class="cover">') ? html.replace('<div class="cover">', '<div class="cover">' + backBtn)
+    : html.includes('<div class="dbhead"') ? html.replace(/(<div class="dbhead"[^>]*>)/, '$1' + backBtn) : `<div class="backbar">${backBtn}</div>` + html;
   view.innerHTML = html;
   const c = r === 'civ' && D.bySlug[a];
   document.title = c ? `${c.nom} · Codex AoE IV` : 'Codex AoE IV';
@@ -540,15 +596,14 @@ document.addEventListener('click', e => {
     return;
   }
   if (e.target.matches('.modal')) { closeModal(); return; }
-  const t = e.target.closest('[data-set-mine],[data-filter],[data-p],[data-go],[data-theme-toggle],[data-scroll]');
+  const t = e.target.closest('[data-set-mine],[data-filter],[data-theme-toggle],[data-scroll],[data-back]');
   if (!t) return;
+  if (t.dataset.back !== undefined) { goBack(); return; }
   if (t.dataset.setMine !== undefined) { store.set('maCiv', t.dataset.setMine || null); route(); }
   else if (t.dataset.filter) {
     const f = store.get('filtres', {}); const v = t.dataset.v;
     f[t.dataset.filter] = t.dataset.filter === 'diff' ? +v : v; store.set('filtres', f); route();
   }
-  else if (t.dataset.p) playAction(t.dataset.p);
-  else if (t.dataset.go) { play.i = +t.dataset.go; drawPlay(); }
   else if (t.dataset.themeToggle !== undefined) { e.preventDefault(); const th = curTheme() === 'dark' ? 'light' : 'dark'; store.set('theme', th); applyTheme(); renderFoot(); }
   else if (t.dataset.scroll) {
     const el = document.getElementById(t.dataset.scroll);
@@ -569,17 +624,7 @@ document.addEventListener('change', e => {
   location.hash = `#/matchups/${me || '_'}${them ? '/' + them : ''}`;
 });
 document.addEventListener('keydown', e => {
-  if ($('[data-modal]') && e.key === 'Escape') { closeModal(); return; }
-  if (!$('#play').innerHTML) return;
-  if (e.key === 'ArrowRight' || e.key === ' ' || e.key === 'Enter') { e.preventDefault(); playAction('next'); }
-  else if (e.key === 'ArrowLeft') { e.preventDefault(); playAction('prev'); }
-  else if (e.key === 'Escape') playAction('close');
-  else if (e.key.toLowerCase() === 'c') playAction('timer');
-});
-document.addEventListener('visibilitychange', () => {
-  if (document.visibilityState === 'visible' && $('#play').innerHTML && !play.lock) {
-    try { navigator.wakeLock?.request('screen').then(l => play.lock = l).catch(() => {}); } catch { /* rien */ }
-  }
+  if ($('[data-modal]') && e.key === 'Escape') closeModal();
 });
 
 const curTheme = () => store.get('theme', null) || 'light';
@@ -589,7 +634,7 @@ async function init() {
   applyTheme();
   try {
     const [civs, mu, gd] = await Promise.all([getJSON('data/civs.json'), getJSON('data/matchups.json'), getJSON('data/guides.json')]);
-    D.civs = civs.civs; D.liens = civs.liens; D.matchups = mu; D.guides = gd;
+    D.civs = civs.civs; D.liens = civs.liens; D.dlcs = civs.dlcs; D.matchups = mu; D.guides = gd;
     D.civs.forEach(c => D.bySlug[c.slug] = c);
   } catch (e) {
     $('#view').innerHTML = `<h1>Oups</h1><p>Impossible de charger les données. Vérifie ta connexion et recharge.</p>`;

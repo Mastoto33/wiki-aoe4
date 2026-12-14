@@ -1,0 +1,92 @@
+{
+  "slug": "templiers",
+  "citation": "Non nobis, Domine, non nobis, sed nomini tuo da gloriam.",
+  "intro": "Variante des Français qui ne ressemble à aucune autre civ : pas de landmark à construire pour changer d'âge, mais une commanderie à établir depuis le forum, qui débloque pour de bon une unité alliée et un bonus. L'or vient des pèlerins qui marchent vers les sites sacrés, la défense des forteresses disponibles dès l'Âge II, et l'armée ne compte aucune unité à poudre. Joue-la si tu aimes composer ton armée à la carte et tenir le terrain.",
+  "variantes": [],
+  "change": [
+    {"t": "Passage d'âge par commanderie", "d": "Au forum (Quartier général), au lieu d'un landmark à construire."},
+    {"t": "Pas de marchands", "d": "L'or du commerce est remplacé par les pèlerinages (sauf le marchand vénitien, limité à 5, via la commanderie de Venise)."},
+    {"t": "Forteresses à la place des donjons", "d": "Dès l'Âge II."},
+    {"t": "Aucune unité à poudre", "d": "En échange, des trébuchets renforcés et un siège moins cher en bois."},
+    {"t": "Frère Templier", "d": "À la place du chevalier royal."}
+  ],
+  "histoire": {
+    "titre": "De la protection des pèlerins à la chute de l'Ordre (1119-1307)",
+    "resume": "Fondé en 1119 pour protéger les pèlerins en route vers Jérusalem, l'Ordre du Temple devient célèbre pour sa puissance militaire et sa richesse, bâtie sur un réseau financier et foncier qui couvre l'Europe et le Levant. En 1307, Philippe IV de France lance son démantèlement.",
+    "saviez": "Les neuf chevaliers fondateurs, menés par Hugues de Payns, étaient bien trop peu nombreux pour protéger les routes de Jérusalem : de quoi nourrir dès le XIXe siècle des théories sur des fouilles secrètes sous le Mont du Temple."
+  },
+  "forces": [
+    {"t": "Une armée à la carte", "d": "Trois commanderies au choix à chaque passage d'âge : trois unités alliées parmi neuf, adaptées à l'adversaire."},
+    {"t": "De l'or sans mine ni marchand", "d": "Toutes les 60 s, un groupe de pèlerins part vers un site sacré ; plus le trajet est long, plus il rapporte. Chaque forteresse ajoute un pèlerin (10 maximum)."},
+    {"t": "Des forteresses dès l'Âge II", "d": "+15 % de portée pour les tireurs proches, murs de pierre renforcés autour."},
+    {"t": "Un bois facile", "d": "Les bûcherons déposent le bois automatiquement, récoltent plus vite à chaque âge, et 20 % du bois récolté donne aussi de la nourriture."}
+  ],
+  "faiblesses": [
+    {"t": "Pas de poudre", "d": "Ni escopettier, ni bombarde, ni canon : la fin de partie repose sur les trébuchets et la mêlée d'élite."},
+    {"t": "Des pèlerins à protéger", "d": "Un adversaire qui coupe la route vers le site sacré coupe ton or."},
+    {"t": "Des forteresses qui comptent comme landmarks", "d": "Elles peuvent être entièrement détruites."},
+    {"t": "Choix de commanderie définitifs", "d": "Une commanderie mal choisie ne se rattrape pas."}
+  ],
+  "unites": [
+    {"nom": "Frère templier", "role": "Cavalerie lourde, Âge III", "cap": "120 N, 140 O. Plus cher qu'un chevalier, mais plus de vie et de dégâts."},
+    {"nom": "Chevalier hospitalier", "role": "Infanterie lourde, Âge II", "cap": "50 N, 60 O. Soigne les unités alliées proches."},
+    {"nom": "Chevalier compagnon", "role": "Cavalerie lourde, Âge II", "cap": "90 N, 80 O. Moins cher qu'un chevalier ; gagne de la vie avec la cavalerie lourde proche."},
+    {"nom": "Sergent", "role": "Infanterie lourde, Âge II", "cap": "70 N, 50 O. Lance des haches (dégâts de mêlée à distance)."},
+    {"nom": "Jinete", "role": "Javelinier monté, Âge III", "cap": "60 N, 60 B. Excellent contre les tireurs."},
+    {"nom": "Chevalier teutonique", "role": "Infanterie d'élite, Âge IV", "cap": "80 N, 100 O. Réduit l'armure des ennemis proches, se renforce à chaque ennemi vaincu."}
+  ],
+  "bonus": [
+    {"t": "Les neuf commanderies", "d": "Trois par âge (II, III, IV), chacune débloque une unité alliée : hospitaliers, France, Antioche, Angevins, Gênes, Castille, Pologne, Teutoniques, Venise."},
+    {"t": "Passage sécurisé", "d": "Âge II : active les pèlerins. 1 pèlerin au départ, +1 par forteresse."},
+    {"t": "Lettre de change", "d": "Âge III : prêts de nourriture remboursés en or."},
+    {"t": "Tours de trésors", "d": "Âge III : +20 % d'or des monastères, sites sacrés et pèlerins dans la zone d'une forteresse."},
+    {"t": "Experts du siège", "d": "Ateliers et engins de siège à -25 % de bois ; trébuchets à projectile supplémentaire, déployables sur les forteresses."},
+    {"t": "Forteresse", "d": "650 pierre, 350 or. Augmente la portée des unités proches et ajoute un pèlerin."}
+  ],
+  "landmarks": [
+    {"age": 2, "nom": "Chevaliers hospitaliers", "tag": "Commanderie", "effet": "Chevalier hospitalier : infanterie lourde qui soigne.", "conseil": "Base d'une infanterie lourde qui tient sous les forteresses.", "reco": true},
+    {"age": 2, "nom": "Royaume de France", "tag": "Commanderie", "effet": "Chevalier compagnon : cavalerie lourde moins chère.", "conseil": "Pour mettre la pression tôt à cheval.", "reco": false},
+    {"age": 2, "nom": "Principauté d'Antioche", "tag": "Commanderie", "effet": "Sergent : infanterie lourde aux haches de jet.", "conseil": "Polyvalent, bon pour défendre les pèlerins.", "reco": false},
+    {"age": 3, "nom": "Empire angevin", "tag": "Commanderie", "effet": "Lancier lourd : anti-cavalerie, plus fort près des forteresses.", "conseil": "Contre les civs de cavalerie lourde.", "reco": true},
+    {"age": 3, "nom": "République de Gênes", "tag": "Commanderie", "effet": "Arbalétrier génois : gros dégâts contre l'infanterie de mêlée.", "conseil": "Contre l'infanterie lourde (Japonais, Sengoku).", "reco": false},
+    {"age": 3, "nom": "Royaume de Castille", "tag": "Commanderie", "effet": "Jinete : javelinier monté, contre les tireurs.", "conseil": "Contre les civs à archers.", "reco": false},
+    {"age": 4, "nom": "Ordre Teutonique", "tag": "Commanderie", "effet": "Chevalier teutonique : infanterie lourde très puissante.", "conseil": "Le cœur d'une fin de partie sans poudre.", "reco": true},
+    {"age": 4, "nom": "Royaume de Pologne", "tag": "Commanderie", "effet": "Cavalerie Szlachta : grosse armure à distance, ralentit les attaques ennemies.", "conseil": "Pour finir une armée de cavalerie.", "reco": false},
+    {"age": 4, "nom": "République de Venise", "tag": "Commanderie", "effet": "Condottière : infanterie rapide payée en or, forte contre la poudre ; galère et marchand vénitiens.", "conseil": "Contre les civs à poudre en fin de partie.", "reco": false}
+  ],
+  "phases": [
+    {"age": 1, "prio": "Repérer les sites sacrés, bois et or", "focus": "Première commanderie"},
+    {"age": 2, "prio": "Commanderie, Passage sécurisé, première forteresse", "focus": "Or des pèlerins"},
+    {"age": 3, "prio": "Deuxième commanderie, frères templiers, forteresses", "focus": "Contrôle du terrain"},
+    {"age": 4, "prio": "Troisième commanderie, trébuchets", "focus": "Siège sans poudre"}
+  ],
+  "matchups": [
+    {"type": "Civs défensives", "ex": ["byzantins", "rus", "chinois"], "eval": "+", "comment": "Forteresses avancées et pèlerins en sécurité, puis trébuchets."},
+    {"type": "Cavalerie lourde", "ex": ["francais", "jeanne", "macedonienne"], "eval": "=", "comment": "Empire angevin pour les lanciers lourds, combats près des forteresses."},
+    {"type": "Civs à archers", "ex": ["anglais", "lancastre"], "eval": "=", "comment": "Royaume de Castille pour les jinetes, chevaliers sur les archers."},
+    {"type": "Infanterie lourde anti-armure", "ex": ["sengoku", "japonais"], "eval": "-", "comment": "Éviter la mêlée frontale : arbalétriers génois et tireurs sous forteresse."},
+    {"type": "Poudre en fin de partie", "ex": ["ottomans", "delhi", "zhu-xi"], "eval": "=", "comment": "République de Venise pour les condottières, finir avant leur artillerie."},
+    {"type": "Raideurs", "ex": ["mongols", "horde-or"], "eval": "=", "comment": "Escorter la route des pèlerins, forteresse à mi-chemin."}
+  ],
+  "tips": [
+    {"t": "Choisis tes commanderies selon l'adversaire", "d": "Pas par habitude : c'est toute la force de la civ."},
+    {"t": "Chaque forteresse est aussi un pèlerin en plus", "d": "Elle paie une partie de son coût en or."},
+    {"t": "Groupe tes chevaliers compagnons", "d": "Ils gagnent de la vie pour chaque cavalerie lourde proche."},
+    {"t": "Bats-toi près de tes forteresses", "d": "Portée des tireurs augmentée, lanciers lourds renforcés, armure avec Citadelles du désert."},
+    {"t": "Le site sacré visé compte", "d": "Loin, il rapporte plus mais se défend moins bien."}
+  ],
+  "bo": [
+    {"id": "royaume-france", "nom": "Royaume de France : cavalerie à l'Âge II", "niveau": 1, "but": "agressif", "objectif": "Mettre la pression tôt avec des chevaliers compagnons bon marché.", "quand": "l'adversaire est lent ou joue beaucoup de tireurs au Féodal.", "plan": [
+      {"age": 1, "items": ["Bois sans camp de bûcherons, or pour la commanderie"]},
+      {"age": 2, "items": ["Royaume de France, écurie, chevaliers compagnons en groupe (ils se renforcent entre eux)", "Passage sécurisé"]},
+      {"age": 3, "items": ["Frères templiers, Règle des Templiers pour les charges groupées"]}
+    ]},
+    {"id": "pelerins-forteresses", "nom": "Pèlerins et forteresses", "niveau": 2, "but": "defense", "objectif": "Installer l'or des pèlerinages et tenir le terrain.", "quand": "l'adversaire est agressif ou défensif et que les sites sacrés sont proches.", "plan": [
+      {"age": 2, "items": ["Chevaliers hospitaliers ou Principauté d'Antioche", "Passage sécurisé, première forteresse sur la route"]},
+      {"age": 3, "items": ["Deuxième forteresse, Tours de trésors, Citadelles du désert (+1/+1 d'armure près des forteresses)"]}
+    ]},
+    {"id": "trebuchets-elite", "nom": "Trébuchets et élite", "niveau": 3, "but": "tardif", "objectif": "Compenser l'absence de poudre en fin de partie.", "quand": "la partie va à l'Âge IV face à une civ qui se fortifie.", "plan": [
+      {"age": 4, "items": ["Ordre Teutonique ou Royaume de Pologne", "Défenses à contrepoids (un projectile de plus par trébuchet), Fanatisme", "Trébuchets en nombre derrière une ligne de chevaliers teutoniques et de frères templiers"]}
+    ]}
+  ]
+}

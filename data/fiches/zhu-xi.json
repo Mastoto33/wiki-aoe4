@@ -1,0 +1,89 @@
+{
+  "slug": "zhu-xi",
+  "citation": "Celui qui étudie les choses jusqu'au bout atteint la connaissance parfaite.",
+  "intro": "Variante des Chinois qui pousse l'administration à fond : tes officiers impériaux sont bien plus puissants, les impôts tombent sur presque tout ce que tu fais, et les unités de dynastie (chu ko nu, grenadier, garde du palais) arrivent plus tôt. Tu gardes le système des dynasties, avec des landmarks et des technologies différents. Joue-la si tu aimes les Chinois et que tu veux une version plus technique, avec des pics de puissance plus précoces.",
+  "variantes": [],
+  "change": [
+    {"t": "Départ en dynastie Tang", "d": "Landmarks à -15 % et village disponible tout de suite."},
+    {"t": "Unités de dynastie plus tôt", "d": "Chu ko nu et grenadier sans dynastie, garde du palais primitif dès l'Âge II."},
+    {"t": "Officiers impériaux améliorés", "d": "Technologies uniques : supervision de 150 % à 300 %, déplacement +50 %, limite augmentée."},
+    {"t": "Landmarks différents", "d": "Tour du Jiangnan, Jardins de méditation, Académie du mont Lu, Monastère Shaolin, Temple du soleil, Bibliothèque de Zhu Xi."},
+    {"t": "Nouvelles unités", "d": "Moine Shaolin, pilleur yuan, garde impérial."}
+  ],
+  "histoire": {
+    "titre": "Zhu Xi (1130-1200), le philosophe qui a refaçonné la Chine",
+    "resume": "Homme politique et philosophe néoconfucéen de la dynastie Song, Zhu Xi systématise le confucianisme classique. Ses Quatre Livres deviennent en 1313 la base des examens impériaux, et le restent jusqu'en 1905.",
+    "saviez": "La civ s'appelait « Empire de Jade » en développement, avant d'être renommée en hommage à Zhu Xi après les retours de la communauté. Son blason reprend le Fenghuang, le phénix chinois."
+  },
+  "forces": [
+    {"t": "Des impôts sur tout", "d": "Unités produites, technologies recherchées et ressources déposées génèrent de l'or, ramassé par les officiers : un revenu sans villageois à la mine."},
+    {"t": "Des unités fortes plus tôt", "d": "Garde du palais primitif à l'Âge II, grenadier précoce à l'Âge III, chu ko nu sans passer par une dynastie."},
+    {"t": "Une construction très rapide", "d": "Défenses +50 %, autres bâtiments +100 %."},
+    {"t": "Des défenses à poudre dès le départ", "d": "Chimie gratuite : forums, donjons et avant-postes s'équipent d'ouvertures pour couleuvrine."}
+  ],
+  "faiblesses": [
+    {"t": "Beaucoup de choses à gérer", "d": "Officiers à placer, impôts à ramasser, dynasties à déclencher : la moindre négligence coûte du revenu."},
+    {"t": "Des officiers fragiles", "d": "Sans combat ni armure, ce sont des cibles faciles pour un raid."},
+    {"t": "Une bibliothèque limitée", "d": "La Bibliothèque de Zhu Xi ne permet que 2 recherches : il faut choisir."},
+    {"t": "Deux landmarks par âge pour les dynasties", "d": "Déclencher une dynastie coûte un landmark supplémentaire."}
+  ],
+  "unites": [
+    {"nom": "Officier impérial", "role": "Soutien économique", "cap": "100 N, 50 O. Ramasse les impôts ; supervise un bâtiment (+150 % de vitesse, ou +20 % de ressources déposées)."},
+    {"nom": "Chu ko nu", "role": "Tireur à rafales", "cap": "30 N, 30 B, 20 O. Efficace contre les unités légères."},
+    {"nom": "Garde du palais", "role": "Infanterie lourde rapide, Âge II", "cap": "90 N, 25 O. Plus rapide qu'un homme d'armes, moins d'armure."},
+    {"nom": "Moine Shaolin", "role": "Moine combattant, Âge III", "cap": "200 N. Fort contre les tireurs, se soigne seul."},
+    {"nom": "Grenadier", "role": "Infanterie à poudre, Âge III", "cap": "100 N, 60 B, 60 O. Dégâts de zone."},
+    {"nom": "Pilleur yuan", "role": "Cavalerie de raid, Âge IV", "cap": "Débloqué avec le garde impérial par Protecteurs dynastiques (Bibliothèque de Zhu Xi)."}
+  ],
+  "bonus": [
+    {"t": "Dynastie Tang", "d": "Dès le départ : landmarks à -15 %, village débloqué (+40 population)."},
+    {"t": "Dynastie Song", "d": "Les deux landmarks de l'Âge II : -30 % de bois sur les bâtiments économiques et de population, silo à grain."},
+    {"t": "Dynastie Yuan", "d": "Les deux landmarks de l'Âge III : -10 % sur toutes les unités, pagode."},
+    {"t": "Dynastie Ming", "d": "Les deux landmarks de l'Âge IV : unités uniques +20 % de dégâts."},
+    {"t": "Armées gratuites", "d": "Tour du Jiangnan : produire des unités et des bâtiments militaires dans sa zone fait gagner des armées offertes."},
+    {"t": "Ports", "d": "Ports 10 % plus rapides."}
+  ],
+  "landmarks": [
+    {"age": 2, "nom": "Tour du Jiangnan", "effet": "Dépôt d'impôts ; la production militaire dans sa zone donne des armées gratuites (jusqu'à 12).", "conseil": "Le choix militaire : casernes autour de la tour.", "reco": false},
+    {"age": 2, "nom": "Jardins de méditation", "effet": "Augmente peu à peu la valeur des gisements d'or, de pierre et des baies proches (jusqu'à +60 %).", "conseil": "Le choix économique, près de plusieurs ressources.", "reco": true},
+    {"age": 3, "nom": "Académie du mont Lu", "effet": "Impôts ramassés deux fois plus souvent, 20 % des impôts aussi en nourriture ; améliorations des officiers.", "conseil": "Indispensable pour une économie d'impôts.", "reco": true},
+    {"age": 3, "nom": "Monastère Shaolin", "effet": "Monastère unique qui produit les moines Shaolin.", "conseil": "Pour une pression militaire à l'Âge III.", "reco": false},
+    {"age": 4, "nom": "Temple du soleil", "effet": "Capacités activables : vitesse, dégâts, portée ou régénération pour certaines unités.", "conseil": "À adapter à ta composition.", "reco": false},
+    {"age": 4, "nom": "Bibliothèque de Zhu Xi", "effet": "Technologies très puissantes, mais 2 seulement ; débloque pilleurs yuan et gardes impériaux.", "conseil": "Choisis selon l'adversaire.", "reco": true},
+    {"age": 4, "nom": "Enclave de l'empereur", "tag": "Merveille", "effet": "Condition de victoire par merveille.", "conseil": "À défendre jusqu'au bout du compte à rebours.", "reco": false}
+  ],
+  "phases": [
+    {"age": 1, "prio": "Supervision, premier landmark", "focus": "Économie"},
+    {"age": 2, "prio": "Dynastie Song ou gardes du palais", "focus": "Éco ou pression"},
+    {"age": 3, "prio": "Académie du mont Lu, grenadiers", "focus": "Impôts et armée"},
+    {"age": 4, "prio": "Bibliothèque, dynastie Ming", "focus": "Conclure"}
+  ],
+  "matchups": [
+    {"type": "Agression précoce", "ex": ["francais", "jeanne", "rus"], "eval": "=", "comment": "Gardes du palais et lanciers, défenses à couleuvrine, construction rapide."},
+    {"type": "Raideurs", "ex": ["mongols", "horde-or", "maliens"], "eval": "-", "comment": "Ils visent tes officiers et tes bâtiments isolés : base compacte, officiers à l'abri."},
+    {"type": "Civs patientes", "ex": ["abbassides", "delhi", "chinois"], "eval": "+", "comment": "Tes pics arrivent plus tôt : frappe à l'Âge II ou III."},
+    {"type": "Infanterie lourde anti-armure", "ex": ["sengoku", "japonais"], "eval": "-", "comment": "Chu ko nu et grenadiers à distance, éviter la mêlée frontale."},
+    {"type": "Artillerie de fin de partie", "ex": ["ottomans", "byzantins"], "eval": "=", "comment": "Pilleurs yuan sur l'économie, nids d'abeilles sur les masses."}
+  ],
+  "tips": [
+    {"t": "Un officier ne reste jamais inactif", "d": "Impôts ou supervision, toujours."},
+    {"t": "Regroupe tes bâtiments", "d": "Les officiers ramassent plus vite et sont plus faciles à protéger."},
+    {"t": "Construis sans compter", "d": "Avec +100 % de vitesse, un bâtiment de production en plus se pose en quelques secondes."},
+    {"t": "Bibliothèque de Zhu Xi : décide avant de construire", "d": "Deux technologies seulement."},
+    {"t": "Pense aux villages", "d": "+40 population chacun, trois maximum, bien moins cher que des maisons."}
+  ],
+  "bo": [
+    {"id": "song-eco", "nom": "Dynastie Song et économie", "niveau": 2, "but": "eco", "objectif": "Les deux landmarks de l'Âge II pour des bâtiments économiques moins chers.", "quand": "la partie est calme au Féodal et que tu veux la meilleure économie.", "plan": [
+      {"age": 1, "items": ["Officier impérial en supervision, premier landmark (à -15 % grâce aux Tang)"]},
+      {"age": 2, "items": ["Second landmark, dynastie Song, silos à grain, villages pour la population"]},
+      {"age": 3, "items": ["Académie du mont Lu, deuxième forum"]}
+    ]},
+    {"id": "gardes-palais", "nom": "Gardes du palais à l'Âge II", "niveau": 2, "but": "agressif", "objectif": "Profiter d'une infanterie lourde rapide avant l'adversaire.", "quand": "l'adversaire est une civ patiente qui veut booster.", "plan": [
+      {"age": 2, "items": ["Tour du Jiangnan, casernes dans sa zone, gardes du palais primitifs et chu ko nu", "Les armées gratuites de la tour entretiennent la pression"]}
+    ]},
+    {"id": "ming", "nom": "Dynastie Ming", "niveau": 3, "but": "tardif", "objectif": "+20 % de dégâts sur toutes les unités uniques.", "quand": "la partie va à l'Âge IV et que tes impôts tournent.", "plan": [
+      {"age": 3, "items": ["Grenadiers précoces, Bombes à enveloppe rigide, nids d'abeilles"]},
+      {"age": 4, "items": ["Les deux landmarks, Protecteurs dynastiques, 10 000 carreaux"]}
+    ]}
+  ]
+}
