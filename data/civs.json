@@ -11,7 +11,8 @@
    "diff": 1,
    "retenir": "Chevalier royal, production accélérée, commerce.",
    "notion": "https://app.notion.com/p/35d752acd46a80c583c2ee00e1211806",
-   "fiche": true
+   "fiche": true,
+   "histoire": true
   },
   {
    "slug": "anglais",
@@ -74,7 +75,8 @@
    "diff": 2,
    "retenir": "Porte-bannières, forums Daimyo, samouraïs, choix religieux.",
    "notion": "https://app.notion.com/p/35d752acd46a80829128d552f0d0674c",
-   "fiche": true
+   "fiche": true,
+   "histoire": true
   },
   {
    "slug": "mongols",
@@ -148,7 +150,8 @@
    "diff": 2,
    "retenir": "Maison-tour, Hall de rassemblement, forêts camouflantes.",
    "notion": "https://app.notion.com/p/413752acd46a81a5892fd093975f8f96",
-   "fiche": true
+   "fiche": true,
+   "histoire": true
   },
   {
    "slug": "sengoku",
@@ -284,10 +287,6 @@
   }
  ],
  "liens": [
-  {
-   "nom": "Wiki AoE4 (Notion)",
-   "url": "https://app.notion.com/p/312752acd46a809fb7a0db4593a91bc4"
-  },
   {
    "nom": "Jeando Gaming",
    "url": "https://jeandogaming.com/fr"

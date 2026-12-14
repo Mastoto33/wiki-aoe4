@@ -8,6 +8,9 @@ const sw = fs.readFileSync(new URL('../sw.js', import.meta.url), 'utf8');
 for (const c of civs) {
   if (c.base && !slugs.has(c.base)) errs.push(`${c.slug} : base inconnue ${c.base}`);
   if (![1, 2, 3].includes(c.diff)) errs.push(`${c.slug} : difficulté invalide`);
+  if (!fs.existsSync(new URL(`../data/db/${c.slug}.json`, import.meta.url))) errs.push(`${c.slug} : base de données absente (python3 tools/build_db.py)`);
+  if (!fs.existsSync(new URL(`../img/db/${c.slug}.webp`, import.meta.url))) errs.push(`${c.slug} : sprite absent`);
+  if (c.histoire && !fs.existsSync(new URL(`../data/histoire/${c.slug}.md`, import.meta.url))) errs.push(`${c.slug} : histoire absente`);
   if (!c.fiche) continue;
   const p = `data/fiches/${c.slug}.json`;
   if (!sw.includes(p)) errs.push(`${p} absent de sw.js`);

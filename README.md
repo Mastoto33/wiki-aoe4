@@ -1,12 +1,11 @@
 # Codex AoE IV
 
-Le compagnon de partie du **Wiki AoE4** (Notion) : une web app installable pour avoir la fiche d'une civ en deux secondes, suivre un build order étape par étape pendant la partie, et préparer un matchup.
-
-Notion reste la source : l'histoire complète, les focus et les pages détaillées y sont. L'app en reprend l'essentiel pour jouer.
+Le compagnon de partie tiré du **Wiki AoE4** : une web app installable pour avoir la fiche d'une civ en deux secondes, suivre un build order étape par étape pendant la partie, préparer un matchup et consulter toutes les unités et tous les bâtiments du jeu. Tout le contenu est dans l'app, sans renvoi vers Notion.
 
 ## Ce que fait l'app
 
-- **Civilisations** : les 25 civs (14 principales, 11 variantes), filtrables par origine, difficulté officielle et type. Les civs avec une **fiche** ont tout dans l'app (forces/faiblesses, unités, bonus, landmarks, stratégie par âge, matchups, pro tips, histoire résumée) ; les autres affichent le style de jeu, comment les affronter et le lien Notion.
+- **Civilisations** : les 25 civs (14 principales, 11 variantes), filtrables par origine, difficulté officielle et type. Les civs avec une **fiche** ont tout dans l'app (forces/faiblesses, unités, bonus, landmarks, stratégie par âge, matchups, pro tips, histoire complète avec frise des âges) ; les autres affichent le résumé et les bonus officiels du jeu, le style de jeu et comment les affronter.
+- **Base de données** : unités, bâtiments et technologies des 25 civs avec noms officiels FR, coûts, PV, armures, armes et bonus par âge, producteurs.
 - **Build orders** : des builds *pas à pas* (étapes, population, répartition des villageois Nourriture/Bois/Or/Pierre) et des *plans de jeu* par âge.
 - **Mode partie** : plein écran, une étape à la fois, en gros. Espace ou → pour avancer, ← pour revenir, C pour le chrono, Échap pour quitter. Sur mobile, gros boutons et écran qui reste allumé.
 - **Matchups** : « je joue X contre Y » → le conseil de ta fiche + le plan adverse, la menace, quoi jouer et comment.
@@ -22,6 +21,9 @@ index.html            styles + squelette
 app.js                routeur et vues (aucune dépendance)
 data/civs.json        liste des civs (métadonnées tirées des bases Notion)
 data/fiches/*.json    fiches complètes (une par civ)
+data/histoire/*.md    histoire et focus historiques (Markdown simple, blocs :::frise et :::info)
+data/db/*.json        base de données du jeu, générée par tools/build_db.py depuis aoe4world/data
+img/db/*.webp         planches d'icônes (une par civ)
 data/matchups.json    fiche « Quoi jouer contre qui ? »
 data/guides.json      section « Bien jouer »
 tools/check.mjs       vérifie les données (node tools/check.mjs)
@@ -47,4 +49,4 @@ Voir [SETUP.md](SETUP.md) pour la mise en ligne.
 
 ---
 
-_Age of Empires IV © Microsoft Corporation. Les drapeaux des civilisations (img/flags, repris d'[AoE4 World Explorer](https://github.com/aoe4world/explorer)) sont utilisés selon les [Game Content Usage Rules](https://www.xbox.com/en-US/developers/rules) de Microsoft. Projet non commercial, non affilié à Microsoft._
+_Age of Empires IV © Microsoft Corporation. Les drapeaux (img/flags, repris d'[AoE4 World Explorer](https://github.com/aoe4world/explorer)), les icônes et les données de jeu (img/db, data/db, tirées d'[aoe4world/data](https://github.com/aoe4world/data), licence MIT) sont utilisés selon les [Game Content Usage Rules](https://www.xbox.com/en-US/developers/rules) de Microsoft. Projet non commercial, non affilié à Microsoft._

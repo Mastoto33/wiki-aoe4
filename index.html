@@ -51,7 +51,7 @@ h1,.display{font-family:var(--display);font-weight:700;letter-spacing:-.01em}
 /* ===== Structure ===== */
 .side{position:fixed;inset:0 auto 0 0;width:var(--side);background:var(--panel);border-right:1px solid var(--line);display:flex;flex-direction:column;padding:18px 14px;gap:14px;overflow-y:auto;z-index:20}
 .brand{display:flex;align-items:center;gap:10px;text-decoration:none;padding:2px 6px}
-.brand img{width:28px;height:28px;flex:none;border-radius:6px}
+.brand .logo{width:30px;height:30px;flex:none}
 .brand b{font-size:15px;font-weight:600;color:var(--ink)}
 .brand small{display:block;font-size:12px;color:var(--muted)}
 .search{position:relative}
@@ -74,7 +74,7 @@ h1,.display{font-family:var(--display);font-weight:700;letter-spacing:-.01em}
 .side .foot a:hover{color:var(--ink);background:var(--raise)}
 .main{margin-left:var(--side);min-height:100vh}
 .wrap{max-width:1180px;margin:0 auto;padding:28px 36px 60px}
-.topbar,.tabbar{display:none}
+.topbar,.tabbar{display:none} .ns{display:none}
 
 /* ===== Éléments ===== */
 .card{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:16px 18px}
@@ -91,7 +91,11 @@ h1,.display{font-family:var(--display);font-weight:700;letter-spacing:-.01em}
 .btn.primary{background:var(--accent);border-color:var(--accent);color:var(--accent-ink)}
 .btn.sm{padding:6px 11px;font-size:13.5px}
 .btn svg{width:17px;height:17px}
-.stars{white-space:nowrap;font-size:13px;letter-spacing:1px}
+.stars{white-space:nowrap;display:inline-flex;gap:1px;color:#D9A515;vertical-align:middle}
+.stars svg{width:15px;height:15px}
+.stars .off{color:var(--line)}
+.h-ic{width:20px;height:20px;vertical-align:-3px;margin-right:6px;color:var(--muted)}
+.h-ic.good{color:var(--good)} .h-ic.bad{color:var(--bad)}
 .sec-title{display:flex;align-items:baseline;justify-content:space-between;gap:12px;margin:30px 0 12px}
 .sec-title h2{font-size:20px;font-weight:600}
 .sec-title a{font-size:13.5px;color:var(--muted);text-decoration:none;font-weight:500}
@@ -117,6 +121,65 @@ h1,.display{font-family:var(--display);font-weight:700;letter-spacing:-.01em}
 .cover + .civhead .flag.lg{box-shadow:0 0 0 4px var(--bg),0 2px 10px rgba(15,15,15,.15)}
 .flagstrip{display:grid;grid-template-columns:repeat(25,1fr);gap:0;margin-top:-28px;margin-bottom:22px;height:64px;overflow:hidden}
 .flagstrip img{width:100%;height:100%;object-fit:cover;display:block}
+/* Galerie façon Notion */
+.blist{margin:6px 0 0;padding-left:18px;font-size:14px}.blist li{margin:3px 0}
+.uql{display:flex;flex-direction:column;gap:6px}.uql .dbi{padding:6px 8px}
+.tabs.sub{margin:4px 0 6px;border-bottom:0}.tabs.sub a{font-size:13.5px}
+.gallery{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:14px}
+.gcard{display:flex;flex-direction:column;border:1px solid var(--line);border-radius:var(--r);overflow:hidden;text-decoration:none;background:var(--card);box-shadow:0 1px 2px rgba(15,15,15,.04);transition:box-shadow .15s}
+.gcard:hover{box-shadow:0 4px 14px rgba(15,15,15,.1)}
+.gcard .gc{height:118px;background-size:cover;background-position:center;position:relative}
+.gcard .gc .dot{top:8px;right:8px}
+.gcard .gb{padding:10px 12px 12px;display:flex;flex-direction:column;gap:6px}
+.gcard .gb b{font-size:15px}
+.gcard .gb p{margin:0;font-size:13px;color:var(--muted);line-height:1.4}
+.gcard .meta{display:flex;gap:6px;align-items:center;flex-wrap:wrap}
+/* Base de données */
+.dbcivs{display:flex;gap:6px;overflow-x:auto;padding:4px 0 10px;scrollbar-width:thin}
+.dbcivs a{flex:none;display:flex;flex-direction:column;align-items:center;gap:4px;font-size:11.5px;text-decoration:none;color:var(--muted);width:66px;padding:4px;border-radius:6px}
+.dbcivs a.on{background:var(--raise);color:var(--ink);font-weight:600}
+.dbcivs img{width:52px;height:30px;object-fit:cover;border-radius:3px;box-shadow:0 0 0 1px var(--line)}
+.dbbar{display:flex;gap:10px;flex-wrap:wrap;align-items:center;margin:8px 0 16px}
+.dbbar input{flex:1;min-width:180px;background:var(--raise);border:1px solid transparent;border-radius:6px;padding:8px 10px;outline:none;font-size:15px}
+.dbbar input:focus{border-color:var(--accent);background:var(--card)}
+.dbgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:8px}
+.dbi{display:flex;gap:10px;align-items:center;padding:8px 10px;border:1px solid var(--line);border-radius:var(--r);background:var(--card);text-align:left;width:100%}
+.dbi:hover{background:var(--panel)}
+.dbi b{display:block;font-size:14px;font-weight:600;line-height:1.25}
+.dbi span{font-size:12.5px;color:var(--muted)}
+.ico{width:44px;height:44px;flex:none;border-radius:6px;background-color:#2b2a27;background-repeat:no-repeat}
+.ico.lg{width:72px;height:72px}
+.uq{display:inline-block;font-size:11px;font-weight:600;padding:0 5px;border-radius:4px;background:var(--mid-soft);color:var(--mid);margin-left:4px;vertical-align:1px}
+.costs{display:flex;gap:10px;flex-wrap:wrap;font-size:14px;font-weight:600}
+.costs span{display:inline-flex;align-items:center;gap:5px}
+.costs i{width:10px;height:10px;border-radius:50%}
+.modal{position:fixed;inset:0;z-index:90;background:rgba(15,15,15,.4);display:grid;place-items:center;padding:20px}
+.modal .box{background:var(--card);border-radius:10px;max-width:720px;width:100%;max-height:88vh;overflow:auto;box-shadow:0 20px 60px rgba(0,0,0,.3);padding:22px}
+.modal .top{display:flex;gap:14px;align-items:flex-start}
+.modal .top h2{font-size:22px}
+.modal .x{margin-left:auto}
+.desc{white-space:pre-line;font-size:14.5px;margin:14px 0}
+.stat{display:grid;grid-template-columns:repeat(auto-fill,minmax(120px,1fr));gap:8px;margin:10px 0}
+.stat div{background:var(--panel);border-radius:6px;padding:8px 10px;font-size:12.5px;color:var(--muted)}
+.stat div b{display:block;font-size:17px;color:var(--ink)}
+.wp{font-size:14px;border-top:1px solid var(--line);padding:8px 0}
+.wp em{font-style:normal;color:var(--good);font-weight:600}
+/* Contenu rédigé (histoire) */
+.md{font-size:16px;line-height:1.7;max-width:760px}
+.md h2{font-size:26px;margin:34px 0 12px}
+.md h2:first-child{margin-top:0}
+.md h3{font-size:19px;margin:26px 0 8px}
+.md p{margin:0 0 12px}
+.md ul{margin:0 0 14px;padding-left:22px}
+.md li{margin:4px 0}
+.md .callout{margin:16px 0}
+.frise{margin:18px 0 22px;border:1px solid var(--line);border-radius:var(--r);overflow:hidden}
+.frise h4{margin:0;padding:10px 16px;background:var(--panel);font-size:14px;border-bottom:1px solid var(--line)}
+.frise ol{list-style:none;margin:0;padding:6px 16px 10px 16px;position:relative}
+.frise li{display:grid;grid-template-columns:92px 1fr;gap:14px;padding:10px 0;position:relative}
+.frise li b{font-size:14px}
+.frise li small{display:block;color:var(--muted);font-size:12.5px}
+.frise li p{margin:0;font-size:15px;line-height:1.55;border-left:2px solid var(--line);padding-left:14px}
 /* Accueil */
 .hero{display:grid;grid-template-columns:1.4fr 1fr;gap:18px;align-items:stretch}
 .hero .card{padding:24px}
@@ -169,7 +232,7 @@ th{font-size:13px;color:var(--muted);font-weight:500;background:var(--panel)}
 .exs a{font-size:12.5px;text-decoration:none;padding:2px 8px;border-radius:6px;background:var(--raise)}
 .exs a:hover{color:var(--accent)}
 .callout{background:var(--callout);border-radius:var(--r);padding:14px 16px 14px 46px;font-size:14.5px;position:relative}
-.callout::before{content:"💡";position:absolute;left:16px;top:13px;font-size:17px}
+.callout::before{content:"";position:absolute;left:16px;top:15px;width:18px;height:18px;background:var(--mid);-webkit-mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2' stroke-linecap='round'%3E%3Cpath d='M9 18h6M10 21h4M12 3a6 6 0 0 0-3.5 10.9c.6.5 1 1.2 1 2V16h5v-.1c0-.8.4-1.5 1-2A6 6 0 0 0 12 3z'/%3E%3C/svg%3E") center/contain no-repeat;mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2' stroke-linecap='round'%3E%3Cpath d='M9 18h6M10 21h4M12 3a6 6 0 0 0-3.5 10.9c.6.5 1 1.2 1 2V16h5v-.1c0-.8.4-1.5 1-2A6 6 0 0 0 12 3z'/%3E%3C/svg%3E") center/contain no-repeat}
 .tip{padding:14px 16px}
 .tip b{color:var(--ink)}
 
@@ -239,7 +302,8 @@ th{font-size:13px;color:var(--muted);font-weight:500;background:var(--panel)}
   .topbar .brand b{font-size:16px}
   .topbar .search{flex:1}
   .topbar .search kbd{display:none}
-  .tabbar{display:grid;grid-template-columns:repeat(5,1fr);position:fixed;left:0;right:0;bottom:0;z-index:30;background:var(--panel);border-top:1px solid var(--line);padding:6px 4px calc(6px + env(safe-area-inset-bottom,0px))}
+  .tabbar .nl{display:none} .tabbar .ns{display:inline}
+  .tabbar{display:grid;grid-template-columns:repeat(6,1fr);position:fixed;left:0;right:0;bottom:0;z-index:30;background:var(--panel);border-top:1px solid var(--line);padding:6px 4px calc(6px + env(safe-area-inset-bottom,0px))}
   .tabbar a{display:flex;flex-direction:column;align-items:center;gap:3px;font-size:10.5px;font-weight:600;color:var(--muted);text-decoration:none;padding:4px 0}
   .tabbar a svg{width:22px;height:22px}
   .tabbar a.on{color:var(--accent)}
@@ -268,11 +332,34 @@ th{font-size:13px;color:var(--muted);font-weight:500;background:var(--panel)}
   .kv{grid-template-columns:1fr;gap:2px}
   .kv dd{margin-bottom:8px}
   .civgrid{grid-template-columns:1fr}
+  .gallery{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+  .gcard .gc{height:80px}
+  .gcard .gb p{display:none}
+  .dbgrid{grid-template-columns:1fr}
+  .modal{padding:0;place-items:end stretch}
+  .modal .box{border-radius:14px 14px 0 0;max-height:90vh}
+  .frise li{grid-template-columns:1fr;gap:4px}
 }
 </style>
 </head>
 <body>
 <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="i-db" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><ellipse cx="12" cy="5.5" rx="8" ry="3"/><path d="M4 5.5v6c0 1.7 3.6 3 8 3s8-1.3 8-3v-6M4 11.5v6c0 1.7 3.6 3 8 3s8-1.3 8-3v-6"/></symbol>
+  <symbol id="i-up" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="m8 13 4-4 4 4"/></symbol>
+  <symbol id="i-down" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="m8 11 4 4 4-4"/></symbol>
+  <symbol id="i-clock" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></symbol>
+  <symbol id="i-helmet" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 14a8 8 0 0 1 16 0v5h-6v-4h-4v4H4z"/><path d="M12 6V3M9 11h6"/></symbol>
+  <symbol id="i-gift" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l2.4 4.9 5.4.8-3.9 3.8.9 5.4L12 15.4l-4.8 2.5.9-5.4L4.2 8.7l5.4-.8z"/><path d="M6 21h12"/></symbol>
+  <symbol id="i-bulb" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M9 18h6M10 21h4M12 3a6 6 0 0 0-3.5 10.9c.6.5 1 1.2 1 2V16h5v-.1c0-.8.4-1.5 1-2A6 6 0 0 0 12 3z"/></symbol>
+  <symbol id="i-compass" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="m15.5 8.5-2 5-5 2 2-5z"/></symbol>
+  <symbol id="i-castle" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 21V9h3V6h2v3h2V4h2v5h2V6h2v3h3v12z"/><path d="M10 21v-4a2 2 0 0 1 4 0v4"/></symbol>
+  <symbol id="i-scroll" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M6 4h11a2 2 0 0 1 2 2v12a2 2 0 0 1-2 2H8a2 2 0 0 1-2-2zM6 4a2 2 0 0 0-2 2v2h2M10 9h6M10 13h6M10 17h3"/></symbol>
+  <symbol id="i-target" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/><circle cx="12" cy="12" r="1.2" fill="currentColor"/></symbol>
+  <symbol id="i-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></symbol>
+  <symbol id="i-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z"/></symbol>
+  <symbol id="i-starf" viewBox="0 0 24 24"><path fill="currentColor" d="m12 2.8 2.8 5.7 6.3.9-4.6 4.4 1.1 6.3L12 17.1l-5.6 3 1.1-6.3L2.9 9.4l6.3-.9z"/></symbol>
+  <symbol id="i-logo" viewBox="0 0 64 64"><path d="M32 4 56 13v17c0 15.5-10.3 25.7-24 30C18.3 55.7 8 45.5 8 30V13z" fill="#37352F"/><path d="M32 9.5 51 16.6V30c0 12.4-8 20.8-19 24.6C21 50.8 13 42.4 13 30V16.6z" fill="none" stroke="#C9A85A" stroke-width="1.6"/><path d="M19 22h5v20h-5zM26.5 22h5.4l4.6 14.6L41.1 22h5.4l-7.4 20h-5.2z" fill="#FFFFFF"/></symbol>
+  <symbol id="i-info" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><path d="M12 11v6M12 7.5v.5"/></symbol>
   <symbol id="i-home" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 10.5 12 3l9 7.5V20a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1z"/></symbol>
   <symbol id="i-civs" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 21V4M5 4h11l-2 4 2 4H5"/></symbol>
   <symbol id="i-bo" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M9 6h11M9 12h11M9 18h11"/><circle cx="4.5" cy="6" r="1.2"/><circle cx="4.5" cy="12" r="1.2"/><circle cx="4.5" cy="18" r="1.2"/></symbol>
@@ -286,7 +373,7 @@ th{font-size:13px;color:var(--muted);font-weight:500;background:var(--panel)}
 </svg>
 
 <aside class="side">
-  <a class="brand" href="#/"><img src="favicon.svg" alt="" width="34" height="34"><span><b>Codex AoE IV</b><small>Compagnon de partie</small></span></a>
+  <a class="brand" href="#/"><svg class="logo" viewBox="0 0 64 64" aria-hidden="true"><use href="#i-logo"/></svg><span><b>Codex AoE IV</b><small>Compagnon de partie</small></span></a>
   <div class="search" data-search><input type="search" placeholder="Chercher une civ…" aria-label="Chercher une civilisation" autocomplete="off"><kbd>/</kbd></div>
   <nav class="nav" data-nav></nav>
   <div data-mine></div>
@@ -294,7 +381,7 @@ th{font-size:13px;color:var(--muted);font-weight:500;background:var(--panel)}
 </aside>
 
 <header class="topbar">
-  <a class="brand" href="#/"><img src="favicon.svg" alt="" width="34" height="34"><b>Codex</b></a>
+  <a class="brand" href="#/"><svg class="logo" viewBox="0 0 64 64" aria-hidden="true"><use href="#i-logo"/></svg><b>Codex</b></a>
   <div class="search" data-search><input type="search" placeholder="Chercher une civ…" aria-label="Chercher une civilisation" autocomplete="off"></div>
 </header>
 
