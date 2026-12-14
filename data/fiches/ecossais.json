@@ -1,0 +1,102 @@
+{
+  "slug": "ecossais",
+  "citation": "Tenir le terrain, encaisser, et frapper depuis la forêt.",
+  "intro": "Civilisation d'infanterie, de défense et d'embuscades, construite autour de la patience : bétail des Highlands et viviers du Kirkman font grossir l'éco sans précipitation, le Hall de rassemblement lève des renforts quand il le faut, et le choix Lowlands/Highlands à chaque âge façonne la partie.",
+  "variantes": [],
+  "histoire": {
+    "titre": "Deux Écosse en une (843–1707)",
+    "resume": "Fusion des Pictes et des Scots sous Kenneth MacAlpin, guerres d'indépendance contre l'Angleterre (Wallace au pont de Stirling en 1297, Robert Bruce à Bannockburn en 1314, Déclaration d'Arbroath en 1320), et la dualité Highlands claniques / Lowlands commerçantes qui structure toute la civ.",
+    "saviez": "Le schiltron, mur de piques vainqueur à Stirling, a été décimé à Falkirk (1298) par les archers anglais qui tiraient sans jamais venir au contact. En jeu aussi, l'infanterie massée craint le tir."
+  },
+  "forces": [
+    {"t": "Économie Nourriture originale", "d": "Bétail des Highlands aux baies (sans épuisement) + viviers du Kirkman (or)."},
+    {"t": "Défense native solide", "d": "Maison-tour, bonus de garnison, technos de fortification."},
+    {"t": "Flexibilité Lowlands/Highlands", "d": "Un choix de landmark à chaque âge qui oriente le style de jeu."},
+    {"t": "Embuscades en forêt", "d": "Pas de malus de vision pour l'infanterie en forêt camouflante, vitesse accrue."}
+  ],
+  "faiblesses": [
+    {"t": "Début de partie passif", "d": "Pas de bonus d'agression précoce : un rush Féodal bien fait met la pression."},
+    {"t": "Dépendance au bon choix de région", "d": "Le bonus ne paie que si le landmark correspondant est construit."},
+    {"t": "Armée gourmande en Nourriture", "d": "Le Hall de rassemblement consomme beaucoup de Nourriture."}
+  ],
+  "unites": [
+    {"nom": "Ghillie", "role": "Éclaireur unique", "cap": "Peut se camoufler en terrain découvert."},
+    {"nom": "Piquier", "role": "Infanterie de ligne", "cap": "Portée augmentée, forme le schiltron."},
+    {"nom": "Cateran", "role": "Infanterie de raid", "cap": "Bonus contre villageois et bâtiments, faible contre l'armée."},
+    {"nom": "Archer des Highlands", "role": "Tir", "cap": "Portée réduite mais dégâts accrus ; plus de Nourriture, moins de Bois."},
+    {"nom": "Gallowglass", "role": "Infanterie lourde", "cap": "Encaisse les charges, dégâts de zone."},
+    {"nom": "Border Reiver", "role": "Cavalerie légère à poudre", "cap": "Excellente contre la cavalerie à distance, torche les bâtiments."}
+  ],
+  "bonus": [
+    {"t": "Maison-tour", "d": "Avant-poste amélioré : +15 pop, produit le bétail, garnison 8 unités + 2 vaches."},
+    {"t": "Bétail des Highlands", "d": "30 N/min aux baies sans les épuiser ; plus de capacité à chaque landmark Highlands."},
+    {"t": "Embuscades des Highlands", "d": "Pas de malus de vision en forêt camouflante, +10 % vitesse."},
+    {"t": "Hall de rassemblement", "d": "Lève des troupes contre de la Nourriture ; technos Lowlands/Highlands moins chères."},
+    {"t": "Viviers monastiques", "d": "Le Kirkman génère de l'or, boosté par les landmarks Lowlands."}
+  ],
+  "landmarks": [
+    {"age": 2, "nom": "Pierre du Destin", "tag": "Lowlands", "effet": "Rembourse 30 % du coût des bâtiments proches en or ; Kirkman plus tôt.", "conseil": "Pour accélérer la montée éco.", "reco": true},
+    {"age": 2, "nom": "Abbaye d'Iona", "tag": "Highlands", "effet": "Relique de saint : soin de zone, +135 % de vitesse dans le bâtiment où tu la mets.", "conseil": "Pour accélérer techs ou production."},
+    {"age": 3, "nom": "Porte de Snowdoun", "tag": "Lowlands", "effet": "Produit gratuitement l'infanterie choisie.", "conseil": "Production gratuite en jeu patient.", "reco": true},
+    {"age": 3, "nom": "Tour de Skye", "tag": "Highlands", "effet": "Maison-tour qui crée une forêt camouflante (+15 % dégâts infanterie dedans).", "conseil": "Pour jouer la guérilla."},
+    {"age": 4, "nom": "Dhùn Èideann", "tag": "Lowlands", "effet": "Canons « Sept Sœurs », siège à poudre −100 or, +1 portée.", "conseil": "Sous pression ou pour du siège."},
+    {"age": 4, "nom": "Belvédère des Trois Lochs", "tag": "Highlands", "effet": "+3 charges de rassemblement, +75 % d'unités reçues.", "conseil": "Dernier boost de rassemblement."}
+  ],
+  "phases": [
+    {"age": 1, "prio": "Premier bétail, maison-tour, choix du landmark Féodal", "focus": "Installation"},
+    {"age": 2, "prio": "Bétail et viviers, maisons-tours, premières structures autour du Hall", "focus": "Croissance patiente"},
+    {"age": 3, "prio": "Snowdoun ou Skye selon le plan, cœur d'armée Gallowglass/Cateran", "focus": "Montée en puissance"},
+    {"age": 4, "prio": "Dhùn Èideann ou Belvédère, exploiter le niveau du Hall", "focus": "Écrasement patient"}
+  ],
+  "matchups": [
+    {"type": "Civs à archers", "ex": ["anglais", "lancastre"], "eval": "-", "comment": "Les arcs longs punissent le schiltron immobile : varie les angles, Caterans sur leurs villageois."},
+    {"type": "Cavalerie lourde précoce", "ex": ["francais", "jeanne", "rus", "templiers"], "eval": "=", "comment": "Maisons-tours et piquiers tiennent les premières charges ; protège le bétail."},
+    {"type": "Civs très mobiles", "ex": ["mongols", "horde-or"], "eval": "-", "comment": "Vaches en garnison, maisons-tours sur les zones de récolte."},
+    {"type": "Civs patientes", "ex": ["chinois", "abbassides", "saint-empire", "japonais"], "eval": "=", "comment": "Partie longue : celui qui développe le mieux son éco prend l'avantage."},
+    {"type": "Éléphants et siège lourd", "ex": ["delhi", "tughluq", "ottomans"], "eval": "-", "comment": "Ils finissent par percer les maisons-tours : ne reste pas passif."},
+    {"type": "Armées coûteuses", "ex": ["byzantins", "ordre-dragon"], "eval": "+", "comment": "Ta défense tient la durée face à des unités chères à remplacer."},
+    {"type": "Embuscade et raid", "ex": ["maliens", "vikings"], "eval": "=", "comment": "Ghillie et maisons-tours pour voir venir, forêts camouflantes pour répondre."}
+  ],
+  "tips": [
+    {"t": "Protège ton bétail", "d": "Garde les vaches près d'une maison-tour pour les mettre en garnison en cas de raid."},
+    {"t": "Pas tout sur un schiltron", "d": "L'infanterie massée craint le tir : varie les angles."},
+    {"t": "Monte les paliers du Hall", "d": "3, 6 puis 10 structures autour : rassemblements moins chers et plus efficaces."},
+    {"t": "Utilise la Tour de Skye", "d": "Les forêts camouflantes servent à harceler, pas juste à défendre."},
+    {"t": "Les viviers se déplacent", "d": "Repositionne-les si la zone devient dangereuse."}
+  ],
+  "bo": [
+    {
+      "id": "turtle-lowlands",
+      "nom": "Turtle économique Lowlands",
+      "niveau": 2,
+      "objectif": "Développer bétail et viviers derrière des maisons-tours, en misant sur les landmarks Lowlands.",
+      "plan": [
+        {"age": 1, "items": ["Jeu standard, premier bétail sur un buisson de baies proche d'une maison-tour"]},
+        {"age": 2, "items": ["Landmark : Pierre du Destin (remboursement en or, Kirkman plus tôt)", "Multiplier maisons-tours et viviers en sécurité"]},
+        {"age": 3, "items": ["Landmark : Porte de Snowdoun pour l'infanterie gratuite"]}
+      ]
+    },
+    {
+      "id": "embuscade-highlands",
+      "nom": "Embuscade Highlands",
+      "niveau": 3,
+      "objectif": "La Tour de Skye transforme la carte en terrain d'embuscade.",
+      "plan": [
+        {"age": 2, "items": ["Landmark : Abbaye d'Iona pour accélérer techs et production"]},
+        {"age": 3, "items": ["Landmark : Tour de Skye, forêts camouflantes sur les axes clés", "Caterans et Gallowglass qui frappent depuis les forêts"]},
+        {"age": 4, "items": ["Belvédère des Trois Lochs, harcèlement depuis les zones camouflées"]}
+      ]
+    },
+    {
+      "id": "hall-intensif",
+      "nom": "Hall de rassemblement intensif",
+      "niveau": 2,
+      "objectif": "Plusieurs bâtiments militaires autour du Hall pour lever vite des armées complètes.",
+      "plan": [
+        {"age": 2, "items": ["3 structures militaires autour du Hall (niveau 1)"]},
+        {"age": 3, "items": ["Pousser à 6 puis 10 structures (niveaux 2 et 3)", "Rassembler piquiers, Caterans ou archers selon le besoin"]},
+        {"age": 4, "items": ["Belvédère des Trois Lochs pour les charges en plus"]}
+      ]
+    }
+  ]
+}
