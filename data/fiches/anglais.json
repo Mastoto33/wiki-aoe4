@@ -1,0 +1,357 @@
+{
+  "slug": "anglais",
+  "citation": "Un mur de flèches est plus sûr qu'un mur de pierre.",
+  "intro": "Civilisation d'archers, de défenses solides et d'économie agricole. Probablement la plus simple du jeu : des fermes moitié prix qui nourrissent la base sans s'aventurer sur la carte, des bâtiments défensifs qui accélèrent les tirs des unités proches, et l'archer long comme unité à tout faire. Parfaite pour débuter, solide à tous les niveaux.",
+  "variantes": [
+    "lancastre"
+  ],
+  "histoire": {
+    "titre": "L'archer, le château et la naissance d'une nation (1066-1509)",
+    "resume": "De la conquête normande (Hastings, 1066) aux Tudors : un royaume qui se construit dans la violence féodale, limite son roi avec la Magna Carta (1215), invente une doctrine défensive fortifications + longbow pendant la guerre de Cent Ans (Crécy, Azincourt), puis se déchire dans la guerre des Deux-Roses jusqu'à Bosworth (1485).",
+    "saviez": "Le longbow, qui pouvait dépasser 70 kg de traction, déformait le squelette des archers : on le voit encore sur les ossements de l'épave du Mary Rose, navire d'Henri VIII."
+  },
+  "forces": [
+    {
+      "t": "Archers longs",
+      "d": "+2 de portée et +1 de dégâts par rapport à l'archer classique, avec des pieux qui brisent les charges de cavalerie : ils décident de la distance du combat."
+    },
+    {
+      "t": "Réseau de châteaux",
+      "d": "Forums, avant-postes, tours et donjons donnent +20 % de vitesse d'attaque aux unités proches quand un ennemi est à portée (+30 % avec Réseau de citadelles)."
+    },
+    {
+      "t": "Économie agricole",
+      "d": "Fermes 50 % moins chères, récolte accélérée près d'un moulin (+20/25/30/30 % selon l'âge) : une nourriture stable et protégée."
+    },
+    {
+      "t": "Hommes d'armes dès l'Âge I",
+      "d": "Homme d'armes d'avant-garde disponible tout de suite, produit 40 % plus vite."
+    },
+    {
+      "t": "Une base qui se défend seule",
+      "d": "Villageois à l'arc court, forum principal avec une flèche de plus, donjons qui produisent toutes les unités militaires."
+    }
+  ],
+  "faiblesses": [
+    {
+      "t": "Mobilité faible",
+      "d": "Pas de cavalerie unique, une armée lente : un adversaire qui attaque sur plusieurs fronts t'épuise en allers-retours."
+    },
+    {
+      "t": "Dépendance au positionnement",
+      "d": "Loin des bâtiments et sans protection, les archers longs se font balayer par la cavalerie légère."
+    },
+    {
+      "t": "Plan de jeu lisible",
+      "d": "Tout le monde sait qu'un Anglais veut des archers et des fortifications : l'adversaire prépare cavaliers et siège."
+    },
+    {
+      "t": "Transitions lentes",
+      "d": "Basculer vers une armée de cavalerie ou d'artillerie agressive prend plus de temps qu'ailleurs."
+    }
+  ],
+  "unites": [
+    {
+      "nom": "Fantassin à arc long",
+      "role": "Archer longue portée, Âge II",
+      "cap": "40 N, 50 B. +2 de portée, +1 de dégâts ; pieux contre la cavalerie ; Volée de flèches à l'Âge IV."
+    },
+    {
+      "nom": "Homme d'armes d'avant-garde",
+      "role": "Infanterie lourde, Âge I",
+      "cap": "Disponible dès l'Âge I, produit 40 % plus vite ; allume des feux de camp."
+    },
+    {
+      "nom": "Roi",
+      "role": "Cavalerie lourde de soutien, Âge II",
+      "cap": "100 N, 100 O. Couronné à l'Abbaye des rois ; soigne les unités proches."
+    },
+    {
+      "nom": "Fantassin de Wynguard",
+      "role": "Infanterie lourde d'élite, Âge IV",
+      "cap": "Santé et armure à distance élevées ; produit en bataillon au Palais de Wynguard."
+    },
+    {
+      "nom": "Garde de Wynguard",
+      "role": "Archer long d'élite, Âge IV",
+      "cap": "Portée et dégâts supérieurs ; produit en bataillon au Palais de Wynguard."
+    }
+  ],
+  "bonus": [
+    {
+      "t": "Réseau de châteaux",
+      "d": "+20 % de vitesse d'attaque pour les unités proches d'un forum, avant-poste, tour ou donjon quand un ennemi est à portée ; +30 % avec Réseau de citadelles."
+    },
+    {
+      "t": "Île d'agriculture",
+      "d": "Fermes -50 % ; récolte +20/25/30/30 % sous l'influence d'un moulin ; avec Enclos (Âge IV), +1 or toutes les 6 s par fermier."
+    },
+    {
+      "t": "Appel aux armes",
+      "d": "Homme d'armes d'avant-garde dès l'Âge I, hommes d'armes produits 40 % plus vite."
+    },
+    {
+      "t": "Byrig défensif",
+      "d": "Le forum principal tire une flèche supplémentaire, les villageois attaquent à l'arc court."
+    },
+    {
+      "t": "Production aux donjons",
+      "d": "Les donjons produisent toutes les unités militaires."
+    },
+    {
+      "t": "Forêt royale (feux de camp)",
+      "d": "Éclaireurs et hommes d'armes allument des feux : +30 % de vision et +15 % de chasse autour (patch 17.1)."
+    },
+    {
+      "t": "Chantier naval",
+      "d": "Navires 10 % moins chers."
+    }
+  ],
+  "landmarks": [
+    {
+      "age": 2,
+      "nom": "Salle de conseil",
+      "effet": "Camp de tir qui produit 100 % plus vite ; unités produites ici 10 % moins chères (patch 17.1).",
+      "conseil": "Le choix standard en 1v1 : des archers longs tout de suite.",
+      "reco": true
+    },
+    {
+      "age": 2,
+      "nom": "Abbaye des rois",
+      "effet": "Soigne les unités alliées proches hors combat ; permet de couronner un Roi, le premier est gratuit.",
+      "conseil": "Pour harceler avec le Roi ou tenir face à des escarmouches répétées.",
+      "reco": false
+    },
+    {
+      "age": 3,
+      "nom": "Palais du roi",
+      "effet": "Sert de forum ; produit les villageois 10 % plus vite.",
+      "conseil": "Un forum de plus pour grossir quand la carte est calme.",
+      "reco": true
+    },
+    {
+      "age": 3,
+      "nom": "La tour blanche",
+      "effet": "Sert de donjon avec tous ses bonus et technologies ; fonctionne 75 % plus vite.",
+      "conseil": "Sous pression, pour verrouiller une position et produire sur place.",
+      "reco": false
+    },
+    {
+      "age": 4,
+      "nom": "Palais du Berkshire",
+      "effet": "Donjon à santé accrue, flèches incendiaires, portée de 14,5 cases pour toutes ses armes.",
+      "conseil": "Pour défendre : une position presque impossible à approcher.",
+      "reco": false
+    },
+    {
+      "age": 4,
+      "nom": "Palais de Wynguard",
+      "effet": "Produit 4 bataillons : armée de Wynguard, gardes, pillards et fantassins de Wynguard.",
+      "conseil": "Pour attaquer : des armées complètes en une seule commande.",
+      "reco": true
+    },
+    {
+      "age": 4,
+      "nom": "Cathédrale Saint-Thomas",
+      "tag": "Merveille",
+      "effet": "Condition de victoire par merveille.",
+      "conseil": "À défendre jusqu'au bout du compte à rebours.",
+      "reco": false
+    }
+  ],
+  "phases": [
+    {
+      "age": 1,
+      "prio": "Économie propre, homme d'armes d'avant-garde si besoin, passage rapide",
+      "focus": "Installation"
+    },
+    {
+      "age": 2,
+      "prio": "Salle de conseil, archers longs, premières fermes, 2e forum",
+      "focus": "Contrôle de la carte"
+    },
+    {
+      "age": 3,
+      "prio": "Fermes en masse, Réseau de citadelles, hommes d'armes et trébuchets",
+      "focus": "Croissance et positions"
+    },
+    {
+      "age": 4,
+      "prio": "Bataillons de Wynguard ou Palais du Berkshire, Enclos, avancée fortifiée",
+      "focus": "Écrasement patient"
+    }
+  ],
+  "matchups": [
+    {
+      "type": "Cavalerie lourde précoce",
+      "ex": [
+        "francais",
+        "jeanne",
+        "rus",
+        "templiers"
+      ],
+      "eval": "-",
+      "comment": "Lanciers et pieux devant les archers longs, combats près des tours, palissades tôt."
+    },
+    {
+      "type": "Civs très mobiles",
+      "ex": [
+        "mongols",
+        "horde-or"
+      ],
+      "eval": "-",
+      "comment": "Ne pas les poursuivre : défense en profondeur, tours sur les zones de récolte."
+    },
+    {
+      "type": "Infanterie lourde",
+      "ex": [
+        "saint-empire",
+        "ordre-dragon",
+        "japonais"
+      ],
+      "eval": "=",
+      "comment": "Les flèches rebondissent sur l'armure : arbalétriers, hommes d'armes et trébuchets en complément."
+    },
+    {
+      "type": "Économies lentes à démarrer",
+      "ex": [
+        "delhi",
+        "tughluq",
+        "chinois",
+        "abbassides"
+      ],
+      "eval": "+",
+      "comment": "Pression aux archers longs dès le Féodal, avant que leur machine soit lancée."
+    },
+    {
+      "type": "Infanterie légère de raid",
+      "ex": [
+        "vikings",
+        "maliens",
+        "ecossais"
+      ],
+      "eval": "=",
+      "comment": "Les archers longs sont efficaces contre l'infanterie sans armure ; surveiller les embuscades."
+    },
+    {
+      "type": "Artillerie de fin de partie",
+      "ex": [
+        "ottomans",
+        "zhu-xi"
+      ],
+      "eval": "=",
+      "comment": "Ne pas laisser s'installer un duel de siège : trébuchets tôt, pression sur l'économie."
+    },
+    {
+      "type": "Miroir",
+      "ex": [
+        "anglais",
+        "lancastre"
+      ],
+      "eval": "=",
+      "comment": "Duel d'archers : la portée, les pieux et le Réseau de châteaux font la différence."
+    }
+  ],
+  "tips": [
+    {
+      "t": "Bats-toi près de tes bâtiments",
+      "d": "Tours et donjons activent le Réseau de châteaux : force les combats dans cette zone."
+    },
+    {
+      "t": "Pieux avant le combat",
+      "d": "Pose les pieux des archers longs avant l'arrivée de la cavalerie, pas pendant."
+    },
+    {
+      "t": "Fermes ni trop tôt ni trop tard",
+      "d": "Quand moutons et baies déclinent, et toujours autour d'un moulin."
+    },
+    {
+      "t": "Trébuchets avant bombardes",
+      "d": "Le siège longue portée fait tomber les donjons adverses sans exposer ton armée."
+    },
+    {
+      "t": "Pas tout en archers en fin de partie",
+      "d": "Si l'adversaire empile l'armure, plus d'hommes d'armes et de siège, archers longs en soutien."
+    },
+    {
+      "t": "Choisis ton terrain",
+      "d": "Un Anglais qui subit les combats loin de ses bâtiments perd tous les avantages de sa civ."
+    }
+  ],
+  "bo": [
+    {
+      "id": "archers-feodal",
+      "nom": "Archers longs à l'Âge II",
+      "niveau": 1,
+      "but": "agressif",
+      "objectif": "Passer vite à l'Âge II avec la Salle de conseil et prendre le contrôle de la carte aux archers longs.",
+      "quand": "tu débutes, ou contre une civ lente à démarrer (Delhi, Chinois, Abbassides).",
+      "plan": [
+        {
+          "age": 1,
+          "items": [
+            "Économie standard sur les moutons, puis or pour le passage d'âge",
+            "Un ou deux hommes d'armes d'avant-garde si l'adversaire est agressif"
+          ]
+        },
+        {
+          "age": 2,
+          "items": [
+            "Salle de conseil, production continue d'archers longs",
+            "Lanciers en protection contre la cavalerie, pieux avant chaque combat",
+            "Viser les villageois sur le bois et l'or, pas les bâtiments"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "deux-forums",
+      "nom": "Croissance agricole à deux forums",
+      "niveau": 2,
+      "but": "eco",
+      "objectif": "Profiter des fermes moitié prix pour une économie que l'adversaire ne peut pas harceler.",
+      "quand": "la carte est fermée ou l'adversaire joue lui-même l'économie.",
+      "plan": [
+        {
+          "age": 2,
+          "items": [
+            "Salle de conseil ou Abbaye des rois",
+            "2e forum, fermes autour des moulins dès que les moutons s'épuisent",
+            "Tours et avant-postes près des ressources pour le Réseau de châteaux"
+          ]
+        },
+        {
+          "age": 3,
+          "items": [
+            "Palais du roi (3e point de production de villageois)",
+            "Archers longs, hommes d'armes, premiers trébuchets"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "avancee-fortifiee",
+      "nom": "Avancée fortifiée en fin de partie",
+      "niveau": 3,
+      "but": "tardif",
+      "objectif": "Avancer en construisant, pour que chaque combat se déroule sous le Réseau de châteaux.",
+      "quand": "la partie s'allonge contre une civ défensive ou à artillerie.",
+      "plan": [
+        {
+          "age": 3,
+          "items": [
+            "La tour blanche posée en avant, Réseau de citadelles (+30 %)",
+            "Donjons et tours de plus en plus près de la base adverse"
+          ]
+        },
+        {
+          "age": 4,
+          "items": [
+            "Palais de Wynguard pour les bataillons",
+            "Trébuchets, archers longs avec Volée de flèches, Enclos pour l'or des fermes"
+          ]
+        }
+      ]
+    }
+  ]
+}

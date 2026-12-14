@@ -24,7 +24,9 @@
       "style": "Archers + défense avancée + économie",
       "diff": 1,
       "notion": "https://app.notion.com/p/35d752acd46a80d6af61d8f43a40fbd3",
-      "dlc": "base"
+      "dlc": "base",
+      "fiche": true,
+      "histoire": true
     },
     {
       "slug": "saint-empire",
@@ -151,7 +153,9 @@
       "style": "Infanterie agressive + pillages + villageois auto via les maisons longues",
       "diff": 1,
       "notion": "https://app.notion.com/p/413752acd46a818a94bef54e35a66837",
-      "dlc": "raiders-of-the-north"
+      "dlc": "raiders-of-the-north",
+      "fiche": true,
+      "histoire": true
     },
     {
       "slug": "ecossais",

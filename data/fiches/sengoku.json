@@ -38,7 +38,7 @@
     {"nom": "Cavalerie à yari", "role": "Cavalerie légère anti-cavalerie", "cap": "Remplace le cavalier ; bonus avec le clan Takeda."}
   ],
   "bonus": [
-    {"t": "Domaines de daimyo", "d": "Hojo, Oda ou Takeda, 3 rangs chacun. Seulement 2 clans par partie (le 3e devient indisponible) et un seul domaine de rang 3. Chaque domaine accélère de 20 % la production des bâtiments militaires proches et permet un daimyo (5 maximum)."},
+    {"t": "Domaines de daimyo", "d": "Hojo, Oda ou Takeda, 3 rangs chacun. Seulement 2 clans par partie (le 3e devient indisponible) et un seul domaine de rang 3. Chaque domaine accélère de 20 % la production des bâtiments militaires proches et permet un daimyo (5 maximum). Coût depuis le patch 17.1 : 100 B 100 P, puis 200/200, puis 400/400."},
     {"t": "Clan Hojo (infanterie de mêlée)", "d": "Lames légères, Arc de samouraï, Armure flexible à croix ; bonus de clan +5 %, puis +10 % de vie, puis 1 armure déflectrice."},
     {"t": "Clan Oda (tireurs)", "d": "Higoyumi (+1 dégât aux ashigaru à yumi), Tate tanegashima (+2 portée et +2 armure à distance à l'arrêt), ozutsu en avance ; mêmes bonus de vie et d'armure déflectrice."},
     {"t": "Clan Takeda (cavalerie)", "d": "Dressage des chevaux (+5 % de vitesse), Yari amélioré (+2 anti-cavalerie), Ōdachi de samouraï monté (+3 contre l'infanterie) ; mêmes bonus de vie et d'armure déflectrice."},

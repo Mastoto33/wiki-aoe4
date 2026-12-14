@@ -4,11 +4,26 @@
   "intro": "Variante des Chinois tournée vers le cheval : jusqu'à 20 villageois à cheval qui récoltent et se déplacent bien plus vite, des prairies qui élèvent des chevaux pour renforcer et produire ta cavalerie, et des émissaires capables de soudoyer l'ennemi ou de créer des États tributaires. Joue-la si tu aimes la cavalerie, les mécaniques originales et les parties où il faut penser à plusieurs choses en même temps.",
   "variantes": [],
   "change": [
-    {"t": "Pas de dynasties ni d'officiers impériaux", "d": "L'identité repose sur les chevaux et les tributaires."},
-    {"t": "Villageois à cheval", "d": "20 maximum, en plus des villageois classiques."},
-    {"t": "Prairies et écuries de guerre", "d": "Une cavalerie renforcée et produite très vite."},
-    {"t": "Arbalète à support", "d": "Dès l'Âge II, à la place de l'espringale."},
-    {"t": "Landmarks entièrement différents", "d": "Et des emplacements Meng'an Mouke qui se défendent seuls."}
+    {
+      "t": "Pas de dynasties ni d'officiers impériaux",
+      "d": "L'identité repose sur les chevaux et les tributaires."
+    },
+    {
+      "t": "Villageois à cheval",
+      "d": "20 maximum, en plus des villageois classiques."
+    },
+    {
+      "t": "Prairies et écuries de guerre",
+      "d": "Une cavalerie renforcée et produite très vite."
+    },
+    {
+      "t": "Arbalète à support",
+      "d": "Dès l'Âge II, à la place de l'espringale."
+    },
+    {
+      "t": "Landmarks entièrement différents",
+      "d": "Et des emplacements Meng'an Mouke qui se défendent seuls."
+    }
   ],
   "histoire": {
     "titre": "Des steppes à la Chine du Nord (1115-1234)",
@@ -16,74 +31,311 @@
     "saviez": "Un peuple de cavaliers qui s'est sédentarisé sans renoncer au cheval : on le retrouve dans l'économie (villageois à cheval) comme à la guerre (pagode de fer, tribus Mohe)."
   },
   "forces": [
-    {"t": "Une économie mobile", "d": "Les villageois à cheval récoltent, construisent et se déplacent nettement plus vite : tu prends les ressources éloignées avant l'adversaire et tu fuis les raids."},
-    {"t": "Une cavalerie dopée par les prairies", "d": "Chaque cheval en prairie donne +2 vie à toute la cavalerie de mêlée et +1 à la cavalerie à distance. Les écuries de guerre proches peuvent aussi utiliser ces chevaux pour former une unité instantanément, avec 25 ressources de remise."},
-    {"t": "Une défense automatique", "d": "Les emplacements Meng'an Mouke font sortir 5 défenseurs dès qu'un ennemi approche."},
-    {"t": "Le pot-de-vin", "d": "L'émissaire retourne un groupe d'unités ennemies, qui attaquent alors tout ce qui passe."}
+    {
+      "t": "Une économie mobile",
+      "d": "Les villageois à cheval récoltent, construisent et se déplacent nettement plus vite : tu prends les ressources éloignées avant l'adversaire et tu fuis les raids."
+    },
+    {
+      "t": "Une cavalerie dopée par les prairies",
+      "d": "Chaque cheval en prairie donne +2 vie à toute la cavalerie de mêlée et +1 à la cavalerie à distance. Les écuries de guerre proches peuvent aussi utiliser ces chevaux pour former une unité instantanément, avec 25 ressources de remise."
+    },
+    {
+      "t": "Une défense automatique",
+      "d": "Les emplacements Meng'an Mouke font sortir 5 défenseurs dès qu'un ennemi approche."
+    },
+    {
+      "t": "Le pot-de-vin",
+      "d": "L'émissaire retourne un groupe d'unités ennemies, qui attaquent alors tout ce qui passe."
+    }
   ],
   "faiblesses": [
-    {"t": "Des villageois à cheval chers", "d": "65 nourriture et 50 or pièce : l'or part tôt dans l'économie."},
-    {"t": "Des prairies imposées", "d": "Elles se construisent sur des poteaux qui apparaissent avec chaque landmark, pas où tu veux."},
-    {"t": "Beaucoup de mécaniques en parallèle", "d": "Chevaux, tributaires, émissaires, emplacements : difficile de tout exploiter."},
-    {"t": "Meilleures unités tardives", "d": "Fantassin à zhanma et érupteur n'arrivent qu'à l'Âge IV."}
+    {
+      "t": "Des villageois à cheval chers",
+      "d": "70 nourriture et 50 or pièce (patch 17.1) : l'or part tôt dans l'économie."
+    },
+    {
+      "t": "Des prairies limitées",
+      "d": "Leur nombre est plafonné (une de plus au Château et à l'Impérial) : chaque cheval consommé pour produire coûte du bonus de vie."
+    },
+    {
+      "t": "Beaucoup de mécaniques en parallèle",
+      "d": "Chevaux, tributaires, émissaires, emplacements : difficile de tout exploiter."
+    },
+    {
+      "t": "Meilleures unités tardives",
+      "d": "Fantassin à zhanma et érupteur n'arrivent qu'à l'Âge IV."
+    }
   ],
   "unites": [
-    {"nom": "Villageois à cheval", "role": "Économie", "cap": "65 N, 50 O. Récolte et construit plus vite ; 20 maximum, +3 par tributaire."},
-    {"nom": "Pagode de fer", "role": "Cavalerie lourde, Âge II", "cap": "115 N, 125 O. Dégâts de zone à chaque attaque, grosse armure de mêlée."},
-    {"nom": "Membre de la tribu Mohe", "role": "Archer monté, Âge II", "cap": "35 N, 35 B. Bon marché, rapide, fort contre l'infanterie légère de mêlée."},
-    {"nom": "Arbalète à support", "role": "Siège anti-infanterie, Âge II", "cap": "125 B, 100 O. Tire sans installation des carreaux qui traversent plusieurs unités."},
-    {"nom": "Émissaire", "role": "Soutien, Âge III", "cap": "150 O, 2 maximum. Établit des tributaires et soudoie des unités ennemies."},
-    {"nom": "Fantassin à zhanma", "role": "Infanterie anti-cavalerie, Âge IV", "cap": "90 N, 80 O."},
-    {"nom": "Érupteur", "role": "Infanterie à poudre, Âge IV", "cap": "120 N, 150 O."}
+    {
+      "nom": "Villageois à cheval",
+      "role": "Économie",
+      "cap": "70 N, 50 O. Récolte et construit plus vite ; 20 maximum, +3 par tributaire."
+    },
+    {
+      "nom": "Pagode de fer",
+      "role": "Cavalerie lourde, Âge II",
+      "cap": "115 N, 125 O. Dégâts de zone à chaque attaque, grosse armure de mêlée."
+    },
+    {
+      "nom": "Membre de la tribu Mohe",
+      "role": "Archer monté, Âge II",
+      "cap": "35 N, 35 B. Bon marché, rapide, fort contre l'infanterie légère de mêlée."
+    },
+    {
+      "nom": "Arbalète à support",
+      "role": "Siège anti-infanterie, Âge II",
+      "cap": "125 B, 100 O. Tire sans installation des carreaux qui traversent plusieurs unités."
+    },
+    {
+      "nom": "Émissaire",
+      "role": "Soutien, Âge III",
+      "cap": "150 O, 2 maximum. Établit des tributaires et soudoie des unités ennemies."
+    },
+    {
+      "nom": "Fantassin à zhanma",
+      "role": "Infanterie anti-cavalerie, Âge IV",
+      "cap": "90 N, 80 O."
+    },
+    {
+      "nom": "Érupteur",
+      "role": "Infanterie à poudre, Âge IV",
+      "cap": "120 N, 150 O."
+    }
   ],
   "bonus": [
-    {"t": "Prairies", "d": "100 bois : une par landmark, sur l'un des 3 poteaux proposés. Jusqu'à 5 chevaux, un nouveau toutes les 75, 60 puis 45 secondes selon l'âge."},
-    {"t": "États tributaires", "d": "Un émissaire sur un comptoir neutre donne de la nourriture, +15 % de revenu des marchands et +3 villageois à cheval."},
-    {"t": "Meng'an Mouke", "d": "Emplacements défensifs qui produisent leurs propres défenseurs."},
-    {"t": "Héritage de chasse", "d": "Chasse collective fait apparaître 4 rennes sous le centre-ville ; Ascendance Mohe et Tradition de chasse donnent +20 % chacune sur la viande de chasse."}
+    {
+      "t": "Prairies",
+      "d": "100 bois : constructibles librement dès l'Âge II (patch 17.1), +1 limite au Château et +1 à l'Impérial. Jusqu'à 5 chevaux, un nouveau toutes les 75, 60 puis 45 secondes selon l'âge."
+    },
+    {
+      "t": "États tributaires",
+      "d": "Un émissaire sur un comptoir neutre donne de la nourriture, +15 % de revenu des marchands et +3 villageois à cheval."
+    },
+    {
+      "t": "Meng'an Mouke",
+      "d": "Emplacements défensifs qui produisent leurs propres défenseurs."
+    },
+    {
+      "t": "Héritage de chasse",
+      "d": "Chasse collective fait apparaître 4 rennes sous le centre-ville ; Ascendance Mohe et Tradition de chasse donnent +20 % chacune sur la viande de chasse."
+    }
   ],
   "landmarks": [
-    {"age": 2, "nom": "Pagode des fleurs", "effet": "Permet de planter un jardin de fleurs : récolte des villageois et vitesse d'attaque des unités améliorées à l'intérieur. Fait apparaître 3 poteaux de prairie.", "conseil": "Le choix économique, jardin sur une zone de récolte.", "reco": false},
-    {"age": 2, "nom": "Grande pâture", "effet": "Sert d'écurie de guerre et de prairie. Fait apparaître 3 poteaux de prairie.", "conseil": "Le choix agressif : cavalerie tout de suite.", "reco": true},
-    {"age": 3, "nom": "Pavillon du Dragon", "effet": "Emplacement Meng'an Mouke gratuit sur tous les centres-villes ; émissaires à -33 % et un émissaire offert. Fait apparaître 3 poteaux de prairie.", "conseil": "Pour sécuriser la base et lancer les tributaires.", "reco": true},
-    {"age": 3, "nom": "Hall de la montagne", "effet": "Sert de monastère, monastères à -50 % ; le karma accumulé en récoltant près des monastères déclenche une bénédiction de 60 s.", "conseil": "Pour un jeu religieux et économique.", "reco": false},
-    {"age": 4, "nom": "Bastion de la Grande Muraille", "effet": "Donjon armé de 4 arbalètes à support ; +3 dégâts pour tous les carreaux d'arbalète à support. Fait apparaître 3 poteaux de prairie.", "conseil": "Si tu joues beaucoup d'arbalètes à support.", "reco": true},
-    {"age": 4, "nom": "Forêt de pagodes", "effet": "Fait apparaître de petites forêts de pagodes (jusqu'à 15) qui donnent du bois et ralentissent les ennemis de 20 %.", "conseil": "Pour une base difficile à assiéger.", "reco": false},
-    {"age": 4, "nom": "Enclave de l'empereur", "tag": "Merveille", "effet": "Condition de victoire par merveille.", "conseil": "À défendre jusqu'au bout du compte à rebours.", "reco": false}
+    {
+      "age": 2,
+      "nom": "Pagode des fleurs",
+      "effet": "Permet de planter un jardin de fleurs : récolte des villageois et vitesse d'attaque des unités améliorées à l'intérieur.",
+      "conseil": "Le choix économique, jardin sur une zone de récolte.",
+      "reco": false
+    },
+    {
+      "age": 2,
+      "nom": "Grande pâture",
+      "effet": "Sert d'écurie de guerre et de prairie.",
+      "conseil": "Le choix agressif : cavalerie tout de suite.",
+      "reco": true
+    },
+    {
+      "age": 3,
+      "nom": "Pavillon du Dragon",
+      "effet": "Emplacement Meng'an Mouke gratuit sur tous les centres-villes ; émissaires à -33 % (plus d'émissaire offert depuis le patch 17.1).",
+      "conseil": "Pour sécuriser la base et lancer les tributaires.",
+      "reco": true
+    },
+    {
+      "age": 3,
+      "nom": "Hall de la montagne",
+      "effet": "Sert de monastère, monastères à -50 % ; le karma accumulé en récoltant près des monastères déclenche une bénédiction de 60 s.",
+      "conseil": "Pour un jeu religieux et économique.",
+      "reco": false
+    },
+    {
+      "age": 4,
+      "nom": "Bastion de la Grande Muraille",
+      "effet": "Donjon armé de 4 arbalètes à support ; +3 dégâts pour tous les carreaux d'arbalète à support.",
+      "conseil": "Si tu joues beaucoup d'arbalètes à support.",
+      "reco": true
+    },
+    {
+      "age": 4,
+      "nom": "Forêt de pagodes",
+      "effet": "Fait apparaître de petites forêts de pagodes (jusqu'à 15) qui donnent du bois et ralentissent les ennemis de 20 %.",
+      "conseil": "Pour une base difficile à assiéger.",
+      "reco": false
+    },
+    {
+      "age": 4,
+      "nom": "Enclave de l'empereur",
+      "tag": "Merveille",
+      "effet": "Condition de victoire par merveille.",
+      "conseil": "À défendre jusqu'au bout du compte à rebours.",
+      "reco": false
+    }
   ],
   "phases": [
-    {"age": 1, "prio": "Chasse, premiers villageois à cheval", "focus": "Économie"},
-    {"age": 2, "prio": "Premier landmark, prairie, écurie de guerre", "focus": "Cavalerie et chevaux"},
-    {"age": 3, "prio": "Émissaires, tributaires, emplacements Meng'an Mouke", "focus": "Étendre et sécuriser"},
-    {"age": 4, "prio": "Zhanma, érupteurs, siège", "focus": "Conclure"}
+    {
+      "age": 1,
+      "prio": "Chasse, premiers villageois à cheval",
+      "focus": "Économie"
+    },
+    {
+      "age": 2,
+      "prio": "Premier landmark, prairie, écurie de guerre",
+      "focus": "Cavalerie et chevaux"
+    },
+    {
+      "age": 3,
+      "prio": "Émissaires, tributaires, emplacements Meng'an Mouke",
+      "focus": "Étendre et sécuriser"
+    },
+    {
+      "age": 4,
+      "prio": "Zhanma, érupteurs, siège",
+      "focus": "Conclure"
+    }
   ],
   "matchups": [
-    {"type": "Lanciers et armées de qualité", "ex": ["ordre-dragon", "saint-empire", "templiers"], "eval": "-", "comment": "Arbalètes à support contre l'infanterie de mêlée, pots-de-vin sur leurs unités chères."},
-    {"type": "Civs très mobiles", "ex": ["horde-or", "mongols"], "eval": "-", "comment": "Emplacements Meng'an Mouke sur les centres-villes, villageois à cheval repliés vite."},
-    {"type": "Civs à archers", "ex": ["anglais", "lancastre"], "eval": "=", "comment": "Tribus Mohe et pagodes de fer sur les tireurs."},
-    {"type": "Civs patientes", "ex": ["chinois", "zhu-xi", "abbassides"], "eval": "=", "comment": "Harcèlement de cavalerie pour ralentir leur économie."},
-    {"type": "Infanterie légère de masse", "ex": ["maliens", "vikings"], "eval": "+", "comment": "Arbalètes à support et dégâts de zone des pagodes de fer."}
+    {
+      "type": "Lanciers et armées de qualité",
+      "ex": [
+        "ordre-dragon",
+        "saint-empire",
+        "templiers"
+      ],
+      "eval": "-",
+      "comment": "Arbalètes à support contre l'infanterie de mêlée, pots-de-vin sur leurs unités chères."
+    },
+    {
+      "type": "Civs très mobiles",
+      "ex": [
+        "horde-or",
+        "mongols"
+      ],
+      "eval": "-",
+      "comment": "Emplacements Meng'an Mouke sur les centres-villes, villageois à cheval repliés vite."
+    },
+    {
+      "type": "Civs à archers",
+      "ex": [
+        "anglais",
+        "lancastre"
+      ],
+      "eval": "=",
+      "comment": "Tribus Mohe et pagodes de fer sur les tireurs."
+    },
+    {
+      "type": "Civs patientes",
+      "ex": [
+        "chinois",
+        "zhu-xi",
+        "abbassides"
+      ],
+      "eval": "=",
+      "comment": "Harcèlement de cavalerie pour ralentir leur économie."
+    },
+    {
+      "type": "Infanterie légère de masse",
+      "ex": [
+        "maliens",
+        "vikings"
+      ],
+      "eval": "+",
+      "comment": "Arbalètes à support et dégâts de zone des pagodes de fer."
+    }
   ],
   "tips": [
-    {"t": "Garde tes prairies pleines", "d": "5 chevaux dans une prairie, c'est +10 vie pour toute ta cavalerie de mêlée."},
-    {"t": "Les chevaux pour produire, seulement en urgence", "d": "Chaque cheval consommé retire son bonus de vie."},
-    {"t": "Villageois à cheval sur les ressources lointaines", "d": "C'est là que leur vitesse rapporte le plus."},
-    {"t": "Soudoie les unités les plus chères", "d": "Un pot-de-vin sur des chevaliers ou des éléphants retourne le combat."},
-    {"t": "Un tributaire, c'est aussi +3 villageois à cheval", "d": "Vise les comptoirs neutres dès que l'émissaire est disponible."},
-    {"t": "Civ récente", "d": "Jugée difficile à rentabiliser à sa sortie : vérifie son niveau du moment avant le classé."}
+    {
+      "t": "Garde tes prairies pleines",
+      "d": "5 chevaux dans une prairie, c'est +10 vie pour toute ta cavalerie de mêlée."
+    },
+    {
+      "t": "Les chevaux pour produire, seulement en urgence",
+      "d": "Chaque cheval consommé retire son bonus de vie."
+    },
+    {
+      "t": "Villageois à cheval sur les ressources lointaines",
+      "d": "C'est là que leur vitesse rapporte le plus."
+    },
+    {
+      "t": "Soudoie les unités les plus chères",
+      "d": "Un pot-de-vin sur des chevaliers ou des éléphants retourne le combat."
+    },
+    {
+      "t": "Un tributaire, c'est aussi +3 villageois à cheval",
+      "d": "Vise les comptoirs neutres dès que l'émissaire est disponible."
+    },
+    {
+      "t": "Civ récente",
+      "d": "Jugée difficile à rentabiliser à sa sortie : vérifie son niveau du moment avant le classé."
+    }
   ],
   "bo": [
-    {"id": "cavalerie-age2", "nom": "Cavalerie à l'Âge II", "niveau": 2, "but": "agressif", "objectif": "Harceler tôt avec une cavalerie renforcée par les chevaux.", "quand": "l'adversaire joue des archers ou une économie lente.", "plan": [
-      {"age": 1, "items": ["Chasse collective pour les rennes, quelques villageois à cheval sur l'or"]},
-      {"age": 2, "items": ["Grande pâture, prairie, tribus Mohe sur les villageois, pagodes de fer en soutien"]}
-    ]},
-    {"id": "villageois-cheval", "nom": "Villageois à cheval et tributaires", "niveau": 3, "but": "eco", "objectif": "Une économie rapide et étendue.", "quand": "la carte a des comptoirs neutres et que l'adversaire ne presse pas tôt.", "plan": [
-      {"age": 2, "items": ["Pagode des fleurs, jardin de fleurs sur la récolte, montée progressive vers 20 villageois à cheval"]},
-      {"age": 3, "items": ["Pavillon du Dragon, émissaires sur les comptoirs neutres, marchands"]}
-    ]},
-    {"id": "zhanma-siege", "nom": "Fin de partie : zhanma, érupteurs et siège", "niveau": 3, "but": "tardif", "objectif": "Une armée complète à l'Âge IV.", "quand": "la partie s'allonge contre une armée de mêlée.", "plan": [
-      {"age": 3, "items": ["Arbalètes à support, nids d'abeilles, Lances foudroyantes"]},
-      {"age": 4, "items": ["Fantassins à zhanma devant, érupteurs derrière, Armure lamellaire rembourrée (+25 % de vie cavalerie et infanterie de mêlée)"]}
-    ]}
+    {
+      "id": "cavalerie-age2",
+      "nom": "Cavalerie à l'Âge II",
+      "niveau": 2,
+      "but": "agressif",
+      "objectif": "Harceler tôt avec une cavalerie renforcée par les chevaux.",
+      "quand": "l'adversaire joue des archers ou une économie lente.",
+      "plan": [
+        {
+          "age": 1,
+          "items": [
+            "Chasse collective pour les rennes, quelques villageois à cheval sur l'or"
+          ]
+        },
+        {
+          "age": 2,
+          "items": [
+            "Grande pâture, prairie, tribus Mohe sur les villageois, pagodes de fer en soutien"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "villageois-cheval",
+      "nom": "Villageois à cheval et tributaires",
+      "niveau": 3,
+      "but": "eco",
+      "objectif": "Une économie rapide et étendue.",
+      "quand": "la carte a des comptoirs neutres et que l'adversaire ne presse pas tôt.",
+      "plan": [
+        {
+          "age": 2,
+          "items": [
+            "Pagode des fleurs, jardin de fleurs sur la récolte, montée progressive vers 20 villageois à cheval"
+          ]
+        },
+        {
+          "age": 3,
+          "items": [
+            "Pavillon du Dragon, émissaires sur les comptoirs neutres, marchands"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "zhanma-siege",
+      "nom": "Fin de partie : zhanma, érupteurs et siège",
+      "niveau": 3,
+      "but": "tardif",
+      "objectif": "Une armée complète à l'Âge IV.",
+      "quand": "la partie s'allonge contre une armée de mêlée.",
+      "plan": [
+        {
+          "age": 3,
+          "items": [
+            "Arbalètes à support, nids d'abeilles, Lances foudroyantes"
+          ]
+        },
+        {
+          "age": 4,
+          "items": [
+            "Fantassins à zhanma devant, érupteurs derrière, Armure lamellaire rembourrée (+25 % de vie cavalerie et infanterie de mêlée)"
+          ]
+        }
+      ]
+    }
   ]
 }

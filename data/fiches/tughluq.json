@@ -19,7 +19,7 @@
     {"t": "Des technologies immédiates", "d": "Tu paies plus, mais l'amélioration est active tout de suite : tu réponds à une composition adverse en quelques secondes."},
     {"t": "Des dépôts qui suivent tes villageois", "d": "L'éléphant de trait sert de dépôt universel et donne un bonus sur les ressources déposées."},
     {"t": "Des forts dès l'Âge II", "d": "400 pierre, améliorables, avec un gouverneur au choix parmi six (économie, rythme, militaire, recherche, religion)."},
-    {"t": "Des éléphants plus tôt et pour tous les rôles", "d": "Éléphant de combat à l'Âge II, capable de piétiner pour traverser une ligne ennemie."}
+    {"t": "Des éléphants plus tôt et pour tous les rôles", "d": "Éléphant de combat à l'Âge II, capable de piétiner pour traverser une ligne ennemie (un peu affaibli au patch 17.1)."}
   ],
   "faiblesses": [
     {"t": "Une économie mise à rude épreuve", "d": "Technologies plus chères, éléphants très chers : il faut beaucoup de nourriture et d'or."},
@@ -30,7 +30,7 @@
   "unites": [
     {"nom": "Éléphant de trait", "role": "Dépôt mobile", "cap": "25 N, 50 B. Aucune population, 20 maximum ; bonus sur les ressources déposées."},
     {"nom": "Éléphant de combat", "role": "Éléphant rapide, Âge II", "cap": "180 N, 40 B. Raid et anti-tireurs ; Piétinement pour traverser les unités."},
-    {"nom": "Éléphant soigneur", "role": "Soutien", "cap": "150 N, 220 O. Deux imams qui soignent ; plus de dégâts près de l'infanterie de mêlée."},
+    {"nom": "Éléphant soigneur", "role": "Soutien", "cap": "120 N, 220 O (patch 17.1). Deux imams qui soignent ; plus de dégâts près de l'infanterie de mêlée."},
     {"nom": "Éléphant à baliste", "role": "Tir perforant, Âge III", "cap": "250 N, 350 O. Touche plusieurs cibles, bonus contre la mêlée."},
     {"nom": "Éléphant de guerre", "role": "Cavalerie très lourde, Âge III", "cap": "400 N, 350 O. Contre cavalerie, siège, murs et bâtiments."},
     {"nom": "Imam", "role": "Religieux", "cap": "150 O. Soigne, convertit, prend les reliques et les sites sacrés."}

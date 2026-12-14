@@ -1,0 +1,384 @@
+{
+  "slug": "vikings",
+  "citation": "Pille, soigne, recommence : la guerre comme mode de vie.",
+  "intro": "Civilisation d'infanterie, de pillages et de sagas. Les forums produisent les villageois tout seuls, l'infanterie se soigne sur la nourriture pendant les raids, et les Sagas donnent des bonus permanents à chasser toute la partie. Pensée pour l'action continue plutôt que la gestion fine. C'est la civ la plus forte du ladder au patch 17.1.",
+  "variantes": [],
+  "histoire": {
+    "titre": "L'ère viking : une expansion venue du froid (793-1066)",
+    "resume": "Du pillage de Lindisfarne (793) à Stamford Bridge (1066) : des Scandinaves qui pillent, commercent, colonisent l'Islande et le Groenland, touchent l'Amérique vers l'an 1000, fondent les comptoirs de la Rus' et règnent sur l'Angleterre avec Knut le Grand.",
+    "saviez": "« Viking » désignait une activité, partir en expédition, pas un peuple : la plupart des Scandinaves étaient des paysans qui ne « faisaient » jamais le viking."
+  },
+  "forces": [
+    {
+      "t": "Villageois automatiques et gratuits",
+      "d": "Les forums produisent sans rien coûter jusqu'à une capacité augmentée par les maisons longues (+10 chacune) : toute ton attention va à l'armée, et un 2e forum double l'économie gratuite."
+    },
+    {
+      "t": "Infanterie auto-suffisante",
+      "d": "Elle se soigne en consommant la nourriture des dépôts (baies, cerfs, sangliers) : les raids s'enchaînent sans retour à la base."
+    },
+    {
+      "t": "Les Sagas",
+      "d": "Chaque saga complétée donne un bonus permanent : la civ devient plus forte en jouant simplement son identité (raider, chasser, commercer)."
+    },
+    {
+      "t": "Une marine bon marché",
+      "d": "-4 % sur les navires par maison longue proche d'un port, jusqu'à -16 %."
+    }
+  ],
+  "faiblesses": [
+    {
+      "t": "Production de villageois plus lente",
+      "d": "Sans maisons longues pour monter la capacité, l'économie plafonne malgré l'automatisation."
+    },
+    {
+      "t": "Identité très lisible",
+      "d": "L'agression précoce et l'infanterie sont connues de tous : murs et tours bien placés réduisent l'avantage du raid."
+    },
+    {
+      "t": "Peu de défense native",
+      "d": "Pas de murs de pierre (palissades Danevirke à la place) : une civ qui doit garder l'initiative."
+    },
+    {
+      "t": "Infanterie contre armure",
+      "d": "Face aux civs à infanterie lourde ou à grenadiers (Zhu Xi), les Berserks fondent."
+    }
+  ],
+  "unites": [
+    {
+      "nom": "Bondi",
+      "role": "Lancier unique, ligne de front",
+      "cap": "85 N, 15 B (patch 17.1). Mur de boucliers : plus de vie quand plusieurs Bondi sont proches. Produit aussi par les maisons longues."
+    },
+    {
+      "nom": "Berserk",
+      "role": "Infanterie de choc rapide",
+      "cap": "Deux haches, gros dégâts ; sa Fureur à faible vie le régénère et augmente ses dégâts."
+    },
+    {
+      "nom": "Hirdman précoce",
+      "role": "Infanterie lourde",
+      "cap": "Très robuste mais lente et chère ; -1 armure de mêlée au Féodal depuis le 17.1."
+    },
+    {
+      "nom": "Völur",
+      "role": "Soutien économique",
+      "cap": "Booste les extensions de maison longue ; se sacrifie sur une relique pour créer un Verger sacré qui produit des Berserks."
+    },
+    {
+      "nom": "Skjaldmö",
+      "role": "Défense à distance",
+      "cap": "Plus forte près des bâtiments alliés ; +1 armure à distance au 17.1."
+    },
+    {
+      "nom": "Bateau long et drakkar",
+      "role": "Marine",
+      "cap": "Le bateau long transporte et tire plus de flèches par unité embarquée ; le drakkar lance des filets."
+    }
+  ],
+  "bonus": [
+    {
+      "t": "Migration du Nord",
+      "d": "Les forums recrutent les villageois gratuitement jusqu'à la capacité maximale, +10 par maison longue."
+    },
+    {
+      "t": "Maison longue",
+      "d": "+25 population max, produit des Bondi, et accepte une extension : ferme (2 champs maraîchers), ruches (or passif), métiers à tisser (armure auto) ou forge (dégâts auto)."
+    },
+    {
+      "t": "Vivre de la terre",
+      "d": "L'infanterie se soigne en récoltant baies, cerfs ou sangliers."
+    },
+    {
+      "t": "Sagas",
+      "d": "Des quêtes réalisables à tout moment, chacune avec un bonus permanent."
+    },
+    {
+      "t": "Verger sacré",
+      "d": "Un Völur sacrifié sur une relique crée un Verger qui recrute des Berserks et donne de l'armure autour."
+    },
+    {
+      "t": "Danevirke",
+      "d": "Pas de murs de pierre, mais des palissades renforcées plus résistantes."
+    },
+    {
+      "t": "Influence navale",
+      "d": "Navires -4 % par maison longue près d'un port (max -16 %)."
+    }
+  ],
+  "landmarks": [
+    {
+      "age": 2,
+      "nom": "Baugr Fort",
+      "effet": "Caserne améliorée : +25 % de production, -15 % sur ses technologies, Bondi et Berserks passent aguerris gratuitement ; recherche des paliers Bondi plus rapide (17.1).",
+      "conseil": "Pour presser dès le Féodal.",
+      "reco": true
+    },
+    {
+      "age": 2,
+      "nom": "Grande halle Konungr",
+      "effet": "Festin régulier de nourriture (selon les maisons longues), recrute des Skjaldmö avec un ralliement spécial.",
+      "conseil": "Pour stabiliser l'éco avec une option défensive.",
+      "reco": false
+    },
+    {
+      "age": 3,
+      "nom": "Temple de Gullinn",
+      "effet": "Agit comme un Verger sacré, débloque la saga du Dreki.",
+      "conseil": "Quand la carte est calme : production passive de Berserks.",
+      "reco": true
+    },
+    {
+      "age": 3,
+      "nom": "Château de Valdemar",
+      "effet": "Danevirke gratuit ; les Chevaliers du Jutland rapportent de l'or à leur mort (15 depuis le 17.1).",
+      "conseil": "Si tu es sous pression.",
+      "reco": false
+    },
+    {
+      "age": 4,
+      "nom": "Château de Rikets Nyckel",
+      "effet": "+10 population max, -50 % sur les paliers d'unités, 10 Archers de Skåne gratuits.",
+      "conseil": "Dernier boost militaire immédiat.",
+      "reco": true
+    },
+    {
+      "age": 4,
+      "nom": "Cathédrale de Kongens Dør",
+      "effet": "Population +10, dîme d'or par maison longue, débloque Folkekirken.",
+      "conseil": "Pour les parties longues.",
+      "reco": false
+    }
+  ],
+  "phases": [
+    {
+      "age": 1,
+      "prio": "Forum en automatique, éclaireur, premières maisons longues",
+      "focus": "Installation"
+    },
+    {
+      "age": 2,
+      "prio": "Baugr Fort ou Konungr, raids constants, premières sagas, 2e forum",
+      "focus": "Pression"
+    },
+    {
+      "age": 3,
+      "prio": "Temple de Gullinn ou Valdemar, armée Bondi, Berserk, Hirdman",
+      "focus": "Montée en puissance"
+    },
+    {
+      "age": 4,
+      "prio": "Rikets Nyckel ou Kongens Dør, finir les sagas",
+      "focus": "Écrasement"
+    }
+  ],
+  "matchups": [
+    {
+      "type": "Économies lentes à démarrer",
+      "ex": [
+        "chinois",
+        "abbassides",
+        "delhi",
+        "maliens"
+      ],
+      "eval": "+",
+      "comment": "Raids dès le Féodal : ils ont besoin de temps, et tes sagas avancent pendant que tu harcèles."
+    },
+    {
+      "type": "Grenadiers et infanterie anti-masse",
+      "ex": [
+        "zhu-xi"
+      ],
+      "eval": "-",
+      "comment": "Ton pire matchup actuel : ne t'engage pas dans leurs grenadiers, vise l'économie et ferme la partie avant l'Âge III."
+    },
+    {
+      "type": "Civs défensives à archers",
+      "ex": [
+        "anglais",
+        "lancastre",
+        "ecossais"
+      ],
+      "eval": "=",
+      "comment": "Les archers punissent l'infanterie groupée : raids dispersés, villageois éloignés."
+    },
+    {
+      "type": "Cavalerie lourde précoce",
+      "ex": [
+        "francais",
+        "jeanne",
+        "rus",
+        "templiers"
+      ],
+      "eval": "=",
+      "comment": "Bondi en mur de boucliers contre les chevaliers ; Valdemar aide à stabiliser."
+    },
+    {
+      "type": "Infanterie lourde",
+      "ex": [
+        "saint-empire",
+        "ordre-dragon",
+        "japonais"
+      ],
+      "eval": "-",
+      "comment": "Hirdmen et siège plutôt que Berserks seuls."
+    },
+    {
+      "type": "Civs très mobiles",
+      "ex": [
+        "mongols",
+        "horde-or"
+      ],
+      "eval": "-",
+      "comment": "Défendre l'économie avant de sortir."
+    },
+    {
+      "type": "Éléphants",
+      "ex": [
+        "tughluq",
+        "delhi"
+      ],
+      "eval": "+",
+      "comment": "Finir avant les éléphants lourds : les Tughluq sont un de tes meilleurs matchups actuels."
+    }
+  ],
+  "tips": [
+    {
+      "t": "Ne reviens jamais te soigner à la base",
+      "d": "Avec de la nourriture sur le chemin, l'infanterie se régénère en pleine offensive."
+    },
+    {
+      "t": "Un 2e forum tôt",
+      "d": "C'est le cœur du plan actuel : deux forums qui produisent gratuitement, c'est une économie que personne ne suit."
+    },
+    {
+      "t": "Monte la capacité de villageois",
+      "d": "Construis les maisons longues avant d'atteindre le plafond, sinon le forum s'arrête."
+    },
+    {
+      "t": "Maisons longues autour des ports",
+      "d": "-4 % par maison sur les navires : une marine presque gratuite."
+    },
+    {
+      "t": "Garde un œil sur les sagas",
+      "d": "Elles se complètent souvent en jouant normalement : oriente un peu tes actions vers celles qui sont proches."
+    },
+    {
+      "t": "N'oublie pas le Völur",
+      "d": "Il se produit sans ralentir l'économie."
+    }
+  ],
+  "bo": [
+    {
+      "id": "raid-feodal",
+      "nom": "Raid précoce à l'Âge II",
+      "niveau": 1,
+      "but": "agressif",
+      "objectif": "Profiter des villageois automatiques pour envoyer une infanterie de raid dès le début de l'Âge II.",
+      "quand": "l'adversaire démarre lentement (Chinois, Delhi, Abbassides, Maliens).",
+      "plan": [
+        {
+          "age": 1,
+          "items": [
+            "Forum en automatique, villageois répartis nourriture, bois, or",
+            "Éclaireur pour repérer les routes d'attaque"
+          ]
+        },
+        {
+          "age": 2,
+          "items": [
+            "Baugr Fort, 1-2 maisons longues pour la capacité et quelques Bondi",
+            "Raids constants Bondi et Berserks, soin sur la nourriture sauvage",
+            "Sagas de raid (Ulfr, Björn)"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "deux-forums",
+      "nom": "Boom à 2 forums",
+      "niveau": 2,
+      "but": "eco",
+      "objectif": "Doubler l'économie gratuite et transformer l'avance en armée plus grosse vers l'Âge III.",
+      "quand": "l'adversaire ne presse pas tôt : c'est le plan le plus fort du moment.",
+      "plan": [
+        {
+          "age": 1,
+          "items": [
+            "Forum en automatique, maisons longues régulières"
+          ]
+        },
+        {
+          "age": 2,
+          "items": [
+            "2e forum dès que possible, Grande halle Konungr pour les festins",
+            "Quelques Bondi pour tenir"
+          ]
+        },
+        {
+          "age": 3,
+          "items": [
+            "Temple de Gullinn, armée Bondi, Hirdman, Berserk avec forge et métiers à tisser"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sagas-verger",
+      "nom": "Sagas et Verger sacré",
+      "niveau": 2,
+      "but": "tardif",
+      "objectif": "Enchaîner les sagas et produire des Berserks en continu.",
+      "quand": "la carte a des reliques accessibles et la partie va durer.",
+      "plan": [
+        {
+          "age": 2,
+          "items": [
+            "Maisons longues améliorées (saga de Falkr : 6)"
+          ]
+        },
+        {
+          "age": 3,
+          "items": [
+            "Temple de Gullinn, Völur sacrifié sur une relique pour le Verger",
+            "Sagas économiques (Jofurr, Jörmungandr)"
+          ]
+        },
+        {
+          "age": 4,
+          "items": [
+            "Armée Hirdman et Berserk soutenue par le Verger, saga du Dreki"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "valdemar-naval",
+      "nom": "Défense Valdemar et marine",
+      "niveau": 2,
+      "but": "defense",
+      "objectif": "Sécuriser la base avec Danevirke pendant que la marine bon marché prend l'eau.",
+      "quand": "carte d'eau ou forte pression terrestre adverse.",
+      "plan": [
+        {
+          "age": 2,
+          "items": [
+            "Maisons longues près des ports pour la réduction navale"
+          ]
+        },
+        {
+          "age": 3,
+          "items": [
+            "Château de Valdemar, flotte de bateaux longs et drakkars"
+          ]
+        },
+        {
+          "age": 4,
+          "items": [
+            "Chevaliers du Jutland, contre-attaque depuis une base solide"
+          ]
+        }
+      ]
+    }
+  ]
+}
