@@ -44,3 +44,7 @@ sw.js                 hors ligne
 `vils` = villageois sur Nourriture, Bois, Or, Pierre. `cle` surligne une étape clé (passage d'âge). `t` est optionnel.
 
 Voir [SETUP.md](SETUP.md) pour la mise en ligne.
+
+---
+
+_Age of Empires IV © Microsoft Corporation. Les drapeaux des civilisations (img/flags, repris d'[AoE4 World Explorer](https://github.com/aoe4world/explorer)) sont utilisés selon les [Game Content Usage Rules](https://www.xbox.com/en-US/developers/rules) de Microsoft. Projet non commercial, non affilié à Microsoft._

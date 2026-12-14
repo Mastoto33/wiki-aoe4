@@ -37,7 +37,7 @@ function mono(c) {
   const w = nomCourt(c).replace(/^(L'|Les |La |Le |Dynastie |Maison de )/i, '').split(/[\s'’-]+/).filter(w => /^[A-ZÀ-Ý]/.test(w));
   return (w.length > 1 ? w[0][0] + w[1][0] : w[0].slice(0, 2)).toUpperCase();
 }
-const badge = (c, cls = '') => `<span class="badge ${cls}" data-o="${esc(c.origine)}" aria-hidden="true">${esc(mono(c))}</span>`;
+const badge = (c, cls = '') => `<img class="flag ${cls}" src="img/flags/${c.slug}.png" alt="" loading="lazy" onerror="this.replaceWith(Object.assign(document.createElement('span'),{className:'badge ${cls}',textContent:'${esc(mono(c))}'}))">`;
 const stars = n => `<span class="stars" title="Difficulté officielle : ${n}/3">${'⭐'.repeat(n)}</span>`;
 const civLink = slug => { const c = D.bySlug[slug]; return c ? `<a href="#/civ/${slug}">${esc(nomCourt(c))}</a>` : ''; };
 const vils = (v, cls = '') => `<span class="vils ${cls}">${RES.map(([k, n], i) => `<span class="vil ${k}${v[i] ? '' : ' z'}" title="${n}"><i></i>${v[i]}</span>`).join('')}</span>`;
@@ -64,7 +64,8 @@ function renderNav(route) {
 }
 function renderFoot() {
   $('[data-foot]').innerHTML = `<h4>Ressources</h4>${D.liens.map(l => `<a href="${esc(l.url)}" target="_blank" rel="noopener">${esc(l.nom)} ↗</a>`).join('')}
-    <a href="#" data-theme-toggle>${curTheme() === 'dark' ? '☀️ Thème clair' : '🌙 Thème sombre'}</a>`;
+    <a href="#" data-theme-toggle>${curTheme() === 'dark' ? '☀️ Thème clair' : '🌙 Thème sombre'}</a>
+    <p class="legal">Age of Empires IV © Microsoft Corporation. Codex AoE IV utilise des éléments du jeu selon les Game Content Usage Rules de Microsoft ; non affilié à Microsoft.</p>`;
 }
 
 /* ---------- recherche ---------- */
@@ -105,6 +106,7 @@ function viewHome() {
   const c = mine && D.bySlug[mine];
   const fiches = D.civs.filter(x => x.fiche);
   return `
+  <div class="flagstrip" aria-hidden="true">${D.civs.map(x => `<img src="img/flags/${x.slug}.png" alt="" loading="lazy">`).join('')}</div>
   <div class="hero">
     <div class="card">
       <h1>👑 Codex AoE IV</h1>
@@ -162,7 +164,7 @@ async function viewCiv(slug, tab = 'apercu') {
   const tabs = f ? [['apercu', 'Aperçu'], ['bo', `Build orders (${f.bo.length})`], ['landmarks', 'Landmarks'], ['matchups', 'Matchups'], ['histoire', 'Histoire']] : [];
   if (f && !tabs.some(t => t[0] === tab)) tab = 'apercu';
 
-  const head = `<div class="civhead">${badge(c, 'lg')}<div>
+  const head = `<div class="cover" aria-hidden="true"><i style="background-image:url(img/flags/${c.slug}.png)"></i></div><div class="civhead">${badge(c, 'lg')}<div>
       <h1>${esc(c.nom)}</h1>
       <div class="meta">${stars(c.diff)}<span class="pill" data-o="${esc(c.origine)}">${esc(c.origine)}</span><span class="pill">${esc(c.periode)}</span>${base ? `<a class="pill acc" href="#/civ/${base.slug}" style="text-decoration:none">Variante de ${esc(nomCourt(base))}</a>` : ''}</div>
     </div>
@@ -450,10 +452,8 @@ document.addEventListener('visibilitychange', () => {
   }
 });
 
-const sysDark = () => matchMedia('(prefers-color-scheme: dark)').matches;
-const curTheme = () => store.get('theme', null) || (sysDark() ? 'dark' : 'light');
+const curTheme = () => store.get('theme', null) || 'light';
 function applyTheme() { document.documentElement.dataset.theme = curTheme(); }
-matchMedia('(prefers-color-scheme: dark)').addEventListener?.('change', () => { if (!store.get('theme', null)) { applyTheme(); renderFoot(); } });
 
 async function init() {
   applyTheme();
