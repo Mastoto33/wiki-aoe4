@@ -1,0 +1,103 @@
+{
+  "_doc": "Parcours d'apprentissage par niveau. Chaque leçon : quoi apprendre (texte), où le lire dans l'app (liens), un exercice concret et mesurable. La progression est cochée par le joueur et gardée dans son navigateur.",
+  "niveaux": [
+    {
+      "id": "debutant",
+      "titre": "Débutant",
+      "resume": "Tu connais les règles mais tu perds contre l'IA intermédiaire ou en classé bas. Objectif : une économie qui tourne sans y penser.",
+      "lecons": [
+        {
+          "id": "forum",
+          "titre": "Le forum ne s'arrête jamais",
+          "texte": "Le réflexe numéro un : toujours 1 ou 2 villageois en file au forum. Un forum vide 30 secondes, c'est un villageois de moins, et ça se cumule toute la partie.",
+          "liens": [["#/guide", "Les 5 réflexes macro"], ["#/savoir/glossaire", "Idle (inactif)"]],
+          "exercice": "Joue contre l'IA sans attaquer avant 10 minutes. Objectif : 20 villageois à 5:00 et 40 à 12:00 avec un seul forum (vérifie-le au revisionnage). C'est ce que donne un forum qui ne s'arrête jamais."
+        },
+        {
+          "id": "ralliement",
+          "titre": "Zéro villageois inactif",
+          "texte": "Pose le point de ralliement du forum sur une ressource : chaque nouveau villageois s'y met tout seul. Le bouton des villageois inactifs te montre ceux que tu as oubliés.",
+          "liens": [["#/savoir/glossaire", "Point de ralliement"]],
+          "exercice": "Pendant 3 parties, appuie sur le bouton des villageois inactifs à chaque fois que tu reviens à ta base. Objectif : ne plus trouver un seul villageois inactif quand tu appuies dessus."
+        },
+        {
+          "id": "maisons",
+          "titre": "Jamais bloqué en population",
+          "texte": "La maison suivante se pose quand il reste 4 ou 5 places, pas quand le forum s'arrête. À partir de l'Âge II, construis-en deux d'un coup.",
+          "liens": [["#/guide", "Les 5 réflexes macro"]],
+          "exercice": "Une partie complète sans jamais voir le message de population maximale avant l'Âge III."
+        },
+        {
+          "id": "un-build",
+          "titre": "Un build, appris par cœur",
+          "texte": "Choisis UN build de ta civ, de préférence noté Débutant, et joue-le 10 parties d'affilée. Le but n'est pas le build parfait, c'est de ne plus réfléchir pendant les 6 premières minutes.",
+          "liens": [["#/bo", "Build orders"], ["#/guide", "Apprendre un build order"]],
+          "exercice": "Joue ton build 10 fois contre l'IA. Objectif : passer à l'Âge II à moins de 30 secondes du temps indiqué dans le build, sans relire les étapes à partir de la 6e partie."
+        },
+        {
+          "id": "triangle",
+          "titre": "Le triangle des unités",
+          "texte": "Lanciers contre cavalerie, cavalerie contre archers, archers contre lanciers. Tout le reste en découle : regarde ce que l'adversaire produit et fais ce qui le bat.",
+          "liens": [["#/guide", "Le triangle des unités"], ["#/contres", "Tableau des contres"]],
+          "exercice": "Dans tes 3 prochaines parties, note la première unité militaire adverse que tu vois et vérifie dans le tableau des contres ce que tu aurais dû sortir."
+        },
+        {
+          "id": "eclaireur",
+          "titre": "Regarder la carte",
+          "texte": "Un coup d'œil à la minicarte toutes les 10 à 15 secondes. Envoie ton éclaireur voir la base adverse vers 4 minutes : son nombre de casernes ou d'écuries annonce son plan.",
+          "liens": [["#/savoir/glossaire", "Éclaireur (scout)"]],
+          "exercice": "À chaque partie, réponds avant 5:00 à la question : « Que prépare-t-il ? » (rush, boom, château rapide). Vérifie à la fin si tu avais raison."
+        }
+      ]
+    },
+    {
+      "id": "intermediaire",
+      "titre": "Intermédiaire",
+      "resume": "Ton économie tient seule. Objectif : choisir le bon plan, frapper au bon moment et ne pas perdre la partie sur une erreur.",
+      "lecons": [
+        {
+          "id": "timings",
+          "titre": "Connaître ses timings",
+          "texte": "Chaque build a un pic de puissance : le moment où ton armée est la plus forte par rapport à la sienne. Attaquer à ce moment-là vaut mieux que d'attaquer souvent.",
+          "liens": [["#/guide", "Repères de timings"], ["#/savoir/glossaire", "Timing"]],
+          "exercice": "Pour ton build, écris l'heure de ton premier gros combat. Sur 5 parties, attaque à cette minute-là quoi qu'il arrive et note le résultat."
+        },
+        {
+          "id": "matchup",
+          "titre": "Préparer son matchup",
+          "texte": "Avant une partie classée, regarde ce que la civ d'en face va tenter et ce qui la bat. Deux minutes de lecture évitent la plupart des défaites surprises.",
+          "liens": [["#/matchups", "Préparer un matchup"]],
+          "exercice": "Avant chacune de tes 5 prochaines parties classées, lis le plan de jeu contre la civ adverse et applique le « À faire »."
+        },
+        {
+          "id": "raid",
+          "titre": "Raider sans perdre sa base",
+          "texte": "Quelques cavaliers ou archers montés sur ses villageois l'obligent à réagir pendant que ton économie continue. La règle : on ne raide jamais en oubliant sa propre production.",
+          "liens": [["#/savoir/glossaire", "Raid"], ["#/savoir/glossaire", "Harcèlement"]],
+          "exercice": "Une partie où tu envoies 4 à 6 unités rapides raider à l'Âge II, en gardant ton forum en production continue. Objectif : plus de villageois tués que perdus."
+        },
+        {
+          "id": "boom",
+          "titre": "Le deuxième forum",
+          "texte": "Un deuxième forum à l'Âge II double ta production de villageois. Il te rend fragile quelques minutes : pose-le derrière ta base et garde quelques unités défensives.",
+          "liens": [["#/savoir/glossaire", "2 TC"], ["#/bo", "Builds « Économie, boom »"]],
+          "exercice": "Joue un build à 2 forums de ta civ contre l'IA difficile. Objectif : 70 villageois à 15:00, sans perdre le 2e forum."
+        },
+        {
+          "id": "carte",
+          "titre": "Prendre le contrôle de la carte",
+          "texte": "Les sites sacrés, l'or extérieur et les cerfs se gagnent avec l'armée. Celui qui tient le centre voit tout venir et récolte plus.",
+          "liens": [["#/savoir/glossaire", "Contrôle de carte (map control)"], ["#/savoir/glossaire", "Relique et site sacré"]],
+          "exercice": "Une partie où ton armée de l'Âge II se place au centre de la carte au lieu d'attendre chez toi. Note combien de raids adverses tu as vus venir."
+        },
+        {
+          "id": "erreurs",
+          "titre": "Les erreurs qui coûtent la partie",
+          "texte": "Tout envoyer et tout perdre, ne pas reproduire après un combat, une seule source de production : les mêmes erreurs reviennent dans la plupart des défaites.",
+          "liens": [["#/guide", "Les erreurs qui coûtent la partie"], ["#/profil", "Analyse de mes parties"]],
+          "exercice": "Revois tes 3 dernières défaites (le revisionnage du jeu suffit). Pour chacune, trouve la minute où la partie a basculé et l'erreur de la liste qui l'explique."
+        }
+      ]
+    }
+  ]
+}

@@ -58,6 +58,24 @@
    "i": "francais:Forum"
   },
   {
+   "c": "bases",
+   "t": "Point de ralliement",
+   "d": "Le drapeau que tu poses depuis un bâtiment de production : chaque unité créée y va toute seule. Posé sur une ressource, le villageois se met directement au travail. C'est le premier geste pour ne plus avoir de villageois inactifs.",
+   "i": "francais:Forum"
+  },
+  {
+   "c": "bases",
+   "t": "Muraille (wall)",
+   "d": "Palissade en bois dès l'Âge I, mur de pierre ensuite. Une muraille ne bloque pas une armée : elle la ralentit le temps que tes défenses et ton armée arrivent. « Wall » ou « walling » désigne le fait de fermer sa base ou un passage.",
+   "i": "francais:Palissade"
+  },
+  {
+   "c": "bases",
+   "t": "Éclaireur (scout)",
+   "d": "La première unité à cheval de la partie. Il ramène des moutons, repère les cerfs et surtout regarde ce que prépare l'adversaire : le nombre de bâtiments de production qu'il pose annonce son plan.",
+   "i": "francais:Éclaireur"
+  },
+  {
    "c": "voc",
    "t": "Boom",
    "d": "Investir à fond dans l'économie (villageois, second forum, technos de récolte) au lieu de l'armée, pour être bien plus riche ensuite. Risqué si l'adversaire attaque tôt.",
@@ -106,6 +124,78 @@
    "t": "Pop (population)",
    "d": "Le nombre d'unités que tu possèdes, limité par tes maisons (200 maximum). Dans les build orders, la pop sert de repère pour savoir quand faire chaque action.",
    "i": "francais:Habitation"
+  },
+  {
+   "c": "voc",
+   "t": "Éco",
+   "d": "L'économie : tes villageois et ce qu'ils récoltent. « Il a plus d'éco » veut dire qu'il a plus de villageois ou qu'ils récoltent mieux. « Taper l'éco », c'est attaquer les villageois plutôt que l'armée.",
+   "s": "up"
+  },
+  {
+   "c": "voc",
+   "t": "Idle (inactif)",
+   "d": "Un villageois ou un bâtiment qui ne fait rien. Un forum idle ne produit plus de villageois, un villageois idle ne récolte plus. Le jeu affiche un bouton pour les retrouver : c'est l'erreur la plus fréquente des débutants.",
+   "s": "clock"
+  },
+  {
+   "c": "voc",
+   "t": "Raid",
+   "d": "Une attaque rapide sur les villageois adverses avec quelques unités mobiles (cavaliers, archers montés), puis on repart. Le but n'est pas de tuer l'armée mais de faire perdre du temps de récolte et d'obliger l'adversaire à réagir.",
+   "i": "francais:Cavalier"
+  },
+  {
+   "c": "voc",
+   "t": "Push",
+   "d": "Une attaque franche avec l'armée principale, souvent appuyée par des engins de siège, pour détruire des bâtiments ou finir la partie. On « push » après un bon combat ou à un pic de puissance (timing).",
+   "s": "target"
+  },
+  {
+   "c": "voc",
+   "t": "Contrôle de carte (map control)",
+   "d": "Tenir le centre de la carte et les ressources extérieures (or, pierre, cerfs, sites sacrés) avec son armée. Celui qui contrôle la carte récolte plus et voit les attaques venir ; l'autre est enfermé chez lui.",
+   "s": "compass"
+  },
+  {
+   "c": "voc",
+   "t": "Tower rush",
+   "d": "Construire des tours (ou un poste avancé fortifié) près des ressources de l'adversaire dès l'Âge I ou II pour l'empêcher de récolter. Risqué : si ça rate, on a investi beaucoup de pierre et de villageois pour rien.",
+   "i": "francais:Tour en pierre"
+  },
+  {
+   "c": "voc",
+   "t": "All-in",
+   "d": "Une attaque où l'on met tout : on arrête de faire des villageois et on sort le maximum d'armée. Si l'adversaire tient, on a presque toujours perdu, parce que son économie est devant.",
+   "s": "vs"
+  },
+  {
+   "c": "voc",
+   "t": "2 TC",
+   "d": "Construire un deuxième forum (Town Center) tôt, souvent à l'Âge II, pour produire deux fois plus de villageois. C'est le boom le plus courant ; il rend vulnérable pendant quelques minutes.",
+   "i": "francais:Forum"
+  },
+  {
+   "c": "voc",
+   "t": "Float",
+   "d": "Avoir des ressources qui dorment : 1 000 de nourriture en stock sans rien produire, c'est « floater ». Ces ressources ne servent à rien tant qu'elles ne deviennent pas des unités, des bâtiments ou des technos.",
+   "s": "down"
+  },
+  {
+   "c": "voc",
+   "t": "Trade (commerce)",
+   "d": "Envoyer des marchands entre ton marché et un comptoir neutre pour gagner de l'or. Plus la route est longue, plus chaque voyage rapporte. En fin de partie, quand l'or des mines est épuisé, c'est souvent la seule source d'or.",
+   "i": "francais:Marchand"
+  },
+  {
+   "c": "voc",
+   "t": "Snowball",
+   "d": "L'effet boule de neige : un petit avantage (un raid réussi, un combat gagné) donne plus de ressources, qui donnent plus d'armée, qui donne un avantage plus grand. D'où l'importance des premières minutes.",
+   "s": "up"
+  },
+  {
+   "c": "voc",
+   "t": "GG",
+   "d": "« Good game ». S'écrit en fin de partie ; écrit en cours de partie, c'est souvent qu'un joueur abandonne.",
+   "s": "check"
   },
   {
    "c": "meca",
@@ -192,7 +282,7 @@
   },
   {
    "c": "meca",
-   "t": "Mine de fosse",
+   "t": "Mine à ciel ouvert",
    "d": "Maliens : mine construite directement sur un gisement d'or. Les villageois y récoltent, et les maisons construites autour accélèrent la collecte.",
    "civ": [
     "maliens"

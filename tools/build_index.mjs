@@ -62,7 +62,9 @@ for (const f of read('data/savoir/focus.json')) out.push({ k: 'focus', n: f.titr
 
 const PAGES = [
   ['Build orders', 'Tous les builds, par civ et par objectif', '#/bo', 'bo build ordre ouverture'],
-  ['Apprendre', 'Par où commencer, builds, réflexes, glossaire, focus', '#/apprendre', 'debuter debutant progresser'],
+  ['Apprendre', 'Parcours par niveau, builds, réflexes, glossaire, focus', '#/apprendre', 'debuter progresser'],
+  ['Parcours débutant', 'Six leçons et leurs exercices : forum, villageois inactifs, maisons, un build, triangle, carte', '#/apprendre/debutant', 'debutant debuter apprendre lecons exercices'],
+  ['Parcours intermédiaire', 'Timings, matchup, raids, 2e forum, contrôle de carte, erreurs', '#/apprendre/intermediaire', 'intermediaire progresser lecons exercices'],
   ['Encyclopédie', 'Unités, bâtiments, technologies, landmarks', '#/encyclopedie', 'wiki donnees'],
   ['Outils', 'Préparer un matchup, comparateur d’unités, quiz', '#/outils', 'outil'],
   ['Préparer un matchup', 'Plan de jeu, contres d’unités et comparaison des deux civs', '#/matchups', 'matchups contre adversaire vs'],

@@ -4,17 +4,16 @@
 const tile = (href, ic, t, s) => `<a class="card" href="${href}">${icon(ic)}<b>${t}</b><span>${s}</span></a>`;
 const pillarHead = (civ, k, t, s) => `<div class="dbhead" style="background-image:url(${cover(civ)})"><div><div><div class="k">${k}</div><h1>${t}</h1><span>${s}</span></div></div></div>`;
 
-function viewApprendre() {
-  const me = store.get('maCiv');
-  const steps = [
-    ['quiz/nouveau', 'quiz', 'Choisis une civ', 'Le quiz te propose une civ selon ton style. Une seule civ au début : tu progresses plus vite.'],
-    [me ? `bo/${me}` : 'bo', 'bo', 'Apprends un build order', 'Un seul build, répété jusqu’à le connaître par cœur, vaut mieux que cinq à moitié.'],
-    ['guide', 'guide', 'Les réflexes de base', 'Production de villageois continue, pas de ressources qui dorment, éclaireur actif.'],
-    ['savoir/glossaire', 'scroll', 'Le vocabulaire', 'Boom, timing, fast castle, raid : les mots que tu liras partout.'],
-  ];
-  return pillarHead('japonais', 'Apprendre', 'Apprendre à jouer', 'Les build orders, les réflexes qui font gagner, le vocabulaire et l’Histoire derrière les mécaniques.') +
-    `<div class="sec-title"><h2>${hic('target')}Par où commencer</h2></div>
-    <ol class="path">${steps.map(([h, ic, t, s], i) => `<li><a class="card" href="#/${h}"><span class="pn">${i + 1}</span>${icon(ic)}<div><b>${t}</b><p>${s}</p></div></a></li>`).join('')}</ol>
+/* parcours par niveau : data/apprendre/parcours.json ; leçons cochées gardées dans le navigateur (store « parcours ») */
+const parcoursDone = () => store.get('parcours', {});
+const lvlProgress = n => { const d = parcoursDone(); const k = n.lecons.filter(l => d[n.id + '/' + l.id]).length; return [k, n.lecons.length]; };
+async function viewApprendre(niv) {
+  const P = D.parcours ||= await getJSON('data/apprendre/parcours.json');
+  const N = P.niveaux.find(n => n.id === niv);
+  if (N) return viewParcours(N);
+  return pillarHead('japonais', 'Apprendre', 'Apprendre à jouer', 'Un parcours par niveau avec des exercices concrets, les build orders, les réflexes qui font gagner, le vocabulaire et l’Histoire derrière les mécaniques.') +
+    `<div class="sec-title"><h2>${hic('target')}Ton parcours</h2><span class="muted" style="font-size:13px">coche les leçons au fur et à mesure</span></div>
+    <div class="grid g2">${P.niveaux.map(n => { const [k, t] = lvlProgress(n); return `<a class="card lvlc" href="#/apprendre/${n.id}"><div class="lvlh"><b>${esc(n.titre)}</b><span class="muted">${k}/${t} leçons</span></div><p>${esc(n.resume)}</p><div class="qzprog"><i style="width:${k / t * 100}%"></i></div></a>`; }).join('')}</div>
     <div class="sec-title"><h2>${hic('book')}Tout le contenu</h2></div>
     <div class="quick">
       ${tile('#/bo', 'bo', 'Build orders', 'Pas à pas, par civ et par objectif')}
@@ -22,6 +21,21 @@ function viewApprendre() {
       ${tile('#/savoir', 'book', 'Focus mécaniques', `${FOCUS.length} mécaniques et leur Histoire`)}
       ${tile('#/savoir/glossaire', 'scroll', 'Glossaire', 'Les mots du jeu, expliqués')}
     </div>`;
+}
+function viewParcours(N) {
+  const d = parcoursDone(), [k, t] = lvlProgress(N);
+  return pillarHead('japonais', 'Apprendre · parcours', `Niveau ${esc(N.titre.toLowerCase())}`, esc(N.resume)) +
+    `<div class="lvlbar"><span><b data-lvlk>${k}</b>/${t} leçons faites</span><div class="qzprog"><i data-lvlbar style="width:${k / t * 100}%"></i></div></div>
+    <ol class="lessons">${N.lecons.map((l, i) => { const key = N.id + '/' + l.id, ok = !!d[key]; return `<li class="card lesson ${ok ? 'done' : ''}" data-lesson="${key}">
+      <div class="lh"><span class="pn">${ok ? icon('check') : i + 1}</span><h2>${esc(l.titre)}</h2></div>
+      <p>${esc(l.texte)}</p>
+      <div class="lx"><b>Exercice</b><p>${esc(l.exercice)}</p></div>
+      <div class="lf"><span class="ll">${l.liens.map(([h, n]) => `<a href="${esc(h)}">${esc(n)} →</a>`).join('')}</span><button class="btn sm ${ok ? '' : 'primary'}" data-lesson-toggle="${key}">${ok ? 'Fait, décocher' : 'Marquer comme fait'}</button></div>
+    </li>`; }).join('')}</ol>`;
+}
+function toggleLesson(key) {
+  const d = parcoursDone(); if (d[key]) delete d[key]; else d[key] = Date.now(); store.set('parcours', d);
+  route();
 }
 
 function viewEncyclopedie() {
