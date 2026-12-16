@@ -74,12 +74,12 @@ function theme(t) {
 function gameIcon(civ, txt) {
   const d = D.db[civ]; if (!d) return '';
   const t = norm(txt);
-  let hit = null;
+  let hit = null, ht = '';
   for (const type of ['unites', 'batiments', 'technos']) for (const x of d[type]) {
     const n = norm(x.n);
-    if (n.length > 3 && t.includes(n) && (!hit || n.length > norm(hit.n).length)) hit = x;
+    if (n.length > 3 && t.includes(n) && (!hit || n.length > norm(hit.n).length)) { hit = x; ht = type; }
   }
-  return hit ? ico(civ, hit.i) : '';
+  return hit ? `<span class="tipic" data-tip="${civ}|${ht}|${hit.id}" data-dbi="${civ}|${ht}|${hit.id}" role="button" tabindex="0">${ico(civ, hit.i)}</span>` : '';
 }
 function meca(civ, items) {
   return `<div class="meca">${items.map(x => {
@@ -93,12 +93,19 @@ function officielItems(db) {
   db.bonus.forEach(b => { if (b.l) b.l.forEach(l => out.push({ d: l })); if (b.d) out.push({ t: b.t, d: b.d }); });
   return out;
 }
-function officielGroupes(civ, db) {
+function mecaFusion(civ, f, db) {
+  const items = [...(f.bonus || [])];
+  const units = (f.unites || []).map(u => norm(u.nom));
+  const seen = t => units.some(u => u.includes(norm(t))) || items.some(y => y.t && (norm(y.t).includes(norm(t)) || norm(t).includes(norm(y.t))));
+  if (db) officielItems(db).filter(x => x.t && !/bonus de civilisation/i.test(x.t) && !seen(x.t)).forEach(x => items.push(x));
+  return meca(civ, items);
+}
+function officielGroupes(civ, db, sansUniques) {
   const it = officielItems(db);
   const named = it.filter(x => x.t), lines = it.filter(x => !x.t);
   const groups = {};
   lines.forEach(x => { const th = theme(x.d); (groups[th[0]] ||= { th, l: [] }).l.push(x); });
-  return `${named.length ? `<div class="sec-title"><h2>${hic('starf', 'gold')}Mécaniques uniques</h2><span class="muted" style="font-size:13px">texte officiel du jeu</span></div>${meca(civ, named)}` : ''}
+  return `${named.length && !sansUniques ? `<div class="sec-title"><h2>${hic('starf', 'gold')}Mécaniques uniques</h2><span class="muted" style="font-size:13px">texte officiel du jeu</span></div>${meca(civ, named)}` : ''}
     <div class="sec-title"><h2>${hic('scroll')}Bonus de civilisation</h2><span class="muted" style="font-size:13px">texte officiel du jeu</span></div>
     <div class="bgroups">${['eco', 'mil', 'bat', 'autre'].filter(k => groups[k]).map(k => `<div class="bg"><h3 class="bt ${k}">${icon(groups[k].th[2])}${groups[k].th[1]}</h3>${meca(civ, groups[k].l)}</div>`).join('')}</div>`;
 }
@@ -253,7 +260,36 @@ function dbModal(civ, type, id) {
     ${body}</div>`;
   document.body.append(m); document.body.style.overflow = 'hidden';
 }
-function closeModal() { $('[data-modal]')?.remove(); document.body.style.overflow = ''; }
+/* infobulle au survol (unités, bâtiments, technos) */
+function dbTip(el) {
+  const [civ, type, id] = (el.dataset.tip || el.dataset.dbi).split('|');
+  const x = D.db[civ]?.[type]?.find(y => y.id === id); if (!x) return;
+  const s = (x.v || [])[0];
+  const w = s?.w?.[0];
+  const desc = x.d.split('\n')[0];
+  const t = document.createElement('div'); t.className = 'dbtip'; t.dataset.dbtip = '';
+  t.innerHTML = `<div class="tt">${ico(civ, x.i)}<div><b>${esc(x.n)}${x.u ? '<span class="uq">Unique</span>' : ''}</b><span>${esc(x.cl)} · dès l'${AGE_SHORT[x.a]}</span></div></div>
+    ${costs(s ? s.c : x.c || [])}
+    ${s ? `<div class="ts">${s.hp ? `<span><b>${s.hp}</b> PV</span>` : ''}<span><b>${s.ar[0]}/${s.ar[1]}</b> armure</span>${w ? `<span><b>${w.dmg}</b> ${esc(w.t.toLowerCase())}${w.rng ? ' · portée ' + w.rng : ''}</span>` : ''}</div>` : ''}
+    ${(w?.b || []).slice(0, 2).map(b => `<div class="tb">+${b[1]} contre ${esc(b[0])}</div>`).join('')}
+    <p>${esc(desc.length > 190 ? desc.slice(0, 187) + '…' : desc)}</p><small>Clic pour la fiche complète</small>`;
+  document.body.append(t);
+  const r = el.getBoundingClientRect(), W = t.offsetWidth, H = t.offsetHeight;
+  const left = Math.min(innerWidth - W - 10, Math.max(10, r.left + r.width / 2 - W / 2));
+  let top = r.bottom + 8; if (top + H > innerHeight - 10) top = r.top - H - 8;
+  t.style.left = left + 'px'; t.style.top = Math.max(10, top) + 'px';
+}
+const hideTip = () => $$('[data-dbtip]').forEach(t => t.parentNode.removeChild(t));
+if (matchMedia('(hover: hover)').matches) {
+  document.addEventListener('mouseover', e => {
+    const el = e.target.closest('[data-tip],.dbi[data-dbi]');
+    if (!el || el.contains(e.relatedTarget)) return;
+    hideTip(); dbTip(el);
+  });
+  document.addEventListener('mouseout', e => { const el = e.target.closest('[data-tip],.dbi[data-dbi]'); if (el && !el.contains(e.relatedTarget)) hideTip(); });
+  addEventListener('scroll', hideTip, { passive: true });
+}
+function closeModal() { hideTip(); $('[data-modal]')?.remove(); document.body.style.overflow = ''; }
 async function viewDB(civ, type) {
   if (!D.bySlug[civ]) {
     const mine = store.get('maCiv') && D.bySlug[store.get('maCiv')];
@@ -489,9 +525,9 @@ async function viewCiv(slug, tab = 'apercu') {
       <div class="tw"><table><tr><th>Âge</th><th>Priorités</th><th>Focus</th></tr>${f.phases.map(p => `<tr><td><b>${AGE_SHORT[p.age]}</b></td><td>${esc(p.prio)}</td><td><span class="pill">${esc(p.focus)}</span></td></tr>`).join('')}</table></div>
       <div class="sec-title"><h2>${hic("helmet")}Unités clés</h2></div>
       <div class="meca">${f.unites.map(u => `<div class="mc">${gameIcon(slug, u.nom) || `<span class="mi mil">${icon('helmet')}</span>`}<div><b>${esc(u.nom)}</b> <span class="muted" style="font-size:13px">${esc(u.role)}</span><p>${hl(u.cap)}</p></div></div>`).join('')}</div>
-      <div class="sec-title"><h2>${hic("gift")}Mécaniques clés</h2></div>
-      ${meca(slug, f.bonus)}
-      ${db ? `<details class="offi"><summary>${icon('scroll')}Texte officiel du jeu (bonus détaillés)</summary>${officielGroupes(slug, db)}</details>` : ''}
+      <div class="sec-title"><h2>${hic('starf', 'gold')}Mécaniques uniques</h2><span class="muted" style="font-size:13px">survole une icône pour le détail</span></div>
+      ${mecaFusion(slug, f, db)}
+      ${db ? `<details class="offi"><summary>${icon('scroll')}Bonus de civilisation chiffrés (texte officiel du jeu)</summary>${officielGroupes(slug, db, true)}</details>` : ''}
       <div class="sec-title"><h2>${hic("bulb")}Pro tips</h2></div>
       <div class="grid g2">${f.tips.map(t => `<div class="card tip"><b>${esc(t.t)}</b><div style="font-size:14px;margin-top:4px">${esc(t.d)}</div></div>`).join('')}</div>`;
   } else if (tab === 'bo') {
