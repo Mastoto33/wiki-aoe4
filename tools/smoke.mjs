@@ -26,7 +26,7 @@ const ROUTES = [
 const VIEWPORTS = [['PC', { viewport: { width: 1440, height: 900 } }], ['mobile', { viewport: { width: 390, height: 844 }, isMobile: true, hasTouch: true }]];
 
 const fails = [];
-const browser = await chromium.launch();
+const browser = await chromium.launch(process.env.CHROMIUM ? { executablePath: process.env.CHROMIUM } : {});
 for (const [name, opts] of VIEWPORTS) {
   const ctx = await browser.newContext(opts);
   /* pas d'appel réseau externe pendant les tests (AoE4 World) : la page doit se débrouiller sans */
@@ -40,6 +40,7 @@ for (const [name, opts] of VIEWPORTS) {
     await page.goto(BASE + '#/' + r);
     await page.waitForTimeout(250);
     const h1 = await page.locator('#view h1').count();
+    if (await page.locator('#view h1').first().textContent().catch(()=> '') === 'Oups') fails.push(name+' #/'+r+' : page en erreur');
     const wide = await page.evaluate(() => document.documentElement.scrollWidth > innerWidth + 1);
     if (errs.length) fails.push(`${name} #/${r} : ${errs.join(' ; ')}`);
     if (!h1) fails.push(`${name} #/${r} : aucun titre h1`);
@@ -76,6 +77,25 @@ for (const [name, opts] of VIEWPORTS) {
   if (await page.locator('[data-bo-clock]').innerText() !== '00:00') fails.push(name + ' entraînement : réinitialisation');
   await page.locator('.bo-train-modes a').click();
   await page.waitForSelector('#bo-deux-forums[open]');
+  await page.goto(BASE + '#/');
+  await page.waitForSelector('.home-recent');
+  if (!(await page.locator('.home-recent a[href$="/entrainement"]').count())) fails.push(name + ' accueil : dernière consultation absente');
+  const search = page.locator('[data-search] input:visible');
+  await search.fill('lansier');
+  await page.waitForSelector('.results .hit');
+  if (!(await page.locator('.results .hit').first().innerText()).includes('Lancier')) fails.push(name+' recherche : correction de faute');
+  await search.press('ArrowDown');
+  await search.press('Enter');
+  await page.waitForURL('**/#/e/unites/spearman/**');
+  await search.fill('lancire');
+  await page.waitForSelector('.results .hit');
+  await search.press('Escape');
+  if (await page.locator('.results').count()) fails.push(name+' recherche : fermeture');
+  await search.fill('lancier');
+  await page.waitForSelector('.results .hit');
+  await search.press('Enter');
+  await page.waitForSelector('.search-categories');
+  await page.locator('[data-goto="search-kind-unite"]').click();
   await ctx.close();
 }
 await browser.close();

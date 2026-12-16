@@ -27,8 +27,10 @@ function goBack() {
 const backBtn = `<button class="back" data-back>${icon('back')}Retour</button>`;
 
 /* ---------- routeur ---------- */
+let routeVersion = 0;
 async function route() {
-  const parts = location.hash.replace(/^#\/?/, '').split('/').map(decodeURIComponent);
+  const version = ++routeVersion;
+  const parts = location.hash.replace(/^#\/?/, '').split('/').map(p => { try { return decodeURIComponent(p); } catch { return p; } });
   const [r = '', a, b] = parts;
   clearBuildTraining();
   closeModal();
@@ -60,10 +62,15 @@ async function route() {
     console.error(e);
     html = `<h1>Oups</h1><p>Impossible de charger les données (${esc(e.message)}). Vérifie ta connexion et recharge.</p>`;
   }
+  if (version !== routeVersion) return; // une navigation plus récente a priorité
   if (r !== '') html = html.includes('<div class="cover">') ? html.replace('<div class="cover">', '<div class="cover">' + backBtn)
     : html.includes('<div class="dbhead"') ? html.replace(/(<div class="dbhead"[^>]*>)/, '$1' + backBtn) : html.includes('<div class="hhero"') ? html.replace(/(<div class="hhero"[^>]*>)/, '$1' + backBtn) : `<div class="backbar">${backBtn}</div>` + html;
   view.innerHTML = html;
   mountBuildTraining();
+  if (r === 'bo' && b === 'build') {
+    const build = D.fiches[a]?.bo.find(x => x.id === parts[3]);
+    if (build && (boTraining || view.querySelector('.boacc[open]'))) store.set('lastBuild', { civ: a, id: build.id, name: build.nom, training: canTrainBuild(build) });
+  }
   const c = r === 'civ' && D.bySlug[a];
   document.title = c ? `${c.nom} · Codex AoE IV` : 'Codex AoE IV';
   const pending = sessionStorage.getItem('codex.scroll');

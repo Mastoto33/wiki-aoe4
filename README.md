@@ -78,3 +78,10 @@ Voir [SETUP.md](SETUP.md) pour la mise en ligne.
 ---
 
 _Age of Empires IV © Microsoft Corporation. Les drapeaux (img/flags, repris d'[AoE4 World Explorer](https://github.com/aoe4world/explorer)), les icônes et les données de jeu (img/db, data/db, tirées d'[aoe4world/data](https://github.com/aoe4world/data), licence MIT) sont utilisés selon les [Game Content Usage Rules](https://www.xbox.com/en-US/developers/rules) de Microsoft. Projet non commercial, non affilié à Microsoft._
+
+### Itération UX — recherche, accueil et navigation
+
+- Recherche : normalisation des accents, ponctuation et ligatures, correction limitée aux noms/alias (une faute, ou deux pour un mot d'au moins huit lettres), résultats exacts prioritaires. Entrée ouvre tous les résultats ; flèches puis Entrée ouvre la suggestion ; Échap ferme. Les catégories permettent de rejoindre directement les types de résultat.
+- Navigation : accès direct aux contres et à la comparaison des civilisations, état actif distinct. L'accueil garde le dernier build exact dans le stockage local (`codex.lastBuild`), sans toucher aux favoris et sans reprendre le chronomètre. Le choix initial de civilisation est replié. La mise à jour des statistiques ne reconstruit plus l'accueil.
+- Entraînement : chronomètre mis en évidence sur les petits écrans ; un garde-fou empêche une ancienne navigation asynchrone d'écraser la plus récente. Service worker v19.
+- Vérification locale : `node tools/check-training.mjs` (77 builds) et `node tools/check-search.mjs` (index de 1176 entrées), puis `node --check` sur les scripts. Pour le navigateur, lancer `python3 -m http.server 8000`, installer Playwright et Chromium puis `node tools/smoke.mjs`. Un Chromium système peut être indiqué avec `CHROMIUM=/chemin/chromium`. Le Chromium local n'a pas démarré dans l'environnement de travail ; ne pas considérer la validation visuelle de cette branche comme acquise avant l'exécution des tests.

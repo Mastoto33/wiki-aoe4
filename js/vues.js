@@ -52,17 +52,21 @@ function metaBlock() {
 function viewHome() {
   const mine = store.get('maCiv');
   const c = mine && D.bySlug[mine];
+  const last = store.get('lastBuild');
+  const recent = last && D.bySlug[last.civ] && typeof last.id === 'string' && typeof last.name === 'string' ? last : null;
   return `
   <div class="homecover" aria-hidden="true"><i style="background-image:url(${cover(c ? c.slug : 'francais')})"></i></div>
   <div class="hero">
     <div class="hl">
     <div class="card">
       <h1>Codex AoE IV</h1>
-      <p class="lead">Ton compagnon de partie : la fiche d'une civ en deux secondes, des build orders à suivre étape par étape, quoi jouer contre qui, et toutes les unités et bâtiments du jeu.</p>
-      <div style="display:flex;gap:10px;flex-wrap:wrap;margin-top:16px">
+      <p class="lead">Prépare ta stratégie, entraîne tes ouvertures et retrouve les informations du jeu en quelques secondes.</p>
+      <div class="home-actions">
         <a class="btn primary" href="#/bo${c ? '/' + c.slug : ''}">${icon('bo')}Choisir un build order</a>
         <a class="btn" href="#/matchups">Préparer un matchup</a>
+        <a class="btn" href="#/civs">Explorer les civilisations</a>
       </div>
+      ${recent ? `<div class="home-recent"><span class="muted">Dernier build consulté</span><a href="${buildUrl(recent.civ,recent.id)}">${badge(D.bySlug[recent.civ],'sm')}<b>${esc(recent.name)}</b></a>${recent.training ? `<a class="btn sm" href="${buildUrl(recent.civ,recent.id,true)}">${icon('play')}S’entraîner à nouveau</a>` : ''}</div>` : ''}
     </div>
     <div class="quick hq">
       ${tile('#/apprendre', 'guide', 'Apprendre', 'Builds, réflexes, glossaire, focus')}
@@ -78,11 +82,11 @@ function viewHome() {
         <div style="display:flex;gap:8px;flex-wrap:wrap"><a class="btn sm" href="#/bo/${c.slug}">Ses build orders</a><a class="btn sm" href="#/matchups/${c.slug}">Ses matchups</a></div>
         ${favs().length > 1 ? `<div class="mcother"><span class="muted">Aussi :</span>${favs().slice(1).map(s => `<a href="#/civ/${s}">${badge(D.bySlug[s], 'sm')}${esc(nomCourt(D.bySlug[s]))}</a>`).join('')}</div>` : ''}
         <div class="mclinks"><details class="chg"><summary>Changer de civ principale</summary>${flagPicker(c.slug)}</details><a href="#/profil">Mon profil →</a></div>`
-      : `<p style="margin:6px 0 10px;font-size:14px">Clique sur le drapeau de ta civ principale : elle restera épinglée ici et dans le menu.</p>${flagPicker('')}`}
+      : `<p style="margin:6px 0 10px;font-size:14px">Épingle ta civilisation pour retrouver ses builds et matchups ici.</p><details class="home-pick"><summary class="btn">Choisir ma civilisation</summary>${flagPicker('')}</details><a class="home-quiz" href="#/quiz">Je ne sais pas laquelle choisir →</a>`}
     </div>
   </div>
 
-  ${metaBlock()}`;
+  <div data-home-meta>${metaBlock()}</div>`;
 }
 
 function viewCivs(params) {

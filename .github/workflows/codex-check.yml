@@ -1,0 +1,33 @@
+name: Vérification Codex
+on:
+  push:
+    branches:
+      - chatgpt/mode-entrainement-bo
+  pull_request:
+    branches: [main]
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  regression:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Données et syntaxe
+        run: |
+          for f in js/*.js; do node --check "$f"; done
+          node tools/check.mjs
+          node tools/check-training.mjs
+          node tools/check-search.mjs
+      - name: Installer le navigateur
+        run: |
+          npm install --no-save --package-lock=false playwright@1.58.2
+          npx playwright install --with-deps chromium
+      - name: Tests navigateur (ordinateur et mobile)
+        run: |
+          python3 -m http.server 8000 > /tmp/codex-server.log 2>&1 &
+          node tools/smoke.mjs
