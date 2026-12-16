@@ -17,7 +17,7 @@ async function liveMeta() {
   if (m.stats.length < 10) return;
   D.meta.stats = m.stats; D.meta.live = m;
   const r = location.hash.replace(/^#\/?/, '').split('/')[0];
-  if (r === '') { const y = scrollY; $('#view').innerHTML = viewHome(); scrollTo(0, y); }
+  if (r === '' && $('[data-home-meta]')) $('[data-home-meta]').innerHTML = metaBlock();
 }
 
 /* ---------- analyse des parties ---------- */
