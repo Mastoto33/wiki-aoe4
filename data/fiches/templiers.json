@@ -69,31 +69,37 @@
   "unites": [
     {
       "nom": "Frère templier",
+      "id": "templar-brother",
       "role": "Cavalerie lourde, Âge III",
       "cap": "120 N, 140 O. Plus cher qu'un chevalier, mais plus de vie et de dégâts."
     },
     {
       "nom": "Chevalier hospitalier",
+      "id": "hospitaller-knight",
       "role": "Infanterie lourde, Âge II",
       "cap": "50 N, 60 O. Soigne les unités alliées proches."
     },
     {
       "nom": "Chevalier compagnon",
+      "id": "chevalier-confrere",
       "role": "Cavalerie lourde, Âge II",
       "cap": "90 N, 80 O. Moins cher qu'un chevalier ; gagne de la vie avec la cavalerie lourde proche."
     },
     {
       "nom": "Sergent",
+      "id": "serjeant",
       "role": "Infanterie lourde, Âge II",
       "cap": "70 N, 50 O. Lance des haches (dégâts de mêlée à distance)."
     },
     {
       "nom": "Jinete",
+      "id": "genitour",
       "role": "Javelinier monté, Âge III",
       "cap": "60 N, 60 B. Excellent contre les tireurs."
     },
     {
       "nom": "Chevalier teutonique",
+      "id": "teutonic-knight",
       "role": "Infanterie d'élite, Âge IV",
       "cap": "80 N, 100 O. Réduit l'armure des ennemis proches, se renforce à chaque ennemi vaincu."
     }
@@ -200,6 +206,7 @@
     {
       "age": 4,
       "nom": "Notre-Dame",
+      "id": "notre-dame",
       "tag": "Merveille",
       "effet": "Condition de victoire par merveille.",
       "conseil": "À défendre jusqu'au bout du compte à rebours.",
@@ -317,6 +324,7 @@
       "but": "agressif",
       "objectif": "Commanderie dès l'Âge II, Passage sécurisé, lanciers et archers avec quelques chevaliers, puis frères templiers à l'Âge III.",
       "quand": "l'adversaire est lent ou joue beaucoup de tireurs au Féodal.",
+      "patch": null,
       "plan": [
         {
           "age": 1,
@@ -441,7 +449,9 @@
       "source": {
         "url": "https://aoe4guides.com/builds/hxkP89iAWXrbpJJgkIxp",
         "auteur": "Spoonman",
-        "titre": "1TC Agression"
+        "titre": "1TC Agression",
+        "saison": "Saison 13",
+        "maj": "2026-10-03"
       }
     },
     {
@@ -451,6 +461,7 @@
       "but": "eco",
       "objectif": "Âge II avec les Chevaliers hospitaliers à 2:20, 6 au bois et 6 à la pierre, 2e forum vers 4:30.",
       "quand": "l'adversaire est agressif ou défensif et que les sites sacrés sont proches.",
+      "patch": null,
       "plan": [
         {
           "age": 2,
@@ -555,7 +566,9 @@
       "source": {
         "url": "https://aoe4guides.com/builds/ragP5grVn0xaWCinXA9L",
         "auteur": "Valdemar1902",
-        "titre": "(2026) Templar 2TC"
+        "titre": "(2026) Templar 2TC",
+        "saison": "Saison 12",
+        "maj": "2026-03-19"
       }
     },
     {
@@ -565,6 +578,7 @@
       "but": "tardif",
       "objectif": "Compenser l'absence de poudre en fin de partie.",
       "quand": "la partie va à l'Âge IV face à une civ qui se fortifie.",
+      "patch": null,
       "plan": [
         {
           "age": 4,

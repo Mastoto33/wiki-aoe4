@@ -1,0 +1,38 @@
+[
+  {
+    "annee": 1066,
+    "nom": "Hastings",
+    "titre": "Hastings",
+    "texte": "Guillaume de Normandie bat Harold. C'est la fin de l'ère viking telle que le jeu la représente et le début de l'Angleterre normande."
+  },
+  {
+    "annee": 1206,
+    "nom": "Gengis Khan",
+    "titre": "Gengis Khan",
+    "texte": "Temüjin est proclamé khan de tous les Mongols. En deux générations, son empire touche la Chine, la Perse et la Russie."
+  },
+  {
+    "annee": 1258,
+    "nom": "Sac de Bagdad",
+    "titre": "sac de Bagdad",
+    "texte": "les Mongols détruisent la capitale abbasside. Le califat survit au Caire, sous la protection des Mamelouks."
+  },
+  {
+    "annee": 1347,
+    "nom": "Peste noire",
+    "titre": "Peste noire",
+    "texte": "un tiers à la moitié de l'Europe meurt en quelques années."
+  },
+  {
+    "annee": 1429,
+    "nom": "Orléans",
+    "titre": "Orléans",
+    "texte": "Jeanne d'Arc fait lever le siège, tournant de la guerre de Cent Ans."
+  },
+  {
+    "annee": 1453,
+    "nom": "Constantinople",
+    "titre": "Constantinople",
+    "texte": "Mehmed II prend la ville ; fin de l'Empire byzantin. Même année, fin de la guerre de Cent Ans."
+  }
+]

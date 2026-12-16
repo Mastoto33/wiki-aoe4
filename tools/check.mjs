@@ -5,6 +5,7 @@ const read = p => JSON.parse(fs.readFileSync(new URL('../' + p, import.meta.url)
 const civs = read('data/civs.json').civs;
 const slugs = new Set(civs.map(c => c.slug));
 const errs = [], warns = [];
+const meta = read('data/meta.json'), boStats = { nonVerif: 0, vieux: 0 };
 /* mêmes règles que l'app (js/icones.js, stemT) pour rapprocher un nom de la base de données */
 const norm = t => String(t).normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase();
 const stemW = w => w.replace(/aux$/, 'al').replace(/(.{3})[sx]$/, '$1');
@@ -40,8 +41,17 @@ for (const c of civs) {
   for (const k of ['intro', 'forces', 'faiblesses', 'unites', 'landmarks', 'phases', 'matchups', 'tips', 'bo', 'histoire']) if (!f[k]) errs.push(`${p} : champ ${k} manquant`);
   for (const v of f.variantes || []) if (!slugs.has(v)) errs.push(`${p} : variante inconnue ${v}`);
   const db = read(`data/db/${c.slug}.json`), idx = dbIndex(db);
-  for (const u of f.unites) if (!HORS_BASE.has(u.nom) && !known(idx, u.nom, ['unites'])) errs.push(`${p} : unité « ${u.nom} » introuvable dans la base (nom officiel ?)`);
-  for (const l of f.landmarks) if (!HORS_BASE.has(l.nom) && !TAGS_HORS_BASE.test(l.tag || '') && !known(idx, l.nom, ['batiments'])) errs.push(`${p} : landmark « ${l.nom} » introuvable dans la base (nom officiel ?)`);
+  /* unités et landmarks des fiches : reliés à la base par leur identifiant (champ id) */
+  const byId = t => new Set(db[t].map(x => x.id));
+  const uIds = byId('unites'), bIds = byId('batiments');
+  for (const u of f.unites) {
+    if (u.id) { if (!uIds.has(u.id)) errs.push(`${p} : unité « ${u.nom} », id ${u.id} absent de la base`); }
+    else if (!HORS_BASE.has(u.nom)) errs.push(`${p} : unité « ${u.nom} » sans id${known(idx, u.nom, ['unites']) ? '' : ' et introuvable dans la base (nom officiel ?)'}`);
+  }
+  for (const l of f.landmarks) {
+    if (l.id) { if (!bIds.has(l.id)) errs.push(`${p} : landmark « ${l.nom} », id ${l.id} absent de la base`); }
+    else if (!HORS_BASE.has(l.nom) && !TAGS_HORS_BASE.test(l.tag || '')) errs.push(`${p} : landmark « ${l.nom} » sans id${known(idx, l.nom, ['batiments']) ? '' : ' et introuvable dans la base (nom officiel ?)'}`);
+  }
   const merv = db.batiments.filter(b => /^Merveille/.test(b.cl)).map(b => b.n);
   for (const m of merv) if (!f.landmarks.some(l => l.tag === 'Merveille' && stemT(l.nom) === stemT(m))) errs.push(`${p} : merveille « ${m} » absente des landmarks`);
   const names = new Map();
@@ -50,6 +60,11 @@ for (const c of civs) {
   const ids = new Set();
   for (const b of f.bo) {
     if (ids.has(b.id)) errs.push(`${p} : BO en double ${b.id}`); ids.add(b.id);
+    if (!('patch' in b)) errs.push(`${p} ${b.id} : champ patch manquant (null si pas encore vérifié)`);
+    else if (b.patch !== null && !/^\d+\.\d+$/.test(b.patch)) errs.push(`${p} ${b.id} : patch « ${b.patch} » invalide (format 17.1)`);
+    else if (b.patch === null) boStats.nonVerif++;
+    if (b.source && !/^\d{4}-\d{2}-\d{2}$/.test(b.source.maj || '')) errs.push(`${p} ${b.id} : source sans date de mise à jour (maj)`);
+    if (b.source?.maj && (new Date(meta.patch.date) - new Date(b.source.maj)) / 864e5 > 365) boStats.vieux++;
     if (b.detail && b.etapes.length <= 5) warns.push(`${p} ${b.id} : seulement ${b.etapes.length} étapes, plutôt un plan de jeu qu'un build`);
     if (b.detail) {
       let lastAge = 1;
@@ -61,10 +76,19 @@ for (const c of civs) {
     } else if (!b.plan?.length) errs.push(`${p} ${b.id} : plan vide`);
   }
 }
+/* quiz : un profil par civ, des traits connus ; identifiants AoE4 World uniques */
+const quiz = read('data/quiz.json'), TR = new Set([...Object.keys(quiz.traits), 's', 'x', 'reg']);
+for (const c of civs) if (!quiz.profils[c.slug]) errs.push(`quiz : pas de profil pour ${c.slug}`);
+for (const [s, pr] of Object.entries(quiz.profils)) { if (!slugs.has(s)) errs.push(`quiz : civ inconnue ${s}`); for (const [k, v] of Object.entries(pr)) if (!quiz.traits[k] || !(v >= 0 && v <= 3)) errs.push(`quiz : ${s}, trait ${k}=${v} invalide`); }
+for (const q of quiz.questions) for (const r of q.r) for (const k in r.w) if (!TR.has(k)) errs.push(`quiz : « ${q.q} », trait inconnu ${k}`);
+const a4w = civs.map(c => c.a4w).filter(Boolean);
+if (new Set(a4w).size !== a4w.length) errs.push('civs.json : identifiant a4w en double');
+for (const c of civs) if (!c.a4w) errs.push(`civs.json : ${c.slug} sans identifiant AoE4 World (a4w)`);
 const mu = read('data/matchups.json');
 for (const s of [...Object.keys(mu.civs), ...Object.keys(mu.variantes)]) if (!slugs.has(s)) errs.push(`matchups : civ inconnue ${s}`);
 /* l'index de recherche doit être régénéré après toute modification des données */
 if (spawnSync(process.execPath, [new URL('build_index.mjs', import.meta.url).pathname, '--check']).status !== 0) errs.push('data/index.json périmé : lance node tools/build_index.mjs');
+console.log(`Builds : ${boStats.nonVerif} pas encore vérifiés au patch ${meta.patch.nom.replace(/^Patch\s*/, '')}, dont ${boStats.vieux} recopiés d'une source vieille de plus d'un an (non bloquant)`);
 if (warns.length) console.log(`À revoir (${warns.length}, non bloquant) :\n` + warns.map(w => '  ' + w).join('\n'));
 console.log(errs.length ? errs.join('\n') : `OK : ${civs.length} civs, ${civs.filter(c => c.fiche).length} fiches`);
 process.exit(errs.length ? 1 : 0);

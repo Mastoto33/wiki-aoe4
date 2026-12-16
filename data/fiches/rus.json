@@ -55,26 +55,31 @@
   "unites": [
     {
       "nom": "Chevalier primitif",
+      "id": "knight",
       "role": "Cavalerie lourde, Âge II",
       "cap": "Disponible un âge plus tôt que la normale."
     },
     {
       "nom": "Moine-guerrier",
+      "id": "warrior-monk",
       "role": "Religieux à cheval, Âge III",
       "cap": "40 N, 200 O. Bénédiction : +1 armure et +2 dégâts aux unités proches ; soigne, convertit, prend les reliques."
     },
     {
       "nom": "Archer de cavalerie",
+      "id": "horse-archer",
       "role": "Cavalerie légère à distance, Âge III",
       "cap": "80 N, 40 B. Très mobile, efficace contre la mêlée lente."
     },
     {
       "nom": "Streltsy",
+      "id": "streltsy",
       "role": "Infanterie à poudre, Âge IV",
       "cap": "90 N, 90 O. Tire plus vite à l'arrêt, bonne attaque de mêlée."
     },
     {
       "nom": "Hallebardier de milice",
+      "id": "militia-halberdier",
       "role": "Infanterie d'urgence",
       "cap": "Levé par le Kremlin ; perd de la santé avec le temps."
     },
@@ -110,6 +115,7 @@
     {
       "age": 2,
       "nom": "Kremlin",
+      "id": "kremlin",
       "effet": "Forteresse en bois déjà équipée ; lève des miliciens au forum principal toutes les 80 s.",
       "conseil": "Si tu attends une agression précoce.",
       "reco": false
@@ -117,6 +123,7 @@
     {
       "age": 2,
       "nom": "La Porte dorée",
+      "id": "the-golden-gate",
       "effet": "Échange de ressources à taux avantageux, un échange de plus toutes les 50 s.",
       "conseil": "Le choix le plus courant : tes surplus deviennent ce qui te manque.",
       "reco": true
@@ -124,6 +131,7 @@
     {
       "age": 3,
       "nom": "Abbaye de la Trinité",
+      "id": "abbey-of-the-trinity",
       "effet": "Sert de monastère ; moines-guerriers -50 %, technologies religieuses uniques.",
       "conseil": "Si ton armée tourne autour des moines-guerriers.",
       "reco": false
@@ -131,6 +139,7 @@
     {
       "age": 3,
       "nom": "Haute maison de commerce",
+      "id": "high-trade-house",
       "effet": "Génère de l'or comme une cabane à +400 % sans arbres ; fait apparaître un cerf toutes les 60 s.",
       "conseil": "Pour une partie longue ou une carte peu boisée.",
       "reco": true
@@ -138,6 +147,7 @@
     {
       "age": 4,
       "nom": "Haut arsenal",
+      "id": "high-armory",
       "effet": "Siège -20 % dans les ateliers proches, technologies de siège uniques.",
       "conseil": "Pour finir au siège.",
       "reco": true
@@ -145,6 +155,7 @@
     {
       "age": 4,
       "nom": "Tour Spasskaïa",
+      "id": "spasskaya-tower",
       "effet": "Donjon armé et plus solide ; débloque murs, portes et tours en pierre.",
       "conseil": "Pour tenir : le seul accès aux fortifications en pierre.",
       "reco": false
@@ -152,6 +163,7 @@
     {
       "age": 4,
       "nom": "Cathédrale du tsar",
+      "id": "cathedral-of-the-tsar",
       "tag": "Merveille",
       "effet": "Condition de victoire par merveille.",
       "conseil": "À défendre jusqu'au bout du compte à rebours.",
@@ -275,6 +287,7 @@
       "but": "agressif",
       "objectif": "Porte dorée pour l'or des tickets, éclaireurs pro, puis chevaliers et archers en continu pour une poussée vers 11 min.",
       "quand": "l'adversaire joue de l'infanterie lente ou ouvre sur un boom.",
+      "patch": null,
       "plan": [
         {
           "age": 1,
@@ -425,7 +438,9 @@
       "source": {
         "url": "https://aoe4guides.com/builds/oThd30ZpTFKaKIXsbqI8",
         "auteur": "Valdemar1902",
-        "titre": "Rus Feudal Aggression (S10)"
+        "titre": "Rus Feudal Aggression (S10)",
+        "saison": "Saison 10",
+        "maj": "2025-06-10"
       }
     },
     {
@@ -435,6 +450,7 @@
       "but": "eco",
       "objectif": "2-3 éclaireurs depuis les cabanes pour la prime, Kremlin sur les cerfs, 2e forum vers 6:00, puis Haute maison de commerce ou Abbaye de la Trinité.",
       "quand": "la carte est riche en animaux et en forêts.",
+      "patch": null,
       "plan": [
         {
           "age": 1,
@@ -585,7 +601,9 @@
       "source": {
         "url": "https://aoe4guides.com/builds/1tfWsW7TmU88pmBMndSo",
         "auteur": "Munchy",
-        "titre": "Standard Rus 2TC"
+        "titre": "Standard Rus 2TC",
+        "saison": "Saison 13",
+        "maj": "2026-08-07"
       }
     },
     {
@@ -595,6 +613,7 @@
       "but": "tardif",
       "objectif": "Construire le milieu de partie autour de la Bénédiction du saint.",
       "quand": "la partie s'installe et la carte a des reliques.",
+      "patch": null,
       "plan": [
         {
           "age": 2,

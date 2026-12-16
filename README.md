@@ -26,10 +26,11 @@ styles.css            styles, thème clair et sombre
 js/*.js               scripts sans dépendance, chargés dans l'ordre par index.html :
                       core (utilitaires, données) · contenu (Markdown, mécaniques) · db · icones
                       nav (menu, recherche) · vues · profil · combat · meta · savoir · piliers · app (routeur)
-data/civs.json        liste des civs (métadonnées, période, difficulté, extension)
+data/civs.json        liste des civs (métadonnées, période, difficulté, extension, identifiant AoE4 World a4w)
+data/quiz.json        quiz « quelle civ pour toi » : questions, traits, profil de chaque civ
 data/fiches/*.json    fiches complètes (une par civ)
 data/histoire/*.md    histoire et focus historiques (Markdown simple, blocs :::frise et :::info)
-data/savoir/          glossaire, focus mécaniques (focus.json + *.md)
+data/savoir/          glossaire, focus mécaniques (focus.json + *.md), repères de la chronologie
 data/index.json       index de la recherche, généré par tools/build_index.mjs
 data/db/*.json        base de données du jeu, générée par tools/build_db.py depuis aoe4world/data
 img/db/*.webp         planches d'icônes (une par civ)
@@ -55,8 +56,8 @@ node tools/smoke.mjs          # toutes les routes, PC et mobile : zéro erreur J
 
 ## Ajouter une civ
 
-1. Créer `data/fiches/<slug>.json` sur le modèle de `francais.json`.
-2. Mettre `"fiche": true` sur la civ dans `data/civs.json`.
+1. Créer `data/fiches/<slug>.json` sur le modèle de `francais.json` : chaque unité et chaque landmark porte l'`id` de l'objet dans `data/db/<slug>.json`.
+2. Mettre `"fiche": true` et l'identifiant AoE4 World (`a4w`) sur la civ dans `data/civs.json`, ajouter son profil dans `data/quiz.json`.
 3. Ajouter le fichier à la liste `CORE` de `sw.js` et monter la version `V`.
 4. `node tools/build_index.mjs` puis `node tools/check.mjs`.
 
@@ -67,6 +68,8 @@ node tools/smoke.mjs          # toutes les routes, PC et mobile : zéro erreur J
 ```
 
 `vils` = villageois sur Nourriture, Bois, Or, Pierre. `cle` surligne une étape clé (passage d'âge). `t` est optionnel.
+
+Chaque build porte aussi `"patch"` : le patch sur lequel il a été vérifié (`"17.1"`), ou `null` tant qu'il ne l'est pas. Un build repris d'aoe4guides garde sa `source` (`url`, `auteur`, `titre`, `saison`, `maj` = date de mise à jour de la source). L'app affiche « Vérifié patch 17.1 » quand `patch` vaut le patch en cours (data/meta.json), « Source 2024, à revérifier » quand la source a plus d'un an, « À vérifier » sinon. `check.mjs` en fait le compte.
 
 Voir [SETUP.md](SETUP.md) pour la mise en ligne.
 

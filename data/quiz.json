@@ -1,0 +1,537 @@
+{
+  "_doc": "Quiz « quelle civ pour toi ». Chaque réponse ajoute des points aux traits (w). Traits : voir « traits » ; s = veut une civ simple, x = aime la macro, reg = région préférée. Profils : note de 0 à 3 de chaque civ sur chaque trait.",
+  "traits": {
+    "a": "l'attaque tôt",
+    "e": "l'économie",
+    "d": "la défense",
+    "c": "la cavalerie",
+    "i": "l'infanterie",
+    "t": "les tireurs",
+    "l": "la fin de partie",
+    "o": "les mécaniques originales",
+    "r": "la religion",
+    "m": "le commerce"
+  },
+  "questions": [
+    {
+      "q": "Les 5 premières minutes idéales ?",
+      "r": [
+        {
+          "t": "Je cours chez lui et je casse tout",
+          "w": {
+            "a": 3
+          }
+        },
+        {
+          "t": "Je fais tourner mon économie au max",
+          "w": {
+            "e": 3
+          }
+        },
+        {
+          "t": "Je me mets à l'abri derrière des murs",
+          "w": {
+            "d": 3
+          }
+        },
+        {
+          "t": "Je file vers l'Âge III",
+          "w": {
+            "l": 2,
+            "e": 1
+          }
+        }
+      ]
+    },
+    {
+      "q": "Ton unité de cœur ?",
+      "r": [
+        {
+          "t": "Les chevaliers qui chargent",
+          "w": {
+            "c": 3
+          }
+        },
+        {
+          "t": "L'infanterie lourde qui ne recule pas",
+          "w": {
+            "i": 3
+          }
+        },
+        {
+          "t": "Les archers bien rangés",
+          "w": {
+            "t": 3
+          }
+        },
+        {
+          "t": "Un éléphant, un chameau, un truc qu'on ne voit nulle part",
+          "w": {
+            "o": 3
+          }
+        }
+      ]
+    },
+    {
+      "q": "La macro (villageois, maisons, technos), pour toi c'est…",
+      "r": [
+        {
+          "t": "Une corvée : je veux que ça tourne tout seul",
+          "w": {
+            "s": 3
+          }
+        },
+        {
+          "t": "Ça va, si ce n'est pas trop chargé",
+          "w": {
+            "s": 1
+          }
+        },
+        {
+          "t": "Le cœur du jeu, j'adore jongler",
+          "w": {
+            "x": 3
+          }
+        }
+      ]
+    },
+    {
+      "q": "Ta partie parfaite dure…",
+      "r": [
+        {
+          "t": "15 minutes, il a quitté",
+          "w": {
+            "a": 2,
+            "c": 1
+          }
+        },
+        {
+          "t": "25 minutes, bien disputée",
+          "w": {
+            "e": 1,
+            "i": 1
+          }
+        },
+        {
+          "t": "45 minutes, trébuchets et Âge IV",
+          "w": {
+            "l": 3
+          }
+        }
+      ]
+    },
+    {
+      "q": "Ça tourne mal, tu fais quoi ?",
+      "r": [
+        {
+          "t": "Je contre-attaque chez lui",
+          "w": {
+            "a": 2,
+            "c": 1
+          }
+        },
+        {
+          "t": "Je m'enterre et je tiens",
+          "w": {
+            "d": 3
+          }
+        },
+        {
+          "t": "Je relance l'éco et le commerce",
+          "w": {
+            "e": 1,
+            "m": 2
+          }
+        },
+        {
+          "t": "Je prie (littéralement)",
+          "w": {
+            "r": 3
+          }
+        }
+      ]
+    },
+    {
+      "q": "Ton mot d'ordre ?",
+      "r": [
+        {
+          "t": "Pillage",
+          "w": {
+            "a": 2,
+            "o": 1
+          }
+        },
+        {
+          "t": "Or et commerce",
+          "w": {
+            "m": 3
+          }
+        },
+        {
+          "t": "Foi et reliques",
+          "w": {
+            "r": 3
+          }
+        },
+        {
+          "t": "Honneur et discipline",
+          "w": {
+            "i": 2,
+            "d": 1
+          }
+        }
+      ]
+    },
+    {
+      "q": "Plutôt classique ou original ?",
+      "r": [
+        {
+          "t": "Classique : une civ solide, sans surprise",
+          "w": {
+            "o": -2,
+            "s": 1
+          }
+        },
+        {
+          "t": "Un peu des deux",
+          "w": {}
+        },
+        {
+          "t": "Original : des mécaniques qu'on ne voit nulle part",
+          "w": {
+            "o": 3
+          }
+        }
+      ]
+    },
+    {
+      "q": "Quelle région du monde te parle ?",
+      "r": [
+        {
+          "t": "L'Europe",
+          "w": {
+            "reg": "Europe"
+          }
+        },
+        {
+          "t": "L'Asie",
+          "w": {
+            "reg": "Asie"
+          }
+        },
+        {
+          "t": "L'Afrique et le Moyen-Orient",
+          "w": {
+            "reg": "MO"
+          }
+        },
+        {
+          "t": "Peu importe",
+          "w": {}
+        }
+      ]
+    }
+  ],
+  "profils": {
+    "francais": {
+      "a": 2,
+      "e": 2,
+      "d": 1,
+      "c": 3,
+      "i": 1,
+      "t": 1,
+      "l": 1,
+      "o": 0,
+      "r": 0,
+      "m": 2
+    },
+    "anglais": {
+      "a": 1,
+      "e": 2,
+      "d": 3,
+      "c": 0,
+      "i": 1,
+      "t": 3,
+      "l": 1,
+      "o": 0,
+      "r": 0,
+      "m": 0
+    },
+    "saint-empire": {
+      "a": 1,
+      "e": 1,
+      "d": 2,
+      "c": 0,
+      "i": 3,
+      "t": 0,
+      "l": 2,
+      "o": 1,
+      "r": 3,
+      "m": 0
+    },
+    "rus": {
+      "a": 2,
+      "e": 2,
+      "d": 1,
+      "c": 3,
+      "i": 0,
+      "t": 2,
+      "l": 1,
+      "o": 1,
+      "r": 2,
+      "m": 1
+    },
+    "byzantins": {
+      "a": 1,
+      "e": 2,
+      "d": 2,
+      "c": 2,
+      "i": 2,
+      "t": 1,
+      "l": 2,
+      "o": 3,
+      "r": 1,
+      "m": 2
+    },
+    "chinois": {
+      "a": 0,
+      "e": 3,
+      "d": 2,
+      "c": 0,
+      "i": 1,
+      "t": 2,
+      "l": 3,
+      "o": 2,
+      "r": 0,
+      "m": 1
+    },
+    "japonais": {
+      "a": 1,
+      "e": 2,
+      "d": 2,
+      "c": 1,
+      "i": 3,
+      "t": 1,
+      "l": 2,
+      "o": 1,
+      "r": 1,
+      "m": 0
+    },
+    "mongols": {
+      "a": 3,
+      "e": 1,
+      "d": 0,
+      "c": 3,
+      "i": 0,
+      "t": 2,
+      "l": 1,
+      "o": 3,
+      "r": 0,
+      "m": 2
+    },
+    "delhi": {
+      "a": 1,
+      "e": 1,
+      "d": 2,
+      "c": 0,
+      "i": 1,
+      "t": 0,
+      "l": 3,
+      "o": 2,
+      "r": 3,
+      "m": 0
+    },
+    "abbassides": {
+      "a": 1,
+      "e": 2,
+      "d": 2,
+      "c": 2,
+      "i": 1,
+      "t": 1,
+      "l": 2,
+      "o": 1,
+      "r": 1,
+      "m": 1
+    },
+    "ottomans": {
+      "a": 2,
+      "e": 1,
+      "d": 1,
+      "c": 2,
+      "i": 2,
+      "t": 2,
+      "l": 3,
+      "o": 1,
+      "r": 0,
+      "m": 1
+    },
+    "maliens": {
+      "a": 2,
+      "e": 2,
+      "d": 1,
+      "c": 1,
+      "i": 2,
+      "t": 2,
+      "l": 1,
+      "o": 3,
+      "r": 0,
+      "m": 3
+    },
+    "vikings": {
+      "a": 3,
+      "e": 2,
+      "d": 0,
+      "c": 0,
+      "i": 3,
+      "t": 0,
+      "l": 0,
+      "o": 2,
+      "r": 0,
+      "m": 0
+    },
+    "ecossais": {
+      "a": 1,
+      "e": 1,
+      "d": 3,
+      "c": 0,
+      "i": 2,
+      "t": 1,
+      "l": 1,
+      "o": 2,
+      "r": 0,
+      "m": 0
+    },
+    "sengoku": {
+      "a": 1,
+      "e": 2,
+      "d": 2,
+      "c": 2,
+      "i": 2,
+      "t": 2,
+      "l": 2,
+      "o": 2,
+      "r": 1,
+      "m": 0
+    },
+    "zhu-xi": {
+      "a": 1,
+      "e": 3,
+      "d": 2,
+      "c": 0,
+      "i": 2,
+      "t": 2,
+      "l": 3,
+      "o": 2,
+      "r": 0,
+      "m": 1
+    },
+    "jin": {
+      "a": 2,
+      "e": 2,
+      "d": 1,
+      "c": 3,
+      "i": 0,
+      "t": 1,
+      "l": 2,
+      "o": 3,
+      "r": 0,
+      "m": 0
+    },
+    "horde-or": {
+      "a": 3,
+      "e": 1,
+      "d": 0,
+      "c": 3,
+      "i": 0,
+      "t": 1,
+      "l": 1,
+      "o": 3,
+      "r": 0,
+      "m": 0
+    },
+    "tughluq": {
+      "a": 2,
+      "e": 1,
+      "d": 2,
+      "c": 1,
+      "i": 0,
+      "t": 0,
+      "l": 2,
+      "o": 3,
+      "r": 0,
+      "m": 0
+    },
+    "ayyubides": {
+      "a": 1,
+      "e": 2,
+      "d": 1,
+      "c": 2,
+      "i": 1,
+      "t": 1,
+      "l": 2,
+      "o": 2,
+      "r": 0,
+      "m": 1
+    },
+    "ordre-dragon": {
+      "a": 1,
+      "e": 1,
+      "d": 1,
+      "c": 1,
+      "i": 3,
+      "t": 1,
+      "l": 3,
+      "o": 2,
+      "r": 1,
+      "m": 0
+    },
+    "jeanne": {
+      "a": 2,
+      "e": 1,
+      "d": 1,
+      "c": 3,
+      "i": 1,
+      "t": 1,
+      "l": 2,
+      "o": 2,
+      "r": 1,
+      "m": 1
+    },
+    "templiers": {
+      "a": 2,
+      "e": 1,
+      "d": 2,
+      "c": 3,
+      "i": 1,
+      "t": 0,
+      "l": 2,
+      "o": 2,
+      "r": 2,
+      "m": 1
+    },
+    "macedonienne": {
+      "a": 1,
+      "e": 2,
+      "d": 2,
+      "c": 1,
+      "i": 3,
+      "t": 1,
+      "l": 2,
+      "o": 2,
+      "r": 0,
+      "m": 2
+    },
+    "lancastre": {
+      "a": 1,
+      "e": 2,
+      "d": 3,
+      "c": 0,
+      "i": 1,
+      "t": 3,
+      "l": 2,
+      "o": 1,
+      "r": 0,
+      "m": 0
+    }
+  }
+}

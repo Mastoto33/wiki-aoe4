@@ -69,41 +69,49 @@
   "unites": [
     {
       "nom": "Samouraï à naginata",
+      "id": "naginata-samurai",
       "role": "Infanterie lourde précoce",
       "cap": "Disponible plus tôt que chez la plupart des civs, pour des pressions surprenantes."
     },
     {
       "nom": "Samouraï à kanabo",
+      "id": "kanabo-samurai",
       "role": "Infanterie lourde anti-tank",
       "cap": "Dégâts bonus selon la vie max de la cible : très efficace contre cavaliers et éléphants."
     },
     {
       "nom": "Daimyo",
+      "id": "daimyo",
       "role": "Cavalerie de commandement",
       "cap": "Aura de vitesse d'attaque (+10/15/20 % selon l'âge), qui persiste 10 s après sa mort."
     },
     {
       "nom": "Yatai",
+      "id": "yatai",
       "role": "Collecteur de nourriture passif",
       "cap": "Se place près d'une source (baies, cerfs, poissons, sangliers) et envoie la nourriture au Matsuri sans épuiser la ressource."
     },
     {
       "nom": "Moine Ikko-ikki",
+      "id": "ikko-ikki-monk",
       "role": "Moine guerrier soigneur",
       "cap": "Attaque en mêlée et soigne les alliés proches à chaque coup."
     },
     {
       "nom": "Ashigaru à tanegashima",
+      "id": "tanegashima-ashigaru",
       "role": "Arquebusier, Âge III",
       "cap": "Remplace l'arbalétrier, fort bonus anti-armure."
     },
     {
       "nom": "Ashigaru à yumi",
+      "id": "yumi-ashigaru",
       "role": "Archer longue portée",
       "cap": "Bon DPS, soutien constant, amélioré par le clan Oda."
     },
     {
       "nom": "Unité de cavalerie à yari",
+      "id": "yari-cavalry",
       "role": "Cavalerie légère anti-cavalerie",
       "cap": "Remplace le cavalier ; bonus avec le clan Takeda."
     }
@@ -154,6 +162,7 @@
     {
       "age": 2,
       "nom": "Commune de Kôka",
+      "id": "koka-township",
       "effet": "Révèle n'importe quel endroit de la carte et déclenche des embuscades de shinobi.",
       "conseil": "Pour jouer défensif et surprendre ; demande de penser à utiliser les shinobi régulièrement.",
       "reco": false
@@ -161,6 +170,7 @@
     {
       "age": 2,
       "nom": "Ryokan",
+      "id": "ryokan",
       "effet": "+60 de population max et soin permanent hors combat des unités proches.",
       "conseil": "Le meilleur choix pour la pression ou le contrôle de carte avec des unités mobiles.",
       "reco": true
@@ -168,6 +178,7 @@
     {
       "age": 3,
       "nom": "Temple de l'Égalité",
+      "id": "temple-of-equality",
       "effet": "Sert de temple bouddhiste ; Ikko-ikki à -25 % et technologies uniques pour eux.",
       "conseil": "Si tu joues beaucoup d'infanterie de mêlée soignée par les moines.",
       "reco": false
@@ -175,6 +186,7 @@
     {
       "age": 3,
       "nom": "Brasserie de saké",
+      "id": "sake-brewery",
       "effet": "Jusqu'à 5 nattes où les villageois génèrent de l'or ; dépôt d'or et de pierre.",
       "conseil": "Le meilleur choix dans la grande majorité des cas : place-la sous l'aura d'un Matsuri.",
       "reco": true
@@ -182,6 +194,7 @@
     {
       "age": 4,
       "nom": "Château du corbeau",
+      "id": "castle-of-the-crow",
       "effet": "Sert de château ; châteaux à -33 % ; siège proche d'un château +10 % de dégâts et +1 de portée.",
       "conseil": "Si tu es sur le point d'être attaqué ou si tu dois tenir une mine exposée.",
       "reco": false
@@ -189,6 +202,7 @@
     {
       "age": 4,
       "nom": "Statue de la chasse à l'épée",
+      "id": "sword-hunt-statue",
       "effet": "Daimyo à -50 %, aura +15 % de vitesse d'attaque, levées de rang 3 deux fois plus rapides.",
       "conseil": "Le meilleur choix dans la grande majorité des cas.",
       "reco": true
@@ -196,6 +210,7 @@
     {
       "age": 4,
       "nom": "Sanctuaire de Tokugawa",
+      "id": "tokugawa-shrine",
       "tag": "Merveille",
       "effet": "Condition de victoire par merveille.",
       "conseil": "À défendre jusqu'au bout du compte à rebours.",
@@ -331,6 +346,7 @@
       "but": "defense",
       "objectif": "Une ligne de samouraïs à kanabo soignée par les moines Ikko-ikki.",
       "quand": "l'adversaire joue de l'infanterie lourde ou des éléphants.",
+      "patch": null,
       "plan": [
         {
           "age": 1,
@@ -441,6 +457,7 @@
       "but": "eco",
       "objectif": "Ouverture 3 yatai avec l'or acheté au matsuri, domaine Oda à l'Âge II, puis 2-3 camps de tir d'ashigaru à yumi.",
       "quand": "tu ne sais pas encore quoi jouer : c'est le clan le plus polyvalent.",
+      "patch": null,
       "plan": [
         {
           "age": 2,
@@ -594,7 +611,9 @@
       "source": {
         "url": "https://aoe4guides.com/builds/TP8Oqm5WWuqttETy57Ve",
         "auteur": "skiv, d'après VortiX",
-        "titre": "3 Yatai Opener into Feudal Aggression"
+        "titre": "3 Yatai Opener into Feudal Aggression",
+        "saison": "Saison 14",
+        "maj": "2026-11-24"
       }
     },
     {
@@ -604,6 +623,7 @@
       "but": "agressif",
       "objectif": "Matsuri sur le bois, 3 yatai sur la chasse, Bourg de Kōka vers 3:50, puis 2 écuries et domaine Takeda pour raider.",
       "quand": "l'adversaire est mobile ou joue de la cavalerie précoce.",
+      "patch": null,
       "plan": [
         {
           "age": 2,
@@ -757,7 +777,9 @@
       "source": {
         "url": "https://aoe4guides.com/builds/1RhBij4kaJESj1anpCIC",
         "auteur": "Valdemar1902",
-        "titre": "Sengoku Fast Daimyo (2026)"
+        "titre": "Sengoku Fast Daimyo (2026)",
+        "saison": "Saison 12",
+        "maj": "2026-02-02"
       }
     }
   ]

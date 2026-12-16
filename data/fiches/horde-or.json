@@ -65,31 +65,37 @@
   "unites": [
     {
       "nom": "Batu Khan",
+      "id": "batu-khan",
       "role": "Chef de cavalerie (un seul)",
       "cap": "140 pierre. Renforce les dégâts des alliés proches en combat, s'améliore à chaque âge ; flèche affaiblissante (+10 % de dégâts subis dans la zone)."
     },
     {
       "nom": "Torguud",
+      "id": "torguud",
       "role": "Cavalerie lourde, garde du Khan",
       "cap": "75 N, 100 pierre. Redirige vers lui les dégâts subis par le Khan et le soigne hors combat."
     },
     {
       "nom": "Kharash",
+      "id": "kharash",
       "role": "Infanterie légère de masse",
       "cap": "50 N. Augmente l'armure des alliés proches."
     },
     {
       "nom": "Kheshig",
+      "id": "keshik",
       "role": "Cavalerie lourde",
       "cap": "120 N, 80 O. Récupère de la vie à chaque attaque."
     },
     {
       "nom": "Archer kipchak",
+      "id": "kipchak-archer",
       "role": "Archer monté, Âge III",
       "cap": "80 N, 70 B. Fait saigner sa cible ; Triple tir : 2 flèches en plus."
     },
     {
       "nom": "Trébuchet à traction",
+      "id": "traction-trebuchet",
       "role": "Siège mobile",
       "cap": "300 B, 100 O. Se déplace et s'installe vite."
     }
@@ -132,6 +138,7 @@
     {
       "age": 1,
       "nom": "Tente dorée",
+      "id": "golden-tent",
       "tag": "Landmark unique",
       "effet": "Passage des âges par amélioration (I à IV) ; recrute Batu Khan et les torguuds ; choix de l'édit.",
       "conseil": "Place-la au centre de ta future zone : c'est ta condition de défaite.",
@@ -140,6 +147,7 @@
     {
       "age": 4,
       "nom": "Monument du grand khan",
+      "id": "monument-of-the-great-khan",
       "tag": "Merveille",
       "effet": "Condition de victoire par merveille.",
       "conseil": "À défendre jusqu'au bout du compte à rebours.",
@@ -252,6 +260,7 @@
       "but": "agressif",
       "objectif": "Ovoo puis Tente dorée, passage à 2:50, Khan, torguuds et kheshigs dès 4:40 pour harceler.",
       "quand": "l'adversaire démarre lentement (Delhi, Chinois, Abbassides).",
+      "patch": null,
       "plan": [
         {
           "age": 1,
@@ -404,7 +413,9 @@
       "source": {
         "url": "https://aoe4guides.com/builds/InVCf1SztRCvgzi1gEFf",
         "auteur": "Valdemar1902",
-        "titre": "(2026) Fast Keshik + Torguuds"
+        "titre": "(2026) Fast Keshik + Torguuds",
+        "saison": "Saison 12",
+        "maj": "2026-03-04"
       }
     },
     {
@@ -414,6 +425,7 @@
       "but": "eco",
       "objectif": "Monter une économie solide avant la grosse armée.",
       "quand": "l'adversaire se défend bien tôt et que tu veux le dépasser en économie.",
+      "patch": null,
       "plan": [
         {
           "age": 1,
@@ -513,6 +525,7 @@
       "but": "tardif",
       "objectif": "Submerger par le nombre.",
       "quand": "ta production tourne à plein et que la partie s'allonge.",
+      "patch": null,
       "plan": [
         {
           "age": 3,

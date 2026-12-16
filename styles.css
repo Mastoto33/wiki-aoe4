@@ -184,6 +184,9 @@ a.nh:hover,a.nh.on{color:var(--ink)}
 /* Accueil */
 .hero{display:grid;grid-template-columns:1.4fr 1fr;gap:18px;align-items:stretch}
 .hero .card{padding:24px}
+.hero .hl{display:flex;flex-direction:column;gap:18px}
+.quick.hq{grid-template-columns:repeat(2,minmax(0,1fr));margin:0}
+.quick.hq .card{padding:16px}
 .hero h1{font-size:34px;margin-bottom:8px}
 .quick{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px}
 .quick a{display:flex;flex-direction:column;gap:6px;text-decoration:none;padding:16px}
@@ -655,6 +658,7 @@ details.chg[open] summary::before{content:"▾ "}
 .dbtip .tb{color:var(--good-tx);font-weight:600;font-size:12.5px}.dbtip p{margin:6px 0 4px;line-height:1.45}.dbtip small{color:var(--muted);font-size:11.5px}
 /* v6 : profil, quiz */
 .pill.srcp{background:var(--good-soft);color:var(--good-tx)}
+.pill.oldp{background:var(--mid-soft);color:var(--mid-tx)}
 .bosrc{display:flex;align-items:center;gap:6px;font-size:12.5px;color:var(--muted);margin:10px 0 0}.bosrc svg{width:13px;height:13px}
 .mine small{margin-left:auto;font-size:11px;color:var(--muted)}
 .mcother{display:flex;flex-wrap:wrap;align-items:center;gap:6px 12px;margin-top:12px;font-size:13.5px}

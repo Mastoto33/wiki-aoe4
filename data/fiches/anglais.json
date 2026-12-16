@@ -53,26 +53,31 @@
   "unites": [
     {
       "nom": "Fantassin à arc long",
+      "id": "longbowman",
       "role": "Archer longue portée, Âge II",
       "cap": "40 N, 50 B. +2 de portée, +1 de dégâts ; pieux contre la cavalerie ; Volée de flèches à l'Âge IV."
     },
     {
       "nom": "Homme d'armes d'avant-garde",
+      "id": "man-at-arms",
       "role": "Infanterie lourde, Âge I",
       "cap": "Disponible dès l'Âge I, produit 40 % plus vite ; allume des feux de camp."
     },
     {
       "nom": "Roi",
+      "id": "king",
       "role": "Cavalerie lourde de soutien, Âge II",
       "cap": "100 N, 100 O. Couronné à l'Abbaye des rois ; soigne les unités proches."
     },
     {
       "nom": "Fantassin de Wynguard",
+      "id": "wynguard-footman",
       "role": "Infanterie lourde d'élite, Âge IV",
       "cap": "Santé et armure à distance élevées ; produit en bataillon au Palais de Wynguard."
     },
     {
       "nom": "Garde de Wynguard",
+      "id": "wynguard-ranger",
       "role": "Archer long d'élite, Âge IV",
       "cap": "Portée et dégâts supérieurs ; produit en bataillon au Palais de Wynguard."
     }
@@ -111,6 +116,7 @@
     {
       "age": 2,
       "nom": "Salle de conseil",
+      "id": "council-hall",
       "effet": "Camp de tir qui produit 100 % plus vite ; unités produites ici 10 % moins chères (patch 17.1).",
       "conseil": "Le choix standard en 1v1 : des archers longs tout de suite.",
       "reco": true
@@ -118,6 +124,7 @@
     {
       "age": 2,
       "nom": "Abbaye des rois",
+      "id": "abbey-of-kings",
       "effet": "Soigne les unités alliées proches hors combat ; permet de couronner un Roi, le premier est gratuit.",
       "conseil": "Pour harceler avec le Roi ou tenir face à des escarmouches répétées.",
       "reco": false
@@ -125,6 +132,7 @@
     {
       "age": 3,
       "nom": "Palais du roi",
+      "id": "kings-palace",
       "effet": "Sert de forum ; produit les villageois 10 % plus vite.",
       "conseil": "Un forum de plus pour grossir quand la carte est calme.",
       "reco": true
@@ -132,6 +140,7 @@
     {
       "age": 3,
       "nom": "La tour blanche",
+      "id": "the-white-tower",
       "effet": "Sert de donjon avec tous ses bonus et technologies ; fonctionne 75 % plus vite.",
       "conseil": "Sous pression, pour verrouiller une position et produire sur place.",
       "reco": false
@@ -139,6 +148,7 @@
     {
       "age": 4,
       "nom": "Palais du Berkshire",
+      "id": "berkshire-palace",
       "effet": "Donjon à santé accrue, flèches incendiaires, portée de 14,5 cases pour toutes ses armes.",
       "conseil": "Pour défendre : une position presque impossible à approcher.",
       "reco": false
@@ -146,6 +156,7 @@
     {
       "age": 4,
       "nom": "Palais de Wynguard",
+      "id": "wynguard-palace",
       "effet": "Produit 4 bataillons : armée de Wynguard, gardes, pillards et fantassins de Wynguard.",
       "conseil": "Pour attaquer : des armées complètes en une seule commande.",
       "reco": true
@@ -153,6 +164,7 @@
     {
       "age": 4,
       "nom": "Cathédrale Saint-Thomas",
+      "id": "cathedral-of-st-thomas",
       "tag": "Merveille",
       "effet": "Condition de victoire par merveille.",
       "conseil": "À défendre jusqu'au bout du compte à rebours.",
@@ -286,6 +298,7 @@
       "but": "agressif",
       "objectif": "Âge II avec la Salle du conseil, archers longs et lanciers en continu, puis béliers vers 11 min ou pression avec fermes.",
       "quand": "tu débutes, ou contre une civ lente à démarrer (Delhi, Chinois, Abbassides).",
+      "patch": null,
       "plan": [
         {
           "age": 1,
@@ -433,7 +446,9 @@
       "source": {
         "url": "https://aoe4guides.com/builds/oyUm3JIGLMqp2rxP34Qi",
         "auteur": "Valdemar1902",
-        "titre": "Longbow Rush Standard"
+        "titre": "Longbow Rush Standard",
+        "saison": "Saison 9",
+        "maj": "2024-12-30"
       }
     },
     {
@@ -443,6 +458,7 @@
       "but": "eco",
       "objectif": "Abbaye des rois, 2e forum vers 6:00, puis Tour blanche vers 9:00 et monastère pour les reliques.",
       "quand": "la carte est fermée ou l'adversaire joue lui-même l'économie.",
+      "patch": null,
       "plan": [
         {
           "age": 2,
@@ -576,7 +592,9 @@
       "source": {
         "url": "https://aoe4guides.com/builds/ZucKx4RGJveHStNgNuxG",
         "auteur": "Valdemar1902",
-        "titre": "2TC White Tower (2026)"
+        "titre": "2TC White Tower (2026)",
+        "saison": "Saison 12",
+        "maj": "2025-12-19"
       }
     },
     {
@@ -586,6 +604,7 @@
       "but": "tardif",
       "objectif": "Avancer en construisant, pour que chaque combat se déroule sous le Réseau de châteaux.",
       "quand": "la partie s'allonge contre une civ défensive ou à artillerie.",
+      "patch": null,
       "plan": [
         {
           "age": 3,

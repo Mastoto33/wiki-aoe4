@@ -59,31 +59,37 @@
   "unites": [
     {
       "nom": "Mehter",
+      "id": "mehter",
       "role": "Soutien monté",
       "cap": "Tambours de guerre : vitesse d'attaque, armure de mêlée ou armure à distance pour les unités proches."
     },
     {
       "nom": "Sipahi",
+      "id": "sipahi",
       "role": "Cavalerie légère",
       "cap": "Remplace le cavalier. Fortitude : attaque plus vite mais encaisse plus de dégâts de mêlée."
     },
     {
       "nom": "Janissaire",
+      "id": "janissary",
       "role": "Infanterie à poudre, Âge III",
       "cap": "60 N 100 O. Bonus contre la cavalerie, répare les engins de siège."
     },
     {
       "nom": "Akindji",
+      "id": "akinji",
       "role": "Cavalerie à distance",
       "cap": "Tire deux flèches rapprochées ; débloqué par le Conseil impérial."
     },
     {
       "nom": "Grande bombarde",
+      "id": "great-bombard",
       "role": "Siège lourd, Âge IV",
       "cap": "450 B 800 O. La plus grosse pièce à poudre du jeu : longue portée, dégâts de zone, très vulnérable seule."
     },
     {
       "nom": "Grande galère",
+      "id": "grand-galley",
       "role": "Navire de guerre",
       "cap": "Peut se transformer en école militaire flottante."
     }
@@ -118,6 +124,7 @@
     {
       "age": 2,
       "nom": "Minarets jumeaux de Medrese",
+      "id": "twin-minaret-medrese",
       "effet": "Moulin qui fait pousser 4 buissons de baies récoltés 50 % plus vite, repoussant 120 s après épuisement.",
       "conseil": "Une nourriture stable sans sanglier.",
       "reco": false
@@ -125,6 +132,7 @@
     {
       "age": 2,
       "nom": "Réseau commercial Sultanhani",
+      "id": "sultanhani-trade-network",
       "effet": "Marché livré avec 3 marchands en garnison ; +28 or par minute par marchand, jusqu'à 10.",
       "conseil": "De l'or passif tôt, pour accélérer le Conseil impérial.",
       "reco": true
@@ -132,6 +140,7 @@
     {
       "age": 3,
       "nom": "Palais impérial d'Istanbul",
+      "id": "istanbul-imperial-palace",
       "effet": "Double l'expérience du Conseil impérial, +4 à la limite de points de vizir.",
       "conseil": "La boule de neige généraliste.",
       "reco": true
@@ -139,6 +148,7 @@
     {
       "age": 3,
       "nom": "Armurerie impériale de Mehmed",
+      "id": "mehmed-imperial-armory",
       "effet": "Produit des engins de siège gratuitement, avec un temps d'entraînement plus long.",
       "conseil": "Pour un siège gratuit en continu.",
       "reco": false
@@ -146,6 +156,7 @@
     {
       "age": 4,
       "nom": "Observatoire d'Istanbul",
+      "id": "istanbul-observatory",
       "effet": "Université ; renforce l'influence des universités et forges, et la production de grandes galères.",
       "conseil": "Combine avec les écoles déjà posées.",
       "reco": true
@@ -153,6 +164,7 @@
     {
       "age": 4,
       "nom": "Château de Seagate",
+      "id": "sea-gate-castle",
       "effet": "Donjon avec grande bombarde gratuite ; structures défensives +20 % de dégâts ; aura des donjons pour les marchands (+30 % de vitesse, +8 d'armure).",
       "conseil": "Sous pression ou sur carte d'eau.",
       "reco": false
@@ -160,6 +172,7 @@
     {
       "age": 4,
       "nom": "Mosquée bleue",
+      "id": "azure-mosque",
       "tag": "Merveille",
       "effet": "Condition de victoire par merveille.",
       "conseil": "À défendre jusqu'au bout du compte à rebours.",
@@ -287,6 +300,7 @@
       "but": "agressif",
       "objectif": "École militaire à 0:30, Minarets jumeaux pour monter, sipahis depuis l'écurie et 2e école vers 5:20.",
       "quand": "tu veux garder l'initiative sans sacrifier l'économie.",
+      "patch": null,
       "plan": [
         {
           "age": 1,
@@ -431,7 +445,9 @@
       "source": {
         "url": "https://aoe4guides.com/builds/V125Ljbch5hAHFBNTg7F",
         "auteur": "Valdemar1902",
-        "titre": "Ottomans (2026)"
+        "titre": "Ottomans (2026)",
+        "saison": "Saison 12",
+        "maj": "2026-03-24"
       }
     },
     {
@@ -441,6 +457,7 @@
       "but": "eco",
       "objectif": "École militaire de lanciers tôt, Réseau commercial Sultanhani, sipahis, puis marchands et Palais impérial d'Istanbul.",
       "quand": "la carte est calme.",
+      "patch": null,
       "plan": [
         {
           "age": 2,
@@ -570,7 +587,9 @@
       "source": {
         "url": "https://aoe4guides.com/builds/YzmsZAlYeuZDEq4XoCcD",
         "auteur": "Valdemar1902",
-        "titre": "Military School Feudal Standard Build (S9)"
+        "titre": "Military School Feudal Standard Build (S9)",
+        "saison": "Saison 9",
+        "maj": "2025-02-05"
       }
     },
     {
@@ -580,6 +599,7 @@
       "but": "tardif",
       "objectif": "Tenir le début, puis écraser avec le siège gratuit et la grande bombarde.",
       "quand": "la partie s'annonce longue.",
+      "patch": null,
       "plan": [
         {
           "age": 2,

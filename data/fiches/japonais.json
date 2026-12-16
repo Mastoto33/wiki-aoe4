@@ -53,6 +53,7 @@
   "unites": [
     {
       "nom": "Samouraï",
+      "id": "samurai",
       "role": "Infanterie lourde (Âge I)",
       "cap": "Remplace l'homme d'armes ; Armure déflectrice. 90 N, 30 O."
     },
@@ -63,31 +64,37 @@
     },
     {
       "nom": "Ashigaru à yumi",
+      "id": "yumi-ashigaru",
       "role": "Archer léger (Âge II)",
       "cap": "Plus rapide et moins cher que l'archer. 30 N, 35 B."
     },
     {
       "nom": "Onna-bugeisha",
+      "id": "onna-bugeisha",
       "role": "Infanterie légère (Âge II)",
       "cap": "Rapide, frappe de loin pour de la mêlée ; faible contre les lourds."
     },
     {
       "nom": "Samouraï monté",
+      "id": "mounted-samurai",
       "role": "Cavalerie lourde (Âge III)",
       "cap": "Armure déflectrice. 140 N, 110 O."
     },
     {
       "nom": "Onna-musha",
+      "id": "onna-musha",
       "role": "Archère montée (Âge III)",
       "cap": "Remplace l'arbalétrier ; bonus contre les unités lourdes. 80 N, 60 O."
     },
     {
       "nom": "Shinobi",
+      "id": "shinobi",
       "role": "Espion (Âge II)",
       "cap": "Se déguise en villageois ennemi, sabote, assassine."
     },
     {
       "nom": "Ozutsu",
+      "id": "ozutsu",
       "role": "Poudre lourde (Âge IV)",
       "cap": "Dégâts de zone et de siège."
     }
@@ -118,6 +125,7 @@
     {
       "age": 2,
       "nom": "Entrepôt Kura",
+      "id": "kura-storehouse",
       "effet": "Dépôt universel ; crée une ferme autour de lui toutes les 50 s.",
       "conseil": "Le choix dans la grande majorité des cas. Place-le sous le forum.",
       "reco": true
@@ -125,12 +133,14 @@
     {
       "age": 2,
       "nom": "Commune de Kôka",
+      "id": "koka-township",
       "effet": "Produit des shinobis ; le premier est gratuit.",
       "conseil": "Harcèlement, sabotage de ports sur carte d'eau."
     },
     {
       "age": 3,
       "nom": "Porte flottante",
+      "id": "floating-gate",
       "effet": "Un prêtre shinto avec yorishiro toutes les 2 min (le 1er tout de suite) ; jusqu'à 4 yorishiro à déposer dans des bâtiments.",
       "conseil": "Éco et reliques. Le choix le plus fréquent.",
       "reco": true
@@ -138,12 +148,14 @@
     {
       "age": 3,
       "nom": "Temple de l'Égalité",
+      "id": "temple-of-equality",
       "effet": "Moines bouddhistes qui affaiblissent l'ennemi et renforcent en convertissant.",
       "conseil": "Contre des armées lourdes et chères."
     },
     {
       "age": 4,
       "nom": "Forgeron d'armes de Tanegashima",
+      "id": "tanegashima-gunsmith",
       "effet": "Stocks toutes les 30 s pour produire instantanément de la poudre ; ozutsu.",
       "conseil": "Le plus souvent choisi.",
       "reco": true
@@ -151,12 +163,14 @@
     {
       "age": 4,
       "nom": "Château du corbeau",
+      "id": "castle-of-the-crow",
       "effet": "Sert de château ; caravanes au trésor depuis les comptoirs neutres.",
       "conseil": "Pour sécuriser une zone clé."
     },
     {
       "age": 4,
       "nom": "Sanctuaire de Tokugawa",
+      "id": "tokugawa-shrine",
       "tag": "Merveille",
       "effet": "Condition de victoire par merveille.",
       "conseil": "À défendre jusqu'au bout du compte à rebours.",
@@ -413,10 +427,13 @@
       ],
       "but": "chateau",
       "quand": "l'adversaire attaque au Féodal (Français, Anglais, Rus') : tu tiens avec peu d'unités, puis tu frappes plus fort à l'Âge III.",
+      "patch": null,
       "source": {
         "url": "https://aoe4guides.com/builds/yeDbJIwrrgHzUdJJb7gi",
         "auteur": "Valdemar1902",
-        "titre": "Fast Castle (2026)"
+        "titre": "Fast Castle (2026)",
+        "saison": "Saison 12",
+        "maj": "2025-12-28"
       }
     },
     {
@@ -450,6 +467,7 @@
       ],
       "but": "eco",
       "quand": "tu apprends la civ, ou tu joues une carte fermée où personne n'attaque tôt.",
+      "patch": null,
       "detail": true,
       "etapes": [
         {
@@ -592,7 +610,9 @@
       "source": {
         "url": "https://aoe4guides.com/builds/2v8gwhfalAINzo8Datcu",
         "auteur": "megamind, d'après BeastyqtSC2",
-        "titre": "Japanese 2 TC (BeastyqtSC2)"
+        "titre": "Japanese 2 TC (BeastyqtSC2)",
+        "saison": "Saison 6",
+        "maj": "2024-03-24"
       }
     },
     {
@@ -617,6 +637,7 @@
       ],
       "but": "agressif",
       "quand": "l'adversaire est lent à démarrer ou part sur un gros boom.",
+      "patch": null,
       "detail": true,
       "etapes": [
         {
@@ -742,7 +763,9 @@
       "source": {
         "url": "https://aoe4guides.com/builds/GCCKUzy9o8JOXhXiFUKU",
         "auteur": "Valdemar1902",
-        "titre": "Feudal Rush (Onna Bugeisha)"
+        "titre": "Feudal Rush (Onna Bugeisha)",
+        "saison": "Saison 6",
+        "maj": "2024-03-24"
       }
     },
     {
@@ -767,6 +790,7 @@
       ],
       "but": "tardif",
       "quand": "la partie s'annonce longue face à un adversaire défensif.",
+      "patch": null,
       "detail": true,
       "etapes": [
         {

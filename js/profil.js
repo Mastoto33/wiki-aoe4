@@ -35,7 +35,8 @@ function favPicker() {
 
 /* ---------- compte AoE4 World ---------- */
 const A4W = 'https://aoe4world.com/api/v0';
-const A4W_CIV = { french: 'francais', english: 'anglais', holy_roman_empire: 'saint-empire', rus: 'rus', byzantines: 'byzantins', chinese: 'chinois', japanese: 'japonais', mongols: 'mongols', delhi_sultanate: 'delhi', abbasid_dynasty: 'abbassides', ottomans: 'ottomans', malians: 'maliens', vikings: 'vikings', scots: 'ecossais', sengoku_daimyo: 'sengoku', zhu_xis_legacy: 'zhu-xi', jin_dynasty: 'jin', golden_horde: 'horde-or', tughlaq_dynasty: 'tughluq', ayyubids: 'ayyubides', order_of_the_dragon: 'ordre-dragon', jeanne_darc: 'jeanne', knights_templar: 'templiers', macedonian_dynasty: 'macedonienne', house_of_lancaster: 'lancastre' };
+/* identifiant AoE4 World → slug, rempli au démarrage depuis data/civs.json (champ a4w) */
+const A4W_CIV = {};
 const MODES = [['rm_solo', 'Classé 1v1'], ['rm_team', 'Classé en équipe'], ['qm_1v1', 'Partie rapide 1v1']];
 const RANKS = { bronze: 'Bronze', silver: 'Argent', gold: 'Or', platinum: 'Platine', diamond: 'Diamant', conqueror: 'Conquérant' };
 const rankFr = r => { if (!r || r === 'unranked') return 'Non classé'; const [n, k] = r.split('_'); return (RANKS[n] || n) + (k ? ' ' + 'I'.repeat(+k) : ''); };
@@ -170,26 +171,9 @@ async function offlineAll(btn) {
 }
 
 /* ---------- quiz ---------- */
-const QZ = [
-  { q: 'Les 5 premières minutes idéales ?', r: [['Je cours chez lui et je casse tout', { a: 3 }], ['Je fais tourner mon économie au max', { e: 3 }], ['Je me mets à l\'abri derrière des murs', { d: 3 }], ['Je file vers l\'Âge III', { l: 2, e: 1 }]] },
-  { q: 'Ton unité de cœur ?', r: [['Les chevaliers qui chargent', { c: 3 }], ['L\'infanterie lourde qui ne recule pas', { i: 3 }], ['Les archers bien rangés', { t: 3 }], ['Un éléphant, un chameau, un truc qu\'on ne voit nulle part', { o: 3 }]] },
-  { q: 'La macro (villageois, maisons, technos), pour toi c\'est…', r: [['Une corvée : je veux que ça tourne tout seul', { s: 3 }], ['Ça va, si ce n\'est pas trop chargé', { s: 1 }], ['Le cœur du jeu, j\'adore jongler', { x: 3 }]] },
-  { q: 'Ta partie parfaite dure…', r: [['15 minutes, il a quitté', { a: 2, c: 1 }], ['25 minutes, bien disputée', { e: 1, i: 1 }], ['45 minutes, trébuchets et Âge IV', { l: 3 }]] },
-  { q: 'Ça tourne mal, tu fais quoi ?', r: [['Je contre-attaque chez lui', { a: 2, c: 1 }], ['Je m\'enterre et je tiens', { d: 3 }], ['Je relance l\'éco et le commerce', { e: 1, m: 2 }], ['Je prie (littéralement)', { r: 3 }]] },
-  { q: 'Ton mot d\'ordre ?', r: [['Pillage', { a: 2, o: 1 }], ['Or et commerce', { m: 3 }], ['Foi et reliques', { r: 3 }], ['Honneur et discipline', { i: 2, d: 1 }]] },
-  { q: 'Plutôt classique ou original ?', r: [['Classique : une civ solide, sans surprise', { o: -2, s: 1 }], ['Un peu des deux', {}], ['Original : des mécaniques qu\'on ne voit nulle part', { o: 3 }]] },
-  { q: 'Quelle région du monde te parle ?', r: [['L\'Europe', { reg: 'Europe' }], ['L\'Asie', { reg: 'Asie' }], ['L\'Afrique et le Moyen-Orient', { reg: 'MO' }], ['Peu importe', {}]] }
-];
-/* profils des civs (0 à 3) : a attaque, e éco, d défense, c cavalerie, i infanterie, t tir, l fin de partie, o originalité, r religion, m commerce */
-const CTR = {
-  francais: 'a2e2d1c3i1t1l1o0r0m2', anglais: 'a1e2d3c0i1t3l1o0r0m0', 'saint-empire': 'a1e1d2c0i3t0l2o1r3m0', rus: 'a2e2d1c3i0t2l1o1r2m1', byzantins: 'a1e2d2c2i2t1l2o3r1m2',
-  chinois: 'a0e3d2c0i1t2l3o2r0m1', japonais: 'a1e2d2c1i3t1l2o1r1m0', mongols: 'a3e1d0c3i0t2l1o3r0m2', delhi: 'a1e1d2c0i1t0l3o2r3m0', abbassides: 'a1e2d2c2i1t1l2o1r1m1',
-  ottomans: 'a2e1d1c2i2t2l3o1r0m1', maliens: 'a2e2d1c1i2t2l1o3r0m3', vikings: 'a3e2d0c0i3t0l0o2r0m0', ecossais: 'a1e1d3c0i2t1l1o2r0m0', sengoku: 'a1e2d2c2i2t2l2o2r1m0',
-  'zhu-xi': 'a1e3d2c0i2t2l3o2r0m1', jin: 'a2e2d1c3i0t1l2o3r0m0', 'horde-or': 'a3e1d0c3i0t1l1o3r0m0', tughluq: 'a2e1d2c1i0t0l2o3r0m0', ayyubides: 'a1e2d1c2i1t1l2o2r0m1',
-  'ordre-dragon': 'a1e1d1c1i3t1l3o2r1m0', jeanne: 'a2e1d1c3i1t1l2o2r1m1', templiers: 'a2e1d2c3i1t0l2o2r2m1', macedonienne: 'a1e2d2c1i3t1l2o2r0m2', lancastre: 'a1e2d3c0i1t3l2o1r0m0'
-};
-const TRL = { a: 'l\'attaque tôt', e: 'l\'économie', d: 'la défense', c: 'la cavalerie', i: 'l\'infanterie', t: 'les tireurs', l: 'la fin de partie', o: 'les mécaniques originales', r: 'la religion', m: 'le commerce' };
-const ctr = s => Object.fromEntries((CTR[s] || '').match(/[a-z]\d/g).map(x => [x[0], +x[1]]));
+/* questions, traits et profils des civs : data/quiz.json, chargé au démarrage */
+const QZ = [], CTR = {}, TRL = {};
+const ctr = s => CTR[s] || {};
 let quizState = null;
 function quizScore(ans) {
   const w = {}; let reg = null;

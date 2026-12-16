@@ -3,6 +3,7 @@
   "civs": [
     {
       "slug": "francais",
+      "a4w": "french",
       "nom": "Français",
       "type": "principale",
       "origine": "Europe",
@@ -17,6 +18,7 @@
     },
     {
       "slug": "anglais",
+      "a4w": "english",
       "nom": "Anglais",
       "type": "principale",
       "origine": "Europe",
@@ -30,6 +32,7 @@
     },
     {
       "slug": "saint-empire",
+      "a4w": "holy_roman_empire",
       "nom": "Saint-Empire romain germanique",
       "court": "Saint-Empire",
       "type": "principale",
@@ -44,6 +47,7 @@
     },
     {
       "slug": "rus",
+      "a4w": "rus",
       "nom": "Rus’",
       "type": "principale",
       "origine": "Europe",
@@ -57,6 +61,7 @@
     },
     {
       "slug": "byzantins",
+      "a4w": "byzantines",
       "nom": "Byzantins",
       "type": "principale",
       "origine": "Europe",
@@ -70,6 +75,7 @@
     },
     {
       "slug": "chinois",
+      "a4w": "chinese",
       "nom": "Chinois",
       "type": "principale",
       "origine": "Asie",
@@ -83,6 +89,7 @@
     },
     {
       "slug": "japonais",
+      "a4w": "japanese",
       "nom": "Japonais",
       "type": "principale",
       "origine": "Asie",
@@ -97,6 +104,7 @@
     },
     {
       "slug": "mongols",
+      "a4w": "mongols",
       "nom": "Mongols",
       "type": "principale",
       "origine": "Asie",
@@ -110,6 +118,7 @@
     },
     {
       "slug": "delhi",
+      "a4w": "delhi_sultanate",
       "nom": "Sultanat de Delhi",
       "court": "Delhi",
       "type": "principale",
@@ -124,6 +133,7 @@
     },
     {
       "slug": "abbassides",
+      "a4w": "abbasid_dynasty",
       "nom": "Dynastie abbasside",
       "court": "Abbassides",
       "type": "principale",
@@ -138,6 +148,7 @@
     },
     {
       "slug": "ottomans",
+      "a4w": "ottomans",
       "nom": "Ottomans",
       "type": "principale",
       "origine": "Asie",
@@ -151,6 +162,7 @@
     },
     {
       "slug": "maliens",
+      "a4w": "malians",
       "nom": "Maliens",
       "type": "principale",
       "origine": "Afrique",
@@ -164,6 +176,7 @@
     },
     {
       "slug": "vikings",
+      "a4w": "vikings",
       "nom": "Vikings",
       "type": "principale",
       "origine": "Europe",
@@ -177,6 +190,7 @@
     },
     {
       "slug": "ecossais",
+      "a4w": "scots",
       "nom": "Écossais",
       "type": "principale",
       "origine": "Europe",
@@ -191,6 +205,7 @@
     },
     {
       "slug": "sengoku",
+      "a4w": "sengoku_daimyo",
       "nom": "Daimyo de l'époque Sengoku",
       "court": "Sengoku",
       "type": "variante",
@@ -207,6 +222,7 @@
     },
     {
       "slug": "zhu-xi",
+      "a4w": "zhu_xis_legacy",
       "nom": "L'Héritage de Zhu Xi",
       "court": "Zhu Xi",
       "type": "variante",
@@ -222,6 +238,7 @@
     },
     {
       "slug": "jin",
+      "a4w": "jin_dynasty",
       "nom": "Dynastie Jin",
       "court": "Jin",
       "type": "variante",
@@ -237,6 +254,7 @@
     },
     {
       "slug": "horde-or",
+      "a4w": "golden_horde",
       "nom": "Horde d'Or",
       "type": "variante",
       "base": "mongols",
@@ -251,6 +269,7 @@
     },
     {
       "slug": "tughluq",
+      "a4w": "tughlaq_dynasty",
       "nom": "Dynastie Tughluq",
       "court": "Tughluq",
       "type": "variante",
@@ -266,6 +285,7 @@
     },
     {
       "slug": "ayyubides",
+      "a4w": "ayyubids",
       "nom": "Ayyubides",
       "type": "variante",
       "base": "abbassides",
@@ -280,6 +300,7 @@
     },
     {
       "slug": "ordre-dragon",
+      "a4w": "order_of_the_dragon",
       "nom": "L'Ordre du Dragon",
       "court": "Ordre du Dragon",
       "type": "variante",
@@ -295,6 +316,7 @@
     },
     {
       "slug": "jeanne",
+      "a4w": "jeanne_darc",
       "nom": "Jeanne d'Arc",
       "type": "variante",
       "base": "francais",
@@ -310,6 +332,7 @@
     },
     {
       "slug": "templiers",
+      "a4w": "knights_templar",
       "nom": "Chevaliers Templiers",
       "court": "Templiers",
       "type": "variante",
@@ -325,6 +348,7 @@
     },
     {
       "slug": "macedonienne",
+      "a4w": "macedonian_dynasty",
       "nom": "Dynastie macédonienne",
       "court": "Macédoniens",
       "type": "variante",
@@ -341,6 +365,7 @@
     },
     {
       "slug": "lancastre",
+      "a4w": "house_of_lancaster",
       "nom": "Maison de Lancastre",
       "court": "Lancastre",
       "type": "variante",

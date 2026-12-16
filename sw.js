@@ -3,13 +3,13 @@
    - données et images (data/, img/) : le cache d'abord (instantané, et hors ligne), mise à jour en arrière-plan.
    Chaque publication monte V : l'ancien cache est supprimé, les données sont donc rechargées à neuf.
    Le bouton « Tout télécharger » (Mon profil) demande simplement chaque fichier : ce service worker les garde. */
-const V = 'codex-v14';
+const V = 'codex-v15';
 const CORE = ['./', 'index.html', 'styles.css', 'js/core.js', 'js/contenu.js', 'js/db.js', 'js/icones.js', 'js/nav.js', 'js/vues.js', 'js/profil.js', 'js/combat.js', 'js/meta.js', 'js/savoir.js', 'js/piliers.js', 'js/app.js', 'site.webmanifest', 'favicon.svg', 'icon-192.png', 'apple-touch-icon.png',
   'data/civs.json', 'data/matchups.json', 'data/guides.json', 'data/meta.json',
   'img/flags/francais.png', 'img/flags/japonais.png', 'img/flags/ecossais.png',
   'data/fiches/abbassides.json', 'data/fiches/anglais.json', 'data/fiches/ayyubides.json', 'data/fiches/byzantins.json', 'data/fiches/chinois.json', 'data/fiches/delhi.json', 'data/fiches/ecossais.json', 'data/fiches/francais.json', 'data/fiches/horde-or.json', 'data/fiches/japonais.json', 'data/fiches/jeanne.json', 'data/fiches/jin.json', 'data/fiches/lancastre.json', 'data/fiches/macedonienne.json', 'data/fiches/maliens.json', 'data/fiches/mongols.json', 'data/fiches/ordre-dragon.json', 'data/fiches/ottomans.json', 'data/fiches/rus.json', 'data/fiches/saint-empire.json', 'data/fiches/sengoku.json', 'data/fiches/templiers.json', 'data/fiches/tughluq.json', 'data/fiches/vikings.json', 'data/fiches/zhu-xi.json',
   'data/histoire/abbassides.md', 'data/histoire/anglais.md', 'data/histoire/ayyubides.md', 'data/histoire/byzantins.md', 'data/histoire/chinois.md', 'data/histoire/delhi.md', 'data/histoire/ecossais.md', 'data/histoire/francais.md', 'data/histoire/horde-or.md', 'data/histoire/japonais.md', 'data/histoire/jeanne.md', 'data/histoire/jin.md', 'data/histoire/lancastre.md', 'data/histoire/macedonienne.md', 'data/histoire/maliens.md', 'data/histoire/mongols.md', 'data/histoire/ordre-dragon.md', 'data/histoire/ottomans.md', 'data/histoire/rus.md', 'data/histoire/saint-empire.md', 'data/histoire/sengoku.md', 'data/histoire/templiers.md', 'data/histoire/tughluq.md', 'data/histoire/vikings.md', 'data/histoire/zhu-xi.md',
-  'data/savoir/glossaire.json', 'data/savoir/focus.json', 'data/index.json', 'data/savoir/maison-sagesse.md', 'data/savoir/tughluq.md', 'data/savoir/tente-doree.md', 'data/savoir/impot-chinois.md', 'data/savoir/templiers.md', 'data/savoir/ottomans.md', 'data/savoir/vikings.md'];
+  'data/savoir/glossaire.json', 'data/savoir/focus.json', 'data/savoir/reperes.json', 'data/quiz.json', 'data/index.json', 'data/savoir/maison-sagesse.md', 'data/savoir/tughluq.md', 'data/savoir/tente-doree.md', 'data/savoir/impot-chinois.md', 'data/savoir/templiers.md', 'data/savoir/ottomans.md', 'data/savoir/vikings.md'];
 
 self.addEventListener('install', e => {
   e.waitUntil(caches.open(V).then(c => c.addAll(CORE)).then(() => self.skipWaiting()));

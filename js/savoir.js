@@ -6,7 +6,6 @@
 const FOCUS = [];
 const focusOf = slug => FOCUS.filter(f => f[3].includes(slug));
 const focusIco = f => { const civ = f[3][0]; return gameIcon(civ, f[4]) || `<span class="mi bat">${icon('scroll')}</span>`; };
-const EVTS = [[1066, 'Hastings'], [1206, 'Gengis Khan'], [1258, 'Sac de Bagdad'], [1347, 'Peste noire'], [1429, 'Orléans'], [1453, 'Constantinople']];
 async function viewSavoir(a) {
   if (a === 'glossaire') {
     const G = D.glossaire ||= await getJSON('data/savoir/glossaire.json');
@@ -17,21 +16,15 @@ async function viewSavoir(a) {
       ${G.cats.map(([k, l]) => `<div class="sec-title"><h2>${l}</h2></div><div class="gloss">${G.termes.filter(t => t.c === k).map(t => `<div class="card gt" data-gt="${esc(norm(t.t + ' ' + t.d))}">${ti(t)}<div><b>${esc(t.t)}</b><p>${esc(t.d)}</p>${t.l ? `<a href="${t.l}">En savoir plus →</a>` : ''}</div></div>`).join('')}</div>`).join('')}`;
   }
   if (a === 'chronologie') {
+    const R = D.reperes ||= await getJSON('data/savoir/reperes.json'); // grands repères du Moyen Âge
     const L = 300, Rr = 1720, x = y => ((y - L) / (Rr - L) * 100).toFixed(2) + '%';
     const rows = D.civs.map(c => { const [s, e] = c.periode.split('-').map(Number); return { c, s, e }; }).sort((p, q) => p.s - q.s || p.e - q.e);
     return `<div class="dbhead" style="background-image:url(${cover('byzantins')})"><div><div><div class="k">Encyclopédie</div><h1>Chronologie des civilisations</h1><span>Quand chaque civ du jeu a existé, et les grands repères du Moyen Âge.</span></div></div></div>
-      <div class="chrono"><div class="chx">${[400, 600, 800, 1000, 1200, 1400, 1600].map(y => `<i style="left:${x(y)}">${y}</i>`).join('')}${EVTS.map(([y, l]) => `<div class="chev" style="left:${x(y)}"><span>${y} · ${l}</span></div>`).join('')}</div>
+      <div class="chrono"><div class="chx">${[400, 600, 800, 1000, 1200, 1400, 1600].map(y => `<i style="left:${x(y)}">${y}</i>`).join('')}${R.map(({ annee: y, nom: l }) => `<div class="chev" style="left:${x(y)}"><span>${y} · ${l}</span></div>`).join('')}</div>
       ${rows.map(({ c, s, e }) => `<a class="chr" href="#/civ/${c.slug}"><span class="chn">${badge(c, 'sm')}${esc(nomCourt(c))}</span><span class="cht"><i class="${c.type}" style="left:${x(s)};width:max(${x(e - s + L)},6px)" title="${s}–${e}"><em>${s}–${e}</em></i></span></a>`).join('')}</div>
       <p class="muted fine">Les dates vont de la fondation du royaume ou de la dynastie à sa fin (ou à la dernière période que le jeu représente). Les variantes couvrent souvent un épisode plus court que leur civ d'origine.</p>
       <div class="sec-title"><h2>${hic('clock')}Les repères</h2></div>
-      <div class="md"><ul>
-        <li><b>1066, Hastings</b> : Guillaume de Normandie bat Harold. C'est la fin de l'ère viking telle que le jeu la représente et le début de l'Angleterre normande.</li>
-        <li><b>1206, Gengis Khan</b> : Temüjin est proclamé khan de tous les Mongols. En deux générations, son empire touche la Chine, la Perse et la Russie.</li>
-        <li><b>1258, sac de Bagdad</b> : les Mongols détruisent la capitale abbasside. Le califat survit au Caire, sous la protection des Mamelouks.</li>
-        <li><b>1347, Peste noire</b> : un tiers à la moitié de l'Europe meurt en quelques années.</li>
-        <li><b>1429, Orléans</b> : Jeanne d'Arc fait lever le siège, tournant de la guerre de Cent Ans.</li>
-        <li><b>1453, Constantinople</b> : Mehmed II prend la ville ; fin de l'Empire byzantin. Même année, fin de la guerre de Cent Ans.</li>
-      </ul></div>`;
+      <div class="md"><ul>${R.map(e => `<li><b>${e.annee}, ${esc(e.titre)}</b> : ${esc(e.texte)}</li>`).join('')}</ul></div>`;
   }
   if (a === 'landmarks') {
     const withF = D.civs.filter(c => c.fiche);
@@ -39,7 +32,7 @@ async function viewSavoir(a) {
     return `<div class="dbhead" style="background-image:url(${cover('chinois')})"><div><div><div class="k">Encyclopédie</div><h1>Index des landmarks</h1><span>Tous les monuments du jeu, par âge et par civ, avec le conseil de choix.</span></div></div></div>
       <div class="dbbar" style="margin-top:14px"><input type="search" placeholder="Chercher un landmark, une civ…" data-gq aria-label="Chercher un landmark"></div>
       ${[1, 2, 3, 4].map(age => `<div class="sec-title"><h2>${AGES[age]}</h2></div><div class="lmidx">${withF.map(c => { const l = D.fiches[c.slug].landmarks.filter(x => x.age === age); return l.length ? `<div class="card lmc" data-gt="${esc(norm(c.nom + ' ' + l.map(x => x.nom + ' ' + x.effet).join(' ')))}"><a class="lmh" href="#/civ/${c.slug}/landmarks">${badge(c, 'sm')}<b>${esc(nomCourt(c))}</b></a>
-        ${l.map(x => `<div class="lmi ${x.reco ? 'reco' : ''}">${gameIcon(c.slug, x.nom) || `<span class="mi bat">${icon('castle')}</span>`}<div><b>${esc(x.nom)}</b>${x.reco ? '<span class="pill acc">Conseillé</span>' : ''}<p>${esc(x.effet)}</p></div></div>`).join('')}</div>` : ''; }).join('')}</div>`).join('')}`;
+        ${l.map(x => `<div class="lmi ${x.reco ? 'reco' : ''}">${ficheIcon(c.slug, x, 'batiments') || `<span class="mi bat">${icon('castle')}</span>`}<div><b>${esc(x.nom)}</b>${x.reco ? '<span class="pill acc">Conseillé</span>' : ''}<p>${esc(x.effet)}</p></div></div>`).join('')}</div>` : ''; }).join('')}</div>`).join('')}`;
   }
   const F = FOCUS.find(f => f[0] === a);
   if (F) {

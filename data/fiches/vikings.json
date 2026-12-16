@@ -47,31 +47,37 @@
   "unites": [
     {
       "nom": "Bondi",
+      "id": "bondi",
       "role": "Lancier unique, ligne de front",
       "cap": "85 N, 15 B (patch 17.1). Mur de boucliers : plus de vie quand plusieurs Bondi sont proches. Produit aussi par les maisons longues."
     },
     {
       "nom": "Berserk",
+      "id": "berserker",
       "role": "Infanterie de choc rapide",
       "cap": "Deux haches, gros dégâts ; sa Fureur à faible vie le régénère et augmente ses dégâts."
     },
     {
       "nom": "Hirdman précoce",
+      "id": "hirdman",
       "role": "Infanterie lourde",
       "cap": "Très robuste mais lente et chère ; -1 armure de mêlée au Féodal depuis le 17.1."
     },
     {
       "nom": "Völur",
+      "id": "volur",
       "role": "Soutien économique",
       "cap": "Booste les extensions de maison longue ; se sacrifie sur une relique pour créer un Verger sacré qui produit des Berserks."
     },
     {
       "nom": "Skjaldmö",
+      "id": "shield-maiden",
       "role": "Défense à distance",
       "cap": "Plus forte près des bâtiments alliés ; +1 armure à distance au 17.1."
     },
     {
       "nom": "Bateau long et drakkar",
+      "id": "longship",
       "role": "Marine",
       "cap": "Le bateau long transporte et tire plus de flèches par unité embarquée ; le drakkar lance des filets."
     }
@@ -110,6 +116,7 @@
     {
       "age": 2,
       "nom": "Baugr Fort",
+      "id": "baugr-fort",
       "effet": "Caserne améliorée : +25 % de production, -15 % sur ses technologies, Bondi et Berserks passent aguerris gratuitement ; recherche des paliers Bondi plus rapide (17.1).",
       "conseil": "Pour presser dès le Féodal.",
       "reco": true
@@ -117,6 +124,7 @@
     {
       "age": 2,
       "nom": "Grande halle Konungr",
+      "id": "konungr-hall",
       "effet": "Festin régulier de nourriture (selon les maisons longues), recrute des Skjaldmö avec un ralliement spécial.",
       "conseil": "Pour stabiliser l'éco avec une option défensive.",
       "reco": false
@@ -124,6 +132,7 @@
     {
       "age": 3,
       "nom": "Temple de Gullinn",
+      "id": "gullinn-temple",
       "effet": "Agit comme un Verger sacré, débloque la saga du Dreki.",
       "conseil": "Quand la carte est calme : production passive de Berserks.",
       "reco": true
@@ -131,6 +140,7 @@
     {
       "age": 3,
       "nom": "Château de Valdemar",
+      "id": "valdemar-castle",
       "effet": "Danevirke gratuit ; les Chevaliers du Jutland rapportent de l'or à leur mort (15 depuis le 17.1).",
       "conseil": "Si tu es sous pression.",
       "reco": false
@@ -138,6 +148,7 @@
     {
       "age": 4,
       "nom": "Château de Rikets Nyckel",
+      "id": "rikets-nyckel-castle",
       "effet": "+10 population max, -50 % sur les paliers d'unités, 10 Archers de Skåne gratuits.",
       "conseil": "Dernier boost militaire immédiat.",
       "reco": true
@@ -145,6 +156,7 @@
     {
       "age": 4,
       "nom": "Cathédrale de Kongens Dør",
+      "id": "kongens-d-r-cathedral",
       "effet": "Population +10, dîme d'or par maison longue, débloque Folkekirken.",
       "conseil": "Pour les parties longues.",
       "reco": false
@@ -152,6 +164,7 @@
     {
       "age": 4,
       "nom": "Église à piliers Dreki",
+      "id": "dreki-stave-church",
       "tag": "Merveille",
       "effet": "Condition de victoire par merveille.",
       "conseil": "À défendre jusqu'au bout du compte à rebours.",
@@ -284,6 +297,7 @@
       "but": "agressif",
       "objectif": "Harceler dès l'Âge I avec 2 Bondi, monter avec le Baugr Fort, puis raids Hirdman et Berserks soutenus par les Völur.",
       "quand": "l'adversaire démarre lentement (Chinois, Delhi, Abbassides, Maliens).",
+      "patch": null,
       "plan": [
         {
           "age": 1,
@@ -415,7 +429,9 @@
       "source": {
         "url": "https://aoe4guides.com/builds/9UNixlhUDJXE1Dzm6ZJt",
         "auteur": "Krayt, d'après Beastyqt",
-        "titre": "Vikings - Beastyqt - 1 TC Aggression"
+        "titre": "Vikings - Beastyqt - 1 TC Aggression",
+        "saison": "Saison 14",
+        "maj": "2026-10-29"
       }
     },
     {
@@ -425,6 +441,7 @@
       "but": "eco",
       "objectif": "Monter avec la Grande halle Konungr, poser le 2e forum vers 5:00 et laisser les deux forums produire des villageois gratuits.",
       "quand": "l'adversaire ne presse pas tôt : c'est le plan le plus fort du moment.",
+      "patch": null,
       "plan": [
         {
           "age": 1,
@@ -552,7 +569,9 @@
       "source": {
         "url": "https://aoe4guides.com/builds/eDD62wG5UJ5InP5OygNR",
         "auteur": "murtuk, d'après Swaggy Professor",
-        "titre": "Swaggy's 2TC Viking Starter"
+        "titre": "Swaggy's 2TC Viking Starter",
+        "saison": "Saison 13",
+        "maj": "2026-10-29"
       }
     },
     {
@@ -562,6 +581,7 @@
       "but": "tardif",
       "objectif": "Enchaîner les sagas et produire des Berserks en continu.",
       "quand": "la carte a des reliques accessibles et la partie va durer.",
+      "patch": null,
       "plan": [
         {
           "age": 2,
@@ -664,6 +684,7 @@
       "but": "chateau",
       "objectif": "Harceler avec 2 Bondi, poser un 2e forum vers 5:00, puis monter à l'Âge III avec le Château de Valdemar autour de 10:00.",
       "quand": "carte d'eau ou forte pression terrestre adverse.",
+      "patch": null,
       "plan": [
         {
           "age": 2,
@@ -788,7 +809,9 @@
       "source": {
         "url": "https://aoe4guides.com/builds/iwsk3L0UqUcRrOt4pKML",
         "auteur": "Valdemar1902",
-        "titre": "The OP 'Valdemar Castle' Strategy"
+        "titre": "The OP 'Valdemar Castle' Strategy",
+        "saison": "Saison 14",
+        "maj": "2026-10-29"
       }
     }
   ]

@@ -66,26 +66,31 @@
     },
     {
       "nom": "Chevalier royal",
+      "id": "royal-knight",
       "role": "Cavalerie lourde, Âge II",
       "cap": "140 N, 100 O. +3 dégâts pendant 5 s après une charge."
     },
     {
       "nom": "Champion de Jeanne",
+      "id": "jeannes-champion",
       "role": "Infanterie lourde, niveau 3",
       "cap": "150 N, 40 O. Bonus contre les lanciers ; élite au niveau 4 de Jeanne."
     },
     {
       "nom": "Cavalier de Jeanne",
+      "id": "jeannes-rider",
       "role": "Cavalerie rapide, niveau 3",
       "cap": "180 N, 20 O. Bonus contre les arbalétriers ; élite au niveau 4 de Jeanne."
     },
     {
       "nom": "Arbalétrier français",
+      "id": "arbaletrier",
       "role": "Tireur anti-armure, Âge III",
       "cap": "80 N, 40 O. Pavois déployable (+5 armure à distance)."
     },
     {
       "nom": "Canon royal",
+      "id": "royal-cannon",
       "role": "Siège à poudre (École d'artillerie)",
       "cap": "+30 % de dégâts et -25 % d'or par rapport aux versions classiques."
     }
@@ -120,6 +125,7 @@
     {
       "age": 2,
       "nom": "École de cavalerie",
+      "id": "school-of-cavalry",
       "effet": "Sert d'écurie ; toutes tes écuries produisent 20 % plus vite.",
       "conseil": "Le choix agressif : chevaliers royaux tôt.",
       "reco": true
@@ -127,6 +133,7 @@
     {
       "age": 2,
       "nom": "Chambre de commerce",
+      "id": "chamber-of-commerce",
       "effet": "Sert de marché ; un marchand gratuit par technologie économique recherchée.",
       "conseil": "Très rentable ici grâce aux technologies économiques à -35 %.",
       "reco": false
@@ -134,6 +141,7 @@
     {
       "age": 3,
       "nom": "Institut royal",
+      "id": "royal-institute",
       "effet": "Technologies uniques, -30 % de coût, sans condition d'âge.",
       "conseil": "Pour une armée de qualité (cavalerie, arbalétriers, compagnons).",
       "reco": true
@@ -141,6 +149,7 @@
     {
       "age": 3,
       "nom": "Hall de guilde",
+      "id": "guild-hall",
       "effet": "Génère et stocke une ressource au choix, de plus en plus vite.",
       "conseil": "Le choix économique pour une partie longue.",
       "reco": false
@@ -148,6 +157,7 @@
     {
       "age": 4,
       "nom": "École d'artillerie",
+      "id": "college-of-artillery",
       "effet": "Produit canons et ribaudequins royaux ; production et recherche 50 % plus rapides.",
       "conseil": "Pour finir la partie au siège.",
       "reco": true
@@ -155,6 +165,7 @@
     {
       "age": 4,
       "nom": "Palais rouge",
+      "id": "red-palace",
       "effet": "Sert de donjon ; arbalètes lourdes sur tous les donjons et forums.",
       "conseil": "Si tu dois tenir ta base.",
       "reco": false
@@ -162,6 +173,7 @@
     {
       "age": 4,
       "nom": "Notre-Dame",
+      "id": "notre-dame",
       "tag": "Merveille",
       "effet": "Condition de victoire par merveille.",
       "conseil": "À défendre jusqu'au bout du compte à rebours.",
@@ -270,6 +282,7 @@
       "but": "agressif",
       "objectif": "Jeanne construit l'École de cavalerie, chevaliers royaux en continu, Jeanne niveau 3 au Féodal avec une armée.",
       "quand": "tu veux le plan le plus simple : il marche contre les civs lentes à démarrer.",
+      "patch": null,
       "plan": [
         {
           "age": 1,
@@ -421,7 +434,9 @@
       "source": {
         "url": "https://aoe4guides.com/builds/DScmlWgGVjboZFJshXSK",
         "auteur": "RMSeba13, d'après Beastyqt",
-        "titre": "Jeanne d'Arc Fast Feudal Level 3 Hero"
+        "titre": "Jeanne d'Arc Fast Feudal Level 3 Hero",
+        "saison": "Saison 6",
+        "maj": "2025-09-03"
       }
     },
     {
@@ -431,6 +446,7 @@
       "but": "eco",
       "objectif": "Profiter des technologies économiques à -35 % et de la Chambre de commerce.",
       "quand": "la carte est fermée ou l'adversaire joue défensif.",
+      "patch": null,
       "plan": [
         {
           "age": 2,
@@ -530,6 +546,7 @@
       "but": "tardif",
       "objectif": "Arriver à l'Âge IV avec Jeanne au niveau maximum.",
       "quand": "la partie s'annonce longue face à un adversaire qui se fortifie.",
+      "patch": null,
       "plan": [
         {
           "age": 3,
