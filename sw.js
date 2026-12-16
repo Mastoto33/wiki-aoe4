@@ -1,5 +1,8 @@
 /* Codex AoE IV — service worker : l'appli marche hors ligne une fois ouverte.
-   Réseau d'abord (pour recevoir les mises à jour du wiki), cache si hors ligne. */
+   - code (HTML, JS, CSS) : réseau d'abord pour recevoir les mises à jour, mais 3 s maximum, puis le cache ;
+   - données et images (data/, img/) : le cache d'abord (instantané, et hors ligne), mise à jour en arrière-plan.
+   Chaque publication monte V : l'ancien cache est supprimé, les données sont donc rechargées à neuf.
+   Le bouton « Tout télécharger » (Mon profil) demande simplement chaque fichier : ce service worker les garde. */
 const V = 'codex-v14';
 const CORE = ['./', 'index.html', 'styles.css', 'js/core.js', 'js/contenu.js', 'js/db.js', 'js/icones.js', 'js/nav.js', 'js/vues.js', 'js/profil.js', 'js/combat.js', 'js/meta.js', 'js/savoir.js', 'js/piliers.js', 'js/app.js', 'site.webmanifest', 'favicon.svg', 'icon-192.png', 'apple-touch-icon.png',
   'data/civs.json', 'data/matchups.json', 'data/guides.json', 'data/meta.json',
@@ -16,14 +19,31 @@ self.addEventListener('activate', e => {
     .then(ks => Promise.all(ks.filter(k => k.startsWith('codex-') && k !== V).map(k => caches.delete(k))))
     .then(() => self.clients.claim()));
 });
+const TIMEOUT = 3000;
+const put = (r, res) => { if (res.ok && res.type === 'basic') { const cl = res.clone(); caches.open(V).then(c => c.put(r, cl)); } return res; };
+const fromCache = r => caches.match(r, { ignoreSearch: true });
+/* réseau, abandonné au bout de 3 s si une copie existe en cache (réseau lent ou capricieux) */
+function networkFirst(r) {
+  const net = fetch(r).then(res => put(r, res));
+  net.catch(() => {});
+  const slow = new Promise(ok => setTimeout(ok, TIMEOUT)).then(() => fromCache(r)).then(m => m || net);
+  return Promise.race([net, slow]).catch(() => fromCache(r).then(m => m || caches.match('index.html')));
+}
+function cacheFirst(e, r) {
+  return fromCache(r).then(m => {
+    const net = fetch(r).then(res => put(r, res));
+    if (m) { e.waitUntil(net.catch(() => {})); return m; }
+    return net;
+  });
+}
 self.addEventListener('fetch', e => {
   const r = e.request;
   if (r.method !== 'GET') return;
   const u = new URL(r.url);
-  if (u.origin === self.location.origin || u.hostname.endsWith('gstatic.com') || u.hostname.endsWith('googleapis.com')) {
-    e.respondWith(fetch(r).then(res => {
-      if (res.ok) { const cl = res.clone(); caches.open(V).then(c => c.put(r, cl)); }
-      return res;
-    }).catch(() => caches.match(r, { ignoreSearch: true }).then(m => m || caches.match('index.html'))));
+  if (u.origin === self.location.origin) {
+    const p = u.pathname.slice(self.registration.scope.length - self.location.origin.length);
+    e.respondWith(/^(data|img)\//.test(p) ? cacheFirst(e, r) : networkFirst(r));
+  } else if (u.hostname.endsWith('gstatic.com') || u.hostname.endsWith('googleapis.com')) {
+    e.respondWith(cacheFirst(e, r));
   }
 });

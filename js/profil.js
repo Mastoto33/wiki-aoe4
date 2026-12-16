@@ -129,7 +129,44 @@ function viewProfil() {
     ${qz?.top ? `<span class="qzlast">Ton dernier résultat : ${qz.top.map(s => D.bySlug[s] ? badge(D.bySlug[s], 'sm') + esc(nomCourt(D.bySlug[s])) : '').join(' · ')}</span>` : ''}</div>${icon('play')}</a>
 
   <div class="sec-title"><h2>${icon('user', 'h-ic')}Mon compte en jeu</h2><a href="https://aoe4world.com" target="_blank" rel="noopener">AoE4 World ↗</a></div>
-  <div class="card pcard" data-player>${pl ? '<p class="muted">Chargement du compte…</p>' : `<p style="margin:0 0 10px">Lie ton compte pour voir ton classement, tes civs les plus jouées et tes dernières parties, comme sur AoE4 World.</p>${playerSearchBox()}`}</div>`;
+  <div class="card pcard" data-player>${pl ? '<p class="muted">Chargement du compte…</p>' : `<p style="margin:0 0 10px">Lie ton compte pour voir ton classement, tes civs les plus jouées et tes dernières parties, comme sur AoE4 World.</p>${playerSearchBox()}`}</div>
+
+  <div class="sec-title"><h2>${icon('down', 'h-ic')}Hors ligne</h2></div>
+  <div class="card offl" data-offline>${offlineCard()}</div>`;
+}
+
+/* ---------- hors ligne : tout télécharger ---------- */
+/* les fiches, histoires et pages Apprendre sont mises en cache dès la première visite (sw.js) ;
+   ce bouton ajoute la base de données, les icônes et les illustrations des 25 civs (≈ 12 Mo) */
+const offlineFiles = () => [...D.civs.flatMap(c => [`data/db/${c.slug}.json`, `img/db/${c.slug}.webp`, `img/covers/${c.slug}.webp`, `img/flags/${c.slug}.png`]),
+  ...['food', 'gold', 'popcap', 'stone', 'time', 'wood'].map(r => `img/res/${r}.png`)];
+function offlineCard(msg) {
+  const done = store.get('horsLigne');
+  const sw = 'serviceWorker' in navigator && (location.protocol === 'https:' || location.hostname === '127.0.0.1');
+  return `<p style="margin:0 0 10px">${done ? `Tout est téléchargé (le ${new Date(done).toLocaleDateString('fr-FR')}) : l'app marche sans connexion, base de données et icônes comprises. Après une mise à jour du site, relance le téléchargement.` : `Les fiches, les build orders et les pages Apprendre marchent déjà sans connexion une fois ouverts. Ce bouton ajoute la base de données, les icônes et les illustrations des 25 civs, environ 12 Mo.`}</p>
+    ${msg ? `<p class="muted" style="margin:0 0 10px" data-offmsg>${msg}</p>` : ''}
+    ${sw ? `<button class="btn primary" data-offline-all>${icon('down')}${done ? 'Retélécharger' : 'Tout télécharger pour le hors ligne'}</button>` : `<p class="muted fine" style="margin:0">Disponible sur le site publié (adresse en https), dans le navigateur ou l'app installée.</p>`}`;
+}
+let offlineBusy = false;
+async function offlineAll(btn) {
+  if (offlineBusy) return; offlineBusy = true;
+  const files = offlineFiles(); let n = 0, ko = 0;
+  btn.disabled = true;
+  /* première visite : attendre que le service worker prenne la main, sinon rien ne serait gardé */
+  try {
+    await navigator.serviceWorker.ready;
+    if (!navigator.serviceWorker.controller) await new Promise(ok => { navigator.serviceWorker.addEventListener('controllerchange', ok, { once: true }); setTimeout(ok, 4000); });
+  } catch { /* pas de service worker : on télécharge quand même, le navigateur gardera ce qu'il peut */ }
+  const show = () => { btn.innerHTML = `${icon('down')}Téléchargement… ${Math.round(n / files.length * 100)} %`; };
+  show();
+  const queue = [...files];
+  await Promise.all(Array.from({ length: 4 }, async () => {
+    while (queue.length) { const f = queue.shift(); try { const r = await fetch(f); if (!r.ok) ko++; await r.blob(); } catch { ko++; } n++; show(); }
+  }));
+  offlineBusy = false;
+  if (!ko) store.set('horsLigne', Date.now());
+  const box = $('[data-offline]');
+  if (box) box.innerHTML = offlineCard(ko ? `${ko} fichier${ko > 1 ? 's' : ''} sur ${files.length} n'ont pas pu être téléchargés. Vérifie ta connexion et relance.` : '');
 }
 
 /* ---------- quiz ---------- */

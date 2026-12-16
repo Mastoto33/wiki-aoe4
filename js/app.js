@@ -68,6 +68,8 @@ async function route() {
 
 /* ---------- événements ---------- */
 document.addEventListener('click', e => {
+  const off = e.target.closest('[data-offline-all]');
+  if (off) { offlineAll(off); return; }
   const m = e.target.closest('[data-dbi],[data-close],[data-dbage],[data-dbuq]');
   if (m) {
     if (m.dataset.dbi) { const [c, ty, id] = m.dataset.dbi.split('|'); dbModal(c, ty, id); }
@@ -155,6 +157,7 @@ async function init() {
   addEventListener('hashchange', route);
   route();
   liveMeta();
-  if ('serviceWorker' in navigator && location.protocol === 'https:') navigator.serviceWorker.register('sw.js').catch(() => {});
+  /* 127.0.0.1 : pour tester le hors ligne en local (smoke.mjs passe par localhost, sans service worker) */
+  if ('serviceWorker' in navigator && (location.protocol === 'https:' || location.hostname === '127.0.0.1')) navigator.serviceWorker.register('sw.js').catch(() => {});
 }
 init();
