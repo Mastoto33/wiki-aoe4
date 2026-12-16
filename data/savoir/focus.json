@@ -1,0 +1,67 @@
+[
+  {
+    "id": "maison-sagesse",
+    "titre": "La Maison de la sagesse",
+    "resume": "Ailes, Âge d'or : monter d'Âge en construisant",
+    "civs": [
+      "abbassides",
+      "ayyubides"
+    ],
+    "icone": "Maison de la sagesse"
+  },
+  {
+    "id": "tughluq",
+    "titre": "Forts et gouverneurs des Tughluq",
+    "resume": "Un donjon qui gouverne, des éléphants qui transportent",
+    "civs": [
+      "tughluq"
+    ],
+    "icone": "Fort"
+  },
+  {
+    "id": "tente-doree",
+    "titre": "La Tente dorée et les édits",
+    "resume": "Un seul landmark, des bonus par zone",
+    "civs": [
+      "horde-or"
+    ],
+    "icone": "Tente dorée"
+  },
+  {
+    "id": "impot-chinois",
+    "titre": "Dynasties et impôt chinois",
+    "resume": "Deux landmarks, une dynastie, de l'or partout",
+    "civs": [
+      "chinois",
+      "zhu-xi"
+    ],
+    "icone": "Fonctionnaire impérial"
+  },
+  {
+    "id": "templiers",
+    "titre": "Commanderies et pèlerins",
+    "resume": "Un ordre qui choisit ses alliés",
+    "civs": [
+      "templiers"
+    ],
+    "icone": "Pèlerin"
+  },
+  {
+    "id": "ottomans",
+    "titre": "Conseil impérial et écoles militaires",
+    "resume": "Points de vizir et armée gratuite",
+    "civs": [
+      "ottomans"
+    ],
+    "icone": "École militaire"
+  },
+  {
+    "id": "vikings",
+    "titre": "Sagas et maisons longues",
+    "resume": "Quêtes, villageois automatiques, raids",
+    "civs": [
+      "vikings"
+    ],
+    "icone": "Maison longue"
+  }
+]

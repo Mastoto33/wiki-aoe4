@@ -1,10 +1,11 @@
 // Vérifie la cohérence des données : node tools/check.mjs
+import { spawnSync } from 'child_process';
 import fs from 'fs';
 const read = p => JSON.parse(fs.readFileSync(new URL('../' + p, import.meta.url)));
 const civs = read('data/civs.json').civs;
 const slugs = new Set(civs.map(c => c.slug));
 const errs = [], warns = [];
-/* mêmes règles que l'app (app.js, stemT) pour rapprocher un nom de la base de données */
+/* mêmes règles que l'app (js/icones.js, stemT) pour rapprocher un nom de la base de données */
 const norm = t => String(t).normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase();
 const stemW = w => w.replace(/aux$/, 'al').replace(/(.{3})[sx]$/, '$1');
 const stemT = t => ' ' + norm(t).replace(/[^a-z0-9]+/g, ' ').trim().split(' ').map(stemW).join(' ') + ' ';
@@ -62,6 +63,8 @@ for (const c of civs) {
 }
 const mu = read('data/matchups.json');
 for (const s of [...Object.keys(mu.civs), ...Object.keys(mu.variantes)]) if (!slugs.has(s)) errs.push(`matchups : civ inconnue ${s}`);
+/* l'index de recherche doit être régénéré après toute modification des données */
+if (spawnSync(process.execPath, [new URL('build_index.mjs', import.meta.url).pathname, '--check']).status !== 0) errs.push('data/index.json périmé : lance node tools/build_index.mjs');
 if (warns.length) console.log(`À revoir (${warns.length}, non bloquant) :\n` + warns.map(w => '  ' + w).join('\n'));
 console.log(errs.length ? errs.join('\n') : `OK : ${civs.length} civs, ${civs.filter(c => c.fiche).length} fiches`);
 process.exit(errs.length ? 1 : 0);
