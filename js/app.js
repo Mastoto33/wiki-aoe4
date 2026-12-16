@@ -11,7 +11,7 @@ function parentOf() {
   if (r === 'db') return a ? '#/db' : '#/encyclopedie';
   if (r === 'e') return '#/encyclopedie';
   if (r === 'savoir') return a === 'landmarks' || a === 'chronologie' ? '#/encyclopedie' : '#/apprendre';
-  if (r === 'guide') return '#/apprendre';
+  if (r === 'guide' || (r === 'apprendre' && a)) return '#/apprendre';
   if (r === 'matchups' && a) return '#/matchups';
   if (r === 'matchups' || r === 'contres' || r === 'comparer') return '#/outils';
   if (r === 'quiz') return '#/profil';
@@ -41,7 +41,7 @@ async function route() {
     else if (r === 'comparer') html = await viewComparer(a, b, parts[3], parts[4], parts[5]);
     else if (r === 'savoir') html = await viewSavoir(a);
     else if (r === 'db') html = await viewDB(a, b);
-    else if (r === 'apprendre') html = viewApprendre();
+    else if (r === 'apprendre') html = await viewApprendre(a);
     else if (r === 'encyclopedie') html = viewEncyclopedie();
     else if (r === 'outils') html = viewOutils();
     else if (r === 'plus') html = viewPlus();
@@ -70,6 +70,8 @@ async function route() {
 
 /* ---------- événements ---------- */
 document.addEventListener('click', e => {
+  const lt = e.target.closest('[data-lesson-toggle]');
+  if (lt) { const y = scrollY; toggleLesson(lt.dataset.lessonToggle); setTimeout(() => scrollTo(0, y), 0); return; }
   const off = e.target.closest('[data-offline-all]');
   if (off) { offlineAll(off); return; }
   const m = e.target.closest('[data-dbi],[data-close],[data-dbage],[data-dbuq]');
