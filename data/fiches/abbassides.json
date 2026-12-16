@@ -109,17 +109,17 @@
   ],
   "landmarks": [
     {
-      "age": 2,
+      "age": 1,
       "nom": "Maison de la sagesse",
       "tag": "Seul landmark",
-      "effet": "Construite à l'Âge I ; chaque aile ajoutée fait passer à l'âge suivant et débloque des technologies.",
+      "effet": "Construite à l'Âge I. Chaque aile ajoutée fait passer à l'âge suivant et débloque des technologies ; les quatre ailes se construisent dans l'ordre de ton choix.",
       "conseil": "Au centre de la future base, pour l'Âge d'or.",
       "reco": true
     },
     {
       "age": 2,
       "nom": "Aile économique",
-      "tag": "Aile",
+      "tag": "Aile, 1re conseillée",
       "effet": "Technologies de récolte et de coût, comme Croissant fertile (bâtiments économiques et maisons -30 %) ou Aliments frais (villageois -40 %).",
       "conseil": "L'ouverture la plus sûre pour un jeu de croissance.",
       "reco": true
@@ -127,7 +127,7 @@
     {
       "age": 2,
       "nom": "Aile militaire",
-      "tag": "Aile",
+      "tag": "Aile, alternative en 1re",
       "effet": "Technologies d'armée : Camp d'entraînement (+15 % de santé pour l'infanterie), Arcs composites (archers +33 % de cadence), Chameaux de soutien.",
       "conseil": "En premier pour une agression féodale.",
       "reco": false
@@ -135,7 +135,7 @@
     {
       "age": 3,
       "nom": "Aile culturelle",
-      "tag": "Aile",
+      "tag": "Aile, 2e conseillée",
       "effet": "Savoir préservé (technologies et passages d'âge -20 %), Bibliothèques publiques.",
       "conseil": "Rentable tôt : la réduction s'applique à tout ce qui suit.",
       "reco": true
@@ -143,7 +143,7 @@
     {
       "age": 4,
       "nom": "Aile commerciale",
-      "tag": "Aile",
+      "tag": "Aile, au choix",
       "effet": "Caravanes blindées, Grand bazar (les marchands rapportent une seconde ressource).",
       "conseil": "Si le commerce est possible et sûr, ou en équipe.",
       "reco": false

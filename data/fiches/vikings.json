@@ -148,6 +148,14 @@
       "effet": "Population +10, dîme d'or par maison longue, débloque Folkekirken.",
       "conseil": "Pour les parties longues.",
       "reco": false
+    },
+    {
+      "age": 4,
+      "nom": "Église à piliers Dreki",
+      "tag": "Merveille",
+      "effet": "Condition de victoire par merveille.",
+      "conseil": "À défendre jusqu'au bout du compte à rebours.",
+      "reco": false
     }
   ],
   "phases": [

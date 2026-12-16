@@ -18,7 +18,7 @@
     },
     {
       "t": "Landmarks différents",
-      "d": "Commune de Kôka, Ryokan, Brasserie de saké, Temple de l'Égalité, Château du corbeau, Statue de la chasse aux sabres."
+      "d": "Commune de Kôka, Ryokan, Brasserie de saké, Temple de l'Égalité, Château du corbeau, Statue de la chasse à l'épée."
     },
     {
       "t": "Base commune conservée",
@@ -68,7 +68,7 @@
   ],
   "unites": [
     {
-      "nom": "Samouraï",
+      "nom": "Samouraï à naginata",
       "role": "Infanterie lourde précoce",
       "cap": "Disponible plus tôt que chez la plupart des civs, pour des pressions surprenantes."
     },
@@ -103,7 +103,7 @@
       "cap": "Bon DPS, soutien constant, amélioré par le clan Oda."
     },
     {
-      "nom": "Cavalerie à yari",
+      "nom": "Unité de cavalerie à yari",
       "role": "Cavalerie légère anti-cavalerie",
       "cap": "Remplace le cavalier ; bonus avec le clan Takeda."
     }
@@ -188,7 +188,7 @@
     },
     {
       "age": 4,
-      "nom": "Statue de la chasse aux sabres",
+      "nom": "Statue de la chasse à l'épée",
       "effet": "Daimyo à -50 %, aura +15 % de vitesse d'attaque, levées de rang 3 deux fois plus rapides.",
       "conseil": "Le meilleur choix dans la grande majorité des cas.",
       "reco": true

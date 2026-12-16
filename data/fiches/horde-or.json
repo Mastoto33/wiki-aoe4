@@ -114,6 +114,18 @@
     {
       "t": "Faucon d'éclaireur",
       "d": "Tes éclaireurs peuvent surveiller une zone à distance."
+    },
+    {
+      "t": "Enclos à bétail",
+      "d": "275 bois. Source et dépôt de nourriture pour 4 villageois. Remplace les fermes : pose-les sous un poste avancé pour l'édit."
+    },
+    {
+      "t": "Poste avancé fortifié",
+      "d": "150 bois, 50 pierre. Vision étendue, améliorable ; porte les bonus d'édit. Un par zone de récolte et un près des bâtiments militaires."
+    },
+    {
+      "t": "Ovoo",
+      "d": "150 bois. 60 pierre par minute ; limite +1 à chaque âge. Prends chaque gisement de pierre dès que la limite monte."
     }
   ],
   "landmarks": [
@@ -124,30 +136,6 @@
       "effet": "Passage des âges par amélioration (I à IV) ; recrute Batu Khan et les torguuds ; choix de l'édit.",
       "conseil": "Place-la au centre de ta future zone : c'est ta condition de défaite.",
       "reco": true
-    },
-    {
-      "age": 1,
-      "nom": "Enclos à bétail",
-      "tag": "Bâtiment",
-      "effet": "275 bois. Source et dépôt de nourriture pour 4 villageois.",
-      "conseil": "Remplace les fermes : pose-les sous un poste avancé pour l'édit.",
-      "reco": false
-    },
-    {
-      "age": 1,
-      "nom": "Poste avancé fortifié",
-      "tag": "Bâtiment",
-      "effet": "150 bois, 50 pierre. Vision étendue, améliorable ; porte les bonus d'édit.",
-      "conseil": "Un par zone de récolte et un près des bâtiments militaires.",
-      "reco": false
-    },
-    {
-      "age": 1,
-      "nom": "Ovoo",
-      "tag": "Bâtiment",
-      "effet": "150 bois. 60 pierre par minute ; limite +1 à chaque âge.",
-      "conseil": "Prends chaque gisement de pierre dès que la limite monte.",
-      "reco": false
     },
     {
       "age": 4,

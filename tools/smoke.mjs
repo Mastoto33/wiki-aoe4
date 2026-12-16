@@ -1,0 +1,62 @@
+// Tests de fumée : ouvre toutes les pages en PC et en mobile et échoue sur toute erreur JavaScript.
+// Usage : python3 -m http.server 8000 (à la racine), puis node tools/smoke.mjs
+// Adresse : BASE=http://localhost:8000/ node tools/smoke.mjs
+import { createRequire } from 'module';
+import fs from 'fs';
+const require = createRequire(import.meta.url);
+let chromium;
+try { ({ chromium } = require('playwright')); } catch {
+  console.error('Playwright introuvable : npm i -g playwright (puis npx playwright install chromium)');
+  process.exit(2);
+}
+
+const BASE = process.env.BASE || 'http://localhost:8000/';
+const civs = JSON.parse(fs.readFileSync(new URL('../data/civs.json', import.meta.url))).civs.map(c => c.slug);
+const ROUTES = [
+  '', 'civs', 'bo', 'bo/agressif', 'matchups', 'matchups/japonais/francais', 'matchups/_/sengoku',
+  'contres', 'contres/francais/anglais/2', 'comparer', 'comparer/civs', 'db', 'guide',
+  'savoir', 'savoir/glossaire', 'savoir/chronologie', 'savoir/landmarks', 'savoir/tughluq', 'profil', 'quiz', 'page-inconnue',
+  ...civs.flatMap(s => [`civ/${s}`, `bo/${s}`]),
+  ...['bo', 'landmarks', 'matchups', 'unites', 'batiments', 'technos', 'histoire'].map(t => `civ/japonais/${t}`),
+];
+const VIEWPORTS = [['PC', { viewport: { width: 1440, height: 900 } }], ['mobile', { viewport: { width: 390, height: 844 }, isMobile: true, hasTouch: true }]];
+
+const fails = [];
+const browser = await chromium.launch();
+for (const [name, opts] of VIEWPORTS) {
+  const ctx = await browser.newContext(opts);
+  /* pas d'appel réseau externe pendant les tests (AoE4 World) : la page doit se débrouiller sans */
+  await ctx.route(u => !u.href.startsWith(BASE), r => r.abort());
+  const page = await ctx.newPage();
+  let errs = [];
+  page.on('pageerror', e => errs.push(e.message));
+  page.on('console', m => { if (m.type() === 'error' && !/net::ERR_FAILED|Failed to load resource/.test(m.text())) errs.push(m.text()); });
+  for (const r of ROUTES) {
+    errs = [];
+    await page.goto(BASE + '#/' + r);
+    await page.waitForTimeout(250);
+    const h1 = await page.locator('#view h1').count();
+    const wide = await page.evaluate(() => document.documentElement.scrollWidth > innerWidth + 1);
+    if (errs.length) fails.push(`${name} #/${r} : ${errs.join(' ; ')}`);
+    if (!h1) fails.push(`${name} #/${r} : aucun titre h1`);
+    if (wide) fails.push(`${name} #/${r} : débordement horizontal`);
+  }
+  /* bouton Retour sur une page ouverte directement (lien partagé, appli installée) */
+  for (const [from, to] of [['bo/japonais', '#/bo'], ['bo/japonais/eco', '#/bo/japonais'], ['civ/japonais/bo', '#/civs']]) {
+    errs = [];
+    const p2 = await ctx.newPage();
+    p2.on('pageerror', e => errs.push(e.message));
+    await p2.goto(BASE + '#/' + from);
+    await p2.waitForTimeout(300);
+    await p2.locator('[data-back]').first().click();
+    await p2.waitForTimeout(300);
+    const h = new URL(p2.url()).hash;
+    if (errs.length || h !== to) fails.push(`${name} Retour depuis #/${from} : arrivé sur ${h} (attendu ${to}) ${errs.join(' ; ')}`);
+    await p2.close();
+  }
+  await ctx.close();
+}
+await browser.close();
+const n = ROUTES.length * VIEWPORTS.length;
+console.log(fails.length ? `ÉCHEC (${fails.length}) :\n` + fails.join('\n') : `OK : ${n} pages et 6 retours testés, aucune erreur`);
+process.exit(fails.length ? 1 : 0);

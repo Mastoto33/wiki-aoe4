@@ -153,6 +153,14 @@
       "nom": "Château du corbeau",
       "effet": "Sert de château ; caravanes au trésor depuis les comptoirs neutres.",
       "conseil": "Pour sécuriser une zone clé."
+    },
+    {
+      "age": 4,
+      "nom": "Sanctuaire de Tokugawa",
+      "tag": "Merveille",
+      "effet": "Condition de victoire par merveille.",
+      "conseil": "À défendre jusqu'au bout du compte à rebours.",
+      "reco": false
     }
   ],
   "phases": [

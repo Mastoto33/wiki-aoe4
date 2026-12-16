@@ -50,6 +50,6 @@ En promouvant le **wabi**, la beauté de l'imperfection et de l'humilité, face 
 Âge III | Brasserie de saké | Boisson rituelle liée aux sanctuaires, et ressource fiscale importante pour seigneurs et marchands.
 Âge III | Temple de l'Égalité | Les **Ikkō-ikki**, ligues de la Terre pure, écrasées par **Oda Nobunaga** (Nagashima, 1574).
 Âge IV | Château du corbeau | Le château de **Matsumoto**, aux murs noirs, fin du XVIᵉ siècle : un des plus anciens donjons en bois conservés.
-Âge IV | Statue de la chasse aux sabres | Le *katanagari* de **Hideyoshi** (1588) confisque les armes des paysans et sépare guerriers et paysans.
+Âge IV | Statue de la chasse à l'épée | Le *katanagari* de **Hideyoshi** (1588) confisque les armes des paysans et sépare guerriers et paysans.
 Merveille | Sanctuaire de Tokugawa | Le **Tōshō-gū** de Nikkō, dédié à **Tokugawa Ieyasu**, construit en 1617, juste après la période du jeu.
 :::

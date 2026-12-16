@@ -85,9 +85,18 @@ function officielItems(db) {
 }
 function mecaFusion(civ, f, db) {
   const items = [...(f.bonus || [])];
-  const units = (f.unites || []).map(u => norm(u.nom));
-  const seen = t => units.some(u => u.includes(norm(t))) || items.some(y => y.t && (norm(y.t).includes(norm(t)) || norm(t).includes(norm(y.t))));
-  if (db) officielItems(db).filter(x => x.t && !/bonus de civilisation/i.test(x.t) && !seen(x.t)).forEach(x => items.push(x));
+  /* comparaison sur les mots racines : « Samouraïs hatamoto » = « Samouraï hatamoto » */
+  const k = t => stemT(t).trim();
+  const STOP = new Set(['de', 'du', 'des', 'et', 'la', 'le', 'les', 'aux', 'sur', 'par', 'pour']);
+  const mots = t => k(t).split(' ').filter(w => w.length >= 4 && !STOP.has(w));
+  /* deux titres parlent de la même mécanique s'ils partagent un mot significatif (5 premières lettres),
+     hors mots communs à plusieurs titres de la fiche (« dynastie », « économie ») */
+  const freq = {};
+  items.forEach(y => new Set(mots(y.t || '').map(w => w.slice(0, 5))).forEach(w => freq[w] = (freq[w] || 0) + 1));
+  const units = (f.unites || []).map(u => k(u.nom));
+  const proche = (a, b) => mots(a).some(w => (freq[w.slice(0, 5)] || 0) < 2 && mots(b).some(v => v.slice(0, 5) === w.slice(0, 5)));
+  const seen = t => units.some(u => u.includes(k(t))) || items.some(y => y.t && (k(y.t).includes(k(t)) || k(t).includes(k(y.t)) || proche(t, y.t)));
+  if (db) officielItems(db).filter(x => x.t && !/bonus de civilisation/i.test(x.t)).forEach(x => { if (!seen(x.t)) items.push(x); });
   return meca(civ, items);
 }
 function officielGroupes(civ, db, sansUniques) {
@@ -329,9 +338,9 @@ function renderNav(route) {
   $('[data-mine]').innerHTML = f.length ? `<h4>${f.length > 1 ? 'Mes civs' : 'Ma civ'}</h4>${f.map((s, i) => `<a class="mine" href="#/civ/${s}">${badge(D.bySlug[s], 'sm')}<b>${esc(nomCourt(D.bySlug[s]))}</b>${i ? '' : '<small>principale</small>'}</a>`).join('')}` : '';
 }
 function renderFoot() {
-  $('[data-foot]').innerHTML = `<h4>Ressources</h4>${D.liens.map(l => `<a href="${esc(l.url)}" target="_blank" rel="noopener">${esc(l.nom)} ↗</a>`).join('')}
+  $$('[data-foot]').forEach(el => el.innerHTML = `<h4>Ressources</h4>${D.liens.map(l => `<a href="${esc(l.url)}" target="_blank" rel="noopener">${esc(l.nom)} ↗</a>`).join('')}
     <a href="#" data-theme-toggle>${curTheme() === 'dark' ? icon('sun', 'h-ic') + 'Thème clair' : icon('moon', 'h-ic') + 'Thème sombre'}</a>
-    <p class="legal">Age of Empires IV © Microsoft Corporation. Codex AoE IV utilise des éléments du jeu selon les Game Content Usage Rules de Microsoft ; non affilié à Microsoft.</p>`;
+    <p class="legal">Age of Empires IV © Microsoft Corporation. Codex AoE IV utilise des éléments du jeu selon les Game Content Usage Rules de Microsoft ; non affilié à Microsoft.</p>`);
 }
 
 /* ---------- recherche ---------- */
@@ -945,6 +954,9 @@ function iconIndex(civ) {
   const out = [];
   for (const type of ['unites', 'batiments', 'technos']) for (const x of d[type]) {
     const s = stemT(x.n).trim(); if (s.length > 3) out.push({ s, x, type });
+    /* « Garde du palais primitif » doit aussi répondre à « Garde du palais » */
+    const base = s.replace(/ (primitif|precoce|veteran|d elite)$/, '');
+    if (base !== s && base.length > 3) out.push({ s: base, x, type });
   }
   for (const [a, target] of Object.entries(ALIAS)) {
     const nt = norm(target);
@@ -1205,7 +1217,7 @@ async function viewSavoir(a) {
     return `<div class="dbhead" style="background-image:url(${cover('byzantins')})"><div><div><div class="k">Savoir</div><h1>Chronologie des civilisations</h1><span>Quand chaque civ du jeu a existé, et les grands repères du Moyen Âge.</span></div></div></div>
       <div class="chrono"><div class="chx">${[400, 600, 800, 1000, 1200, 1400, 1600].map(y => `<i style="left:${x(y)}">${y}</i>`).join('')}${EVTS.map(([y, l]) => `<div class="chev" style="left:${x(y)}"><span>${y} · ${l}</span></div>`).join('')}</div>
       ${rows.map(({ c, s, e }) => `<a class="chr" href="#/civ/${c.slug}"><span class="chn">${badge(c, 'sm')}${esc(nomCourt(c))}</span><span class="cht"><i class="${c.type}" style="left:${x(s)};width:max(${x(e - s + L)},6px)" title="${s}–${e}"><em>${s}–${e}</em></i></span></a>`).join('')}</div>
-      <p class="muted fine">Les dates suivent les bornes choisies par le jeu pour chaque civ : de la fondation du royaume ou de la dynastie à sa fin (ou à la dernière période représentée). Les variantes couvrent souvent un épisode plus court.</p>
+      <p class="muted fine">Les dates vont de la fondation du royaume ou de la dynastie à sa fin (ou à la dernière période que le jeu représente). Les variantes couvrent souvent un épisode plus court que leur civ d'origine.</p>
       <div class="sec-title"><h2>${hic('clock')}Les repères</h2></div>
       <div class="md"><ul>
         <li><b>1066, Hastings</b> : Guillaume de Normandie bat Harold. C'est la fin de l'ère viking telle que le jeu la représente et le début de l'Angleterre normande.</li>
@@ -1253,7 +1265,7 @@ async function viewSavoir(a) {
 let navN = 0;
 addEventListener('hashchange', () => navN++);
 function parentOf() {
-  const [r = '', a] = location.hash.replace(/^#\/?/, '').split('/');
+  const [r = '', a, b] = location.hash.replace(/^#\/?/, '').split('/');
   return r === 'civ' ? '#/civs' : r === 'quiz' ? '#/profil' : r === 'savoir' && a ? '#/savoir' : r === 'db' && a ? '#/db' : r === 'matchups' && a ? '#/matchups' : r === 'bo' && a ? (b && D.bySlug[a] ? '#/bo/' + a : '#/bo') : '#/';
 }
 function goBack() {
