@@ -18,6 +18,7 @@ const ROUTES = [
   'savoir', 'savoir/glossaire', 'savoir/chronologie', 'savoir/landmarks', 'savoir/tughluq', 'profil', 'quiz', 'page-inconnue',
   'apprendre', 'encyclopedie', 'outils', 'plus', 'comparer/civs/japonais/francais', 'contres/_/_',
   'e/unites/samurai/japonais', 'e/unites/spearman', 'e/batiments/floating-gate/japonais', 'e/technos/daimyo-manor/japonais', 'e/unites/inconnu',
+  'bo/francais/build/deux-forums', 'bo/francais/build/deux-forums/entrainement', 'bo/francais/build/inconnu',
   'recherche', 'recherche/lancier', 'recherche/notre%20dame', 'recherche/zzzz', 'db/francais/unites/spearman',
   ...civs.flatMap(s => [`civ/${s}`, `bo/${s}`]),
   ...['bo', 'landmarks', 'matchups', 'unites', 'batiments', 'technos', 'histoire'].map(t => `civ/japonais/${t}`),
@@ -25,7 +26,8 @@ const ROUTES = [
 const VIEWPORTS = [['PC', { viewport: { width: 1440, height: 900 } }], ['mobile', { viewport: { width: 390, height: 844 }, isMobile: true, hasTouch: true }]];
 
 const fails = [];
-const browser = await chromium.launch();
+process.on('uncaughtExceptionMonitor', () => { if (fails.length) console.error(fails.join('\n')); });
+const browser = await chromium.launch(process.env.CHROMIUM ? { executablePath: process.env.CHROMIUM } : {});
 for (const [name, opts] of VIEWPORTS) {
   const ctx = await browser.newContext(opts);
   /* pas d'appel réseau externe pendant les tests (AoE4 World) : la page doit se débrouiller sans */
@@ -39,6 +41,7 @@ for (const [name, opts] of VIEWPORTS) {
     await page.goto(BASE + '#/' + r);
     await page.waitForTimeout(250);
     const h1 = await page.locator('#view h1').count();
+    if (await page.locator('#view h1').first().textContent().catch(()=> '') === 'Oups') fails.push(name+' #/'+r+' : page en erreur');
     const wide = await page.evaluate(() => document.documentElement.scrollWidth > innerWidth + 1);
     if (errs.length) fails.push(`${name} #/${r} : ${errs.join(' ; ')}`);
     if (!h1) fails.push(`${name} #/${r} : aucun titre h1`);
@@ -57,6 +60,44 @@ for (const [name, opts] of VIEWPORTS) {
     if (errs.length || h !== to) fails.push(`${name} Retour depuis #/${from} : arrivé sur ${h} (attendu ${to}) ${errs.join(' ; ')}`);
     await p2.close();
   }
+  // Le lien du build exact survit au rechargement ; le mode entraînement conserve les données.
+  await page.goto(BASE + '#/bo/francais/build/deux-forums');
+  await page.waitForSelector('#bo-deux-forums[open]');
+  await page.reload();
+  await page.waitForSelector('#bo-deux-forums[open]');
+  await page.locator('#bo-deux-forums a[href$="/entrainement"]').click();
+  await page.waitForSelector('[data-bo-train]');
+  await page.locator('[data-bo-action="next"]').click();
+  if (!(await page.locator('[data-bo-count]').innerText()).startsWith('Étape 2 ')) fails.push(name + ' entraînement : étape suivante');
+  await page.locator('[data-bo-action="prev"]').click();
+  if (!(await page.locator('[data-bo-count]').innerText()).startsWith('Étape 1 ')) fails.push(name + ' entraînement : étape précédente');
+  await page.locator('[data-bo-action="timer"]').click();
+  await page.waitForTimeout(1200);
+  if (await page.locator('[data-bo-clock]').innerText() === '00:00') fails.push(name + ' entraînement : chronomètre');
+  await page.locator('[data-bo-action="reset"]').click();
+  if (await page.locator('[data-bo-clock]').innerText() !== '00:00') fails.push(name + ' entraînement : réinitialisation');
+  await page.locator('.bo-train-modes a').click();
+  await page.waitForSelector('#bo-deux-forums[open]');
+  await page.goto(BASE + '#/');
+  await page.waitForSelector('.home-recent');
+  if (!(await page.locator('.home-recent a[href$="/entrainement"]').count())) fails.push(name + ' accueil : dernière consultation absente');
+  const search = page.locator('[data-search] input:visible');
+  await search.fill('lansier');
+  await page.waitForSelector('.results .hit');
+  if (!(await page.locator('.results .hit').first().innerText()).includes('Lancier')) fails.push(name+' recherche : correction de faute');
+  await search.press('ArrowDown');
+  await search.press('Enter');
+  await page.waitForURL('**/#/e/unites/spearman/**');
+  await page.waitForSelector('#view h1:has-text("Lancier")');
+  await search.fill('lancire');
+  await page.waitForSelector('.results .hit');
+  await search.press('Escape');
+  if (await page.locator('.results').count()) fails.push(name+' recherche : fermeture');
+  await search.fill('lancier');
+  await page.waitForSelector('.results .hit');
+  await search.press('Enter');
+  await page.waitForSelector('.search-categories');
+  await page.locator('[data-goto="search-kind-unite"]').click();
   await ctx.close();
 }
 await browser.close();

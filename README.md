@@ -5,7 +5,7 @@ Le compagnon de partie tiré du **Wiki AoE4** : une web app installable pour avo
 ## Ce que fait l'app
 
 - **Civilisations** : les 25 civs (14 principales, 11 variantes), filtrables par origine, difficulté officielle et extension. Chaque civ a une fiche complète : forces et faiblesses, unités clés, mécaniques uniques, landmarks, stratégie par âge, matchups, pro tips, histoire avec frise des âges.
-- **Build orders** : 3 ou 4 builds *pas à pas* par civ (étapes, population, villageois par ressource, icônes des unités), filtrables par objectif. Une partie est recalée sur les builds les mieux notés d'aoe4guides, source affichée.
+- **Build orders** : 3 ou 4 builds *pas à pas* par civ (étapes, population, villageois par ressource, icônes des unités), filtrables par objectif. Chaque build possède une adresse partageable (`#/bo/<civ>/build/<id>`) et un mode entraînement avec une étape à la fois, le chronomètre indépendant et les raccourcis clavier ←/→. Une partie est recalée sur les builds les mieux notés d'aoe4guides, source affichée.
 - **Préparer un matchup** (3 onglets) : plan de jeu « je joue X contre Y » (verdict, plan adverse, menace, quoi jouer, build conseillé) ; contres d'unités, qui bat qui à un âge donné, calculé depuis les stats officielles (modèle simplifié : sans forge, technos ni micro) ; les deux civs côte à côte.
 - **Comparateur d'unités** : deux unités côte à côte, duel à ressources égales.
 - **Base de données** : unités, bâtiments et technologies des 25 civs avec noms officiels FR, coûts, PV, armures, armes et bonus par âge, producteurs.
@@ -26,7 +26,7 @@ index.html            squelette (barre latérale, barre d'onglets mobile, icône
 styles.css            styles, thème clair et sombre
 js/*.js               scripts sans dépendance, chargés dans l'ordre par index.html :
                       core (utilitaires, données) · contenu (Markdown, mécaniques) · db · icones
-                      nav (menu, recherche) · vues · profil · combat · meta · savoir · piliers · encyclo · app (routeur)
+                      nav (menu, recherche) · vues · profil · combat · meta · savoir · piliers · encyclo · entrainement · app (routeur)
 data/civs.json        liste des civs (métadonnées, période, difficulté, extension, identifiant AoE4 World a4w)
 data/quiz.json        quiz « quelle civ pour toi » : questions, traits, profil de chaque civ
 data/fiches/*.json    fiches complètes (une par civ)
@@ -48,6 +48,7 @@ sw.js                 hors ligne
 
 ```
 node tools/build_index.mjs    # après toute modification des fiches, de la base ou du glossaire
+node tools/check-training.mjs # liens et mode entraînement : tous les builds (sans navigateur)
 node tools/check.mjs          # cohérence des données (fichiers, noms d'unités et de landmarks, périodes, index à jour)
 python3 -m http.server 8000   # dans un autre terminal
 node tools/smoke.mjs          # toutes les routes, PC et mobile : zéro erreur JavaScript attendue
@@ -77,3 +78,10 @@ Voir [SETUP.md](SETUP.md) pour la mise en ligne.
 ---
 
 _Age of Empires IV © Microsoft Corporation. Les drapeaux (img/flags, repris d'[AoE4 World Explorer](https://github.com/aoe4world/explorer)), les icônes et les données de jeu (img/db, data/db, tirées d'[aoe4world/data](https://github.com/aoe4world/data), licence MIT) sont utilisés selon les [Game Content Usage Rules](https://www.xbox.com/en-US/developers/rules) de Microsoft. Projet non commercial, non affilié à Microsoft._
+
+### Itération UX — recherche, accueil et navigation
+
+- Recherche : normalisation des accents, ponctuation et ligatures, correction limitée aux noms/alias (une faute, ou deux pour un mot d'au moins huit lettres), résultats exacts prioritaires. Entrée ouvre tous les résultats ; flèches puis Entrée ouvre la suggestion ; Échap ferme. Les catégories permettent de rejoindre directement les types de résultat.
+- Navigation : accès direct aux contres et à la comparaison des civilisations, état actif distinct. L'accueil garde le dernier build exact dans le stockage local (`codex.lastBuild`), sans toucher aux favoris et sans reprendre le chronomètre. Le choix initial de civilisation est replié. La mise à jour des statistiques ne reconstruit plus l'accueil.
+- Entraînement : chronomètre mis en évidence sur les petits écrans ; un garde-fou empêche une ancienne navigation asynchrone d'écraser la plus récente. Service worker v19.
+- Vérification locale : `node tools/check-training.mjs` (77 builds) et `node tools/check-search.mjs` (index de 1176 entrées), puis `node --check` sur les scripts. Pour le navigateur, lancer `python3 -m http.server 8000`, installer Playwright et Chromium puis `node tools/smoke.mjs`. Un Chromium système peut être indiqué avec `CHROMIUM=/chemin/chromium`. Le Chromium local n'a pas démarré dans l'environnement de travail ; ne pas considérer la validation visuelle de cette branche comme acquise avant l'exécution des tests.
