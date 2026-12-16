@@ -282,7 +282,103 @@
         }
       ],
       "but": "defense",
-      "quand": "l'adversaire est agressif : tu encaisses derrière les maisons-tours et tu grossis en sécurité."
+      "quand": "l'adversaire est agressif : tu encaisses derrière les maisons-tours et tu grossis en sécurité.",
+      "detail": true,
+      "etapes": [
+        {
+          "age": 1,
+          "pop": 6,
+          "vils": [
+            6,
+            0,
+            0,
+            0
+          ],
+          "txt": "Moutons, éclaireur."
+        },
+        {
+          "age": 1,
+          "pop": 10,
+          "vils": [
+            6,
+            4,
+            0,
+            0
+          ],
+          "txt": "Bois, première maison-tour près des ressources."
+        },
+        {
+          "age": 1,
+          "pop": 13,
+          "vils": [
+            9,
+            4,
+            0,
+            0
+          ],
+          "txt": "Premier bétail sur un buisson de baies proche d'une maison-tour."
+        },
+        {
+          "age": 1,
+          "pop": 15,
+          "vils": [
+            9,
+            4,
+            2,
+            0
+          ],
+          "txt": "Or pour le passage."
+        },
+        {
+          "age": 1,
+          "pop": 16,
+          "vils": [
+            9,
+            5,
+            2,
+            0
+          ],
+          "txt": "Pierre du Destin (remboursement en or, Kirkman plus tôt).",
+          "t": "≈ 4:00",
+          "cle": true
+        },
+        {
+          "age": 2,
+          "pop": 22,
+          "vils": [
+            11,
+            7,
+            4,
+            0
+          ],
+          "txt": "Maisons-tours et viviers en sécurité, quelques piquiers."
+        },
+        {
+          "age": 2,
+          "pop": 30,
+          "vils": [
+            14,
+            9,
+            6,
+            1
+          ],
+          "txt": "Économie à l'abri ; pierre pour la suite."
+        },
+        {
+          "age": 3,
+          "pop": 38,
+          "vils": [
+            16,
+            11,
+            9,
+            2
+          ],
+          "txt": "Porte de Snowdoun pour l'infanterie gratuite."
+        }
+      ],
+      "conseils": [
+        "Joue sous tes défenses : tu gagnes la partie longue si tu ne perds pas de villageois."
+      ]
     },
     {
       "id": "embuscade-highlands",
@@ -311,7 +407,91 @@
         }
       ],
       "but": "defense",
-      "quand": "la carte est boisée et l'adversaire raide à cheval : chaque forêt devient un piège."
+      "quand": "la carte est boisée et l'adversaire raide à cheval : chaque forêt devient un piège.",
+      "detail": true,
+      "etapes": [
+        {
+          "age": 1,
+          "pop": 6,
+          "vils": [
+            6,
+            0,
+            0,
+            0
+          ],
+          "txt": "Moutons."
+        },
+        {
+          "age": 1,
+          "pop": 14,
+          "vils": [
+            8,
+            4,
+            2,
+            0
+          ],
+          "txt": "Bois, baies, or."
+        },
+        {
+          "age": 1,
+          "pop": 16,
+          "vils": [
+            8,
+            5,
+            3,
+            0
+          ],
+          "txt": "Abbaye d'Iona (techs et production plus rapides).",
+          "t": "≈ 4:00",
+          "cle": true
+        },
+        {
+          "age": 2,
+          "pop": 24,
+          "vils": [
+            11,
+            7,
+            6,
+            0
+          ],
+          "txt": "Défense légère, technologies économiques."
+        },
+        {
+          "age": 2,
+          "pop": 30,
+          "vils": [
+            13,
+            8,
+            8,
+            1
+          ],
+          "txt": "Tour de Skye : forêts camouflantes sur les axes clés.",
+          "t": "≈ 9:00",
+          "cle": true
+        },
+        {
+          "age": 3,
+          "pop": 36,
+          "vils": [
+            14,
+            10,
+            10,
+            1
+          ],
+          "txt": "Caterans et Gallowglass qui frappent depuis les forêts."
+        },
+        {
+          "age": 4,
+          "pop": 46,
+          "vils": [
+            16,
+            12,
+            14,
+            2
+          ],
+          "txt": "Belvédère des Trois Lochs, harcèlement depuis les zones camouflées."
+        }
+      ]
     },
     {
       "id": "hall-intensif",
@@ -340,7 +520,89 @@
         }
       ],
       "but": "agressif",
-      "quand": "tu veux frapper avant que l'adversaire ait fini son boom."
+      "quand": "tu veux frapper avant que l'adversaire ait fini son boom.",
+      "detail": true,
+      "etapes": [
+        {
+          "age": 1,
+          "pop": 6,
+          "vils": [
+            6,
+            0,
+            0,
+            0
+          ],
+          "txt": "Moutons."
+        },
+        {
+          "age": 1,
+          "pop": 14,
+          "vils": [
+            8,
+            4,
+            2,
+            0
+          ],
+          "txt": "Bois, baies, or."
+        },
+        {
+          "age": 1,
+          "pop": 16,
+          "vils": [
+            8,
+            5,
+            3,
+            0
+          ],
+          "txt": "Passage à l'Âge II.",
+          "t": "≈ 3:45",
+          "cle": true
+        },
+        {
+          "age": 2,
+          "pop": 18,
+          "vils": [
+            9,
+            6,
+            3,
+            0
+          ],
+          "txt": "Hall de rassemblement, 3 structures militaires autour (niveau 1)."
+        },
+        {
+          "age": 2,
+          "pop": 24,
+          "vils": [
+            11,
+            7,
+            5,
+            0
+          ],
+          "txt": "Rassemblement de piquiers, Caterans ou archers selon le besoin (10 par rassemblement depuis le 17.1)."
+        },
+        {
+          "age": 3,
+          "pop": 34,
+          "vils": [
+            13,
+            9,
+            9,
+            1
+          ],
+          "txt": "6 puis 10 structures (niveaux 2 et 3)."
+        },
+        {
+          "age": 4,
+          "pop": 44,
+          "vils": [
+            15,
+            11,
+            13,
+            2
+          ],
+          "txt": "Belvédère des Trois Lochs pour les charges en plus."
+        }
+      ]
     }
   ]
 }

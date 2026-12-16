@@ -4,11 +4,26 @@
   "intro": "Variante des Japonais : économie florissante, cavalerie redoutable et contrôle de carte. Tu choisis tes clans (Hojo, Oda, Takeda) selon ce que joue l'adversaire, tes yatai produisent de la nourriture sans épuiser la carte, et tes daimyo boostent toute l'armée. Puissante en milieu et fin de partie, mais exigeante à installer.",
   "variantes": [],
   "change": [
-    {"t": "Domaines de daimyo", "d": "Dédiés à un clan (Hojo, Oda, Takeda) à la place du système des Japonais classiques."},
-    {"t": "Matsuri et yatai", "d": "Un marché dès l'Âge I et des ouvriers qui produisent de la nourriture sans consommer les ressources."},
-    {"t": "Unités propres", "d": "Daimyo, samouraï à kanabo, cavalerie à yari, ashigaru à yumi et à tanegashima, moine Ikko-ikki."},
-    {"t": "Landmarks différents", "d": "Commune de Kôka, Ryokan, Brasserie de saké, Temple de l'Égalité, Château du corbeau, Statue de la chasse aux sabres."},
-    {"t": "Base commune conservée", "d": "Maison de ferme, forge, bonus or/pierre, bateaux de pêche moins chers."}
+    {
+      "t": "Domaines de daimyo",
+      "d": "Dédiés à un clan (Hojo, Oda, Takeda) à la place du système des Japonais classiques."
+    },
+    {
+      "t": "Matsuri et yatai",
+      "d": "Un marché dès l'Âge I et des ouvriers qui produisent de la nourriture sans consommer les ressources."
+    },
+    {
+      "t": "Unités propres",
+      "d": "Daimyo, samouraï à kanabo, cavalerie à yari, ashigaru à yumi et à tanegashima, moine Ikko-ikki."
+    },
+    {
+      "t": "Landmarks différents",
+      "d": "Commune de Kôka, Ryokan, Brasserie de saké, Temple de l'Égalité, Château du corbeau, Statue de la chasse aux sabres."
+    },
+    {
+      "t": "Base commune conservée",
+      "d": "Maison de ferme, forge, bonus or/pierre, bateaux de pêche moins chers."
+    }
   ],
   "histoire": {
     "titre": "Le Japon en feu : l'époque Sengoku (1467-1616)",
@@ -16,85 +31,595 @@
     "saviez": "À Nagashino (1575), la cavalerie prestigieuse des Takeda se brise sur les arquebuses d'Oda Nobunaga : la guerre se gagne désormais aussi par l'organisation, la poudre et la discipline."
   },
   "forces": [
-    {"t": "Une armée ultra spécialisée", "d": "Hojo booste l'infanterie de mêlée, Oda les tireurs, Takeda la cavalerie. Plus tu investis dans un clan, plus ses troupes deviennent redoutables."},
-    {"t": "Une économie stable et difficile à détruire", "d": "Les yatai du Matsuri récoltent de la nourriture sans épuiser la carte : ton économie tient même en fin de partie."},
-    {"t": "Des soldats d'élite très tôt", "d": "Samouraïs dès l'Âge I, pour attaquer plus tôt que la plupart des civs."},
-    {"t": "Un moine guerrier qui soigne au combat", "d": "L'Ikko-ikki soigne toutes les unités proches à chaque coup."}
+    {
+      "t": "Une armée ultra spécialisée",
+      "d": "Hojo booste l'infanterie de mêlée, Oda les tireurs, Takeda la cavalerie. Plus tu investis dans un clan, plus ses troupes deviennent redoutables."
+    },
+    {
+      "t": "Une économie stable et difficile à détruire",
+      "d": "Les yatai du Matsuri récoltent de la nourriture sans épuiser la carte : ton économie tient même en fin de partie."
+    },
+    {
+      "t": "Des soldats d'élite très tôt",
+      "d": "Samouraïs dès l'Âge I, pour attaquer plus tôt que la plupart des civs."
+    },
+    {
+      "t": "Un moine guerrier qui soigne au combat",
+      "d": "L'Ikko-ikki soigne toutes les unités proches à chaque coup."
+    }
   ],
   "faiblesses": [
-    {"t": "Difficile de faire marche arrière", "d": "Une fois ton clan choisi, tu es engagé : si l'adversaire change de plan, c'est dur à rattraper."},
-    {"t": "Cavalerie limitée sans Takeda", "d": "Sans ce clan, ta cavalerie reste basique : anticipe si tu as besoin de raids."},
-    {"t": "Une économie lente à décoller", "d": "Matsuri et yatai prennent du temps à installer : une agression très précoce freine tout."},
-    {"t": "Un chef puissant mais vulnérable", "d": "Le daimyo booste l'armée mais se retrouve en première ligne ; le perdre coûte cher."}
+    {
+      "t": "Difficile de faire marche arrière",
+      "d": "Une fois ton clan choisi, tu es engagé : si l'adversaire change de plan, c'est dur à rattraper."
+    },
+    {
+      "t": "Cavalerie limitée sans Takeda",
+      "d": "Sans ce clan, ta cavalerie reste basique : anticipe si tu as besoin de raids."
+    },
+    {
+      "t": "Une économie lente à décoller",
+      "d": "Matsuri et yatai prennent du temps à installer : une agression très précoce freine tout."
+    },
+    {
+      "t": "Un chef puissant mais vulnérable",
+      "d": "Le daimyo booste l'armée mais se retrouve en première ligne ; le perdre coûte cher."
+    }
   ],
   "unites": [
-    {"nom": "Samouraï", "role": "Infanterie lourde précoce", "cap": "Disponible plus tôt que chez la plupart des civs, pour des pressions surprenantes."},
-    {"nom": "Samouraï à kanabo", "role": "Infanterie lourde anti-tank", "cap": "Dégâts bonus selon la vie max de la cible : très efficace contre cavaliers et éléphants."},
-    {"nom": "Daimyo", "role": "Cavalerie de commandement", "cap": "Aura de vitesse d'attaque (+10/15/20 % selon l'âge), qui persiste 10 s après sa mort."},
-    {"nom": "Yatai", "role": "Collecteur de nourriture passif", "cap": "Se place près d'une source (baies, cerfs, poissons, sangliers) et envoie la nourriture au Matsuri sans épuiser la ressource."},
-    {"nom": "Moine Ikko-ikki", "role": "Moine guerrier soigneur", "cap": "Attaque en mêlée et soigne les alliés proches à chaque coup."},
-    {"nom": "Ashigaru à tanegashima", "role": "Arquebusier, Âge III", "cap": "Remplace l'arbalétrier, fort bonus anti-armure."},
-    {"nom": "Ashigaru à yumi", "role": "Archer longue portée", "cap": "Bon DPS, soutien constant, amélioré par le clan Oda."},
-    {"nom": "Cavalerie à yari", "role": "Cavalerie légère anti-cavalerie", "cap": "Remplace le cavalier ; bonus avec le clan Takeda."}
+    {
+      "nom": "Samouraï",
+      "role": "Infanterie lourde précoce",
+      "cap": "Disponible plus tôt que chez la plupart des civs, pour des pressions surprenantes."
+    },
+    {
+      "nom": "Samouraï à kanabo",
+      "role": "Infanterie lourde anti-tank",
+      "cap": "Dégâts bonus selon la vie max de la cible : très efficace contre cavaliers et éléphants."
+    },
+    {
+      "nom": "Daimyo",
+      "role": "Cavalerie de commandement",
+      "cap": "Aura de vitesse d'attaque (+10/15/20 % selon l'âge), qui persiste 10 s après sa mort."
+    },
+    {
+      "nom": "Yatai",
+      "role": "Collecteur de nourriture passif",
+      "cap": "Se place près d'une source (baies, cerfs, poissons, sangliers) et envoie la nourriture au Matsuri sans épuiser la ressource."
+    },
+    {
+      "nom": "Moine Ikko-ikki",
+      "role": "Moine guerrier soigneur",
+      "cap": "Attaque en mêlée et soigne les alliés proches à chaque coup."
+    },
+    {
+      "nom": "Ashigaru à tanegashima",
+      "role": "Arquebusier, Âge III",
+      "cap": "Remplace l'arbalétrier, fort bonus anti-armure."
+    },
+    {
+      "nom": "Ashigaru à yumi",
+      "role": "Archer longue portée",
+      "cap": "Bon DPS, soutien constant, amélioré par le clan Oda."
+    },
+    {
+      "nom": "Cavalerie à yari",
+      "role": "Cavalerie légère anti-cavalerie",
+      "cap": "Remplace le cavalier ; bonus avec le clan Takeda."
+    }
   ],
   "bonus": [
-    {"t": "Domaines de daimyo", "d": "Hojo, Oda ou Takeda, 3 rangs chacun. Seulement 2 clans par partie (le 3e devient indisponible) et un seul domaine de rang 3. Chaque domaine accélère de 20 % la production des bâtiments militaires proches et permet un daimyo (5 maximum). Coût depuis le patch 17.1 : 100 B 100 P, puis 200/200, puis 400/400."},
-    {"t": "Clan Hojo (infanterie de mêlée)", "d": "Lames légères, Arc de samouraï, Armure flexible à croix ; bonus de clan +5 %, puis +10 % de vie, puis 1 armure déflectrice."},
-    {"t": "Clan Oda (tireurs)", "d": "Higoyumi (+1 dégât aux ashigaru à yumi), Tate tanegashima (+2 portée et +2 armure à distance à l'arrêt), ozutsu en avance ; mêmes bonus de vie et d'armure déflectrice."},
-    {"t": "Clan Takeda (cavalerie)", "d": "Dressage des chevaux (+5 % de vitesse), Yari amélioré (+2 anti-cavalerie), Ōdachi de samouraï monté (+3 contre l'infanterie) ; mêmes bonus de vie et d'armure déflectrice."},
-    {"t": "Levées", "d": "1 levée toutes les 2 minutes, cumulable, à utiliser dans un domaine de rang 3."},
-    {"t": "Matsuri et yatai", "d": "Marché dès l'Âge I. 3 yatai à l'Âge I, +1 par âge. 10 nourriture/min seul, jusqu'à 60/min (80 avec Rassemblement de fermes à yatai) près des ressources. Chaque marchand arrivé au Matsuri donne 50 nourriture et +5 % de collecte autour (jusqu'à +30 %)."},
-    {"t": "Chasse révélée", "d": "Tous les cerfs et sangliers sont visibles sur la carte dès le début ; les yatai pacifient les sangliers."},
-    {"t": "Bâtiments doubles", "d": "Maisons de ferme (population +10 et moulin) et forge (technologies militaires et camp de mineurs)."},
-    {"t": "Double production or/pierre", "d": "+20 % de pierre sur l'or déposé et +20 % d'or sur la pierre déposée."},
-    {"t": "Bateaux de pêche", "d": "25 % moins chers."}
+    {
+      "t": "Domaines de daimyo",
+      "d": "Hojo, Oda ou Takeda, 3 rangs chacun. Seulement 2 clans par partie (le 3e devient indisponible) et un seul domaine de rang 3. Chaque domaine accélère de 20 % la production des bâtiments militaires proches et permet un daimyo (5 maximum). Coût depuis le patch 17.1 : 100 B 100 P, puis 200/200, puis 400/400."
+    },
+    {
+      "t": "Clan Hojo (infanterie de mêlée)",
+      "d": "Lames légères, Arc de samouraï, Armure flexible à croix ; bonus de clan +5 %, puis +10 % de vie, puis 1 armure déflectrice."
+    },
+    {
+      "t": "Clan Oda (tireurs)",
+      "d": "Higoyumi (+1 dégât aux ashigaru à yumi), Tate tanegashima (+2 portée et +2 armure à distance à l'arrêt), ozutsu en avance ; mêmes bonus de vie et d'armure déflectrice."
+    },
+    {
+      "t": "Clan Takeda (cavalerie)",
+      "d": "Dressage des chevaux (+5 % de vitesse), Yari amélioré (+2 anti-cavalerie), Ōdachi de samouraï monté (+3 contre l'infanterie) ; mêmes bonus de vie et d'armure déflectrice."
+    },
+    {
+      "t": "Levées",
+      "d": "1 levée toutes les 2 minutes, cumulable, à utiliser dans un domaine de rang 3."
+    },
+    {
+      "t": "Matsuri et yatai",
+      "d": "Marché dès l'Âge I. 3 yatai à l'Âge I, +1 par âge. 10 nourriture/min seul, jusqu'à 60/min (80 avec Rassemblement de fermes à yatai) près des ressources. Chaque marchand arrivé au Matsuri donne 50 nourriture et +5 % de collecte autour (jusqu'à +30 %)."
+    },
+    {
+      "t": "Chasse révélée",
+      "d": "Tous les cerfs et sangliers sont visibles sur la carte dès le début ; les yatai pacifient les sangliers."
+    },
+    {
+      "t": "Bâtiments doubles",
+      "d": "Maisons de ferme (population +10 et moulin) et forge (technologies militaires et camp de mineurs)."
+    },
+    {
+      "t": "Double production or/pierre",
+      "d": "+20 % de pierre sur l'or déposé et +20 % d'or sur la pierre déposée."
+    },
+    {
+      "t": "Bateaux de pêche",
+      "d": "25 % moins chers."
+    }
   ],
   "landmarks": [
-    {"age": 2, "nom": "Commune de Kôka", "effet": "Révèle n'importe quel endroit de la carte et déclenche des embuscades de shinobi.", "conseil": "Pour jouer défensif et surprendre ; demande de penser à utiliser les shinobi régulièrement.", "reco": false},
-    {"age": 2, "nom": "Ryokan", "effet": "+60 de population max et soin permanent hors combat des unités proches.", "conseil": "Le meilleur choix pour la pression ou le contrôle de carte avec des unités mobiles.", "reco": true},
-    {"age": 3, "nom": "Temple de l'Égalité", "effet": "Sert de temple bouddhiste ; Ikko-ikki à -25 % et technologies uniques pour eux.", "conseil": "Si tu joues beaucoup d'infanterie de mêlée soignée par les moines.", "reco": false},
-    {"age": 3, "nom": "Brasserie de saké", "effet": "Jusqu'à 5 nattes où les villageois génèrent de l'or ; dépôt d'or et de pierre.", "conseil": "Le meilleur choix dans la grande majorité des cas : place-la sous l'aura d'un Matsuri.", "reco": true},
-    {"age": 4, "nom": "Château du corbeau", "effet": "Sert de château ; châteaux à -33 % ; siège proche d'un château +10 % de dégâts et +1 de portée.", "conseil": "Si tu es sur le point d'être attaqué ou si tu dois tenir une mine exposée.", "reco": false},
-    {"age": 4, "nom": "Statue de la chasse aux sabres", "effet": "Daimyo à -50 %, aura +15 % de vitesse d'attaque, levées de rang 3 deux fois plus rapides.", "conseil": "Le meilleur choix dans la grande majorité des cas.", "reco": true},
-    {"age": 4, "nom": "Sanctuaire de Tokugawa", "tag": "Merveille", "effet": "Condition de victoire par merveille.", "conseil": "À défendre jusqu'au bout du compte à rebours.", "reco": false}
+    {
+      "age": 2,
+      "nom": "Commune de Kôka",
+      "effet": "Révèle n'importe quel endroit de la carte et déclenche des embuscades de shinobi.",
+      "conseil": "Pour jouer défensif et surprendre ; demande de penser à utiliser les shinobi régulièrement.",
+      "reco": false
+    },
+    {
+      "age": 2,
+      "nom": "Ryokan",
+      "effet": "+60 de population max et soin permanent hors combat des unités proches.",
+      "conseil": "Le meilleur choix pour la pression ou le contrôle de carte avec des unités mobiles.",
+      "reco": true
+    },
+    {
+      "age": 3,
+      "nom": "Temple de l'Égalité",
+      "effet": "Sert de temple bouddhiste ; Ikko-ikki à -25 % et technologies uniques pour eux.",
+      "conseil": "Si tu joues beaucoup d'infanterie de mêlée soignée par les moines.",
+      "reco": false
+    },
+    {
+      "age": 3,
+      "nom": "Brasserie de saké",
+      "effet": "Jusqu'à 5 nattes où les villageois génèrent de l'or ; dépôt d'or et de pierre.",
+      "conseil": "Le meilleur choix dans la grande majorité des cas : place-la sous l'aura d'un Matsuri.",
+      "reco": true
+    },
+    {
+      "age": 4,
+      "nom": "Château du corbeau",
+      "effet": "Sert de château ; châteaux à -33 % ; siège proche d'un château +10 % de dégâts et +1 de portée.",
+      "conseil": "Si tu es sur le point d'être attaqué ou si tu dois tenir une mine exposée.",
+      "reco": false
+    },
+    {
+      "age": 4,
+      "nom": "Statue de la chasse aux sabres",
+      "effet": "Daimyo à -50 %, aura +15 % de vitesse d'attaque, levées de rang 3 deux fois plus rapides.",
+      "conseil": "Le meilleur choix dans la grande majorité des cas.",
+      "reco": true
+    },
+    {
+      "age": 4,
+      "nom": "Sanctuaire de Tokugawa",
+      "tag": "Merveille",
+      "effet": "Condition de victoire par merveille.",
+      "conseil": "À défendre jusqu'au bout du compte à rebours.",
+      "reco": false
+    }
   ],
   "phases": [
-    {"age": 1, "prio": "Matsuri, yatai sur les cerfs révélés, forge rapide", "focus": "Poser l'économie"},
-    {"age": 2, "prio": "1 ou 2 domaines du clan choisi, technologies de clan, premier daimyo", "focus": "Choisir son clan selon l'adversaire"},
-    {"age": 3, "prio": "Hojo : samouraïs et kanabo avec Ikko-ikki. Oda : tanegashima. Takeda : raids de cavalerie", "focus": "Verrouiller la carte"},
-    {"age": 4, "prio": "Technologies de clan complètes, siège, unités génériques pour équilibrer", "focus": "Conclure"}
+    {
+      "age": 1,
+      "prio": "Matsuri, yatai sur les cerfs révélés, forge rapide",
+      "focus": "Poser l'économie"
+    },
+    {
+      "age": 2,
+      "prio": "1 ou 2 domaines du clan choisi, technologies de clan, premier daimyo",
+      "focus": "Choisir son clan selon l'adversaire"
+    },
+    {
+      "age": 3,
+      "prio": "Hojo : samouraïs et kanabo avec Ikko-ikki. Oda : tanegashima. Takeda : raids de cavalerie",
+      "focus": "Verrouiller la carte"
+    },
+    {
+      "age": 4,
+      "prio": "Technologies de clan complètes, siège, unités génériques pour équilibrer",
+      "focus": "Conclure"
+    }
   ],
   "matchups": [
-    {"type": "Infanterie lourde et gros points de vie", "ex": ["saint-empire", "ordre-dragon", "templiers"], "eval": "+", "comment": "Clan Hojo : les samouraïs à kanabo font des dégâts proportionnels à la vie de la cible."},
-    {"type": "Éléphants", "ex": ["delhi", "tughluq"], "eval": "+", "comment": "Clan Hojo : kanabo protégés par des lanciers."},
-    {"type": "Civs à archers", "ex": ["anglais", "lancastre"], "eval": "=", "comment": "Hojo ou Oda : samouraïs tôt pour bloquer les archers, Ikko-ikki pour tenir."},
-    {"type": "Cavalerie lourde précoce", "ex": ["francais", "jeanne", "rus"], "eval": "-", "comment": "Clan Takeda : lanciers et cavalerie à yari, protéger les yatai."},
-    {"type": "Civs très mobiles", "ex": ["mongols", "horde-or"], "eval": "-", "comment": "Clan Takeda : ton économie étalée est leur cible, joue compact et contre-raide."},
-    {"type": "Défenses et poudre", "ex": ["chinois", "zhu-xi", "ottomans"], "eval": "=", "comment": "Clan Oda : frapper à l'Âge III avant leur artillerie, siège payé par la Brasserie de saké."},
-    {"type": "Civs patientes", "ex": ["abbassides", "byzantins", "japonais"], "eval": "=", "comment": "Clan Oda : pousser avant qu'ils ne se stabilisent."}
+    {
+      "type": "Infanterie lourde et gros points de vie",
+      "ex": [
+        "saint-empire",
+        "ordre-dragon",
+        "templiers"
+      ],
+      "eval": "+",
+      "comment": "Clan Hojo : les samouraïs à kanabo font des dégâts proportionnels à la vie de la cible."
+    },
+    {
+      "type": "Éléphants",
+      "ex": [
+        "delhi",
+        "tughluq"
+      ],
+      "eval": "+",
+      "comment": "Clan Hojo : kanabo protégés par des lanciers."
+    },
+    {
+      "type": "Civs à archers",
+      "ex": [
+        "anglais",
+        "lancastre"
+      ],
+      "eval": "=",
+      "comment": "Hojo ou Oda : samouraïs tôt pour bloquer les archers, Ikko-ikki pour tenir."
+    },
+    {
+      "type": "Cavalerie lourde précoce",
+      "ex": [
+        "francais",
+        "jeanne",
+        "rus"
+      ],
+      "eval": "-",
+      "comment": "Clan Takeda : lanciers et cavalerie à yari, protéger les yatai."
+    },
+    {
+      "type": "Civs très mobiles",
+      "ex": [
+        "mongols",
+        "horde-or"
+      ],
+      "eval": "-",
+      "comment": "Clan Takeda : ton économie étalée est leur cible, joue compact et contre-raide."
+    },
+    {
+      "type": "Défenses et poudre",
+      "ex": [
+        "chinois",
+        "zhu-xi",
+        "ottomans"
+      ],
+      "eval": "=",
+      "comment": "Clan Oda : frapper à l'Âge III avant leur artillerie, siège payé par la Brasserie de saké."
+    },
+    {
+      "type": "Civs patientes",
+      "ex": [
+        "abbassides",
+        "byzantins",
+        "japonais"
+      ],
+      "eval": "=",
+      "comment": "Clan Oda : pousser avant qu'ils ne se stabilisent."
+    }
   ],
   "tips": [
-    {"t": "Choisis ton clan en regardant l'adversaire", "d": "Pas avant la partie. Par défaut : Oda, le plus polyvalent ; Hojo contre du lourd ; Takeda contre du harcèlement."},
-    {"t": "Place tes yatai tout de suite", "d": "Et ne laisse jamais un yatai sans ressource autour de lui."},
-    {"t": "Toujours un daimyo dans l'armée", "d": "Et un deuxième en production : sans lui, l'armée perd son punch."},
-    {"t": "Construis propre", "d": "Bâtiments militaires sous les domaines, Ryokan bien placé, place libre autour du Matsuri pour les fermes, Brasserie sous le Matsuri."},
-    {"t": "Un nouveau Matsuri quand le premier est plein", "d": "À 6 marchands (+30 %), redirige les yatai vers le nouveau."},
-    {"t": "Ne vide pas la carte trop vite", "d": "Les yatai ont besoin des ressources naturelles pour produire."},
-    {"t": "Recule tes yatai sous la pression", "d": "Rapproche-les quand le marchand va partir, pour ne pas perdre ses 50 nourriture."}
+    {
+      "t": "Choisis ton clan en regardant l'adversaire",
+      "d": "Pas avant la partie. Par défaut : Oda, le plus polyvalent ; Hojo contre du lourd ; Takeda contre du harcèlement."
+    },
+    {
+      "t": "Place tes yatai tout de suite",
+      "d": "Et ne laisse jamais un yatai sans ressource autour de lui."
+    },
+    {
+      "t": "Toujours un daimyo dans l'armée",
+      "d": "Et un deuxième en production : sans lui, l'armée perd son punch."
+    },
+    {
+      "t": "Construis propre",
+      "d": "Bâtiments militaires sous les domaines, Ryokan bien placé, place libre autour du Matsuri pour les fermes, Brasserie sous le Matsuri."
+    },
+    {
+      "t": "Un nouveau Matsuri quand le premier est plein",
+      "d": "À 6 marchands (+30 %), redirige les yatai vers le nouveau."
+    },
+    {
+      "t": "Ne vide pas la carte trop vite",
+      "d": "Les yatai ont besoin des ressources naturelles pour produire."
+    },
+    {
+      "t": "Recule tes yatai sous la pression",
+      "d": "Rapproche-les quand le marchand va partir, pour ne pas perdre ses 50 nourriture."
+    }
   ],
   "bo": [
-    {"id": "hojo", "nom": "Hojo : infanterie de mêlée", "niveau": 3, "but": "defense", "objectif": "Une ligne de samouraïs à kanabo soignée par les moines Ikko-ikki.", "quand": "l'adversaire joue de l'infanterie lourde ou des éléphants.", "plan": [
-      {"age": 1, "items": ["Matsuri, yatai sur les cerfs, forge et Tatara"]},
-      {"age": 2, "items": ["Domaine Hojo, daimyo, samouraïs à kanabo contre les unités à gros points de vie"]},
-      {"age": 3, "items": ["Temple de l'Égalité si tu joues les moines, sinon Brasserie de saké pour l'or"]}
-    ]},
-    {"id": "oda", "nom": "Oda : tireurs et poudre", "niveau": 2, "but": "eco", "objectif": "Ashigaru à yumi tôt, puis tanegashima et ozutsu.", "quand": "tu ne sais pas encore quoi jouer : c'est le clan le plus polyvalent.", "plan": [
-      {"age": 2, "items": ["Domaine Oda, Higoyumi, ashigaru à yumi en nombre avec des lanciers devant"]},
-      {"age": 3, "items": ["Ashigaru à tanegashima avec Tate tanegashima, ozutsu précoce"]}
-    ]},
-    {"id": "takeda", "nom": "Takeda : cavalerie et contrôle de carte", "niveau": 3, "but": "agressif", "objectif": "Protéger tes yatai et raider l'adversaire.", "quand": "l'adversaire est mobile ou joue de la cavalerie précoce.", "plan": [
-      {"age": 2, "items": ["Domaine Takeda, Dressage des chevaux, cavalerie à yari sur les villageois et les tireurs", "Ryokan pour soigner entre deux raids"]},
-      {"age": 3, "items": ["Samouraïs montés avec Ōdachi, daimyo en tête"]}
-    ]}
+    {
+      "id": "hojo",
+      "nom": "Hojo : infanterie de mêlée",
+      "niveau": 3,
+      "but": "defense",
+      "objectif": "Une ligne de samouraïs à kanabo soignée par les moines Ikko-ikki.",
+      "quand": "l'adversaire joue de l'infanterie lourde ou des éléphants.",
+      "plan": [
+        {
+          "age": 1,
+          "items": [
+            "Matsuri, yatai sur les cerfs, forge et Tatara"
+          ]
+        },
+        {
+          "age": 2,
+          "items": [
+            "Domaine Hojo, daimyo, samouraïs à kanabo contre les unités à gros points de vie"
+          ]
+        },
+        {
+          "age": 3,
+          "items": [
+            "Temple de l'Égalité si tu joues les moines, sinon Brasserie de saké pour l'or"
+          ]
+        }
+      ],
+      "detail": true,
+      "etapes": [
+        {
+          "age": 1,
+          "pop": 6,
+          "vils": [
+            6,
+            0,
+            0,
+            0
+          ],
+          "txt": "Moutons, Matsuri."
+        },
+        {
+          "age": 1,
+          "pop": 11,
+          "vils": [
+            7,
+            3,
+            1,
+            0
+          ],
+          "txt": "Yatai sur les cerfs."
+        },
+        {
+          "age": 1,
+          "pop": 15,
+          "vils": [
+            8,
+            4,
+            3,
+            0
+          ],
+          "txt": "Forge et Tatara."
+        },
+        {
+          "age": 1,
+          "pop": 16,
+          "vils": [
+            8,
+            4,
+            4,
+            0
+          ],
+          "txt": "Passage à l'Âge II.",
+          "t": "≈ 4:00",
+          "cle": true
+        },
+        {
+          "age": 2,
+          "pop": 22,
+          "vils": [
+            10,
+            5,
+            6,
+            0
+          ],
+          "txt": "Domaine Hojo, daimyo."
+        },
+        {
+          "age": 2,
+          "pop": 28,
+          "vils": [
+            11,
+            6,
+            8,
+            0
+          ],
+          "txt": "Samouraïs à kanabo contre les unités à gros points de vie."
+        },
+        {
+          "age": 3,
+          "pop": 36,
+          "vils": [
+            13,
+            8,
+            11,
+            1
+          ],
+          "txt": "Temple de l'Égalité (moines) ou Brasserie de saké (or)."
+        }
+      ]
+    },
+    {
+      "id": "oda",
+      "nom": "Oda : tireurs et poudre",
+      "niveau": 2,
+      "but": "eco",
+      "objectif": "Ashigaru à yumi tôt, puis tanegashima et ozutsu.",
+      "quand": "tu ne sais pas encore quoi jouer : c'est le clan le plus polyvalent.",
+      "plan": [
+        {
+          "age": 2,
+          "items": [
+            "Domaine Oda, Higoyumi, ashigaru à yumi en nombre avec des lanciers devant"
+          ]
+        },
+        {
+          "age": 3,
+          "items": [
+            "Ashigaru à tanegashima avec Tate tanegashima, ozutsu précoce"
+          ]
+        }
+      ],
+      "detail": true,
+      "etapes": [
+        {
+          "age": 1,
+          "pop": 6,
+          "vils": [
+            6,
+            0,
+            0,
+            0
+          ],
+          "txt": "Moutons."
+        },
+        {
+          "age": 1,
+          "pop": 15,
+          "vils": [
+            8,
+            5,
+            2,
+            0
+          ],
+          "txt": "Bois, or, camp de tir."
+        },
+        {
+          "age": 1,
+          "pop": 16,
+          "vils": [
+            8,
+            5,
+            3,
+            0
+          ],
+          "txt": "Passage à l'Âge II.",
+          "t": "≈ 4:00",
+          "cle": true
+        },
+        {
+          "age": 2,
+          "pop": 22,
+          "vils": [
+            10,
+            7,
+            4,
+            0
+          ],
+          "txt": "Domaine Oda, Higoyumi."
+        },
+        {
+          "age": 2,
+          "pop": 30,
+          "vils": [
+            12,
+            8,
+            6,
+            0
+          ],
+          "txt": "Ashigaru à yumi en nombre, lanciers devant."
+        },
+        {
+          "age": 3,
+          "pop": 38,
+          "vils": [
+            14,
+            9,
+            9,
+            1
+          ],
+          "txt": "Ashigaru à tanegashima avec Tate tanegashima, ozutsu précoce."
+        }
+      ]
+    },
+    {
+      "id": "takeda",
+      "nom": "Takeda : cavalerie et contrôle de carte",
+      "niveau": 3,
+      "but": "agressif",
+      "objectif": "Protéger tes yatai et raider l'adversaire.",
+      "quand": "l'adversaire est mobile ou joue de la cavalerie précoce.",
+      "plan": [
+        {
+          "age": 2,
+          "items": [
+            "Domaine Takeda, Dressage des chevaux, cavalerie à yari sur les villageois et les tireurs",
+            "Ryokan pour soigner entre deux raids"
+          ]
+        },
+        {
+          "age": 3,
+          "items": [
+            "Samouraïs montés avec Ōdachi, daimyo en tête"
+          ]
+        }
+      ],
+      "detail": true,
+      "etapes": [
+        {
+          "age": 1,
+          "pop": 6,
+          "vils": [
+            6,
+            0,
+            0,
+            0
+          ],
+          "txt": "Moutons."
+        },
+        {
+          "age": 1,
+          "pop": 14,
+          "vils": [
+            8,
+            3,
+            3,
+            0
+          ],
+          "txt": "Écurie tôt."
+        },
+        {
+          "age": 1,
+          "pop": 16,
+          "vils": [
+            8,
+            4,
+            4,
+            0
+          ],
+          "txt": "Passage à l'Âge II.",
+          "t": "≈ 3:45",
+          "cle": true
+        },
+        {
+          "age": 2,
+          "pop": 20,
+          "vils": [
+            9,
+            5,
+            5,
+            0
+          ],
+          "txt": "Domaine Takeda, Dressage des chevaux."
+        },
+        {
+          "age": 2,
+          "pop": 26,
+          "vils": [
+            10,
+            6,
+            7,
+            0
+          ],
+          "txt": "Cavalerie à yari sur les villageois et les tireurs, Ryokan pour soigner entre deux raids."
+        },
+        {
+          "age": 3,
+          "pop": 34,
+          "vils": [
+            12,
+            7,
+            10,
+            1
+          ],
+          "txt": "Samouraïs montés avec Ōdachi, daimyo en tête."
+        }
+      ]
+    }
   ]
 }

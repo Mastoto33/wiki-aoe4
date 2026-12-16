@@ -303,6 +303,77 @@
             "Harcèlement continu, premiers points de vizir sur un bonus militaire"
           ]
         }
+      ],
+      "detail": true,
+      "etapes": [
+        {
+          "age": 1,
+          "pop": 6,
+          "vils": [
+            6,
+            0,
+            0,
+            0
+          ],
+          "txt": "Moutons (pas de sanglier)."
+        },
+        {
+          "age": 1,
+          "pop": 10,
+          "vils": [
+            6,
+            4,
+            0,
+            0
+          ],
+          "txt": "Bois."
+        },
+        {
+          "age": 1,
+          "pop": 12,
+          "vils": [
+            6,
+            4,
+            2,
+            0
+          ],
+          "txt": "École militaire dès que possible, réglée sur l'infanterie."
+        },
+        {
+          "age": 1,
+          "pop": 16,
+          "vils": [
+            8,
+            4,
+            4,
+            0
+          ],
+          "txt": "Sultanhani ou Minarets jumeaux.",
+          "t": "≈ 4:15",
+          "cle": true
+        },
+        {
+          "age": 2,
+          "pop": 22,
+          "vils": [
+            10,
+            6,
+            6,
+            0
+          ],
+          "txt": "Deuxième école près d'une forge, harcèlement continu."
+        },
+        {
+          "age": 2,
+          "pop": 28,
+          "vils": [
+            12,
+            7,
+            8,
+            1
+          ],
+          "txt": "Premiers points de vizir sur un bonus militaire."
+        }
       ]
     },
     {
@@ -327,6 +398,77 @@
             "Palais impérial d'Istanbul",
             "Sipahis, janissaires et mehters"
           ]
+        }
+      ],
+      "detail": true,
+      "etapes": [
+        {
+          "age": 1,
+          "pop": 6,
+          "vils": [
+            6,
+            0,
+            0,
+            0
+          ],
+          "txt": "Moutons."
+        },
+        {
+          "age": 1,
+          "pop": 15,
+          "vils": [
+            8,
+            4,
+            3,
+            0
+          ],
+          "txt": "Bois, or, école militaire."
+        },
+        {
+          "age": 1,
+          "pop": 16,
+          "vils": [
+            8,
+            4,
+            4,
+            0
+          ],
+          "txt": "Réseau commercial Sultanhani.",
+          "t": "≈ 4:15",
+          "cle": true
+        },
+        {
+          "age": 2,
+          "pop": 22,
+          "vils": [
+            10,
+            6,
+            5,
+            0
+          ],
+          "txt": "Marché, marchands (jusqu'à 10 en garnison dans le caravansérail)."
+        },
+        {
+          "age": 2,
+          "pop": 30,
+          "vils": [
+            12,
+            7,
+            8,
+            1
+          ],
+          "txt": "Deuxième école militaire."
+        },
+        {
+          "age": 3,
+          "pop": 40,
+          "vils": [
+            14,
+            9,
+            11,
+            2
+          ],
+          "txt": "Palais impérial d'Istanbul, sipahis, janissaires et mehters."
         }
       ]
     },
@@ -358,6 +500,79 @@
             "Observatoire d'Istanbul",
             "Grandes bombardes, janissaires et mehters"
           ]
+        }
+      ],
+      "detail": true,
+      "etapes": [
+        {
+          "age": 1,
+          "pop": 6,
+          "vils": [
+            6,
+            0,
+            0,
+            0
+          ],
+          "txt": "Moutons."
+        },
+        {
+          "age": 1,
+          "pop": 16,
+          "vils": [
+            9,
+            4,
+            3,
+            0
+          ],
+          "txt": "Minarets jumeaux pour stabiliser la nourriture.",
+          "t": "≈ 4:15",
+          "cle": true
+        },
+        {
+          "age": 2,
+          "pop": 24,
+          "vils": [
+            11,
+            7,
+            5,
+            1
+          ],
+          "txt": "Sécurité d'abord : murs, tours."
+        },
+        {
+          "age": 3,
+          "pop": 34,
+          "vils": [
+            13,
+            9,
+            9,
+            2
+          ],
+          "txt": "Armurerie impériale de Mehmed, siège gratuit en continu.",
+          "t": "≈ 11:00",
+          "cle": true
+        },
+        {
+          "age": 3,
+          "pop": 40,
+          "vils": [
+            14,
+            10,
+            11,
+            3
+          ],
+          "txt": "Points de vizir sur le siège."
+        },
+        {
+          "age": 4,
+          "pop": 50,
+          "vils": [
+            16,
+            11,
+            15,
+            3
+          ],
+          "txt": "Observatoire d'Istanbul, grandes bombardes, janissaires et mehters."
         }
       ]
     }

@@ -419,7 +419,113 @@
         }
       ],
       "but": "eco",
-      "quand": "tu apprends la civ, ou tu joues une carte fermée où personne n'attaque tôt."
+      "quand": "tu apprends la civ, ou tu joues une carte fermée où personne n'attaque tôt.",
+      "detail": true,
+      "etapes": [
+        {
+          "age": 1,
+          "pop": 6,
+          "vils": [
+            6,
+            0,
+            0,
+            0
+          ],
+          "txt": "Moutons."
+        },
+        {
+          "age": 1,
+          "pop": 9,
+          "vils": [
+            6,
+            3,
+            0,
+            0
+          ],
+          "txt": "Bois. Maisons de ferme près de la nourriture."
+        },
+        {
+          "age": 1,
+          "pop": 13,
+          "vils": [
+            8,
+            3,
+            2,
+            0
+          ],
+          "txt": "Forge sur l'or."
+        },
+        {
+          "age": 1,
+          "pop": 15,
+          "vils": [
+            8,
+            4,
+            3,
+            0
+          ],
+          "txt": "2-3 samouraïs si l'adversaire est agressif."
+        },
+        {
+          "age": 1,
+          "pop": 16,
+          "vils": [
+            8,
+            4,
+            4,
+            0
+          ],
+          "txt": "Entrepôt Kura sous le forum.",
+          "t": "≈ 3:45",
+          "cle": true
+        },
+        {
+          "age": 2,
+          "pop": 22,
+          "vils": [
+            11,
+            6,
+            5,
+            0
+          ],
+          "txt": "Manoir Daimyo dès que la pierre le permet, premier porte-bannière à katana."
+        },
+        {
+          "age": 2,
+          "pop": 30,
+          "vils": [
+            14,
+            8,
+            7,
+            1
+          ],
+          "txt": "Fermes, technos éco."
+        },
+        {
+          "age": 2,
+          "pop": 34,
+          "vils": [
+            15,
+            9,
+            9,
+            1
+          ],
+          "txt": "Porte flottante, prêtres sur les reliques.",
+          "t": "≈ 10:00",
+          "cle": true
+        },
+        {
+          "age": 3,
+          "pop": 42,
+          "vils": [
+            17,
+            11,
+            12,
+            2
+          ],
+          "txt": "Palais Daimyo, 2e forum."
+        }
+      ]
     },
     {
       "id": "pression-samourais",
@@ -442,7 +548,89 @@
         }
       ],
       "but": "agressif",
-      "quand": "l'adversaire est lent à démarrer ou part sur un gros boom."
+      "quand": "l'adversaire est lent à démarrer ou part sur un gros boom.",
+      "detail": true,
+      "etapes": [
+        {
+          "age": 1,
+          "pop": 6,
+          "vils": [
+            6,
+            0,
+            0,
+            0
+          ],
+          "txt": "Moutons."
+        },
+        {
+          "age": 1,
+          "pop": 12,
+          "vils": [
+            7,
+            3,
+            2,
+            0
+          ],
+          "txt": "Caserne (moitié prix) tôt."
+        },
+        {
+          "age": 1,
+          "pop": 14,
+          "vils": [
+            7,
+            4,
+            3,
+            0
+          ],
+          "txt": "Tatara à la forge (+1 de dégâts de mêlée)."
+        },
+        {
+          "age": 1,
+          "pop": 16,
+          "vils": [
+            8,
+            4,
+            4,
+            0
+          ],
+          "txt": "Passage à l'Âge II.",
+          "t": "≈ 3:45",
+          "cle": true
+        },
+        {
+          "age": 2,
+          "pop": 20,
+          "vils": [
+            9,
+            5,
+            6,
+            0
+          ],
+          "txt": "Samouraïs et ashigaru à yumi, porte-bannière à katana derrière la ligne."
+        },
+        {
+          "age": 2,
+          "pop": 26,
+          "vils": [
+            11,
+            6,
+            8,
+            0
+          ],
+          "txt": "Béliers pour menacer les bâtiments."
+        },
+        {
+          "age": 2,
+          "pop": 30,
+          "vils": [
+            12,
+            7,
+            9,
+            1
+          ],
+          "txt": "Manoir Daimyo pour un 2e porte-bannière."
+        }
+      ]
     },
     {
       "id": "poudre",
@@ -465,7 +653,69 @@
         }
       ],
       "but": "tardif",
-      "quand": "la partie s'annonce longue face à un adversaire défensif."
+      "quand": "la partie s'annonce longue face à un adversaire défensif.",
+      "detail": true,
+      "etapes": [
+        {
+          "age": 2,
+          "pop": 30,
+          "vils": [
+            14,
+            8,
+            7,
+            1
+          ],
+          "txt": "Ouverture éco (Kura)."
+        },
+        {
+          "age": 2,
+          "pop": 34,
+          "vils": [
+            15,
+            9,
+            9,
+            1
+          ],
+          "txt": "Passage à l'Âge III.",
+          "t": "≈ 10:00",
+          "cle": true
+        },
+        {
+          "age": 3,
+          "pop": 40,
+          "vils": [
+            16,
+            10,
+            12,
+            1
+          ],
+          "txt": "Samouraïs montés et onna-musha, Odachi contre l'infanterie."
+        },
+        {
+          "age": 3,
+          "pop": 46,
+          "vils": [
+            17,
+            11,
+            14,
+            2
+          ],
+          "txt": "Forgeron d'armes de Tanegashima.",
+          "t": "≈ 16:00",
+          "cle": true
+        },
+        {
+          "age": 4,
+          "pop": 52,
+          "vils": [
+            18,
+            12,
+            17,
+            3
+          ],
+          "txt": "Ozutsu et ribaudequins, Tactique d'Oda, Château du Shogunat."
+        }
+      ]
     }
   ]
 }

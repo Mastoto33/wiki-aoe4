@@ -297,6 +297,88 @@
             "Moines-guerriers et archers de cavalerie"
           ]
         }
+      ],
+      "detail": true,
+      "etapes": [
+        {
+          "age": 1,
+          "pop": 6,
+          "vils": [
+            6,
+            0,
+            0,
+            0
+          ],
+          "txt": "Moutons, éclaireur sur les cerfs (prime de chasse)."
+        },
+        {
+          "age": 1,
+          "pop": 10,
+          "vils": [
+            6,
+            4,
+            0,
+            0
+          ],
+          "txt": "Première cabane de chasse au milieu des arbres, pas en bordure."
+        },
+        {
+          "age": 1,
+          "pop": 14,
+          "vils": [
+            8,
+            4,
+            2,
+            0
+          ],
+          "txt": "Sanglier avec l'éclaireur, or."
+        },
+        {
+          "age": 1,
+          "pop": 16,
+          "vils": [
+            8,
+            5,
+            3,
+            0
+          ],
+          "txt": "Porte dorée, ou Kremlin selon la menace.",
+          "t": "≈ 4:00",
+          "cle": true
+        },
+        {
+          "age": 2,
+          "pop": 20,
+          "vils": [
+            9,
+            6,
+            4,
+            0
+          ],
+          "txt": "Écurie, 2 à 4 chevaliers sur les villageois isolés."
+        },
+        {
+          "age": 2,
+          "pop": 26,
+          "vils": [
+            11,
+            7,
+            6,
+            0
+          ],
+          "txt": "Replie-les dès que les lanciers arrivent."
+        },
+        {
+          "age": 3,
+          "pop": 34,
+          "vils": [
+            13,
+            9,
+            9,
+            1
+          ],
+          "txt": "Moines-guerriers et archers de cavalerie."
+        }
       ]
     },
     {
@@ -327,6 +409,88 @@
             "Haute maison de commerce, puis chevaliers, moines-guerriers et siège"
           ]
         }
+      ],
+      "detail": true,
+      "etapes": [
+        {
+          "age": 1,
+          "pop": 6,
+          "vils": [
+            6,
+            0,
+            0,
+            0
+          ],
+          "txt": "Moutons."
+        },
+        {
+          "age": 1,
+          "pop": 10,
+          "vils": [
+            6,
+            4,
+            0,
+            0
+          ],
+          "txt": "Cabane, 2e éclaireur pour ramener cerfs et moutons."
+        },
+        {
+          "age": 1,
+          "pop": 15,
+          "vils": [
+            8,
+            5,
+            2,
+            0
+          ],
+          "txt": "Palier de prime 100 avant l'Âge II."
+        },
+        {
+          "age": 1,
+          "pop": 16,
+          "vils": [
+            8,
+            5,
+            3,
+            0
+          ],
+          "txt": "Porte dorée.",
+          "t": "≈ 4:15",
+          "cle": true
+        },
+        {
+          "age": 2,
+          "pop": 22,
+          "vils": [
+            10,
+            7,
+            5,
+            0
+          ],
+          "txt": "Cabanes dans les zones boisées, forteresses en bois près des bûcherons."
+        },
+        {
+          "age": 2,
+          "pop": 30,
+          "vils": [
+            13,
+            9,
+            7,
+            0
+          ],
+          "txt": "2e forum si la carte est calme."
+        },
+        {
+          "age": 3,
+          "pop": 40,
+          "vils": [
+            15,
+            11,
+            10,
+            2
+          ],
+          "txt": "Haute maison de commerce, puis chevaliers, moines-guerriers et siège."
+        }
       ]
     },
     {
@@ -355,6 +519,79 @@
           "items": [
             "Streltsy derrière la cavalerie, bombardes"
           ]
+        }
+      ],
+      "detail": true,
+      "etapes": [
+        {
+          "age": 1,
+          "pop": 6,
+          "vils": [
+            6,
+            0,
+            0,
+            0
+          ],
+          "txt": "Moutons, chasse."
+        },
+        {
+          "age": 1,
+          "pop": 16,
+          "vils": [
+            8,
+            5,
+            3,
+            0
+          ],
+          "txt": "Passage à l'Âge II.",
+          "t": "≈ 4:15",
+          "cle": true
+        },
+        {
+          "age": 2,
+          "pop": 26,
+          "vils": [
+            11,
+            7,
+            7,
+            1
+          ],
+          "txt": "Quelques chevaliers pour tenir la carte."
+        },
+        {
+          "age": 3,
+          "pop": 34,
+          "vils": [
+            13,
+            9,
+            10,
+            1
+          ],
+          "txt": "Abbaye de la Trinité.",
+          "t": "≈ 11:00",
+          "cle": true
+        },
+        {
+          "age": 3,
+          "pop": 40,
+          "vils": [
+            14,
+            10,
+            12,
+            2
+          ],
+          "txt": "Plusieurs moines-guerriers, Passion, reliques au passage."
+        },
+        {
+          "age": 4,
+          "pop": 50,
+          "vils": [
+            16,
+            11,
+            15,
+            3
+          ],
+          "txt": "Streltsy derrière la cavalerie, bombardes."
         }
       ]
     }

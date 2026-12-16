@@ -303,6 +303,79 @@
             "Mangudaï ou kheshigs selon ce que l'adversaire produit"
           ]
         }
+      ],
+      "detail": true,
+      "etapes": [
+        {
+          "age": 1,
+          "pop": 6,
+          "vils": [
+            6,
+            0,
+            0,
+            0
+          ],
+          "txt": "Moutons, ger à côté. Pas de maisons à construire."
+        },
+        {
+          "age": 1,
+          "pop": 8,
+          "vils": [
+            6,
+            2,
+            0,
+            0
+          ],
+          "txt": "Ovoo sur l'affleurement de pierre le plus proche, 2 villageois dessus."
+        },
+        {
+          "age": 1,
+          "pop": 10,
+          "vils": [
+            6,
+            2,
+            0,
+            2
+          ],
+          "txt": "Écurie dès que possible.",
+          "t": "≈ 2:00",
+          "cle": true
+        },
+        {
+          "age": 1,
+          "pop": 13,
+          "vils": [
+            7,
+            3,
+            1,
+            2
+          ],
+          "txt": "3-4 cavaliers avec le Khan : éclaireur, villageois isolés, chantiers."
+        },
+        {
+          "age": 1,
+          "pop": 16,
+          "vils": [
+            8,
+            4,
+            2,
+            2
+          ],
+          "txt": "Passage à l'Âge II (Pierres à cerf).",
+          "t": "≈ 4:30",
+          "cle": true
+        },
+        {
+          "age": 2,
+          "pop": 22,
+          "vils": [
+            9,
+            5,
+            4,
+            3
+          ],
+          "txt": "Mangudaï ou kheshigs selon ce que l'adversaire produit, production doublée par l'Ovoo."
+        }
       ]
     },
     {
@@ -333,6 +406,77 @@
             "Redoute de la steppe sur une mine d'or, trébuchets à traction"
           ]
         }
+      ],
+      "detail": true,
+      "etapes": [
+        {
+          "age": 1,
+          "pop": 6,
+          "vils": [
+            6,
+            0,
+            0,
+            0
+          ],
+          "txt": "Moutons."
+        },
+        {
+          "age": 1,
+          "pop": 9,
+          "vils": [
+            6,
+            1,
+            0,
+            2
+          ],
+          "txt": "Ovoo posé tôt pour accumuler la pierre."
+        },
+        {
+          "age": 1,
+          "pop": 14,
+          "vils": [
+            8,
+            3,
+            1,
+            2
+          ],
+          "txt": "Écurie et camp de tir dans l'influence de l'Ovoo."
+        },
+        {
+          "age": 1,
+          "pop": 16,
+          "vils": [
+            8,
+            4,
+            2,
+            2
+          ],
+          "txt": "Passage à l'Âge II (Pierres à cerf).",
+          "t": "≈ 4:15",
+          "cle": true
+        },
+        {
+          "age": 2,
+          "pop": 22,
+          "vils": [
+            9,
+            5,
+            5,
+            3
+          ],
+          "txt": "Production double : mangudaï contre l'infanterie, kheshigs (Lanciers des steppes) contre les archers."
+        },
+        {
+          "age": 3,
+          "pop": 32,
+          "vils": [
+            11,
+            7,
+            9,
+            3
+          ],
+          "txt": "Redoute de la steppe sur une mine d'or, trébuchets à traction."
+        }
       ]
     },
     {
@@ -361,6 +505,88 @@
           "items": [
             "Le stupa blanc pour convertir l'économie en armée doublée"
           ]
+        }
+      ],
+      "detail": true,
+      "etapes": [
+        {
+          "age": 1,
+          "pop": 6,
+          "vils": [
+            6,
+            0,
+            0,
+            0
+          ],
+          "txt": "Moutons."
+        },
+        {
+          "age": 1,
+          "pop": 15,
+          "vils": [
+            8,
+            4,
+            2,
+            1
+          ],
+          "txt": "Ovoo, bois, or."
+        },
+        {
+          "age": 1,
+          "pop": 16,
+          "vils": [
+            8,
+            4,
+            3,
+            1
+          ],
+          "txt": "Passage à l'Âge II.",
+          "t": "≈ 4:00",
+          "cle": true
+        },
+        {
+          "age": 2,
+          "pop": 22,
+          "vils": [
+            10,
+            6,
+            5,
+            1
+          ],
+          "txt": "L'arbre d'argent, marché, premiers marchands."
+        },
+        {
+          "age": 2,
+          "pop": 30,
+          "vils": [
+            12,
+            8,
+            7,
+            2
+          ],
+          "txt": "Avant-postes le long de la route."
+        },
+        {
+          "age": 3,
+          "pop": 40,
+          "vils": [
+            14,
+            9,
+            9,
+            2
+          ],
+          "txt": "Viser 15 marchands actifs pour les trois paliers de la Route de la soie."
+        },
+        {
+          "age": 4,
+          "pop": 50,
+          "vils": [
+            15,
+            10,
+            12,
+            3
+          ],
+          "txt": "Le stupa blanc pour convertir l'économie en armée doublée."
         }
       ]
     }

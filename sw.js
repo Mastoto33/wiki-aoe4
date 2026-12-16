@@ -1,6 +1,6 @@
 /* Codex AoE IV — service worker : l'appli marche hors ligne une fois ouverte.
    Réseau d'abord (pour recevoir les mises à jour du wiki), cache si hors ligne. */
-const V = 'codex-v6';
+const V = 'codex-v7';
 const CORE = ['./', 'index.html', 'app.js', 'site.webmanifest', 'favicon.svg', 'icon-192.png', 'apple-touch-icon.png',
   'data/civs.json', 'data/matchups.json', 'data/guides.json', 'data/meta.json',
   'img/flags/francais.png', 'img/flags/japonais.png', 'img/flags/ecossais.png',

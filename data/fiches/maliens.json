@@ -297,6 +297,80 @@
             "Repérage avant de choisir économie, défense ou attaque"
           ]
         }
+      ],
+      "detail": true,
+      "etapes": [
+        {
+          "age": 1,
+          "pop": 6,
+          "vils": [
+            6,
+            0,
+            0,
+            0
+          ],
+          "txt": "Moutons, éclaireur au repérage."
+        },
+        {
+          "age": 1,
+          "pop": 9,
+          "vils": [
+            6,
+            0,
+            3,
+            0
+          ],
+          "txt": "Mine à ciel ouvert sur le filon le plus proche, maisons dans son influence (bonus de récolte)."
+        },
+        {
+          "age": 1,
+          "pop": 13,
+          "vils": [
+            7,
+            2,
+            4,
+            0
+          ],
+          "txt": "Moulin, premier bétail à engraisser."
+        },
+        {
+          "age": 1,
+          "pop": 16,
+          "vils": [
+            8,
+            3,
+            5,
+            0
+          ],
+          "txt": "Carrière de Mansa.",
+          "t": "≈ 4:00",
+          "cle": true
+        },
+        {
+          "age": 2,
+          "pop": 22,
+          "vils": [
+            10,
+            5,
+            7,
+            0
+          ],
+          "txt": "Premier ranch, quelques donsos contre les raids."
+        },
+        {
+          "age": 2,
+          "pop": 28,
+          "vils": [
+            12,
+            6,
+            10,
+            0
+          ],
+          "txt": "Bétail en continu, technos éco. Repère l'adversaire avant de choisir éco, défense ou attaque."
+        }
+      ],
+      "conseils": [
+        "L'or est ta ressource de base : ne laisse jamais la mine à ciel ouvert vide."
       ]
     },
     {
@@ -320,6 +394,77 @@
             "Garnison de Farimba",
             "Sofas pour la mobilité, lanceurs de javelot contre les archers"
           ]
+        }
+      ],
+      "detail": true,
+      "etapes": [
+        {
+          "age": 1,
+          "pop": 6,
+          "vils": [
+            6,
+            0,
+            0,
+            0
+          ],
+          "txt": "Moutons."
+        },
+        {
+          "age": 1,
+          "pop": 14,
+          "vils": [
+            7,
+            3,
+            4,
+            0
+          ],
+          "txt": "Mine à ciel ouvert, bois."
+        },
+        {
+          "age": 1,
+          "pop": 16,
+          "vils": [
+            8,
+            3,
+            5,
+            0
+          ],
+          "txt": "Passage à l'Âge II.",
+          "t": "≈ 3:45",
+          "cle": true
+        },
+        {
+          "age": 2,
+          "pop": 20,
+          "vils": [
+            9,
+            4,
+            7,
+            0
+          ],
+          "txt": "Caserne, guerrières musofadi dès que possible."
+        },
+        {
+          "age": 2,
+          "pop": 26,
+          "vils": [
+            10,
+            5,
+            9,
+            0
+          ],
+          "txt": "Furtivité avant d'approcher, cibles : villageois isolés sur l'or et le bois."
+        },
+        {
+          "age": 3,
+          "pop": 34,
+          "vils": [
+            12,
+            7,
+            12,
+            1
+          ],
+          "txt": "Garnison de Farimba, sofas pour la mobilité, lanceurs de javelot contre les archers."
         }
       ]
     },
@@ -350,6 +495,88 @@
           "items": [
             "Griot Bara, festival selon le besoin"
           ]
+        }
+      ],
+      "detail": true,
+      "etapes": [
+        {
+          "age": 1,
+          "pop": 6,
+          "vils": [
+            6,
+            0,
+            0,
+            0
+          ],
+          "txt": "Moutons."
+        },
+        {
+          "age": 1,
+          "pop": 15,
+          "vils": [
+            8,
+            3,
+            4,
+            0
+          ],
+          "txt": "Mine, moulin, bétail."
+        },
+        {
+          "age": 1,
+          "pop": 16,
+          "vils": [
+            8,
+            3,
+            5,
+            0
+          ],
+          "txt": "Passage à l'Âge II.",
+          "t": "≈ 4:00",
+          "cle": true
+        },
+        {
+          "age": 2,
+          "pop": 22,
+          "vils": [
+            10,
+            5,
+            7,
+            0
+          ],
+          "txt": "Ranch en priorité, éclaireur en vigie sur les accès."
+        },
+        {
+          "age": 2,
+          "pop": 28,
+          "vils": [
+            12,
+            6,
+            9,
+            0
+          ],
+          "txt": "Donsos contre la cavalerie, lanceurs de javelot contre les archers."
+        },
+        {
+          "age": 3,
+          "pop": 36,
+          "vils": [
+            14,
+            8,
+            12,
+            1
+          ],
+          "txt": "Technos de vétéran à moitié prix, Grand corral peul."
+        },
+        {
+          "age": 4,
+          "pop": 46,
+          "vils": [
+            16,
+            10,
+            15,
+            2
+          ],
+          "txt": "Griot Bara, festival selon le besoin."
         }
       ]
     }

@@ -4,10 +4,22 @@
   "intro": "Variante des Anglais bâtie sur les manoirs : des bâtiments qui produisent nourriture et bois tout seuls. Tes villageois sont libres pour l'or et la pierre, et ton armée s'appuie sur des archers rapides (yeomen) et une infanterie lourde gratuite à chaque donjon. Joue-la si tu aimes une économie confortable, une base bien défendue et une armée de qualité en fin de partie.",
   "variantes": [],
   "change": [
-    {"t": "Les manoirs remplacent le bonus des fermes anglaises", "d": "Revenu passif en nourriture et en bois."},
-    {"t": "Des unités remplacées", "d": "Le yeoman remplace l'archer long, le hobelar le cavalier, le garde du comte l'homme d'armes."},
-    {"t": "Chaque donjon donne 3 gardes du comte gratuits", "d": "Et renforce gardes et demi-lanciers."},
-    {"t": "Landmarks en partie différents", "d": "Château de Lancastre et King's College sont propres à la variante."}
+    {
+      "t": "Les manoirs remplacent le bonus des fermes anglaises",
+      "d": "Revenu passif en nourriture et en bois."
+    },
+    {
+      "t": "Des unités remplacées",
+      "d": "Le yeoman remplace l'archer long, le hobelar le cavalier, le garde du comte l'homme d'armes."
+    },
+    {
+      "t": "Chaque donjon donne 3 gardes du comte gratuits",
+      "d": "Et renforce gardes et demi-lanciers."
+    },
+    {
+      "t": "Landmarks en partie différents",
+      "d": "Château de Lancastre et King's College sont propres à la variante."
+    }
   ],
   "histoire": {
     "titre": "De branche cadette à la guerre des Deux-Roses (1267-1471)",
@@ -15,74 +27,508 @@
     "saviez": "À Azincourt, les Anglais n'ont perdu que 100 à 250 hommes contre environ 6 000 côté français : de quoi forger l'image d'une victoire quasi miraculeuse."
   },
   "forces": [
-    {"t": "Une économie passive", "d": "Chaque manoir produit 30 nourriture et 10 bois par minute, plus un bonus par villageois proche : moins de villageois sur la nourriture, plus sur l'or."},
-    {"t": "Une infanterie lourde gratuite", "d": "3 gardes du comte par donjon ; chaque donjon actif leur donne +1 dégât (jusqu'à +4, +6 avec le Palais du Berkshire)."},
-    {"t": "Des levées instantanées", "d": "Rassembler les nobles (5 demi-lanciers), Levée en masse du shire (12 yeomen), Programme Milice exacte (10 de chaque) : une armée qui apparaît d'un coup."},
-    {"t": "Une base difficile à raider", "d": "Les villageois se défendent à l'arc court, le Château de Lancastre arme les manoirs."}
+    {
+      "t": "Une économie passive",
+      "d": "Chaque manoir produit 30 nourriture et 10 bois par minute, plus un bonus par villageois proche : moins de villageois sur la nourriture, plus sur l'or."
+    },
+    {
+      "t": "Une infanterie lourde gratuite",
+      "d": "3 gardes du comte par donjon ; chaque donjon actif leur donne +1 dégât (jusqu'à +4, +6 avec le Palais du Berkshire)."
+    },
+    {
+      "t": "Des levées instantanées",
+      "d": "Rassembler les nobles (5 demi-lanciers), Levée en masse du shire (12 yeomen), Programme Milice exacte (10 de chaque) : une armée qui apparaît d'un coup."
+    },
+    {
+      "t": "Une base difficile à raider",
+      "d": "Les villageois se défendent à l'arc court, le Château de Lancastre arme les manoirs."
+    }
   ],
   "faiblesses": [
-    {"t": "Les manoirs sont des cibles", "d": "Un manoir détruit, c'est du revenu et 10 de population en moins."},
-    {"t": "Démarrage plus posé", "d": "Chaque manoir coûte 175 bois et 100 pierre : l'investissement retarde ta première armée."},
-    {"t": "Demi-lanciers hors production normale", "d": "Ils viennent des landmarks et des levées, pas d'une écurie classique."}
+    {
+      "t": "Les manoirs sont des cibles",
+      "d": "Un manoir détruit, c'est du revenu et 10 de population en moins."
+    },
+    {
+      "t": "Démarrage plus posé",
+      "d": "Chaque manoir coûte 175 bois et 100 pierre : l'investissement retarde ta première armée."
+    },
+    {
+      "t": "Demi-lanciers hors production normale",
+      "d": "Ils viennent des landmarks et des levées, pas d'une écurie classique."
+    }
   ],
   "unites": [
-    {"nom": "Yeoman", "role": "Archer (remplace l'archer long)", "cap": "50 N, 45 B. Plus rapide, longue portée ; Projectiles synchronisés (volée sur une zone)."},
-    {"nom": "Garde du comte", "role": "Infanterie lourde", "cap": "Lance des dagues ; 3 gratuits par donjon."},
-    {"nom": "Hobelar", "role": "Cavalerie légère (remplace le cavalier)", "cap": "75 N, 20 O. Formation en côtes : +125 % dégâts de charge."},
-    {"nom": "Demi-lancier", "role": "Cavalerie lourde", "cap": "Obtenu par les landmarks et les levées ; solide en première ligne."},
-    {"nom": "Seigneur de Lancastre", "role": "Meneur d'infanterie", "cap": "100 N, 60 O. +5 % de vie max aux unités proches ; 4 maximum (Abbaye des rois)."},
-    {"nom": "Escopettier primitif", "role": "Tireur à poudre, Âge III", "cap": "Débloqué par Imports de Bourgogne, à -25 %."}
+    {
+      "nom": "Yeoman",
+      "role": "Archer (remplace l'archer long)",
+      "cap": "50 N, 45 B. Plus rapide, longue portée ; Projectiles synchronisés (volée sur une zone)."
+    },
+    {
+      "nom": "Garde du comte",
+      "role": "Infanterie lourde",
+      "cap": "Lance des dagues ; 3 gratuits par donjon."
+    },
+    {
+      "nom": "Hobelar",
+      "role": "Cavalerie légère (remplace le cavalier)",
+      "cap": "75 N, 20 O. Formation en côtes : +125 % dégâts de charge."
+    },
+    {
+      "nom": "Demi-lancier",
+      "role": "Cavalerie lourde",
+      "cap": "Obtenu par les landmarks et les levées ; solide en première ligne."
+    },
+    {
+      "nom": "Seigneur de Lancastre",
+      "role": "Meneur d'infanterie",
+      "cap": "100 N, 60 O. +5 % de vie max aux unités proches ; 4 maximum (Abbaye des rois)."
+    },
+    {
+      "nom": "Escopettier primitif",
+      "role": "Tireur à poudre, Âge III",
+      "cap": "Débloqué par Imports de Bourgogne, à -25 %."
+    }
   ],
   "bonus": [
-    {"t": "Féodalisme", "d": "Manoirs dès l'Âge II (dépôt pour toutes les ressources, +10 population). Limite augmentée par Pratiques des terres condensées et Paysage à champ ouvert (+4 chacune)."},
-    {"t": "Industries de la laine", "d": "Chaque forum fait apparaître 4 moutons, récolte des moutons +20 %."},
-    {"t": "Une maison unifiée", "d": "Les donjons donnent des gardes du comte et renforcent gardes et demi-lanciers."},
-    {"t": "Écuage", "d": "Âge IV : chaque manoir produit aussi 30 or par minute."},
-    {"t": "Marine", "d": "Navires à -10 %."}
+    {
+      "t": "Féodalisme",
+      "d": "Manoirs dès l'Âge II (dépôt pour toutes les ressources, +10 population). Limite augmentée par Pratiques des terres condensées et Paysage à champ ouvert (+4 chacune)."
+    },
+    {
+      "t": "Industries de la laine",
+      "d": "Chaque forum fait apparaître 4 moutons, récolte des moutons +20 %."
+    },
+    {
+      "t": "Une maison unifiée",
+      "d": "Les donjons donnent des gardes du comte et renforcent gardes et demi-lanciers."
+    },
+    {
+      "t": "Écuage",
+      "d": "Âge IV : chaque manoir produit aussi 30 or par minute."
+    },
+    {
+      "t": "Marine",
+      "d": "Navires à -10 %."
+    }
   ],
   "landmarks": [
-    {"age": 2, "nom": "Abbaye des rois", "effet": "Soigne les unités proches hors combat ; permet d'ordonner jusqu'à 4 seigneurs de Lancastre (le premier est gratuit).", "conseil": "Le choix militaire : une aura de vie dès l'Âge II.", "reco": false},
-    {"age": 2, "nom": "Château de Lancastre", "effet": "Une levée d'unités par âge (moins chère avec chaque manoir) ; manoirs +500 vie et une meurtrière.", "conseil": "Le choix sûr si tu comptes sur beaucoup de manoirs.", "reco": true},
-    {"age": 3, "nom": "King's College", "effet": "-20 % sur toutes les recherches ; technologies militaires uniques.", "conseil": "Pour les escopettiers tôt et les bonus de dégâts.", "reco": true},
-    {"age": 3, "nom": "La tour blanche", "effet": "Sert de donjon ; donne 3 gardes du comte.", "conseil": "Si tu es sous pression.", "reco": false},
-    {"age": 4, "nom": "Palais du Berkshire", "effet": "Donjon renforcé à longue portée ; Une maison unifiée portée à +6 ; 3 gardes du comte.", "conseil": "Pour une armée de gardes et de demi-lanciers.", "reco": true},
-    {"age": 4, "nom": "Palais de Wynguard", "effet": "Produit 4 bataillons complets.", "conseil": "Pour reconstituer une armée variée d'un clic.", "reco": false},
-    {"age": 4, "nom": "Cathédrale Saint-Thomas", "tag": "Merveille", "effet": "Condition de victoire par merveille.", "conseil": "À défendre jusqu'au bout du compte à rebours.", "reco": false}
+    {
+      "age": 2,
+      "nom": "Abbaye des rois",
+      "effet": "Soigne les unités proches hors combat ; permet d'ordonner jusqu'à 4 seigneurs de Lancastre (le premier est gratuit).",
+      "conseil": "Le choix militaire : une aura de vie dès l'Âge II.",
+      "reco": false
+    },
+    {
+      "age": 2,
+      "nom": "Château de Lancastre",
+      "effet": "Une levée d'unités par âge (moins chère avec chaque manoir) ; manoirs +500 vie et une meurtrière.",
+      "conseil": "Le choix sûr si tu comptes sur beaucoup de manoirs.",
+      "reco": true
+    },
+    {
+      "age": 3,
+      "nom": "King's College",
+      "effet": "-20 % sur toutes les recherches ; technologies militaires uniques.",
+      "conseil": "Pour les escopettiers tôt et les bonus de dégâts.",
+      "reco": true
+    },
+    {
+      "age": 3,
+      "nom": "La tour blanche",
+      "effet": "Sert de donjon ; donne 3 gardes du comte.",
+      "conseil": "Si tu es sous pression.",
+      "reco": false
+    },
+    {
+      "age": 4,
+      "nom": "Palais du Berkshire",
+      "effet": "Donjon renforcé à longue portée ; Une maison unifiée portée à +6 ; 3 gardes du comte.",
+      "conseil": "Pour une armée de gardes et de demi-lanciers.",
+      "reco": true
+    },
+    {
+      "age": 4,
+      "nom": "Palais de Wynguard",
+      "effet": "Produit 4 bataillons complets.",
+      "conseil": "Pour reconstituer une armée variée d'un clic.",
+      "reco": false
+    },
+    {
+      "age": 4,
+      "nom": "Cathédrale Saint-Thomas",
+      "tag": "Merveille",
+      "effet": "Condition de victoire par merveille.",
+      "conseil": "À défendre jusqu'au bout du compte à rebours.",
+      "reco": false
+    }
   ],
   "phases": [
-    {"age": 1, "prio": "Moutons, or, éclaireur", "focus": "Passage d'âge propre"},
-    {"age": 2, "prio": "Premier landmark, manoirs, yeomen", "focus": "Revenu passif"},
-    {"age": 3, "prio": "King's College ou tour blanche, levées, technologies", "focus": "Armée de qualité"},
-    {"age": 4, "prio": "Donjons, Écuage, gardes et demi-lanciers", "focus": "Conclure"}
+    {
+      "age": 1,
+      "prio": "Moutons, or, éclaireur",
+      "focus": "Passage d'âge propre"
+    },
+    {
+      "age": 2,
+      "prio": "Premier landmark, manoirs, yeomen",
+      "focus": "Revenu passif"
+    },
+    {
+      "age": 3,
+      "prio": "King's College ou tour blanche, levées, technologies",
+      "focus": "Armée de qualité"
+    },
+    {
+      "age": 4,
+      "prio": "Donjons, Écuage, gardes et demi-lanciers",
+      "focus": "Conclure"
+    }
   ],
   "matchups": [
-    {"type": "Cavalerie lourde précoce", "ex": ["francais", "jeanne", "macedonienne"], "eval": "-", "comment": "Lanciers (Serpiers), manoirs près du forum, Château de Lancastre."},
-    {"type": "Civs très mobiles", "ex": ["mongols", "horde-or"], "eval": "-", "comment": "Protéger les manoirs en priorité, yeomen pour répondre aux raids."},
-    {"type": "Éléphants", "ex": ["tughluq", "delhi"], "eval": "=", "comment": "Lanciers et yeomen en masse, ne pas se battre sous leurs défenses."},
-    {"type": "Civs patientes", "ex": ["chinois", "abbassides", "sengoku"], "eval": "=", "comment": "Course à l'économie : tes manoirs contre leur développement."},
-    {"type": "Défense fortifiée", "ex": ["templiers", "saint-empire", "ecossais"], "eval": "=", "comment": "Trébuchets (Loup de guerre) et patience."},
-    {"type": "Infanterie légère", "ex": ["maliens", "vikings"], "eval": "+", "comment": "Yeomen à longue portée et gardes du comte en première ligne."}
+    {
+      "type": "Cavalerie lourde précoce",
+      "ex": [
+        "francais",
+        "jeanne",
+        "macedonienne"
+      ],
+      "eval": "-",
+      "comment": "Lanciers (Serpiers), manoirs près du forum, Château de Lancastre."
+    },
+    {
+      "type": "Civs très mobiles",
+      "ex": [
+        "mongols",
+        "horde-or"
+      ],
+      "eval": "-",
+      "comment": "Protéger les manoirs en priorité, yeomen pour répondre aux raids."
+    },
+    {
+      "type": "Éléphants",
+      "ex": [
+        "tughluq",
+        "delhi"
+      ],
+      "eval": "=",
+      "comment": "Lanciers et yeomen en masse, ne pas se battre sous leurs défenses."
+    },
+    {
+      "type": "Civs patientes",
+      "ex": [
+        "chinois",
+        "abbassides",
+        "sengoku"
+      ],
+      "eval": "=",
+      "comment": "Course à l'économie : tes manoirs contre leur développement."
+    },
+    {
+      "type": "Défense fortifiée",
+      "ex": [
+        "templiers",
+        "saint-empire",
+        "ecossais"
+      ],
+      "eval": "=",
+      "comment": "Trébuchets (Loup de guerre) et patience."
+    },
+    {
+      "type": "Infanterie légère",
+      "ex": [
+        "maliens",
+        "vikings"
+      ],
+      "eval": "+",
+      "comment": "Yeomen à longue portée et gardes du comte en première ligne."
+    }
   ],
   "tips": [
-    {"t": "Colle des villageois près de tes manoirs", "d": "Chaque villageois proche augmente leur production."},
-    {"t": "Garde tes seigneurs de Lancastre en vie", "d": "Ils sont limités à 4 et leur aura de vie se cumule."},
-    {"t": "Utilise les levées en défense", "d": "5 demi-lanciers ou 12 yeomen qui apparaissent d'un coup suffisent à repousser un raid."},
-    {"t": "Imports de Bourgogne", "d": "C'est cette technologie du King's College qui débloque les escopettiers à l'Âge III."},
-    {"t": "Compte tes donjons", "d": "Chacun donne 3 gardes du comte et +1 dégât à tes gardes et demi-lanciers."},
-    {"t": "Cartes fermées", "d": "Lancastre aime les cartes où les manoirs sont à l'abri ; sur carte ouverte, prévois plus de défense."}
+    {
+      "t": "Colle des villageois près de tes manoirs",
+      "d": "Chaque villageois proche augmente leur production."
+    },
+    {
+      "t": "Garde tes seigneurs de Lancastre en vie",
+      "d": "Ils sont limités à 4 et leur aura de vie se cumule."
+    },
+    {
+      "t": "Utilise les levées en défense",
+      "d": "5 demi-lanciers ou 12 yeomen qui apparaissent d'un coup suffisent à repousser un raid."
+    },
+    {
+      "t": "Imports de Bourgogne",
+      "d": "C'est cette technologie du King's College qui débloque les escopettiers à l'Âge III."
+    },
+    {
+      "t": "Compte tes donjons",
+      "d": "Chacun donne 3 gardes du comte et +1 dégât à tes gardes et demi-lanciers."
+    },
+    {
+      "t": "Cartes fermées",
+      "d": "Lancastre aime les cartes où les manoirs sont à l'abri ; sur carte ouverte, prévois plus de défense."
+    }
   ],
   "bo": [
-    {"id": "manoirs", "nom": "Manoirs et montée économique", "niveau": 1, "but": "eco", "objectif": "Poser les manoirs vite pour libérer des villageois.", "quand": "la carte est fermée ou l'adversaire joue lentement : c'est le plan de base de la civ.", "plan": [
-      {"age": 1, "items": ["Moutons (récolte +20 %), or pour le passage d'âge"]},
-      {"age": 2, "items": ["Château de Lancastre, manoirs un par un avec bois et pierre", "Yeomen et lanciers pour tenir"]},
-      {"age": 3, "items": ["King's College, deuxième forum (4 moutons en plus), technologies de manoirs"]}
-    ]},
-    {"id": "pression-yeomen", "nom": "Pression de yeomen à l'Âge II", "niveau": 2, "but": "agressif", "objectif": "Harceler avec des archers rapides pendant que les manoirs tournent.", "quand": "l'adversaire joue de l'infanterie légère ou tarde à se défendre.", "plan": [
-      {"age": 2, "items": ["Abbaye des rois, seigneur de Lancastre gratuit, yeomen et lanciers", "Rassembler les nobles pour 5 demi-lanciers", "Hobelars sur les tireurs adverses, manoirs à l'arrière"]}
-    ]},
-    {"id": "donjons-gardes", "nom": "Donjons et gardes du comte", "niveau": 2, "but": "tardif", "objectif": "Empiler les donjons pour une infanterie lourde gratuite et renforcée.", "quand": "la partie s'installe et que tu tiens déjà le centre de la carte.", "plan": [
-      {"age": 3, "items": ["Imports de Bourgogne (escopettiers), Collier aux esses, Projectiles synchronisés"]},
-      {"age": 4, "items": ["Palais du Berkshire, donjons supplémentaires, Écuage pour l'or des manoirs, Programme Milice exacte"]}
-    ]}
+    {
+      "id": "manoirs",
+      "nom": "Manoirs et montée économique",
+      "niveau": 1,
+      "but": "eco",
+      "objectif": "Poser les manoirs vite pour libérer des villageois.",
+      "quand": "la carte est fermée ou l'adversaire joue lentement : c'est le plan de base de la civ.",
+      "plan": [
+        {
+          "age": 1,
+          "items": [
+            "Moutons (récolte +20 %), or pour le passage d'âge"
+          ]
+        },
+        {
+          "age": 2,
+          "items": [
+            "Château de Lancastre, manoirs un par un avec bois et pierre",
+            "Yeomen et lanciers pour tenir"
+          ]
+        },
+        {
+          "age": 3,
+          "items": [
+            "King's College, deuxième forum (4 moutons en plus), technologies de manoirs"
+          ]
+        }
+      ],
+      "detail": true,
+      "etapes": [
+        {
+          "age": 1,
+          "pop": 6,
+          "vils": [
+            6,
+            0,
+            0,
+            0
+          ],
+          "txt": "Moutons (récolte +20 %)."
+        },
+        {
+          "age": 1,
+          "pop": 10,
+          "vils": [
+            6,
+            4,
+            0,
+            0
+          ],
+          "txt": "Bois."
+        },
+        {
+          "age": 1,
+          "pop": 15,
+          "vils": [
+            8,
+            4,
+            3,
+            0
+          ],
+          "txt": "Or pour le passage."
+        },
+        {
+          "age": 1,
+          "pop": 16,
+          "vils": [
+            8,
+            5,
+            3,
+            0
+          ],
+          "txt": "Château de Lancastre.",
+          "t": "≈ 4:00",
+          "cle": true
+        },
+        {
+          "age": 2,
+          "pop": 20,
+          "vils": [
+            9,
+            6,
+            3,
+            2
+          ],
+          "txt": "Manoirs un par un avec bois et pierre."
+        },
+        {
+          "age": 2,
+          "pop": 26,
+          "vils": [
+            11,
+            7,
+            4,
+            3
+          ],
+          "txt": "Yeomen et lanciers pour tenir."
+        },
+        {
+          "age": 3,
+          "pop": 36,
+          "vils": [
+            14,
+            9,
+            8,
+            3
+          ],
+          "txt": "King's College, 2e forum (4 moutons de plus), technos de manoirs."
+        }
+      ]
+    },
+    {
+      "id": "pression-yeomen",
+      "nom": "Pression de yeomen à l'Âge II",
+      "niveau": 2,
+      "but": "agressif",
+      "objectif": "Harceler avec des archers rapides pendant que les manoirs tournent.",
+      "quand": "l'adversaire joue de l'infanterie légère ou tarde à se défendre.",
+      "plan": [
+        {
+          "age": 2,
+          "items": [
+            "Abbaye des rois, seigneur de Lancastre gratuit, yeomen et lanciers",
+            "Rassembler les nobles pour 5 demi-lanciers",
+            "Hobelars sur les tireurs adverses, manoirs à l'arrière"
+          ]
+        }
+      ],
+      "detail": true,
+      "etapes": [
+        {
+          "age": 1,
+          "pop": 6,
+          "vils": [
+            6,
+            0,
+            0,
+            0
+          ],
+          "txt": "Moutons."
+        },
+        {
+          "age": 1,
+          "pop": 15,
+          "vils": [
+            8,
+            4,
+            3,
+            0
+          ],
+          "txt": "Bois, or."
+        },
+        {
+          "age": 1,
+          "pop": 16,
+          "vils": [
+            8,
+            4,
+            4,
+            0
+          ],
+          "txt": "Abbaye des rois : seigneur de Lancastre gratuit.",
+          "t": "≈ 3:45",
+          "cle": true
+        },
+        {
+          "age": 2,
+          "pop": 20,
+          "vils": [
+            9,
+            5,
+            5,
+            0
+          ],
+          "txt": "Yeomen et lanciers."
+        },
+        {
+          "age": 2,
+          "pop": 26,
+          "vils": [
+            11,
+            6,
+            7,
+            0
+          ],
+          "txt": "Rassembler les nobles (5 demi-lanciers), hobelars sur les tireurs adverses."
+        },
+        {
+          "age": 2,
+          "pop": 30,
+          "vils": [
+            12,
+            7,
+            8,
+            1
+          ],
+          "txt": "Manoirs à l'arrière."
+        }
+      ]
+    },
+    {
+      "id": "donjons-gardes",
+      "nom": "Donjons et gardes du comte",
+      "niveau": 2,
+      "but": "tardif",
+      "objectif": "Empiler les donjons pour une infanterie lourde gratuite et renforcée.",
+      "quand": "la partie s'installe et que tu tiens déjà le centre de la carte.",
+      "plan": [
+        {
+          "age": 3,
+          "items": [
+            "Imports de Bourgogne (escopettiers), Collier aux esses, Projectiles synchronisés"
+          ]
+        },
+        {
+          "age": 4,
+          "items": [
+            "Palais du Berkshire, donjons supplémentaires, Écuage pour l'or des manoirs, Programme Milice exacte"
+          ]
+        }
+      ],
+      "detail": true,
+      "etapes": [
+        {
+          "age": 2,
+          "pop": 30,
+          "vils": [
+            13,
+            8,
+            6,
+            3
+          ],
+          "txt": "Ouverture manoirs."
+        },
+        {
+          "age": 3,
+          "pop": 38,
+          "vils": [
+            14,
+            9,
+            9,
+            5
+          ],
+          "txt": "Imports de Bourgogne, Collier aux esses, Projectiles synchronisés."
+        },
+        {
+          "age": 4,
+          "pop": 50,
+          "vils": [
+            16,
+            11,
+            13,
+            7
+          ],
+          "txt": "Palais du Berkshire, donjons en plus, Écuage, Milice exacte."
+        }
+      ]
+    }
   ]
 }

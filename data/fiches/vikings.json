@@ -292,6 +292,80 @@
             "Sagas de raid (Ulfr, Björn)"
           ]
         }
+      ],
+      "detail": true,
+      "etapes": [
+        {
+          "age": 1,
+          "pop": 6,
+          "vils": [
+            6,
+            0,
+            0,
+            0
+          ],
+          "txt": "3 moutons de départ, forum en automatique (villageois gratuits)."
+        },
+        {
+          "age": 1,
+          "pop": 10,
+          "vils": [
+            6,
+            2,
+            2,
+            0
+          ],
+          "txt": "Villageois répartis nourriture, bois, or. Éclaireur sur les routes d'attaque."
+        },
+        {
+          "age": 1,
+          "pop": 14,
+          "vils": [
+            7,
+            3,
+            4,
+            0
+          ],
+          "txt": "Baugr Fort.",
+          "t": "≈ 3:30",
+          "cle": true
+        },
+        {
+          "age": 2,
+          "pop": 16,
+          "vils": [
+            7,
+            4,
+            5,
+            0
+          ],
+          "txt": "1-2 maisons longues pour la capacité, quelques Bondi."
+        },
+        {
+          "age": 2,
+          "pop": 20,
+          "vils": [
+            8,
+            5,
+            6,
+            0
+          ],
+          "txt": "Raids constants Bondi et Berserks, soin sur la nourriture sauvage."
+        },
+        {
+          "age": 2,
+          "pop": 24,
+          "vils": [
+            9,
+            6,
+            8,
+            0
+          ],
+          "txt": "Sagas de raid (Ulfr, Björn)."
+        }
+      ],
+      "conseils": [
+        "Les villageois arrivent seuls : passe ton temps sur l'armée, pas au forum."
       ]
     },
     {
@@ -320,6 +394,77 @@
           "items": [
             "Temple de Gullinn, armée Bondi, Hirdman, Berserk avec forge et métiers à tisser"
           ]
+        }
+      ],
+      "detail": true,
+      "etapes": [
+        {
+          "age": 1,
+          "pop": 6,
+          "vils": [
+            6,
+            0,
+            0,
+            0
+          ],
+          "txt": "Forum en automatique."
+        },
+        {
+          "age": 1,
+          "pop": 12,
+          "vils": [
+            7,
+            4,
+            1,
+            0
+          ],
+          "txt": "Maisons longues régulières pour monter la capacité."
+        },
+        {
+          "age": 1,
+          "pop": 16,
+          "vils": [
+            8,
+            5,
+            3,
+            0
+          ],
+          "txt": "Passage à l'Âge II.",
+          "t": "≈ 4:00",
+          "cle": true
+        },
+        {
+          "age": 2,
+          "pop": 20,
+          "vils": [
+            9,
+            6,
+            4,
+            0
+          ],
+          "txt": "2e forum dès que possible."
+        },
+        {
+          "age": 2,
+          "pop": 28,
+          "vils": [
+            12,
+            8,
+            6,
+            0
+          ],
+          "txt": "Grande halle Konungr pour les festins, quelques Bondi pour tenir."
+        },
+        {
+          "age": 3,
+          "pop": 40,
+          "vils": [
+            15,
+            10,
+            11,
+            1
+          ],
+          "txt": "Temple de Gullinn, Bondi, Hirdman, Berserk avec forge et métiers à tisser."
         }
       ]
     },
@@ -350,6 +495,79 @@
             "Armée Hirdman et Berserk soutenue par le Verger, saga du Dreki"
           ]
         }
+      ],
+      "detail": true,
+      "etapes": [
+        {
+          "age": 1,
+          "pop": 6,
+          "vils": [
+            6,
+            0,
+            0,
+            0
+          ],
+          "txt": "Forum en automatique."
+        },
+        {
+          "age": 1,
+          "pop": 16,
+          "vils": [
+            8,
+            5,
+            3,
+            0
+          ],
+          "txt": "Passage à l'Âge II.",
+          "t": "≈ 4:00",
+          "cle": true
+        },
+        {
+          "age": 2,
+          "pop": 26,
+          "vils": [
+            11,
+            7,
+            6,
+            1
+          ],
+          "txt": "Maisons longues améliorées (saga de Falkr : 6)."
+        },
+        {
+          "age": 3,
+          "pop": 34,
+          "vils": [
+            13,
+            9,
+            9,
+            1
+          ],
+          "txt": "Temple de Gullinn, Völur sacrifié sur une relique pour le Verger.",
+          "t": "≈ 11:00",
+          "cle": true
+        },
+        {
+          "age": 3,
+          "pop": 40,
+          "vils": [
+            14,
+            10,
+            11,
+            2
+          ],
+          "txt": "Sagas économiques (Jofurr, Jörmungandr)."
+        },
+        {
+          "age": 4,
+          "pop": 50,
+          "vils": [
+            16,
+            11,
+            14,
+            3
+          ],
+          "txt": "Armée Hirdman et Berserk soutenue par le Verger, saga du Dreki."
+        }
       ]
     },
     {
@@ -377,6 +595,66 @@
           "items": [
             "Chevaliers du Jutland, contre-attaque depuis une base solide"
           ]
+        }
+      ],
+      "detail": true,
+      "etapes": [
+        {
+          "age": 1,
+          "pop": 6,
+          "vils": [
+            6,
+            0,
+            0,
+            0
+          ],
+          "txt": "Forum en automatique."
+        },
+        {
+          "age": 1,
+          "pop": 16,
+          "vils": [
+            8,
+            6,
+            2,
+            0
+          ],
+          "txt": "Passage à l'Âge II.",
+          "t": "≈ 4:00",
+          "cle": true
+        },
+        {
+          "age": 2,
+          "pop": 24,
+          "vils": [
+            10,
+            8,
+            4,
+            0
+          ],
+          "txt": "Maisons longues près des ports (réduction navale), docks."
+        },
+        {
+          "age": 3,
+          "pop": 34,
+          "vils": [
+            12,
+            10,
+            8,
+            1
+          ],
+          "txt": "Château de Valdemar, flotte de bateaux longs et drakkars."
+        },
+        {
+          "age": 4,
+          "pop": 46,
+          "vils": [
+            14,
+            12,
+            12,
+            2
+          ],
+          "txt": "Chevaliers du Jutland, contre-attaque depuis une base solide."
         }
       ]
     }

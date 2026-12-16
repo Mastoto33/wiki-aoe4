@@ -288,6 +288,90 @@
             "Reliques en plus dans les donjons et tours clés"
           ]
         }
+      ],
+      "detail": true,
+      "etapes": [
+        {
+          "age": 1,
+          "pop": 6,
+          "vils": [
+            6,
+            0,
+            0,
+            0
+          ],
+          "txt": "Moutons."
+        },
+        {
+          "age": 1,
+          "pop": 8,
+          "vils": [
+            6,
+            2,
+            0,
+            0
+          ],
+          "txt": "Premier prélat au forum dès que possible."
+        },
+        {
+          "age": 1,
+          "pop": 14,
+          "vils": [
+            8,
+            3,
+            3,
+            0
+          ],
+          "txt": "Inspiration en boucle sur la nourriture puis l'or. Éclaireur sur les reliques."
+        },
+        {
+          "age": 1,
+          "pop": 16,
+          "vils": [
+            8,
+            4,
+            4,
+            0
+          ],
+          "txt": "Chapelle d'Aix-la-Chapelle au milieu des ressources, un prélat en garnison.",
+          "t": "≈ 4:00",
+          "cle": true
+        },
+        {
+          "age": 2,
+          "pop": 24,
+          "vils": [
+            10,
+            6,
+            7,
+            0
+          ],
+          "txt": "Défense légère (lanciers, tours), priorité à l'or."
+        },
+        {
+          "age": 3,
+          "pop": 32,
+          "vils": [
+            12,
+            8,
+            10,
+            1
+          ],
+          "txt": "Cathédrale de Regnitz.",
+          "t": "≈ 10:30",
+          "cle": true
+        },
+        {
+          "age": 3,
+          "pop": 38,
+          "vils": [
+            13,
+            9,
+            12,
+            2
+          ],
+          "txt": "2-3 prélats escortés sur les reliques, reliques en plus dans les donjons."
+        }
       ]
     },
     {
@@ -311,6 +395,79 @@
             "Palais du Burgrave, production continue d'hommes d'armes et de lansquenets",
             "Guerriers inspirés, béliers pour ouvrir la base"
           ]
+        }
+      ],
+      "detail": true,
+      "etapes": [
+        {
+          "age": 1,
+          "pop": 6,
+          "vils": [
+            6,
+            0,
+            0,
+            0
+          ],
+          "txt": "Moutons, prélat."
+        },
+        {
+          "age": 1,
+          "pop": 16,
+          "vils": [
+            8,
+            4,
+            4,
+            0
+          ],
+          "txt": "Palais de Meinwerk (améliorations à moitié prix).",
+          "t": "≈ 4:00",
+          "cle": true
+        },
+        {
+          "age": 2,
+          "pop": 22,
+          "vils": [
+            9,
+            6,
+            6,
+            0
+          ],
+          "txt": "Hommes d'armes primitifs et lanciers pour tenir la carte."
+        },
+        {
+          "age": 2,
+          "pop": 30,
+          "vils": [
+            11,
+            7,
+            9,
+            1
+          ],
+          "txt": "Passage à l'Âge III.",
+          "t": "≈ 9:30",
+          "cle": true
+        },
+        {
+          "age": 3,
+          "pop": 36,
+          "vils": [
+            12,
+            8,
+            11,
+            1
+          ],
+          "txt": "Palais du Burgrave, production continue d'hommes d'armes et de lansquenets."
+        },
+        {
+          "age": 3,
+          "pop": 42,
+          "vils": [
+            13,
+            9,
+            13,
+            2
+          ],
+          "txt": "Guerriers inspirés, béliers pour ouvrir la base."
         }
       ]
     },
@@ -339,6 +496,66 @@
           "items": [
             "Palais de Souabe, hommes d'armes d'élite, lansquenets, cavaliers noirs et artillerie"
           ]
+        }
+      ],
+      "detail": true,
+      "etapes": [
+        {
+          "age": 1,
+          "pop": 6,
+          "vils": [
+            6,
+            0,
+            0,
+            0
+          ],
+          "txt": "Moutons, prélat."
+        },
+        {
+          "age": 1,
+          "pop": 16,
+          "vils": [
+            8,
+            4,
+            4,
+            0
+          ],
+          "txt": "Chapelle d'Aix-la-Chapelle.",
+          "t": "≈ 4:00",
+          "cle": true
+        },
+        {
+          "age": 2,
+          "pop": 28,
+          "vils": [
+            12,
+            8,
+            6,
+            0
+          ],
+          "txt": "2e forum si la carte est calme."
+        },
+        {
+          "age": 3,
+          "pop": 40,
+          "vils": [
+            15,
+            10,
+            11,
+            2
+          ],
+          "txt": "Cathédrale de Regnitz avec au moins deux reliques."
+        },
+        {
+          "age": 4,
+          "pop": 55,
+          "vils": [
+            18,
+            12,
+            16,
+            4
+          ],
+          "txt": "Palais de Souabe, élite : hommes d'armes, lansquenets, cavaliers noirs, artillerie."
         }
       ]
     }

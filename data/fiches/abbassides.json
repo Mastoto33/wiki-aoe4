@@ -293,6 +293,115 @@
             "Aile culturelle, puis chameliers et ghulams"
           ]
         }
+      ],
+      "detail": true,
+      "etapes": [
+        {
+          "age": 1,
+          "pop": 6,
+          "vils": [
+            6,
+            0,
+            0,
+            0
+          ],
+          "txt": "6 villageois sur les moutons. Maison de la sagesse posée au centre de la future base par les 2 premiers villageois suivants."
+        },
+        {
+          "age": 1,
+          "pop": 9,
+          "vils": [
+            6,
+            3,
+            0,
+            0
+          ],
+          "txt": "Villageois 7-9 : camp de bûcherons dans l'influence de la Maison de la sagesse, puis bois."
+        },
+        {
+          "age": 1,
+          "pop": 12,
+          "vils": [
+            9,
+            3,
+            0,
+            0
+          ],
+          "txt": "Villageois 10-12 : moulin collé aux baies (verger, +100 de nourriture par buisson), récolte des baies."
+        },
+        {
+          "age": 1,
+          "pop": 15,
+          "vils": [
+            9,
+            3,
+            3,
+            0
+          ],
+          "txt": "Villageois 13-15 : camp de mineurs sur l'or. Chaque maison et camp bâti dans la zone compte pour l'Âge d'or."
+        },
+        {
+          "age": 1,
+          "pop": 17,
+          "vils": [
+            9,
+            4,
+            4,
+            0
+          ],
+          "txt": "Aile économique (pas de villageois bloqué) : le forum continue de produire pendant le passage.",
+          "t": "≈ 4:00",
+          "cle": true
+        },
+        {
+          "age": 2,
+          "pop": 20,
+          "vils": [
+            10,
+            5,
+            4,
+            0
+          ],
+          "txt": "Croissant fertile puis Aliments frais (villageois -40 %). Palier 1 de l'Âge d'or (10 bâtiments) en vue."
+        },
+        {
+          "age": 2,
+          "pop": 26,
+          "vils": [
+            12,
+            7,
+            6,
+            0
+          ],
+          "txt": "2e forum si la carte est calme ; sinon 2 lanciers et 2 archers, palissades sur les accès."
+        },
+        {
+          "age": 2,
+          "pop": 32,
+          "vils": [
+            14,
+            9,
+            8,
+            1
+          ],
+          "txt": "20 bâtiments dans la zone (palier 2) ; fermes autour du moulin quand les baies s'épuisent.",
+          "t": "≈ 8:30"
+        },
+        {
+          "age": 3,
+          "pop": 40,
+          "vils": [
+            16,
+            11,
+            12,
+            1
+          ],
+          "txt": "Aile culturelle (Savoir préservé : technos et âges -20 %), puis chameliers et ghulams."
+        }
+      ],
+      "conseils": [
+        "Construis tout (maisons, camps, fermes) dans l'influence de la Maison de la sagesse : c'est gratuit et ça pousse l'Âge d'or.",
+        "Pas de sanglier pour toi : moutons, puis baies en verger."
       ]
     },
     {
@@ -323,6 +432,114 @@
             "Arcs composites, chameliers contre les chevaliers"
           ]
         }
+      ],
+      "detail": true,
+      "etapes": [
+        {
+          "age": 1,
+          "pop": 6,
+          "vils": [
+            6,
+            0,
+            0,
+            0
+          ],
+          "txt": "6 villageois sur les moutons, éclaireur qui en ramène."
+        },
+        {
+          "age": 1,
+          "pop": 9,
+          "vils": [
+            6,
+            3,
+            0,
+            0
+          ],
+          "txt": "Villageois 7-9 au bois, Maison de la sagesse au centre."
+        },
+        {
+          "age": 1,
+          "pop": 13,
+          "vils": [
+            8,
+            3,
+            2,
+            0
+          ],
+          "txt": "Villageois 10-13 : 2 sur la nourriture, 2 sur l'or."
+        },
+        {
+          "age": 1,
+          "pop": 15,
+          "vils": [
+            8,
+            4,
+            3,
+            0
+          ],
+          "txt": "Caserne pendant le passage d'âge."
+        },
+        {
+          "age": 1,
+          "pop": 15,
+          "vils": [
+            8,
+            4,
+            3,
+            0
+          ],
+          "txt": "Aile militaire : Camp d'entraînement (+15 % de santé pour l'infanterie) dès l'arrivée.",
+          "t": "≈ 3:45",
+          "cle": true
+        },
+        {
+          "age": 2,
+          "pop": 18,
+          "vils": [
+            9,
+            5,
+            4,
+            0
+          ],
+          "txt": "Lanciers et archers en continu depuis 1-2 casernes et un camp de tir."
+        },
+        {
+          "age": 2,
+          "pop": 22,
+          "vils": [
+            10,
+            6,
+            5,
+            0
+          ],
+          "txt": "Ton infanterie construit un bélier devant la base adverse (pas besoin de technologie).",
+          "t": "≈ 6:00"
+        },
+        {
+          "age": 2,
+          "pop": 26,
+          "vils": [
+            12,
+            7,
+            6,
+            0
+          ],
+          "txt": "Pression sur l'or et le bois adverses ; archers sur chameau si l'adversaire sort de la cavalerie."
+        },
+        {
+          "age": 3,
+          "pop": 32,
+          "vils": [
+            13,
+            9,
+            9,
+            0
+          ],
+          "txt": "Arcs composites, chameliers contre les chevaliers."
+        }
+      ],
+      "conseils": [
+        "Le siège construit sur place est ta surprise : peu de joueurs l'attendent au Féodal."
       ]
     },
     {
@@ -352,6 +569,113 @@
             "Chameaux de soutien, trébuchets et couleuvrines pour finir"
           ]
         }
+      ],
+      "detail": true,
+      "etapes": [
+        {
+          "age": 1,
+          "pop": 6,
+          "vils": [
+            6,
+            0,
+            0,
+            0
+          ],
+          "txt": "Ouverture standard : moutons, Maison de la sagesse au centre."
+        },
+        {
+          "age": 1,
+          "pop": 12,
+          "vils": [
+            8,
+            2,
+            2,
+            0
+          ],
+          "txt": "Bois, verger sur les baies, or."
+        },
+        {
+          "age": 1,
+          "pop": 16,
+          "vils": [
+            9,
+            4,
+            3,
+            0
+          ],
+          "txt": "Aile militaire pour sortir les chameaux plus vite."
+        },
+        {
+          "age": 2,
+          "pop": 18,
+          "vils": [
+            10,
+            4,
+            4,
+            0
+          ],
+          "txt": "3-4 lanciers près de l'éco, 1-2 archers sur chameau pour les raids de cavalerie."
+        },
+        {
+          "age": 2,
+          "pop": 24,
+          "vils": [
+            12,
+            6,
+            6,
+            0
+          ],
+          "txt": "Palissades et lanciers en garde : tenir sans pertes."
+        },
+        {
+          "age": 2,
+          "pop": 26,
+          "vils": [
+            12,
+            7,
+            7,
+            0
+          ],
+          "txt": "Aile culturelle ou économique pour l'Âge III.",
+          "t": "≈ 8:00",
+          "cle": true
+        },
+        {
+          "age": 3,
+          "pop": 32,
+          "vils": [
+            13,
+            9,
+            9,
+            1
+          ],
+          "txt": "Chameliers en nombre : Boucliers de chamelier, Dressage de chameaux. Ghulams devant."
+        },
+        {
+          "age": 3,
+          "pop": 38,
+          "vils": [
+            14,
+            10,
+            12,
+            2
+          ],
+          "txt": "Les chameaux restent au contact de la cavalerie ennemie : aura de -20 % de dégâts."
+        },
+        {
+          "age": 4,
+          "pop": 45,
+          "vils": [
+            16,
+            12,
+            14,
+            3
+          ],
+          "txt": "Chameaux de soutien (+2 d'armure à l'infanterie proche), trébuchets et couleuvrines."
+        }
+      ],
+      "conseils": [
+        "Contre Français, Rus', Templiers et Jeanne : c'est ton build."
       ]
     }
   ]

@@ -396,7 +396,113 @@
         }
       ],
       "but": "eco",
-      "quand": "l'adversaire se défend bien (lanciers, tours) : tu gardes un peu de pression pendant que ton économie prend de l'avance."
+      "quand": "l'adversaire se défend bien (lanciers, tours) : tu gardes un peu de pression pendant que ton économie prend de l'avance.",
+      "detail": true,
+      "etapes": [
+        {
+          "age": 1,
+          "pop": 6,
+          "vils": [
+            6,
+            0,
+            0,
+            0
+          ],
+          "txt": "6 villageois sur les moutons, forum en continu."
+        },
+        {
+          "age": 1,
+          "pop": 9,
+          "vils": [
+            6,
+            3,
+            0,
+            0
+          ],
+          "txt": "Bois."
+        },
+        {
+          "age": 1,
+          "pop": 13,
+          "vils": [
+            8,
+            3,
+            2,
+            0
+          ],
+          "txt": "Baies, or."
+        },
+        {
+          "age": 1,
+          "pop": 15,
+          "vils": [
+            8,
+            4,
+            3,
+            0
+          ],
+          "txt": "École de cavalerie.",
+          "t": "≈ 3:15",
+          "cle": true
+        },
+        {
+          "age": 2,
+          "pop": 18,
+          "vils": [
+            9,
+            5,
+            4,
+            0
+          ],
+          "txt": "3-4 chevaliers royaux en harcèlement."
+        },
+        {
+          "age": 2,
+          "pop": 20,
+          "vils": [
+            9,
+            7,
+            4,
+            0
+          ],
+          "txt": "2e forum dès 400 bois et 300 pierre (récoltés tôt ou en partie avec les technos)."
+        },
+        {
+          "age": 2,
+          "pop": 28,
+          "vils": [
+            13,
+            8,
+            6,
+            0
+          ],
+          "txt": "Technos éco (-35 %) dès qu'elles sont dispo, fermes."
+        },
+        {
+          "age": 2,
+          "pop": 34,
+          "vils": [
+            15,
+            9,
+            9,
+            1
+          ],
+          "txt": "Hall de guilde ou Chambre de commerce.",
+          "t": "≈ 10:00",
+          "cle": true
+        },
+        {
+          "age": 3,
+          "pop": 42,
+          "vils": [
+            17,
+            11,
+            12,
+            2
+          ],
+          "txt": "Donjon avancé avec écurie et camp de tir dans son influence, arbalétriers contre les blindés."
+        }
+      ]
     },
     {
       "id": "commerce",
@@ -426,7 +532,78 @@
         }
       ],
       "but": "tardif",
-      "quand": "tu joues en équipe ou sur une carte fermée, et la partie va durer."
+      "quand": "tu joues en équipe ou sur une carte fermée, et la partie va durer.",
+      "detail": true,
+      "etapes": [
+        {
+          "age": 1,
+          "pop": 6,
+          "vils": [
+            6,
+            0,
+            0,
+            0
+          ],
+          "txt": "Moutons."
+        },
+        {
+          "age": 1,
+          "pop": 14,
+          "vils": [
+            8,
+            4,
+            2,
+            0
+          ],
+          "txt": "Bois, baies, or."
+        },
+        {
+          "age": 1,
+          "pop": 16,
+          "vils": [
+            8,
+            4,
+            4,
+            0
+          ],
+          "txt": "Chambre de commerce (un marchand gratuit par techno éco).",
+          "t": "≈ 3:45",
+          "cle": true
+        },
+        {
+          "age": 2,
+          "pop": 22,
+          "vils": [
+            10,
+            6,
+            5,
+            0
+          ],
+          "txt": "Technos éco en série, marché. Tours et quelques chevaliers sur la route."
+        },
+        {
+          "age": 3,
+          "pop": 32,
+          "vils": [
+            13,
+            8,
+            8,
+            1
+          ],
+          "txt": "Marchands réglés sur la ressource qui manque."
+        },
+        {
+          "age": 4,
+          "pop": 44,
+          "vils": [
+            15,
+            10,
+            12,
+            2
+          ],
+          "txt": "Guildes des marchands : chaque marchand actif génère de l'or. Palais rouge pour la base."
+        }
+      ]
     }
   ]
 }

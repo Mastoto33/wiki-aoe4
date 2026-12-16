@@ -4,11 +4,26 @@
   "intro": "Variante des Mongols qui abandonne les camps mobiles pour tenir un territoire : tout part de la Tente dorée, ton unique landmark, que tu améliores pour changer d'âge. Autour d'elle, des postes avancés fortifiés diffusent les bonus de l'édit choisi. Tes unités sortent toujours par lots, tu démarres avec la population maximale, et ton armée suit Batu Khan. Joue-la si tu aimes la cavalerie mongole avec un jeu plus posé et plus massif.",
   "variantes": [],
   "change": [
-    {"t": "Un seul landmark", "d": "La Tente dorée, à améliorer pour passer les âges (pas de choix entre deux landmarks)."},
-    {"t": "Unités toujours par lots", "d": "Deux à la fois, plus avec les technologies Renforts."},
-    {"t": "Enclos à bétail", "d": "Remplace les pâturages comme source de nourriture ; plusieurs ovoos au lieu d'un seul."},
-    {"t": "Postes avancés fortifiés", "d": "Ils portent les bonus des édits."},
-    {"t": "Écuries dès l'Âge I et unités propres", "d": "Batu Khan, torguud, kharash, archer kipchak."}
+    {
+      "t": "Un seul landmark",
+      "d": "La Tente dorée, à améliorer pour passer les âges (pas de choix entre deux landmarks)."
+    },
+    {
+      "t": "Unités toujours par lots",
+      "d": "Deux à la fois, plus avec les technologies Renforts."
+    },
+    {
+      "t": "Enclos à bétail",
+      "d": "Remplace les pâturages comme source de nourriture ; plusieurs ovoos au lieu d'un seul."
+    },
+    {
+      "t": "Postes avancés fortifiés",
+      "d": "Ils portent les bonus des édits."
+    },
+    {
+      "t": "Écuries dès l'Âge I et unités propres",
+      "d": "Batu Khan, torguud, kharash, archer kipchak."
+    }
   ],
   "histoire": {
     "titre": "De la fragmentation mongole à Koulikovo (1259-1380)",
@@ -16,72 +31,494 @@
     "saviez": "Koulikovo est le symbole du début de la fin, mais la Horde a survécu encore un siècle : Moscou ne cesse de payer le tribut qu'en 1480."
   },
   "forces": [
-    {"t": "Une production massive", "d": "Chaque recrutement donne au moins deux unités ; les Renforts ajoutent une unité par lot sans surcoût."},
-    {"t": "Aucune maison à construire", "d": "Tu démarres avec la limite de population maximale."},
-    {"t": "Un chef qui grandit avec les âges", "d": "Batu Khan augmente les dégâts des alliés proches pendant qu'il attaque ; les torguuds encaissent à sa place."},
-    {"t": "De la pierre sans villageois", "d": "Chaque ovoo rapporte 60 pierre par minute, même sur un gisement épuisé ; un ovoo de plus à chaque âge. La pierre paie Batu Khan, les torguuds et des technologies uniques."}
+    {
+      "t": "Une production massive",
+      "d": "Chaque recrutement donne au moins deux unités ; les Renforts ajoutent une unité par lot sans surcoût."
+    },
+    {
+      "t": "Aucune maison à construire",
+      "d": "Tu démarres avec la limite de population maximale."
+    },
+    {
+      "t": "Un chef qui grandit avec les âges",
+      "d": "Batu Khan augmente les dégâts des alliés proches pendant qu'il attaque ; les torguuds encaissent à sa place."
+    },
+    {
+      "t": "De la pierre sans villageois",
+      "d": "Chaque ovoo rapporte 60 pierre par minute, même sur un gisement épuisé ; un ovoo de plus à chaque âge. La pierre paie Batu Khan, les torguuds et des technologies uniques."
+    }
   ],
   "faiblesses": [
-    {"t": "Une base fixe", "d": "Pas de mobilité des camps mongols : la Tente dorée et les postes avancés se défendent sur place."},
-    {"t": "Dépendance aux postes avancés", "d": "Les bonus d'édit ne s'appliquent que dans leur zone : mal placés, ils ne servent à rien."},
-    {"t": "Des unités de masse fragiles", "d": "Les kharash sont faibles seuls ; sans le Khan et ses bonus, l'armée perd beaucoup."}
+    {
+      "t": "Une base fixe",
+      "d": "Pas de mobilité des camps mongols : la Tente dorée et les postes avancés se défendent sur place."
+    },
+    {
+      "t": "Dépendance aux postes avancés",
+      "d": "Les bonus d'édit ne s'appliquent que dans leur zone : mal placés, ils ne servent à rien."
+    },
+    {
+      "t": "Des unités de masse fragiles",
+      "d": "Les kharash sont faibles seuls ; sans le Khan et ses bonus, l'armée perd beaucoup."
+    }
   ],
   "unites": [
-    {"nom": "Batu Khan", "role": "Chef de cavalerie (un seul)", "cap": "140 pierre. Renforce les dégâts des alliés proches en combat, s'améliore à chaque âge ; flèche affaiblissante (+10 % de dégâts subis dans la zone)."},
-    {"nom": "Torguud", "role": "Cavalerie lourde, garde du Khan", "cap": "75 N, 100 pierre. Redirige vers lui les dégâts subis par le Khan et le soigne hors combat."},
-    {"nom": "Kharash", "role": "Infanterie légère de masse", "cap": "50 N. Augmente l'armure des alliés proches."},
-    {"nom": "Kheshig", "role": "Cavalerie lourde", "cap": "120 N, 80 O. Récupère de la vie à chaque attaque."},
-    {"nom": "Archer kipchak", "role": "Archer monté, Âge III", "cap": "80 N, 70 B. Fait saigner sa cible ; Triple tir : 2 flèches en plus."},
-    {"nom": "Trébuchet à traction", "role": "Siège mobile", "cap": "300 B, 100 O. Se déplace et s'installe vite."}
+    {
+      "nom": "Batu Khan",
+      "role": "Chef de cavalerie (un seul)",
+      "cap": "140 pierre. Renforce les dégâts des alliés proches en combat, s'améliore à chaque âge ; flèche affaiblissante (+10 % de dégâts subis dans la zone)."
+    },
+    {
+      "nom": "Torguud",
+      "role": "Cavalerie lourde, garde du Khan",
+      "cap": "75 N, 100 pierre. Redirige vers lui les dégâts subis par le Khan et le soigne hors combat."
+    },
+    {
+      "nom": "Kharash",
+      "role": "Infanterie légère de masse",
+      "cap": "50 N. Augmente l'armure des alliés proches."
+    },
+    {
+      "nom": "Kheshig",
+      "role": "Cavalerie lourde",
+      "cap": "120 N, 80 O. Récupère de la vie à chaque attaque."
+    },
+    {
+      "nom": "Archer kipchak",
+      "role": "Archer monté, Âge III",
+      "cap": "80 N, 70 B. Fait saigner sa cible ; Triple tir : 2 flèches en plus."
+    },
+    {
+      "nom": "Trébuchet à traction",
+      "role": "Siège mobile",
+      "cap": "300 B, 100 O. Se déplace et s'installe vite."
+    }
   ],
   "bonus": [
-    {"t": "Tente dorée", "d": "Seul landmark, coûte 50 or, s'améliore pour changer d'âge. On y recrute Batu Khan et les torguuds, et on y choisit l'édit actif."},
-    {"t": "Édit du kharash", "d": "Les bâtiments militaires dans la zone d'un poste avancé produisent un kharash en plus à chaque recrutement."},
-    {"t": "Édit de l'enclos à bétail", "d": "Les enclos travaillés dans la zone d'un poste avancé génèrent aussi de l'or."},
-    {"t": "Route de la soie", "d": "+10 % de nourriture, puis de bois, puis d'or avec 5, 10 et 15 marchands actifs."},
-    {"t": "Faucon d'éclaireur", "d": "Tes éclaireurs peuvent surveiller une zone à distance."}
+    {
+      "t": "Tente dorée",
+      "d": "Seul landmark, coûte 50 or, s'améliore pour changer d'âge. On y recrute Batu Khan et les torguuds, et on y choisit l'édit actif."
+    },
+    {
+      "t": "Édit du kharash",
+      "d": "Les bâtiments militaires dans la zone d'un poste avancé produisent un kharash en plus à chaque recrutement."
+    },
+    {
+      "t": "Édit de l'enclos à bétail",
+      "d": "Les enclos travaillés dans la zone d'un poste avancé génèrent aussi de l'or."
+    },
+    {
+      "t": "Route de la soie",
+      "d": "+10 % de nourriture, puis de bois, puis d'or avec 5, 10 et 15 marchands actifs."
+    },
+    {
+      "t": "Faucon d'éclaireur",
+      "d": "Tes éclaireurs peuvent surveiller une zone à distance."
+    }
   ],
   "landmarks": [
-    {"age": 1, "nom": "Tente dorée", "tag": "Landmark unique", "effet": "Passage des âges par amélioration (I à IV) ; recrute Batu Khan et les torguuds ; choix de l'édit.", "conseil": "Place-la au centre de ta future zone : c'est ta condition de défaite.", "reco": true},
-    {"age": 1, "nom": "Enclos à bétail", "tag": "Bâtiment", "effet": "275 bois. Source et dépôt de nourriture pour 4 villageois.", "conseil": "Remplace les fermes : pose-les sous un poste avancé pour l'édit.", "reco": false},
-    {"age": 1, "nom": "Poste avancé fortifié", "tag": "Bâtiment", "effet": "150 bois, 50 pierre. Vision étendue, améliorable ; porte les bonus d'édit.", "conseil": "Un par zone de récolte et un près des bâtiments militaires.", "reco": false},
-    {"age": 1, "nom": "Ovoo", "tag": "Bâtiment", "effet": "150 bois. 60 pierre par minute ; limite +1 à chaque âge.", "conseil": "Prends chaque gisement de pierre dès que la limite monte.", "reco": false},
-    {"age": 4, "nom": "Monument du grand khan", "tag": "Merveille", "effet": "Condition de victoire par merveille.", "conseil": "À défendre jusqu'au bout du compte à rebours.", "reco": false}
+    {
+      "age": 1,
+      "nom": "Tente dorée",
+      "tag": "Landmark unique",
+      "effet": "Passage des âges par amélioration (I à IV) ; recrute Batu Khan et les torguuds ; choix de l'édit.",
+      "conseil": "Place-la au centre de ta future zone : c'est ta condition de défaite.",
+      "reco": true
+    },
+    {
+      "age": 1,
+      "nom": "Enclos à bétail",
+      "tag": "Bâtiment",
+      "effet": "275 bois. Source et dépôt de nourriture pour 4 villageois.",
+      "conseil": "Remplace les fermes : pose-les sous un poste avancé pour l'édit.",
+      "reco": false
+    },
+    {
+      "age": 1,
+      "nom": "Poste avancé fortifié",
+      "tag": "Bâtiment",
+      "effet": "150 bois, 50 pierre. Vision étendue, améliorable ; porte les bonus d'édit.",
+      "conseil": "Un par zone de récolte et un près des bâtiments militaires.",
+      "reco": false
+    },
+    {
+      "age": 1,
+      "nom": "Ovoo",
+      "tag": "Bâtiment",
+      "effet": "150 bois. 60 pierre par minute ; limite +1 à chaque âge.",
+      "conseil": "Prends chaque gisement de pierre dès que la limite monte.",
+      "reco": false
+    },
+    {
+      "age": 4,
+      "nom": "Monument du grand khan",
+      "tag": "Merveille",
+      "effet": "Condition de victoire par merveille.",
+      "conseil": "À défendre jusqu'au bout du compte à rebours.",
+      "reco": false
+    }
   ],
   "phases": [
-    {"age": 1, "prio": "Tente dorée bien placée, enclos, premier ovoo", "focus": "Économie et premiers cavaliers"},
-    {"age": 2, "prio": "Batu Khan, torguuds, postes avancés", "focus": "Pression et contrôle de zone"},
-    {"age": 3, "prio": "Renforts, archers kipchaks, édits", "focus": "Armée par gros lots"},
-    {"age": 4, "prio": "Dîme de l'ovoo, siège, masse", "focus": "Conclure"}
+    {
+      "age": 1,
+      "prio": "Tente dorée bien placée, enclos, premier ovoo",
+      "focus": "Économie et premiers cavaliers"
+    },
+    {
+      "age": 2,
+      "prio": "Batu Khan, torguuds, postes avancés",
+      "focus": "Pression et contrôle de zone"
+    },
+    {
+      "age": 3,
+      "prio": "Renforts, archers kipchaks, édits",
+      "focus": "Armée par gros lots"
+    },
+    {
+      "age": 4,
+      "prio": "Dîme de l'ovoo, siège, masse",
+      "focus": "Conclure"
+    }
   ],
   "matchups": [
-    {"type": "Civs lentes à démarrer", "ex": ["delhi", "chinois", "abbassides"], "eval": "+", "comment": "Cavalerie par lots dès le début, empêcher l'expansion."},
-    {"type": "Défenses solides tôt", "ex": ["rus", "anglais", "ecossais"], "eval": "-", "comment": "Ne pas charger sous les tours ; trébuchets à traction et attaques sur plusieurs côtés."},
-    {"type": "Lanciers en masse", "ex": ["saint-empire", "ordre-dragon"], "eval": "=", "comment": "Archers kipchaks et kharash devant, cavalerie sur les flancs."},
-    {"type": "Autres cavaleries", "ex": ["francais", "mongols", "macedonienne"], "eval": "=", "comment": "Le Khan et les torguuds font pencher les combats égaux."},
-    {"type": "Économies très rapides", "ex": ["sengoku", "ayyubides"], "eval": "=", "comment": "Frapper avant leur pic, viser les villageois."}
+    {
+      "type": "Civs lentes à démarrer",
+      "ex": [
+        "delhi",
+        "chinois",
+        "abbassides"
+      ],
+      "eval": "+",
+      "comment": "Cavalerie par lots dès le début, empêcher l'expansion."
+    },
+    {
+      "type": "Défenses solides tôt",
+      "ex": [
+        "rus",
+        "anglais",
+        "ecossais"
+      ],
+      "eval": "-",
+      "comment": "Ne pas charger sous les tours ; trébuchets à traction et attaques sur plusieurs côtés."
+    },
+    {
+      "type": "Lanciers en masse",
+      "ex": [
+        "saint-empire",
+        "ordre-dragon"
+      ],
+      "eval": "=",
+      "comment": "Archers kipchaks et kharash devant, cavalerie sur les flancs."
+    },
+    {
+      "type": "Autres cavaleries",
+      "ex": [
+        "francais",
+        "mongols",
+        "macedonienne"
+      ],
+      "eval": "=",
+      "comment": "Le Khan et les torguuds font pencher les combats égaux."
+    },
+    {
+      "type": "Économies très rapides",
+      "ex": [
+        "sengoku",
+        "ayyubides"
+      ],
+      "eval": "=",
+      "comment": "Frapper avant leur pic, viser les villageois."
+    }
   ],
   "tips": [
-    {"t": "Soigne le placement de la Tente dorée", "d": "C'est ton seul landmark, donc ta seule condition de défaite par landmarks."},
-    {"t": "Un poste avancé partout où tu travailles", "d": "Sans lui, pas de bonus d'édit."},
-    {"t": "Garde des torguuds près du Khan", "d": "Ils prennent les coups à sa place et le soignent."},
-    {"t": "Change d'édit selon le moment", "d": "Enclos pour l'or quand tu construis, kharash quand tu attaques."},
-    {"t": "Pense en lots", "d": "Chaque recrutement vaut double, donc chaque bâtiment militaire aussi."},
-    {"t": "Civ récente", "d": "Souvent retouchée par les patchs : vérifie son niveau du moment avant le classé."}
+    {
+      "t": "Soigne le placement de la Tente dorée",
+      "d": "C'est ton seul landmark, donc ta seule condition de défaite par landmarks."
+    },
+    {
+      "t": "Un poste avancé partout où tu travailles",
+      "d": "Sans lui, pas de bonus d'édit."
+    },
+    {
+      "t": "Garde des torguuds près du Khan",
+      "d": "Ils prennent les coups à sa place et le soignent."
+    },
+    {
+      "t": "Change d'édit selon le moment",
+      "d": "Enclos pour l'or quand tu construis, kharash quand tu attaques."
+    },
+    {
+      "t": "Pense en lots",
+      "d": "Chaque recrutement vaut double, donc chaque bâtiment militaire aussi."
+    },
+    {
+      "t": "Civ récente",
+      "d": "Souvent retouchée par les patchs : vérifie son niveau du moment avant le classé."
+    }
   ],
   "bo": [
-    {"id": "cavalerie-precoce", "nom": "Cavalerie précoce", "niveau": 2, "but": "agressif", "objectif": "Profiter des écuries dès l'Âge I et des lots de deux.", "quand": "l'adversaire démarre lentement (Delhi, Chinois, Abbassides).", "plan": [
-      {"age": 1, "items": ["Enclos à bétail, écurie, premiers cavaliers par deux sur l'éclaireur et les villageois adverses"]},
-      {"age": 2, "items": ["Batu Khan et torguuds avec la pierre du premier ovoo, kheshigs en soutien"]}
-    ]},
-    {"id": "enclos-or", "nom": "Enclos et édit de l'or", "niveau": 2, "but": "eco", "objectif": "Monter une économie solide avant la grosse armée.", "quand": "l'adversaire se défend bien tôt et que tu veux le dépasser en économie.", "plan": [
-      {"age": 1, "items": ["Enclos sous postes avancés, édit de l'enclos à bétail"]},
-      {"age": 2, "items": ["Deuxième ovoo, postes avancés sur chaque zone de récolte"]},
-      {"age": 3, "items": ["Pâturage en rotation et Surpâturage, technologies Renforts, marchands pour la Route de la soie"]}
-    ]},
-    {"id": "maree", "nom": "Fin de partie : la marée", "niveau": 2, "but": "tardif", "objectif": "Submerger par le nombre.", "quand": "ta production tourne à plein et que la partie s'allonge.", "plan": [
-      {"age": 3, "items": ["Édit du kharash, Sauvetage sur le champ de bataille (kharash avec boucliers), Triple tir"]},
-      {"age": 4, "items": ["Dîme de l'ovoo (nourriture, bois et or par ovoo), trébuchets à traction, Khan au centre de l'armée"]}
-    ]}
+    {
+      "id": "cavalerie-precoce",
+      "nom": "Cavalerie précoce",
+      "niveau": 2,
+      "but": "agressif",
+      "objectif": "Profiter des écuries dès l'Âge I et des lots de deux.",
+      "quand": "l'adversaire démarre lentement (Delhi, Chinois, Abbassides).",
+      "plan": [
+        {
+          "age": 1,
+          "items": [
+            "Enclos à bétail, écurie, premiers cavaliers par deux sur l'éclaireur et les villageois adverses"
+          ]
+        },
+        {
+          "age": 2,
+          "items": [
+            "Batu Khan et torguuds avec la pierre du premier ovoo, kheshigs en soutien"
+          ]
+        }
+      ],
+      "detail": true,
+      "etapes": [
+        {
+          "age": 1,
+          "pop": 6,
+          "vils": [
+            6,
+            0,
+            0,
+            0
+          ],
+          "txt": "Moutons, enclos à bétail."
+        },
+        {
+          "age": 1,
+          "pop": 10,
+          "vils": [
+            6,
+            2,
+            2,
+            0
+          ],
+          "txt": "Écurie tôt."
+        },
+        {
+          "age": 1,
+          "pop": 13,
+          "vils": [
+            7,
+            3,
+            3,
+            0
+          ],
+          "txt": "Premiers cavaliers par deux sur l'éclaireur et les villageois adverses."
+        },
+        {
+          "age": 1,
+          "pop": 15,
+          "vils": [
+            8,
+            3,
+            4,
+            0
+          ],
+          "txt": "Passage à l'Âge II.",
+          "t": "≈ 3:30",
+          "cle": true
+        },
+        {
+          "age": 2,
+          "pop": 18,
+          "vils": [
+            9,
+            4,
+            5,
+            0
+          ],
+          "txt": "Batu Khan et torguuds avec la pierre du premier ovoo."
+        },
+        {
+          "age": 2,
+          "pop": 24,
+          "vils": [
+            10,
+            5,
+            7,
+            0
+          ],
+          "txt": "Kheshigs en soutien, raids continus."
+        }
+      ]
+    },
+    {
+      "id": "enclos-or",
+      "nom": "Enclos et édit de l'or",
+      "niveau": 2,
+      "but": "eco",
+      "objectif": "Monter une économie solide avant la grosse armée.",
+      "quand": "l'adversaire se défend bien tôt et que tu veux le dépasser en économie.",
+      "plan": [
+        {
+          "age": 1,
+          "items": [
+            "Enclos sous postes avancés, édit de l'enclos à bétail"
+          ]
+        },
+        {
+          "age": 2,
+          "items": [
+            "Deuxième ovoo, postes avancés sur chaque zone de récolte"
+          ]
+        },
+        {
+          "age": 3,
+          "items": [
+            "Pâturage en rotation et Surpâturage, technologies Renforts, marchands pour la Route de la soie"
+          ]
+        }
+      ],
+      "detail": true,
+      "etapes": [
+        {
+          "age": 1,
+          "pop": 6,
+          "vils": [
+            6,
+            0,
+            0,
+            0
+          ],
+          "txt": "Moutons."
+        },
+        {
+          "age": 1,
+          "pop": 10,
+          "vils": [
+            7,
+            3,
+            0,
+            0
+          ],
+          "txt": "Enclos sous des postes avancés, édit de l'enclos à bétail."
+        },
+        {
+          "age": 1,
+          "pop": 15,
+          "vils": [
+            9,
+            3,
+            3,
+            0
+          ],
+          "txt": "Bois et or."
+        },
+        {
+          "age": 1,
+          "pop": 16,
+          "vils": [
+            9,
+            4,
+            3,
+            0
+          ],
+          "txt": "Passage à l'Âge II.",
+          "t": "≈ 4:00",
+          "cle": true
+        },
+        {
+          "age": 2,
+          "pop": 24,
+          "vils": [
+            12,
+            6,
+            6,
+            0
+          ],
+          "txt": "Deuxième ovoo, postes avancés sur chaque zone de récolte."
+        },
+        {
+          "age": 3,
+          "pop": 34,
+          "vils": [
+            14,
+            8,
+            10,
+            1
+          ],
+          "txt": "Pâturage en rotation, Surpâturage, technologies Renforts, marchands (Route de la soie)."
+        }
+      ]
+    },
+    {
+      "id": "maree",
+      "nom": "Fin de partie : la marée",
+      "niveau": 2,
+      "but": "tardif",
+      "objectif": "Submerger par le nombre.",
+      "quand": "ta production tourne à plein et que la partie s'allonge.",
+      "plan": [
+        {
+          "age": 3,
+          "items": [
+            "Édit du kharash, Sauvetage sur le champ de bataille (kharash avec boucliers), Triple tir"
+          ]
+        },
+        {
+          "age": 4,
+          "items": [
+            "Dîme de l'ovoo (nourriture, bois et or par ovoo), trébuchets à traction, Khan au centre de l'armée"
+          ]
+        }
+      ],
+      "detail": true,
+      "etapes": [
+        {
+          "age": 2,
+          "pop": 28,
+          "vils": [
+            12,
+            7,
+            8,
+            0
+          ],
+          "txt": "Ouverture éco, deux ovoos."
+        },
+        {
+          "age": 2,
+          "pop": 32,
+          "vils": [
+            13,
+            8,
+            10,
+            0
+          ],
+          "txt": "Passage à l'Âge III.",
+          "t": "≈ 9:00",
+          "cle": true
+        },
+        {
+          "age": 3,
+          "pop": 38,
+          "vils": [
+            14,
+            9,
+            13,
+            1
+          ],
+          "txt": "Édit du kharash, Sauvetage sur le champ de bataille, Triple tir."
+        },
+        {
+          "age": 4,
+          "pop": 50,
+          "vils": [
+            16,
+            11,
+            17,
+            2
+          ],
+          "txt": "Dîme de l'ovoo, trébuchets à traction, Khan au centre de l'armée."
+        }
+      ]
+    }
   ]
 }

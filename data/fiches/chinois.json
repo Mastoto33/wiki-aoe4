@@ -303,6 +303,113 @@
             "Horloge astronomique, nids d'abeilles"
           ]
         }
+      ],
+      "detail": true,
+      "etapes": [
+        {
+          "age": 1,
+          "pop": 6,
+          "vils": [
+            6,
+            0,
+            0,
+            0
+          ],
+          "txt": "Moutons. Forum : villageois en continu."
+        },
+        {
+          "age": 1,
+          "pop": 7,
+          "vils": [
+            6,
+            0,
+            0,
+            0
+          ],
+          "txt": "Officier impérial tôt : il supervise le forum ou un camp, et collecte les impôts."
+        },
+        {
+          "age": 1,
+          "pop": 11,
+          "vils": [
+            6,
+            4,
+            0,
+            0
+          ],
+          "txt": "Bois (construction 2x plus rapide chez toi)."
+        },
+        {
+          "age": 1,
+          "pop": 15,
+          "vils": [
+            8,
+            4,
+            3,
+            0
+          ],
+          "txt": "Moulin et baies, or."
+        },
+        {
+          "age": 1,
+          "pop": 16,
+          "vils": [
+            8,
+            4,
+            4,
+            0
+          ],
+          "txt": "Premier landmark : Académie impériale (carte calme) ou Barbacane (sous pression).",
+          "t": "≈ 3:45",
+          "cle": true
+        },
+        {
+          "age": 2,
+          "pop": 20,
+          "vils": [
+            10,
+            6,
+            4,
+            0
+          ],
+          "txt": "Second landmark de l'Âge II dès que possible : dynastie Song (villageois +33 % plus vite)."
+        },
+        {
+          "age": 2,
+          "pop": 28,
+          "vils": [
+            13,
+            8,
+            6,
+            0
+          ],
+          "txt": "2e forum, greniers autour des fermes, villages pour la population."
+        },
+        {
+          "age": 2,
+          "pop": 36,
+          "vils": [
+            16,
+            10,
+            9,
+            0
+          ],
+          "txt": "Lanciers et archers en défense."
+        },
+        {
+          "age": 3,
+          "pop": 44,
+          "vils": [
+            18,
+            12,
+            12,
+            1
+          ],
+          "txt": "Horloge astronomique, nids d'abeilles."
+        }
+      ],
+      "conseils": [
+        "Un officier inactif, c'est de l'or perdu : collecte ou supervision, toujours."
       ]
     },
     {
@@ -327,6 +434,90 @@
             "Officier en supervision sur l'Horloge"
           ]
         }
+      ],
+      "detail": true,
+      "etapes": [
+        {
+          "age": 1,
+          "pop": 6,
+          "vils": [
+            6,
+            0,
+            0,
+            0
+          ],
+          "txt": "Moutons, officier impérial."
+        },
+        {
+          "age": 1,
+          "pop": 15,
+          "vils": [
+            8,
+            4,
+            3,
+            0
+          ],
+          "txt": "Bois, baies, or."
+        },
+        {
+          "age": 1,
+          "pop": 16,
+          "vils": [
+            8,
+            4,
+            4,
+            0
+          ],
+          "txt": "Barbacane du soleil (défense).",
+          "t": "≈ 3:45",
+          "cle": true
+        },
+        {
+          "age": 2,
+          "pop": 20,
+          "vils": [
+            10,
+            4,
+            6,
+            0
+          ],
+          "txt": "Peu d'armée, priorité nourriture et or pour l'Âge III."
+        },
+        {
+          "age": 2,
+          "pop": 24,
+          "vils": [
+            12,
+            4,
+            8,
+            0
+          ],
+          "txt": "Horloge astronomique (siège +50 % de santé).",
+          "t": "≈ 7:30",
+          "cle": true
+        },
+        {
+          "age": 3,
+          "pop": 28,
+          "vils": [
+            13,
+            6,
+            9,
+            0
+          ],
+          "txt": "Officier en supervision sur l'Horloge."
+        },
+        {
+          "age": 3,
+          "pop": 34,
+          "vils": [
+            14,
+            8,
+            11,
+            1
+          ],
+          "txt": "Nids d'abeilles et espringales derrière gardes du palais et arbalétriers."
+        }
       ]
     },
     {
@@ -344,6 +535,89 @@
             "Chu ko nu en masse, camp de tir supervisé",
             "Lanciers contre la cavalerie, béliers si l'avantage se confirme"
           ]
+        }
+      ],
+      "detail": true,
+      "etapes": [
+        {
+          "age": 1,
+          "pop": 6,
+          "vils": [
+            6,
+            0,
+            0,
+            0
+          ],
+          "txt": "Moutons, officier impérial."
+        },
+        {
+          "age": 1,
+          "pop": 15,
+          "vils": [
+            8,
+            4,
+            3,
+            0
+          ],
+          "txt": "Bois, baies, or."
+        },
+        {
+          "age": 1,
+          "pop": 16,
+          "vils": [
+            8,
+            4,
+            4,
+            0
+          ],
+          "txt": "Premier landmark de l'Âge II.",
+          "t": "≈ 3:45",
+          "cle": true
+        },
+        {
+          "age": 2,
+          "pop": 18,
+          "vils": [
+            9,
+            6,
+            3,
+            0
+          ],
+          "txt": "Second landmark tout de suite : dynastie Song (chu ko nu débloqué)."
+        },
+        {
+          "age": 2,
+          "pop": 22,
+          "vils": [
+            10,
+            6,
+            5,
+            0
+          ],
+          "txt": "2 camps de tir, un supervisé par l'officier."
+        },
+        {
+          "age": 2,
+          "pop": 28,
+          "vils": [
+            12,
+            8,
+            7,
+            0
+          ],
+          "txt": "Chu ko nu en masse sur l'éco adverse ; lanciers contre la cavalerie.",
+          "t": "≈ 7:00"
+        },
+        {
+          "age": 2,
+          "pop": 32,
+          "vils": [
+            14,
+            9,
+            8,
+            0
+          ],
+          "txt": "Béliers si l'avantage se confirme."
         }
       ]
     }

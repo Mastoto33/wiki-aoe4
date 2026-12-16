@@ -4,10 +4,22 @@
   "intro": "Variante des Français construite autour d'une héroïne présente sur le champ de bataille : Jeanne commence comme simple paysanne, gagne de l'expérience en récoltant, en construisant et en combattant, puis devient une meneuse de guerre. Tout le reste est français. Joue-la si tu aimes les Français et que tu veux un plan de jeu qui tourne autour d'une unité à protéger et à faire grandir.",
   "variantes": [],
   "change": [
-    {"t": "Une héroïne en plus", "d": "Jeanne d'Arc : paysanne, puis chasseuse ou femme d'armes, puis chevalier ou archer monté, puis canon explosif ou tireuse d'élite."},
-    {"t": "Deux unités de compagnons", "d": "Au niveau 3 : champion de Jeanne ou cavalier de Jeanne, à entraîner au donjon."},
-    {"t": "Économie galvanisée", "d": "Technologies économiques à -35 %."},
-    {"t": "Mêmes landmarks que les Français", "d": "Avec en plus les technologies Équipement des compagnons et Compagnie d'ordonnance."}
+    {
+      "t": "Une héroïne en plus",
+      "d": "Jeanne d'Arc : paysanne, puis chasseuse ou femme d'armes, puis chevalier ou archer monté, puis canon explosif ou tireuse d'élite."
+    },
+    {
+      "t": "Deux unités de compagnons",
+      "d": "Au niveau 3 : champion de Jeanne ou cavalier de Jeanne, à entraîner au donjon."
+    },
+    {
+      "t": "Économie galvanisée",
+      "d": "Technologies économiques à -35 %."
+    },
+    {
+      "t": "Mêmes landmarks que les Français",
+      "d": "Avec en plus les technologies Équipement des compagnons et Compagnie d'ordonnance."
+    }
   ],
   "histoire": {
     "titre": "De Domrémy au bûcher de Rouen (1412–1431)",
@@ -15,75 +27,499 @@
     "saviez": "Jeanne est la seule unité du jeu qui traverse un véritable arc narratif en cours de partie : de paysanne à archère ou femme d'armes, puis cavalière avec un compagnon permanent, jusqu'à son apothéose au niveau 4."
   },
   "forces": [
-    {"t": "Une héroïne qui monte en puissance", "d": "Jeanne gagne de l'expérience en travaillant comme en combattant, et régénère sa vie hors combat : une unité gratuite qui devient le centre de ton armée."},
-    {"t": "La base française intacte", "d": "Chevalier royal dès l'Âge II, École de cavalerie, commerce puissant : la pression de cavalerie française, avec Jeanne en renfort."},
-    {"t": "Des renforts sur commande", "d": "Ses appels font apparaître lanciers, archers, chevaliers, puis champions ou cavaliers : idéal pour défendre un raid sans attendre la production."},
-    {"t": "Une économie moins chère à améliorer", "d": "Technologies économiques à -35 %."}
+    {
+      "t": "Une héroïne qui monte en puissance",
+      "d": "Jeanne gagne de l'expérience en travaillant comme en combattant, et régénère sa vie hors combat : une unité gratuite qui devient le centre de ton armée."
+    },
+    {
+      "t": "La base française intacte",
+      "d": "Chevalier royal dès l'Âge II, École de cavalerie, commerce puissant : la pression de cavalerie française, avec Jeanne en renfort."
+    },
+    {
+      "t": "Des renforts sur commande",
+      "d": "Ses appels font apparaître lanciers, archers, chevaliers, puis champions ou cavaliers : idéal pour défendre un raid sans attendre la production."
+    },
+    {
+      "t": "Une économie moins chère à améliorer",
+      "d": "Technologies économiques à -35 %."
+    }
   ],
   "faiblesses": [
-    {"t": "Tout repose sur Jeanne", "d": "Si elle tombe, il faut la faire revenir depuis un forum (ou payer un tribut) : le temps perdu sans elle casse ton rythme."},
-    {"t": "Demande de l'attention en continu", "d": "La faire travailler, choisir ses formes, utiliser ses capacités au bon moment : une charge en plus de la gestion française."},
-    {"t": "Mêmes contres que les Français", "d": "Lanciers et arbalétriers en masse restent la réponse à ta cavalerie."}
+    {
+      "t": "Tout repose sur Jeanne",
+      "d": "Si elle tombe, il faut la faire revenir depuis un forum (ou payer un tribut) : le temps perdu sans elle casse ton rythme."
+    },
+    {
+      "t": "Demande de l'attention en continu",
+      "d": "La faire travailler, choisir ses formes, utiliser ses capacités au bon moment : une charge en plus de la gestion française."
+    },
+    {
+      "t": "Mêmes contres que les Français",
+      "d": "Lanciers et arbalétriers en masse restent la réponse à ta cavalerie."
+    }
   ],
   "unites": [
-    {"nom": "Jeanne d'Arc", "role": "Héroïne", "cap": "Change de forme à chaque niveau ; soigne, renforce et appelle des renforts."},
-    {"nom": "Chevalier royal", "role": "Cavalerie lourde, Âge II", "cap": "140 N, 100 O. +3 dégâts pendant 5 s après une charge."},
-    {"nom": "Champion de Jeanne", "role": "Infanterie lourde, niveau 3", "cap": "150 N, 40 O. Bonus contre les lanciers ; élite au niveau 4 de Jeanne."},
-    {"nom": "Cavalier de Jeanne", "role": "Cavalerie rapide, niveau 3", "cap": "180 N, 20 O. Bonus contre les arbalétriers ; élite au niveau 4 de Jeanne."},
-    {"nom": "Arbalétrier", "role": "Tireur anti-armure, Âge III", "cap": "80 N, 40 O. Pavois déployable (+5 armure à distance)."},
-    {"nom": "Canon royal", "role": "Siège à poudre (École d'artillerie)", "cap": "+30 % de dégâts et -25 % d'or par rapport aux versions classiques."}
+    {
+      "nom": "Jeanne d'Arc",
+      "role": "Héroïne",
+      "cap": "Change de forme à chaque niveau ; soigne, renforce et appelle des renforts."
+    },
+    {
+      "nom": "Chevalier royal",
+      "role": "Cavalerie lourde, Âge II",
+      "cap": "140 N, 100 O. +3 dégâts pendant 5 s après une charge."
+    },
+    {
+      "nom": "Champion de Jeanne",
+      "role": "Infanterie lourde, niveau 3",
+      "cap": "150 N, 40 O. Bonus contre les lanciers ; élite au niveau 4 de Jeanne."
+    },
+    {
+      "nom": "Cavalier de Jeanne",
+      "role": "Cavalerie rapide, niveau 3",
+      "cap": "180 N, 20 O. Bonus contre les arbalétriers ; élite au niveau 4 de Jeanne."
+    },
+    {
+      "nom": "Arbalétrier",
+      "role": "Tireur anti-armure, Âge III",
+      "cap": "80 N, 40 O. Pavois déployable (+5 armure à distance)."
+    },
+    {
+      "nom": "Canon royal",
+      "role": "Siège à poudre (École d'artillerie)",
+      "cap": "+30 % de dégâts et -25 % d'or par rapport aux versions classiques."
+    }
   ],
   "bonus": [
-    {"t": "Le parcours du héros", "d": "Niv. 1 paysanne (construit 33 % plus vite) ; niv. 2 chasseuse ou femme d'armes ; niv. 3 à cheval avec ses compagnons, -45 % de dégâts à distance subis ; niv. 4 forme de siège, compagnons élite, -60 % de dégâts à distance subis."},
-    {"t": "Restauration divine", "d": "Soigne instantanément Jeanne et les alliés proches de 30 % de leur vie manquante."},
-    {"t": "Inspiration valeureuse", "d": "+35 % de vitesse d'attaque pour les unités proches pendant 20 s."},
-    {"t": "Consacrer", "d": "Un bâtiment de production consacré forme ses unités avec -25 % de nourriture."},
-    {"t": "Galvaniser les justes", "d": "Les compagnons proches de Jeanne gagnent +1/+1 d'armure et +10 % de dégâts."},
-    {"t": "Héritage français", "d": "Chevaliers royaux dès l'Âge II, Lignées royales (+35 % de vie pour la cavalerie), marchands qui rapportent nourriture, bois ou or au choix."}
+    {
+      "t": "Le parcours du héros",
+      "d": "Niv. 1 paysanne (construit 33 % plus vite) ; niv. 2 chasseuse ou femme d'armes ; niv. 3 à cheval avec ses compagnons, -45 % de dégâts à distance subis ; niv. 4 forme de siège, compagnons élite, -60 % de dégâts à distance subis."
+    },
+    {
+      "t": "Restauration divine",
+      "d": "Soigne instantanément Jeanne et les alliés proches de 30 % de leur vie manquante."
+    },
+    {
+      "t": "Inspiration valeureuse",
+      "d": "+35 % de vitesse d'attaque pour les unités proches pendant 20 s."
+    },
+    {
+      "t": "Consacrer",
+      "d": "Un bâtiment de production consacré forme ses unités avec -25 % de nourriture."
+    },
+    {
+      "t": "Galvaniser les justes",
+      "d": "Les compagnons proches de Jeanne gagnent +1/+1 d'armure et +10 % de dégâts."
+    },
+    {
+      "t": "Héritage français",
+      "d": "Chevaliers royaux dès l'Âge II, Lignées royales (+35 % de vie pour la cavalerie), marchands qui rapportent nourriture, bois ou or au choix."
+    }
   ],
   "landmarks": [
-    {"age": 2, "nom": "École de cavalerie", "effet": "Sert d'écurie ; toutes tes écuries produisent 20 % plus vite.", "conseil": "Le choix agressif : chevaliers royaux tôt.", "reco": true},
-    {"age": 2, "nom": "Chambre de commerce", "effet": "Sert de marché ; un marchand gratuit par technologie économique recherchée.", "conseil": "Très rentable ici grâce aux technologies économiques à -35 %.", "reco": false},
-    {"age": 3, "nom": "Institut royal", "effet": "Technologies uniques, -30 % de coût, sans condition d'âge.", "conseil": "Pour une armée de qualité (cavalerie, arbalétriers, compagnons).", "reco": true},
-    {"age": 3, "nom": "Hall de guilde", "effet": "Génère et stocke une ressource au choix, de plus en plus vite.", "conseil": "Le choix économique pour une partie longue.", "reco": false},
-    {"age": 4, "nom": "École d'artillerie", "effet": "Produit canons et ribaudequins royaux ; production et recherche 50 % plus rapides.", "conseil": "Pour finir la partie au siège.", "reco": true},
-    {"age": 4, "nom": "Palais rouge", "effet": "Sert de donjon ; arbalètes lourdes sur tous les donjons et forums.", "conseil": "Si tu dois tenir ta base.", "reco": false},
-    {"age": 4, "nom": "Notre-Dame", "tag": "Merveille", "effet": "Condition de victoire par merveille.", "conseil": "À défendre jusqu'au bout du compte à rebours.", "reco": false}
+    {
+      "age": 2,
+      "nom": "École de cavalerie",
+      "effet": "Sert d'écurie ; toutes tes écuries produisent 20 % plus vite.",
+      "conseil": "Le choix agressif : chevaliers royaux tôt.",
+      "reco": true
+    },
+    {
+      "age": 2,
+      "nom": "Chambre de commerce",
+      "effet": "Sert de marché ; un marchand gratuit par technologie économique recherchée.",
+      "conseil": "Très rentable ici grâce aux technologies économiques à -35 %.",
+      "reco": false
+    },
+    {
+      "age": 3,
+      "nom": "Institut royal",
+      "effet": "Technologies uniques, -30 % de coût, sans condition d'âge.",
+      "conseil": "Pour une armée de qualité (cavalerie, arbalétriers, compagnons).",
+      "reco": true
+    },
+    {
+      "age": 3,
+      "nom": "Hall de guilde",
+      "effet": "Génère et stocke une ressource au choix, de plus en plus vite.",
+      "conseil": "Le choix économique pour une partie longue.",
+      "reco": false
+    },
+    {
+      "age": 4,
+      "nom": "École d'artillerie",
+      "effet": "Produit canons et ribaudequins royaux ; production et recherche 50 % plus rapides.",
+      "conseil": "Pour finir la partie au siège.",
+      "reco": true
+    },
+    {
+      "age": 4,
+      "nom": "Palais rouge",
+      "effet": "Sert de donjon ; arbalètes lourdes sur tous les donjons et forums.",
+      "conseil": "Si tu dois tenir ta base.",
+      "reco": false
+    },
+    {
+      "age": 4,
+      "nom": "Notre-Dame",
+      "tag": "Merveille",
+      "effet": "Condition de victoire par merveille.",
+      "conseil": "À défendre jusqu'au bout du compte à rebours.",
+      "reco": false
+    }
   ],
   "phases": [
-    {"age": 1, "prio": "Jeanne travaille comme une villageoise", "focus": "Expérience gratuite"},
-    {"age": 2, "prio": "Niveau 2, chevaliers royaux, premières technologies économiques", "focus": "Pression et éco"},
-    {"age": 3, "prio": "Niveau 3, choix des compagnons, Institut royal ou Hall de guilde", "focus": "Armée autour de Jeanne"},
-    {"age": 4, "prio": "Niveau 4, siège royal, compagnons élite", "focus": "Conclure"}
+    {
+      "age": 1,
+      "prio": "Jeanne travaille comme une villageoise",
+      "focus": "Expérience gratuite"
+    },
+    {
+      "age": 2,
+      "prio": "Niveau 2, chevaliers royaux, premières technologies économiques",
+      "focus": "Pression et éco"
+    },
+    {
+      "age": 3,
+      "prio": "Niveau 3, choix des compagnons, Institut royal ou Hall de guilde",
+      "focus": "Armée autour de Jeanne"
+    },
+    {
+      "age": 4,
+      "prio": "Niveau 4, siège royal, compagnons élite",
+      "focus": "Conclure"
+    }
   ],
   "matchups": [
-    {"type": "Civs lentes à démarrer", "ex": ["chinois", "abbassides", "delhi"], "eval": "+", "comment": "Chevaliers royaux tôt sur l'économie, Jeanne prend ses niveaux tranquillement."},
-    {"type": "Civs à archers", "ex": ["anglais", "lancastre"], "eval": "=", "comment": "Cavaliers de Jeanne et chevaliers sur les archers, éviter les lanciers sous les tours."},
-    {"type": "Lanciers en masse et défense solide", "ex": ["saint-empire", "ordre-dragon", "rus"], "eval": "=", "comment": "Champions de Jeanne contre les lanciers, arbalétriers contre l'infanterie lourde."},
-    {"type": "Cavalerie adverse supérieure ou chameaux", "ex": ["ayyubides", "macedonienne", "mongols"], "eval": "-", "comment": "Protéger Jeanne, lanciers en soutien, jouer sous tes défenses jusqu'au niveau 3."},
-    {"type": "Miroir de chevaliers", "ex": ["francais", "templiers"], "eval": "=", "comment": "Jeanne et ses soins font la différence dans les combats égaux."}
+    {
+      "type": "Civs lentes à démarrer",
+      "ex": [
+        "chinois",
+        "abbassides",
+        "delhi"
+      ],
+      "eval": "+",
+      "comment": "Chevaliers royaux tôt sur l'économie, Jeanne prend ses niveaux tranquillement."
+    },
+    {
+      "type": "Civs à archers",
+      "ex": [
+        "anglais",
+        "lancastre"
+      ],
+      "eval": "=",
+      "comment": "Cavaliers de Jeanne et chevaliers sur les archers, éviter les lanciers sous les tours."
+    },
+    {
+      "type": "Lanciers en masse et défense solide",
+      "ex": [
+        "saint-empire",
+        "ordre-dragon",
+        "rus"
+      ],
+      "eval": "=",
+      "comment": "Champions de Jeanne contre les lanciers, arbalétriers contre l'infanterie lourde."
+    },
+    {
+      "type": "Cavalerie adverse supérieure ou chameaux",
+      "ex": [
+        "ayyubides",
+        "macedonienne",
+        "mongols"
+      ],
+      "eval": "-",
+      "comment": "Protéger Jeanne, lanciers en soutien, jouer sous tes défenses jusqu'au niveau 3."
+    },
+    {
+      "type": "Miroir de chevaliers",
+      "ex": [
+        "francais",
+        "templiers"
+      ],
+      "eval": "=",
+      "comment": "Jeanne et ses soins font la différence dans les combats égaux."
+    }
   ],
   "tips": [
-    {"t": "Fais travailler Jeanne dès la première seconde", "d": "Construire lui rapporte plus d'expérience que les autres tâches."},
-    {"t": "Choisis les compagnons selon l'adversaire", "d": "Cavaliers contre les arbalétriers et les tireurs, champions contre les lanciers."},
-    {"t": "Garde la Restauration divine pour le milieu du combat", "d": "Elle soigne selon la vie manquante : plus rentable quand ton armée est déjà entamée."},
-    {"t": "Consacre tes bâtiments de production", "d": "-25 % de nourriture sur les unités, c'est énorme sur la durée."},
-    {"t": "Ne joue pas Jeanne seule", "d": "Elle revient si elle tombe, mais le temps passé sans elle te coûte ton avance."}
+    {
+      "t": "Fais travailler Jeanne dès la première seconde",
+      "d": "Construire lui rapporte plus d'expérience que les autres tâches."
+    },
+    {
+      "t": "Choisis les compagnons selon l'adversaire",
+      "d": "Cavaliers contre les arbalétriers et les tireurs, champions contre les lanciers."
+    },
+    {
+      "t": "Garde la Restauration divine pour le milieu du combat",
+      "d": "Elle soigne selon la vie manquante : plus rentable quand ton armée est déjà entamée."
+    },
+    {
+      "t": "Consacre tes bâtiments de production",
+      "d": "-25 % de nourriture sur les unités, c'est énorme sur la durée."
+    },
+    {
+      "t": "Ne joue pas Jeanne seule",
+      "d": "Elle revient si elle tombe, mais le temps passé sans elle te coûte ton avance."
+    }
   ],
   "bo": [
-    {"id": "chevaliers-jeanne", "nom": "Chevaliers royaux et Jeanne en renfort", "niveau": 1, "but": "agressif", "objectif": "Mettre la pression dès l'Âge II, comme les Français, pendant que Jeanne prend ses niveaux.", "quand": "tu veux le plan le plus simple : il marche contre les civs lentes à démarrer.", "plan": [
-      {"age": 1, "items": ["Jeanne récolte et construit avec tes villageois pour prendre de l'expérience sans risque"]},
-      {"age": 2, "items": ["École de cavalerie, chevaliers royaux sur les villageois adverses", "Jeanne niveau 2 accompagne les combats"]},
-      {"age": 3, "items": ["Institut royal", "Compagnons selon l'adversaire : cavaliers contre les tireurs, champions contre les lanciers"]}
-    ]},
-    {"id": "commerce-jeanne", "nom": "Commerce et montée rapide", "niveau": 2, "but": "eco", "objectif": "Profiter des technologies économiques à -35 % et de la Chambre de commerce.", "quand": "la carte est fermée ou l'adversaire joue défensif.", "plan": [
-      {"age": 2, "items": ["Chambre de commerce, technologies économiques en série (chacune donne un marchand gratuit)"]},
-      {"age": 3, "items": ["Hall de guilde, deuxième forum, Jeanne défend les routes commerciales"]},
-      {"age": 4, "items": ["Armée complète payée par le commerce"]}
-    ]},
-    {"id": "jeanne-niveau-4", "nom": "Jeanne niveau 4 et siège royal", "niveau": 3, "but": "tardif", "objectif": "Arriver à l'Âge IV avec Jeanne au niveau maximum.", "quand": "la partie s'annonce longue face à un adversaire qui se fortifie.", "plan": [
-      {"age": 3, "items": ["Équipement des compagnons (+25 % vie et dégâts pour Jeanne, +20 % pour les compagnons)"]},
-      {"age": 4, "items": ["École d'artillerie, Jeanne en forme de siège, compagnons élite en première ligne"]}
-    ]}
+    {
+      "id": "chevaliers-jeanne",
+      "nom": "Chevaliers royaux et Jeanne en renfort",
+      "niveau": 1,
+      "but": "agressif",
+      "objectif": "Mettre la pression dès l'Âge II, comme les Français, pendant que Jeanne prend ses niveaux.",
+      "quand": "tu veux le plan le plus simple : il marche contre les civs lentes à démarrer.",
+      "plan": [
+        {
+          "age": 1,
+          "items": [
+            "Jeanne récolte et construit avec tes villageois pour prendre de l'expérience sans risque"
+          ]
+        },
+        {
+          "age": 2,
+          "items": [
+            "École de cavalerie, chevaliers royaux sur les villageois adverses",
+            "Jeanne niveau 2 accompagne les combats"
+          ]
+        },
+        {
+          "age": 3,
+          "items": [
+            "Institut royal",
+            "Compagnons selon l'adversaire : cavaliers contre les tireurs, champions contre les lanciers"
+          ]
+        }
+      ],
+      "detail": true,
+      "etapes": [
+        {
+          "age": 1,
+          "pop": 6,
+          "vils": [
+            6,
+            0,
+            0,
+            0
+          ],
+          "txt": "Moutons. Jeanne récolte et construit avec les villageois."
+        },
+        {
+          "age": 1,
+          "pop": 13,
+          "vils": [
+            8,
+            3,
+            2,
+            0
+          ],
+          "txt": "Bois, baies, or."
+        },
+        {
+          "age": 1,
+          "pop": 15,
+          "vils": [
+            8,
+            4,
+            3,
+            0
+          ],
+          "txt": "École de cavalerie.",
+          "t": "≈ 3:15",
+          "cle": true
+        },
+        {
+          "age": 2,
+          "pop": 18,
+          "vils": [
+            9,
+            5,
+            4,
+            0
+          ],
+          "txt": "Chevaliers royaux sur les villageois adverses ; Jeanne niveau 2 accompagne."
+        },
+        {
+          "age": 2,
+          "pop": 26,
+          "vils": [
+            12,
+            7,
+            6,
+            0
+          ],
+          "txt": "Forge, maisons, 2e forum si les dégâts sont faits."
+        },
+        {
+          "age": 3,
+          "pop": 34,
+          "vils": [
+            14,
+            9,
+            10,
+            1
+          ],
+          "txt": "Institut royal ; compagnons selon l'adversaire."
+        }
+      ]
+    },
+    {
+      "id": "commerce-jeanne",
+      "nom": "Commerce et montée rapide",
+      "niveau": 2,
+      "but": "eco",
+      "objectif": "Profiter des technologies économiques à -35 % et de la Chambre de commerce.",
+      "quand": "la carte est fermée ou l'adversaire joue défensif.",
+      "plan": [
+        {
+          "age": 2,
+          "items": [
+            "Chambre de commerce, technologies économiques en série (chacune donne un marchand gratuit)"
+          ]
+        },
+        {
+          "age": 3,
+          "items": [
+            "Hall de guilde, deuxième forum, Jeanne défend les routes commerciales"
+          ]
+        },
+        {
+          "age": 4,
+          "items": [
+            "Armée complète payée par le commerce"
+          ]
+        }
+      ],
+      "detail": true,
+      "etapes": [
+        {
+          "age": 1,
+          "pop": 6,
+          "vils": [
+            6,
+            0,
+            0,
+            0
+          ],
+          "txt": "Moutons, Jeanne aux ressources."
+        },
+        {
+          "age": 1,
+          "pop": 14,
+          "vils": [
+            8,
+            4,
+            2,
+            0
+          ],
+          "txt": "Bois, baies, or."
+        },
+        {
+          "age": 1,
+          "pop": 16,
+          "vils": [
+            8,
+            4,
+            4,
+            0
+          ],
+          "txt": "Chambre de commerce.",
+          "t": "≈ 3:45",
+          "cle": true
+        },
+        {
+          "age": 2,
+          "pop": 22,
+          "vils": [
+            10,
+            6,
+            5,
+            0
+          ],
+          "txt": "Technos éco en série (chacune donne un marchand gratuit)."
+        },
+        {
+          "age": 3,
+          "pop": 32,
+          "vils": [
+            13,
+            8,
+            8,
+            1
+          ],
+          "txt": "Hall de guilde, 2e forum ; Jeanne défend les routes."
+        },
+        {
+          "age": 4,
+          "pop": 44,
+          "vils": [
+            15,
+            10,
+            12,
+            2
+          ],
+          "txt": "Armée complète payée par le commerce."
+        }
+      ]
+    },
+    {
+      "id": "jeanne-niveau-4",
+      "nom": "Jeanne niveau 4 et siège royal",
+      "niveau": 3,
+      "but": "tardif",
+      "objectif": "Arriver à l'Âge IV avec Jeanne au niveau maximum.",
+      "quand": "la partie s'annonce longue face à un adversaire qui se fortifie.",
+      "plan": [
+        {
+          "age": 3,
+          "items": [
+            "Équipement des compagnons (+25 % vie et dégâts pour Jeanne, +20 % pour les compagnons)"
+          ]
+        },
+        {
+          "age": 4,
+          "items": [
+            "École d'artillerie, Jeanne en forme de siège, compagnons élite en première ligne"
+          ]
+        }
+      ],
+      "detail": true,
+      "etapes": [
+        {
+          "age": 2,
+          "pop": 28,
+          "vils": [
+            12,
+            7,
+            7,
+            0
+          ],
+          "txt": "Ouverture cavalerie ou éco, Jeanne monte de niveau."
+        },
+        {
+          "age": 3,
+          "pop": 36,
+          "vils": [
+            14,
+            9,
+            10,
+            1
+          ],
+          "txt": "Équipement des compagnons."
+        },
+        {
+          "age": 4,
+          "pop": 48,
+          "vils": [
+            16,
+            11,
+            14,
+            2
+          ],
+          "txt": "École d'artillerie, Jeanne en forme de siège, compagnons élite en première ligne."
+        }
+      ]
+    }
   ]
 }

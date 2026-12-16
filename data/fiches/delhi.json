@@ -291,6 +291,102 @@
             "Palissades de l'infanterie autour des lieux tenus"
           ]
         }
+      ],
+      "detail": true,
+      "etapes": [
+        {
+          "age": 1,
+          "pop": 6,
+          "vils": [
+            6,
+            0,
+            0,
+            0
+          ],
+          "txt": "Moutons. Pas de sanglier pour toi."
+        },
+        {
+          "age": 1,
+          "pop": 9,
+          "vils": [
+            6,
+            3,
+            0,
+            0
+          ],
+          "txt": "Bois."
+        },
+        {
+          "age": 1,
+          "pop": 12,
+          "vils": [
+            9,
+            3,
+            0,
+            0
+          ],
+          "txt": "Moulin collé aux baies (verger), baies."
+        },
+        {
+          "age": 1,
+          "pop": 14,
+          "vils": [
+            9,
+            3,
+            2,
+            0
+          ],
+          "txt": "Mosquée : érudit, technologies économiques gratuites lancées tout de suite."
+        },
+        {
+          "age": 1,
+          "pop": 16,
+          "vils": [
+            9,
+            4,
+            3,
+            0
+          ],
+          "txt": "Dôme de la foi (érudits -55 or).",
+          "t": "≈ 4:00",
+          "cle": true
+        },
+        {
+          "age": 2,
+          "pop": 20,
+          "vils": [
+            10,
+            5,
+            5,
+            0
+          ],
+          "txt": "2-3 érudits en garnison dans la mosquée : toutes les recherches vont plus vite."
+        },
+        {
+          "age": 2,
+          "pop": 24,
+          "vils": [
+            11,
+            6,
+            6,
+            0
+          ],
+          "txt": "Sainteté, puis capture des lieux sacrés avec une escorte de lanciers et d'archers."
+        },
+        {
+          "age": 2,
+          "pop": 30,
+          "vils": [
+            13,
+            8,
+            8,
+            0
+          ],
+          "txt": "Palissades construites par l'infanterie autour des lieux tenus."
+        }
+      ],
+      "conseils": [
+        "Recherche tout : c'est gratuit. Mets en pause ce qui n'est pas urgent."
       ]
     },
     {
@@ -308,6 +404,78 @@
             "Lanciers, archers et pilleurs ghazis, forge gratuite en continu",
             "Érudits en garnison pour que les améliorations arrivent à temps"
           ]
+        }
+      ],
+      "detail": true,
+      "etapes": [
+        {
+          "age": 1,
+          "pop": 6,
+          "vils": [
+            6,
+            0,
+            0,
+            0
+          ],
+          "txt": "Moutons, mosquée tôt pour lancer les recherches."
+        },
+        {
+          "age": 1,
+          "pop": 14,
+          "vils": [
+            8,
+            3,
+            3,
+            0
+          ],
+          "txt": "Bois, verger, or."
+        },
+        {
+          "age": 1,
+          "pop": 16,
+          "vils": [
+            8,
+            4,
+            4,
+            0
+          ],
+          "txt": "Tour de la victoire (infanterie +20 % de cadence dans son influence).",
+          "t": "≈ 3:45",
+          "cle": true
+        },
+        {
+          "age": 2,
+          "pop": 18,
+          "vils": [
+            9,
+            5,
+            4,
+            0
+          ],
+          "txt": "Casernes et camp de tir dans l'influence de la tour."
+        },
+        {
+          "age": 2,
+          "pop": 24,
+          "vils": [
+            11,
+            6,
+            6,
+            0
+          ],
+          "txt": "Lanciers, archers et pilleurs ghazis ; forge lancée en continu (gratuite)."
+        },
+        {
+          "age": 2,
+          "pop": 28,
+          "vils": [
+            12,
+            7,
+            7,
+            0
+          ],
+          "txt": "Attaque groupée ; érudits en garnison pour accélérer les améliorations.",
+          "t": "≈ 7:00"
         }
       ]
     },
@@ -332,6 +500,77 @@
             "Palais du sultan avec 4 érudits en garnison",
             "Améliorations d'éléphants, escopettiers en soutien"
           ]
+        }
+      ],
+      "detail": true,
+      "etapes": [
+        {
+          "age": 2,
+          "pop": 28,
+          "vils": [
+            13,
+            8,
+            7,
+            0
+          ],
+          "txt": "Ouverture éco (Dôme de la foi), érudits."
+        },
+        {
+          "age": 2,
+          "pop": 32,
+          "vils": [
+            14,
+            9,
+            8,
+            1
+          ],
+          "txt": "Enceinte du défenseur ou Maison du savoir.",
+          "t": "≈ 9:00",
+          "cle": true
+        },
+        {
+          "age": 3,
+          "pop": 38,
+          "vils": [
+            15,
+            10,
+            12,
+            1
+          ],
+          "txt": "Premiers éléphants de guerre avec de l'infanterie."
+        },
+        {
+          "age": 3,
+          "pop": 44,
+          "vils": [
+            16,
+            11,
+            14,
+            2
+          ],
+          "txt": "Cornacs, palissades et murs en pierre par l'infanterie."
+        },
+        {
+          "age": 4,
+          "pop": 52,
+          "vils": [
+            18,
+            12,
+            17,
+            3
+          ],
+          "txt": "Palais du sultan avec 4 érudits en garnison."
+        },
+        {
+          "age": 4,
+          "pop": 60,
+          "vils": [
+            20,
+            14,
+            20,
+            3
+          ],
+          "txt": "Bêtes blindées, Howdahs, escopettiers en soutien."
         }
       ]
     }

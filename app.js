@@ -596,6 +596,13 @@ async function viewBO(x, y) {
   <div class="callout" style="margin-top:22px">Les étapes sont tirées de ton wiki et des ouvertures standard. Les timings sont indicatifs (débutant, intermédiaire) : l'important, c'est de ne jamais couper la production de villageois.</div>`;
 }
 
+const MUV = { '+': ['p', 'Favorable', 'Tu as l\'avantage : impose ton rythme.'], '=': ['e', 'Équilibré', 'Personne n\'a l\'avantage : le mieux préparé gagne.'], '-': ['m', 'Difficile', 'Ils ont l\'avantage : joue prudent et vise leurs failles.'] };
+const muRow = (me, them) => { const f = me && D.fiches[me]; if (!f) return null; const b = D.bySlug[them]?.base;
+  return f.matchups.find(m => m.ex.includes(them)) || (b && f.matchups.find(m => m.ex.includes(b))) || null; };
+const muBO = (me, ev) => { const f = D.fiches[me]; if (!f) return null;
+  const pref = ev === '+' ? ['agressif', 'chateau', 'eco'] : ev === '-' ? ['defense', 'chateau', 'eco', 'tardif'] : ['eco', 'chateau', 'agressif'];
+  for (const k of pref) { const b = f.bo.find(x => x.but === k); if (b) return b; } return f.bo[0]; };
+const doDont = (jouer, eviter, cls = '') => `<div class="dd ${cls}"><div class="do"><span class="ddl">${icon('check')}Joue</span><p>${esc(jouer)}</p></div><div class="dont"><span class="ddl">${icon('x')}Évite</span><p>${esc(eviter)}</p></div></div>`;
 function viewMatchups(me, them) {
   const all = D.civs;
   me = me === '_' ? '' : (me || store.get('maCiv') || '');
@@ -603,22 +610,38 @@ function viewMatchups(me, them) {
   const M = D.matchups;
   let res = '';
   if (them) {
-    const t = D.bySlug[them];
+    const t = D.bySlug[them], mc = me ? D.bySlug[me] : null;
     const key = M.civs[them] ? them : t?.base;
     const vs = M.civs[key];
     const vNote = M.variantes[them];
-    const f = me ? D.fiches[me] : null;
-    const row = f?.matchups.find(m => m.ex.includes(them)) || (t?.base && f?.matchups.find(m => m.ex.includes(t.base)));
-    res = `<div class="layout" style="margin-top:22px"><div>
-      ${row ? `<div class="card" style="border-color:var(--accent)"><div style="display:flex;justify-content:space-between;gap:10px;align-items:center;margin-bottom:8px"><h2 style="font-size:16px">Avec ${esc(nomCourt(D.bySlug[me]))} : ${esc(row.type.toLowerCase())}</h2><span class="ev ${EVAL[row.eval][0]}">${EVAL[row.eval][1]}</span></div><p style="margin:0;font-size:15.5px">${esc(row.comment)}</p></div>` : ''}
-      ${vs ? `<div class="sec-title"><h2>Contre ${esc(nomCourt(t))}</h2>${key !== them ? `<span class="muted" style="font-size:13px">base ${esc(nomCourt(D.bySlug[key]))}</span>` : ''}</div>
-        <div class="card"><dl class="kv"><dt>Son plan</dt><dd>${esc(vs.plan)}</dd><dt>La menace</dt><dd>${esc(vs.menace)}</dd><dt>Quoi jouer</dt><dd>${esc(vs.quoi)}</dd><dt>Comment</dt><dd>${esc(vs.comment)}</dd>${vNote ? `<dt>Spécificité</dt><dd><b>${esc(vNote)}</b></dd>` : ''}</dl></div>` : ''}
-      ${me && !f ? `<p class="muted" style="margin-top:14px">Pas encore de fiche app pour ${esc(nomCourt(D.bySlug[me]))} : seuls les conseils génériques s'affichent.</p>` : ''}
-    </div><aside class="aside">
-      ${vs ? `<div class="card"><h3>En bref</h3><ul class="list"><li><span>À jouer</span><b style="color:var(--good)">${esc(vs.jouer)}</b></li><li><span>À éviter</span><b style="color:var(--bad)">${esc(vs.eviter)}</b></li></ul></div>` : ''}
-      <a class="gcard" href="#/civ/${them}"><div class="gc" style="background-image:url(${cover(them)})">${badge(t, 'gf')}</div><div class="gb"><b>Fiche ${esc(nomCourt(t))}</b><p>${esc(t.style)}</p></div></a>
-    </aside></div>`;
+    const tf = D.fiches[them];
+    const row = muRow(me, them);
+    const v = row ? MUV[row.eval] : null;
+    const bo = row ? muBO(me, row.eval) : null;
+    const theirBo = tf?.bo?.[0];
+    const li = a => a.map(x => `<li><b>${esc(x.t)}</b><span>${esc(x.d)}</span></li>`).join('');
+    res = `<div class="vsban">
+      <div class="vsside" style="background-image:url(${cover(mc ? me : them)})">${mc ? `${badge(mc, 'lg')}<div><span>Toi</span><b>${esc(nomCourt(mc))}</b></div>` : `<div><span>Choisis ta civ</span><b>pour un plan sur mesure</b></div>`}</div>
+      <div class="vsmid">${v ? `<span class="verd ${v[0]}">${v[1]}</span><p>${v[2]}</p>` : '<span class="verd n">VS</span>'}</div>
+      <div class="vsside r" style="background-image:url(${cover(them)})"><div><span>En face</span><b>${esc(nomCourt(t))}</b></div>${badge(t, 'lg')}</div>
+    </div>
+    ${row ? `<div class="card mukey"><h3>${icon('target')}Le matchup en une phrase</h3><p>${esc(row.comment)}</p></div>` : ''}
+    ${vs ? `<div class="sec-title"><h2>${hic('vs')}Ton plan contre ${esc(nomCourt(t))}</h2>${key !== them ? `<span class="muted" style="font-size:13px">conseils de base ${esc(nomCourt(D.bySlug[key]))}</span>` : ''}</div>
+      <div class="muplan">
+        <div class="card mp-them"><h3>${icon('info')}Ce qu'ils vont faire</h3><p>${esc(vs.plan)}</p><div class="danger"><b>${icon('clock')}La menace</b><p>${esc(vs.menace)}</p></div>${theirBo ? `<p class="muted" style="margin:10px 0 0;font-size:13.5px">Ouverture fréquente : <a href="#/bo/${them}">${esc(theirBo.nom)}</a></p>` : ''}</div>
+        <div class="card mp-do"><h3>${icon('check')}À faire</h3><p class="big">${esc(vs.jouer)}</p><p><b>Quoi produire :</b> ${esc(vs.quoi)}</p><p><b>Comment :</b> ${esc(vs.comment)}</p>${vNote ? `<p><b>Spécial ${esc(nomCourt(t))} :</b> ${esc(vNote)}</p>` : ''}</div>
+        <div class="card mp-dont"><h3>${icon('x')}À éviter</h3><p class="big">${esc(vs.eviter)}</p>${tf ? `<p class="muted" style="font-size:13.5px;margin-bottom:4px">Ce qu'ils font de mieux :</p><ul class="mul">${li(tf.forces.slice(0, 3))}</ul>` : ''}</div>
+      </div>` : ''}
+    <div class="muboth">
+      ${tf ? `<div class="card"><h3>${icon('target')}Leurs failles à exploiter</h3><ul class="mul ok">${li(tf.faiblesses.slice(0, 3))}</ul></div>` : ''}
+      ${tf ? `<div class="card"><h3>${icon('helmet')}Leurs unités clés</h3><ul class="mul">${tf.unites.slice(0, 4).map(u => `<li><b>${esc(u.nom)}</b><span>${esc(u.role)}</span></li>`).join('')}</ul></div>` : ''}
+      ${bo ? `<a class="card mubo" href="#/bo/${me}" data-scroll="bo-${bo.id}"><h3>${icon('bo')}Ton build conseillé</h3><b>${esc(bo.nom)}</b><p>${esc(bo.objectif)}</p><span class="btn sm">Voir le build →</span></a>` : (me ? '' : `<div class="card"><h3>${icon('bo')}Ton build conseillé</h3><p class="muted">Choisis ta civ en haut pour un build adapté à ce matchup.</p></div>`)}
+    </div>
+    <div class="muother"><a class="gcard" href="#/civ/${them}"><div class="gc" style="background-image:url(${cover(them)})">${badge(t, 'gf')}</div><div class="gb"><b>Fiche ${esc(nomCourt(t))}</b><p>${esc(t.style)}</p></div></a></div>`;
   }
+  const mine = me && D.fiches[me];
+  const tiles = Object.entries(M.civs).map(([s, v]) => { const c = D.bySlug[s]; const r = muRow(me, s); return { s, v, c, r }; });
+  if (mine) tiles.sort((a, b) => '+=-'.indexOf(a.r?.eval ?? '=') - '+=-'.indexOf(b.r?.eval ?? '='));
   return `<h1 style="font-size:34px">Matchups</h1>
   <p class="lead">« ${esc(M.citation)} » Choisis ta civ et celle d'en face.</p>
   <div class="card picker" style="margin-top:16px">
@@ -627,9 +650,11 @@ function viewMatchups(me, them) {
     <label>Contre<select data-mu="them">${opt(them, 'Adversaire…')}</select></label>
   </div>
   ${res}
-  ${!them ? `<div class="sec-title"><h2>${hic("compass")}Les 6 règles qui valent contre tout le monde</h2></div><ol class="rules">${M.regles.map(r => `<li>${r}</li>`).join('')}</ol>
-  <div class="sec-title"><h2>${hic("bo")}Résumé express</h2><span class="muted" style="font-size:13px">clique sur une civ pour préparer le matchup</span></div>
-  <div class="mutiles">${Object.entries(M.civs).map(([s, v]) => { const c = D.bySlug[s]; return `<a class="mut" href="#/matchups/${me || '_'}/${s}"><div class="mc-c" style="background-image:url(${cover(s)})">${badge(c, 'gf')}</div><div class="mc-b"><b>${esc(c.nom)}</b><p class="ok">${icon('up')}${esc(v.jouer)}</p><p class="ko">${icon('down')}${esc(v.eviter)}</p></div></a>`; }).join('')}</div>` : ''}`;
+  ${!them ? `<div class="sec-title"><h2>${hic("bo")}${mine ? `${esc(nomCourt(D.bySlug[me]))} contre chaque civ` : 'Résumé express'}</h2><span class="muted" style="font-size:13px">clique sur une civ pour le plan complet</span></div>
+  ${mine ? '' : `<p class="muted" style="margin:-6px 0 12px;font-size:14px">Choisis ta civ en haut pour voir, sur chaque carte, si le matchup est favorable, équilibré ou difficile pour toi.</p>`}
+  <div class="mulegend"><span class="dd-k do">${icon('check')}Joue</span> ce qui marche contre eux <span class="dd-k dont">${icon('x')}Évite</span> le piège à ne pas faire${mine ? ' · <span class="verd p sm">Favorable</span><span class="verd e sm">Équilibré</span><span class="verd m sm">Difficile</span> pour toi' : ''}</div>
+  <div class="mutiles">${tiles.map(({ s, v, c, r }) => `<a class="mut" href="#/matchups/${me || '_'}/${s}"><div class="mc-c" style="background-image:url(${cover(s)})">${badge(c, 'gf')}${r ? `<span class="verd ${MUV[r.eval][0]} sm on">${MUV[r.eval][1]}</span>` : ''}</div><div class="mc-b"><b>${esc(c.nom)}</b>${doDont(v.jouer, v.eviter, 'sm')}</div></a>`).join('')}</div>
+  <div class="sec-title"><h2>${hic("compass")}Les 6 règles qui valent contre tout le monde</h2></div><ol class="rules">${M.regles.map(r => `<li>${r}</li>`).join('')}</ol>` : ''}`;
 }
 
 const GICO = {
@@ -706,7 +731,7 @@ async function route() {
     else if (r === 'civs') html = viewCivs();
     else if (r === 'civ') html = await viewCiv(a, b);
     else if (r === 'bo') html = await viewBO(a, b);
-    else if (r === 'matchups') { const me = a === '_' ? '' : (a || store.get('maCiv')); if (me) await fiche(me); html = viewMatchups(a, b); }
+    else if (r === 'matchups') { const me = a === '_' ? '' : (a || store.get('maCiv')); if (me) await fiche(me); if (b && D.bySlug[b]?.fiche) await fiche(b); html = viewMatchups(a, b); }
     else if (r === 'guide') html = await viewGuide();
     else if (r === 'db') html = await viewDB(a, b);
     else if (r === 'partie') { location.replace(`#/civ/${a}/bo`); return; }
@@ -721,7 +746,7 @@ async function route() {
   const c = r === 'civ' && D.bySlug[a];
   document.title = c ? `${c.nom} · Codex AoE IV` : 'Codex AoE IV';
   const pending = sessionStorage.getItem('codex.scroll');
-  if (pending && document.getElementById(pending)) { sessionStorage.removeItem('codex.scroll'); document.getElementById(pending).scrollIntoView({ behavior: 'smooth', block: 'start' }); }
+  if (pending && document.getElementById(pending)) { sessionStorage.removeItem('codex.scroll'); const el = document.getElementById(pending); if (el.tagName === 'DETAILS') { document.querySelectorAll('details.boacc[open]').forEach(d => d !== el && d.removeAttribute('open')); el.open = true; } el.scrollIntoView({ behavior: 'smooth', block: 'start' }); }
   else window.scrollTo(0, 0);
 }
 
