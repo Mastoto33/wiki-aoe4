@@ -278,6 +278,7 @@
       "but": "eco",
       "objectif": "Jardins de méditation pour monter, Tour du Jiangnan, 2e forum vers 5:30.",
       "quand": "la partie est calme au Féodal et que tu veux la meilleure économie.",
+      "patch": null,
       "plan": [
         {
           "age": 1,
@@ -414,7 +415,9 @@
       "source": {
         "url": "https://aoe4guides.com/builds/uKhbeD49dz5DnwZYkcDD",
         "auteur": "Valdemar1902",
-        "titre": "Song 2TC (2026)"
+        "titre": "Song 2TC (2026)",
+        "saison": "Saison 12",
+        "maj": "2026-01-07"
       }
     },
     {
@@ -424,6 +427,7 @@
       "but": "agressif",
       "objectif": "Profiter d'une infanterie lourde rapide avant l'adversaire.",
       "quand": "l'adversaire est une civ patiente qui veut booster.",
+      "patch": null,
       "plan": [
         {
           "age": 2,
@@ -501,6 +505,7 @@
       "but": "chateau",
       "objectif": "Jardins de méditation à 2:30, Monastère Shaolin vers 5:15 avec les mineurs, moines Shaolin et contrôle des reliques.",
       "quand": "la partie va à l'Âge IV et que tes impôts tournent.",
+      "patch": null,
       "plan": [
         {
           "age": 3,
@@ -629,7 +634,9 @@
       "source": {
         "url": "https://aoe4guides.com/builds/axY2p0OCUpKZgZelOlux",
         "auteur": "Valdemar1902",
-        "titre": "Superfast Castle (2026)"
+        "titre": "Superfast Castle (2026)",
+        "saison": "Saison 12",
+        "maj": "2026-01-07"
       }
     }
   ]

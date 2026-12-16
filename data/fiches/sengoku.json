@@ -331,6 +331,7 @@
       "but": "defense",
       "objectif": "Une ligne de samouraïs à kanabo soignée par les moines Ikko-ikki.",
       "quand": "l'adversaire joue de l'infanterie lourde ou des éléphants.",
+      "patch": null,
       "plan": [
         {
           "age": 1,
@@ -441,6 +442,7 @@
       "but": "eco",
       "objectif": "Ouverture 3 yatai avec l'or acheté au matsuri, domaine Oda à l'Âge II, puis 2-3 camps de tir d'ashigaru à yumi.",
       "quand": "tu ne sais pas encore quoi jouer : c'est le clan le plus polyvalent.",
+      "patch": null,
       "plan": [
         {
           "age": 2,
@@ -594,7 +596,9 @@
       "source": {
         "url": "https://aoe4guides.com/builds/TP8Oqm5WWuqttETy57Ve",
         "auteur": "skiv, d'après VortiX",
-        "titre": "3 Yatai Opener into Feudal Aggression"
+        "titre": "3 Yatai Opener into Feudal Aggression",
+        "saison": "Saison 14",
+        "maj": "2026-11-24"
       }
     },
     {
@@ -604,6 +608,7 @@
       "but": "agressif",
       "objectif": "Matsuri sur le bois, 3 yatai sur la chasse, Bourg de Kōka vers 3:50, puis 2 écuries et domaine Takeda pour raider.",
       "quand": "l'adversaire est mobile ou joue de la cavalerie précoce.",
+      "patch": null,
       "plan": [
         {
           "age": 2,
@@ -757,7 +762,9 @@
       "source": {
         "url": "https://aoe4guides.com/builds/1RhBij4kaJESj1anpCIC",
         "auteur": "Valdemar1902",
-        "titre": "Sengoku Fast Daimyo (2026)"
+        "titre": "Sengoku Fast Daimyo (2026)",
+        "saison": "Saison 12",
+        "maj": "2026-02-02"
       }
     }
   ]

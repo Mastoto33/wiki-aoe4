@@ -284,6 +284,7 @@
       "but": "agressif",
       "objectif": "Harceler dès l'Âge I avec 2 Bondi, monter avec le Baugr Fort, puis raids Hirdman et Berserks soutenus par les Völur.",
       "quand": "l'adversaire démarre lentement (Chinois, Delhi, Abbassides, Maliens).",
+      "patch": null,
       "plan": [
         {
           "age": 1,
@@ -415,7 +416,9 @@
       "source": {
         "url": "https://aoe4guides.com/builds/9UNixlhUDJXE1Dzm6ZJt",
         "auteur": "Krayt, d'après Beastyqt",
-        "titre": "Vikings - Beastyqt - 1 TC Aggression"
+        "titre": "Vikings - Beastyqt - 1 TC Aggression",
+        "saison": "Saison 14",
+        "maj": "2026-10-29"
       }
     },
     {
@@ -425,6 +428,7 @@
       "but": "eco",
       "objectif": "Monter avec la Grande halle Konungr, poser le 2e forum vers 5:00 et laisser les deux forums produire des villageois gratuits.",
       "quand": "l'adversaire ne presse pas tôt : c'est le plan le plus fort du moment.",
+      "patch": null,
       "plan": [
         {
           "age": 1,
@@ -552,7 +556,9 @@
       "source": {
         "url": "https://aoe4guides.com/builds/eDD62wG5UJ5InP5OygNR",
         "auteur": "murtuk, d'après Swaggy Professor",
-        "titre": "Swaggy's 2TC Viking Starter"
+        "titre": "Swaggy's 2TC Viking Starter",
+        "saison": "Saison 13",
+        "maj": "2026-10-29"
       }
     },
     {
@@ -562,6 +568,7 @@
       "but": "tardif",
       "objectif": "Enchaîner les sagas et produire des Berserks en continu.",
       "quand": "la carte a des reliques accessibles et la partie va durer.",
+      "patch": null,
       "plan": [
         {
           "age": 2,
@@ -664,6 +671,7 @@
       "but": "chateau",
       "objectif": "Harceler avec 2 Bondi, poser un 2e forum vers 5:00, puis monter à l'Âge III avec le Château de Valdemar autour de 10:00.",
       "quand": "carte d'eau ou forte pression terrestre adverse.",
+      "patch": null,
       "plan": [
         {
           "age": 2,
@@ -788,7 +796,9 @@
       "source": {
         "url": "https://aoe4guides.com/builds/iwsk3L0UqUcRrOt4pKML",
         "auteur": "Valdemar1902",
-        "titre": "The OP 'Valdemar Castle' Strategy"
+        "titre": "The OP 'Valdemar Castle' Strategy",
+        "saison": "Saison 14",
+        "maj": "2026-10-29"
       }
     }
   ]

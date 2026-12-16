@@ -270,6 +270,7 @@
       "but": "agressif",
       "objectif": "Jeanne construit l'École de cavalerie, chevaliers royaux en continu, Jeanne niveau 3 au Féodal avec une armée.",
       "quand": "tu veux le plan le plus simple : il marche contre les civs lentes à démarrer.",
+      "patch": null,
       "plan": [
         {
           "age": 1,
@@ -421,7 +422,9 @@
       "source": {
         "url": "https://aoe4guides.com/builds/DScmlWgGVjboZFJshXSK",
         "auteur": "RMSeba13, d'après Beastyqt",
-        "titre": "Jeanne d'Arc Fast Feudal Level 3 Hero"
+        "titre": "Jeanne d'Arc Fast Feudal Level 3 Hero",
+        "saison": "Saison 6",
+        "maj": "2025-09-03"
       }
     },
     {
@@ -431,6 +434,7 @@
       "but": "eco",
       "objectif": "Profiter des technologies économiques à -35 % et de la Chambre de commerce.",
       "quand": "la carte est fermée ou l'adversaire joue défensif.",
+      "patch": null,
       "plan": [
         {
           "age": 2,
@@ -530,6 +534,7 @@
       "but": "tardif",
       "objectif": "Arriver à l'Âge IV avec Jeanne au niveau maximum.",
       "quand": "la partie s'annonce longue face à un adversaire qui se fortifie.",
+      "patch": null,
       "plan": [
         {
           "age": 3,

@@ -291,6 +291,7 @@
       ],
       "but": "eco",
       "quand": "l'adversaire est agressif : tu encaisses derrière les maisons-tours et tu grossis en sécurité.",
+      "patch": null,
       "detail": true,
       "etapes": [
         {
@@ -408,7 +409,9 @@
       "source": {
         "url": "https://aoe4guides.com/builds/csMtOxSj34hz7RldJzBs",
         "auteur": "murtuk, d'après Swaggy Professor",
-        "titre": "Swaggy's Scot Starter"
+        "titre": "Swaggy's Scot Starter",
+        "saison": "Saison 13",
+        "maj": "2026-10-29"
       }
     },
     {
@@ -439,6 +442,7 @@
       ],
       "but": "defense",
       "quand": "la carte est boisée et l'adversaire raide à cheval : chaque forêt devient un piège.",
+      "patch": null,
       "detail": true,
       "etapes": [
         {
@@ -552,6 +556,7 @@
       ],
       "but": "agressif",
       "quand": "tu veux frapper avant que l'adversaire ait fini son boom.",
+      "patch": null,
       "detail": true,
       "etapes": [
         {
@@ -680,7 +685,9 @@
       "source": {
         "url": "https://aoe4guides.com/builds/wSxw5DnqUmpt4xH0MZta",
         "auteur": "daltor, d'après Beastyqt",
-        "titre": "Beasty build"
+        "titre": "Beasty build",
+        "saison": "Saison 14",
+        "maj": "2026-10-29"
       }
     }
   ]

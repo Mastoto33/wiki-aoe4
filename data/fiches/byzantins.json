@@ -277,6 +277,7 @@
       "but": "eco",
       "objectif": "3 citernes reliées par aqueduc, Grand vignoble vers 3:00, limitanei, puis archers longs mercenaires et Tour de la Corne d'or.",
       "quand": "la carte est calme et riche en baies.",
+      "patch": null,
       "plan": [
         {
           "age": 1,
@@ -443,7 +444,9 @@
       "source": {
         "url": "https://aoe4guides.com/builds/dbmBFjUqxyRYFSWCVHXH",
         "auteur": "Valdemar1902",
-        "titre": "Grand Winery 3 Stone Opener"
+        "titre": "Grand Winery 3 Stone Opener",
+        "saison": "Saison 13",
+        "maj": "2026-08-18"
       }
     },
     {
@@ -453,6 +456,7 @@
       "but": "agressif",
       "objectif": "Pression cavalerie avec la capacité Triomphe.",
       "quand": "l'adversaire joue lent ou à l'infanterie légère.",
+      "patch": null,
       "plan": [
         {
           "age": 2,
@@ -575,6 +579,7 @@
       "but": "tardif",
       "objectif": "Base solide en Praesidium, puis écraser avec cheirosiphons et siège mercenaire.",
       "quand": "la partie s'annonce longue.",
+      "patch": null,
       "plan": [
         {
           "age": 2,

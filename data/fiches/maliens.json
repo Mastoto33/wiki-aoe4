@@ -281,6 +281,7 @@
       "but": "eco",
       "objectif": "Mine à ciel ouvert entourée de maisons dès le début, Carrière de Mansa, puis boom au bétail avec donsos et lanceurs de javelot.",
       "quand": "la carte est calme.",
+      "patch": null,
       "plan": [
         {
           "age": 1,
@@ -427,7 +428,9 @@
       "source": {
         "url": "https://aoe4guides.com/builds/0DSW4iLRlv22BXBjlirM",
         "auteur": "Valdemar1902",
-        "titre": "Fast Pit Mine Into Cows (2026)"
+        "titre": "Fast Pit Mine Into Cows (2026)",
+        "saison": "Saison 12",
+        "maj": "2025-12-23"
       }
     },
     {
@@ -437,6 +440,7 @@
       "but": "agressif",
       "objectif": "Harceler l'économie adverse avec des guerrières furtives financées par l'or.",
       "quand": "l'adversaire disperse ses villageois.",
+      "patch": null,
       "plan": [
         {
           "age": 2,
@@ -532,6 +536,7 @@
       "but": "defense",
       "objectif": "Tenir le début, puis sortir exactement l'armée qui contre celle d'en face.",
       "quand": "l'adversaire est agressif ou imprévisible.",
+      "patch": null,
       "plan": [
         {
           "age": 2,

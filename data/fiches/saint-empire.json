@@ -266,6 +266,7 @@
       "but": "eco",
       "objectif": "Chapelle d'Aix-la-Chapelle, fermes tôt, Cathédrale de Regnitz vers 6:20, puis chevaliers pour sécuriser les reliques.",
       "quand": "la carte a des reliques accessibles et l'adversaire ne presse pas fort au Féodal.",
+      "patch": null,
       "plan": [
         {
           "age": 1,
@@ -416,7 +417,9 @@
       "source": {
         "url": "https://aoe4guides.com/builds/KHFPSUZVPY3RVIf8WeGY",
         "auteur": "Valdemar1902",
-        "titre": "HRE Fast Castle / IMP"
+        "titre": "HRE Fast Castle / IMP",
+        "saison": "Saison 9",
+        "maj": "2024-12-30"
       }
     },
     {
@@ -426,6 +429,7 @@
       "but": "agressif",
       "objectif": "Palais de Meinwerk dès 2:10 pour les améliorations à moitié prix, lanciers, hommes d'armes et archers, puis Palais du Burgrave à l'Âge III.",
       "quand": "il n'y a pas de reliques faciles, ou l'adversaire boome derrière des défenses.",
+      "patch": null,
       "plan": [
         {
           "age": 2,
@@ -531,7 +535,9 @@
       "source": {
         "url": "https://aoe4guides.com/builds/PZycr2KliA5cvZCB5gWI",
         "auteur": "Valdemar1902",
-        "titre": "HRE Feudal Aggro Into Castle (2026)"
+        "titre": "HRE Feudal Aggro Into Castle (2026)",
+        "saison": "Saison 12",
+        "maj": "2026-03-03"
       }
     },
     {
@@ -541,6 +547,7 @@
       "but": "tardif",
       "objectif": "Jouer la fin de partie avec une économie de reliques et le Palais de Souabe.",
       "quand": "la carte est calme et la partie va durer.",
+      "patch": null,
       "plan": [
         {
           "age": 2,

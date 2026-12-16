@@ -413,10 +413,13 @@
       ],
       "but": "chateau",
       "quand": "l'adversaire attaque au Féodal (Français, Anglais, Rus') : tu tiens avec peu d'unités, puis tu frappes plus fort à l'Âge III.",
+      "patch": null,
       "source": {
         "url": "https://aoe4guides.com/builds/yeDbJIwrrgHzUdJJb7gi",
         "auteur": "Valdemar1902",
-        "titre": "Fast Castle (2026)"
+        "titre": "Fast Castle (2026)",
+        "saison": "Saison 12",
+        "maj": "2025-12-28"
       }
     },
     {
@@ -450,6 +453,7 @@
       ],
       "but": "eco",
       "quand": "tu apprends la civ, ou tu joues une carte fermée où personne n'attaque tôt.",
+      "patch": null,
       "detail": true,
       "etapes": [
         {
@@ -592,7 +596,9 @@
       "source": {
         "url": "https://aoe4guides.com/builds/2v8gwhfalAINzo8Datcu",
         "auteur": "megamind, d'après BeastyqtSC2",
-        "titre": "Japanese 2 TC (BeastyqtSC2)"
+        "titre": "Japanese 2 TC (BeastyqtSC2)",
+        "saison": "Saison 6",
+        "maj": "2024-03-24"
       }
     },
     {
@@ -617,6 +623,7 @@
       ],
       "but": "agressif",
       "quand": "l'adversaire est lent à démarrer ou part sur un gros boom.",
+      "patch": null,
       "detail": true,
       "etapes": [
         {
@@ -742,7 +749,9 @@
       "source": {
         "url": "https://aoe4guides.com/builds/GCCKUzy9o8JOXhXiFUKU",
         "auteur": "Valdemar1902",
-        "titre": "Feudal Rush (Onna Bugeisha)"
+        "titre": "Feudal Rush (Onna Bugeisha)",
+        "saison": "Saison 6",
+        "maj": "2024-03-24"
       }
     },
     {
@@ -767,6 +776,7 @@
       ],
       "but": "tardif",
       "quand": "la partie s'annonce longue face à un adversaire défensif.",
+      "patch": null,
       "detail": true,
       "etapes": [
         {

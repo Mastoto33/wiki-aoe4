@@ -436,10 +436,13 @@
       ],
       "but": "agressif",
       "quand": "tu veux ta valeur sûre : ça marche contre presque tout le monde, surtout les civs lentes à démarrer (Chinois, Delhi, Abbassides).",
+      "patch": null,
       "source": {
         "url": "https://aoe4guides.com/builds/vxATWKUMaqURCTW5ERJW",
         "auteur": "MicroMindGG, d'après Swaggy Professor",
-        "titre": "French Knight Rush (Feudal Royal Knights)"
+        "titre": "French Knight Rush (Feudal Royal Knights)",
+        "saison": "Saison 13",
+        "maj": "2026-10-25"
       }
     },
     {
@@ -465,6 +468,7 @@
       ],
       "but": "eco",
       "quand": "l'adversaire se défend bien (lanciers, tours) : tu gardes un peu de pression pendant que ton économie prend de l'avance.",
+      "patch": null,
       "detail": true,
       "etapes": [
         {
@@ -616,7 +620,9 @@
       "source": {
         "url": "https://aoe4guides.com/builds/CPwvVGI3cmJaLs1PPtTR",
         "auteur": "Moeshken, d'après Beastyqt",
-        "titre": "French 2TC Boom (Masterclass III, juillet 2026)"
+        "titre": "French 2TC Boom (Masterclass III, juillet 2026)",
+        "saison": "Saison 13",
+        "maj": "2026-09-15"
       }
     },
     {
@@ -648,6 +654,7 @@
       ],
       "but": "tardif",
       "quand": "tu joues en équipe ou sur une carte fermée, et la partie va durer.",
+      "patch": null,
       "detail": true,
       "etapes": [
         {

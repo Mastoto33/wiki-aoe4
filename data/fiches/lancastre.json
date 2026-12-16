@@ -279,6 +279,7 @@
       "but": "eco",
       "objectif": "Château de Lancastre sur l'or et le bois, un manoir sur l'or et les moutons, puis 2e forum sur la pierre et Âge III vers 8:30.",
       "quand": "la carte est fermée ou l'adversaire joue lentement : c'est le plan de base de la civ.",
+      "patch": null,
       "plan": [
         {
           "age": 1,
@@ -409,7 +410,9 @@
       "source": {
         "url": "https://aoe4guides.com/builds/rXGNCeikXFWoOQtpWThQ",
         "auteur": "JampiX, d'après Swaggy Professor",
-        "titre": "Lancaster 2 TC boom"
+        "titre": "Lancaster 2 TC boom",
+        "saison": "Saison 13",
+        "maj": "2026-08-25"
       }
     },
     {
@@ -419,6 +422,7 @@
       "but": "agressif",
       "objectif": "Abbaye des rois à 1:55, un manoir sur le bois, seigneurs de Lancastre et hobelars, plongée vers 8:00.",
       "quand": "l'adversaire joue de l'infanterie légère ou tarde à se défendre.",
+      "patch": null,
       "plan": [
         {
           "age": 2,
@@ -568,7 +572,9 @@
       "source": {
         "url": "https://aoe4guides.com/builds/Eo8W4KQJxYpLph1M1Ygx",
         "auteur": "Valdemar1902",
-        "titre": "1 Manor Lords Timing (2026)"
+        "titre": "1 Manor Lords Timing (2026)",
+        "saison": "Saison 12",
+        "maj": "2026-01-18"
       }
     },
     {
@@ -578,6 +584,7 @@
       "but": "tardif",
       "objectif": "Empiler les donjons pour une infanterie lourde gratuite et renforcée.",
       "quand": "la partie s'installe et que tu tiens déjà le centre de la carte.",
+      "patch": null,
       "plan": [
         {
           "age": 3,

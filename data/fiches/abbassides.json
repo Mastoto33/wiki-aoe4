@@ -271,6 +271,7 @@
       "but": "eco",
       "objectif": "Aile économique à 2:10, 4 sur la pierre, 2e forum sur le bois vers 4:50, puis Féodal ou château rapide.",
       "quand": "la carte est calme.",
+      "patch": null,
       "plan": [
         {
           "age": 1,
@@ -412,7 +413,9 @@
       "source": {
         "url": "https://aoe4guides.com/builds/q7ShhrWaVgMCyDjPQX9F",
         "auteur": "Valdemar1902",
-        "titre": "Eco Wing 2TC (2026)"
+        "titre": "Eco Wing 2TC (2026)",
+        "saison": "Saison 12",
+        "maj": "2025-12-30"
       }
     },
     {
@@ -422,6 +425,7 @@
       "but": "agressif",
       "objectif": "Aile militaire à 2:15, cavaliers en continu depuis l'écurie, puis 2e forum vers 6:00 sur la pierre ramassée.",
       "quand": "l'adversaire part sur un boom.",
+      "patch": null,
       "plan": [
         {
           "age": 1,
@@ -573,7 +577,9 @@
       "source": {
         "url": "https://aoe4guides.com/builds/7NhTCEH8cuzlYchz9g7O",
         "auteur": "Valdemar1902",
-        "titre": "Miliwing Stable 2TC (2026)"
+        "titre": "Miliwing Stable 2TC (2026)",
+        "saison": "Saison 12",
+        "maj": "2025-12-30"
       }
     },
     {
@@ -583,6 +589,7 @@
       "but": "defense",
       "objectif": "Neutraliser une civ de cavalerie lourde.",
       "quand": "tu affrontes Français, Rus', Templiers ou Jeanne d'Arc.",
+      "patch": null,
       "plan": [
         {
           "age": 2,

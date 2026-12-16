@@ -287,6 +287,7 @@
       "but": "agressif",
       "objectif": "École militaire à 0:30, Minarets jumeaux pour monter, sipahis depuis l'écurie et 2e école vers 5:20.",
       "quand": "tu veux garder l'initiative sans sacrifier l'économie.",
+      "patch": null,
       "plan": [
         {
           "age": 1,
@@ -431,7 +432,9 @@
       "source": {
         "url": "https://aoe4guides.com/builds/V125Ljbch5hAHFBNTg7F",
         "auteur": "Valdemar1902",
-        "titre": "Ottomans (2026)"
+        "titre": "Ottomans (2026)",
+        "saison": "Saison 12",
+        "maj": "2026-03-24"
       }
     },
     {
@@ -441,6 +444,7 @@
       "but": "eco",
       "objectif": "École militaire de lanciers tôt, Réseau commercial Sultanhani, sipahis, puis marchands et Palais impérial d'Istanbul.",
       "quand": "la carte est calme.",
+      "patch": null,
       "plan": [
         {
           "age": 2,
@@ -570,7 +574,9 @@
       "source": {
         "url": "https://aoe4guides.com/builds/YzmsZAlYeuZDEq4XoCcD",
         "auteur": "Valdemar1902",
-        "titre": "Military School Feudal Standard Build (S9)"
+        "titre": "Military School Feudal Standard Build (S9)",
+        "saison": "Saison 9",
+        "maj": "2025-02-05"
       }
     },
     {
@@ -580,6 +586,7 @@
       "but": "tardif",
       "objectif": "Tenir le début, puis écraser avec le siège gratuit et la grande bombarde.",
       "quand": "la partie s'annonce longue.",
+      "patch": null,
       "plan": [
         {
           "age": 2,

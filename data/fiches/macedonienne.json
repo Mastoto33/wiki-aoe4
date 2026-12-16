@@ -282,6 +282,7 @@
       "but": "agressif",
       "objectif": "Camp de guerre varègue tôt, Hippodrome impérial vers 2:20, cavaliers pour harceler, puis Tour de la Corne d'or avec les mineurs.",
       "quand": "l'adversaire démarre lentement ou joue des archers au Féodal.",
+      "patch": null,
       "plan": [
         {
           "age": 1,
@@ -364,7 +365,9 @@
       "source": {
         "url": "https://aoe4guides.com/builds/ERCgHHDK6yRyxPPJcdBN",
         "auteur": "siberian_wolf, d'après Beastyqt",
-        "titre": "S13 Beasty Feudal Pressure / Castle Rush"
+        "titre": "S13 Beasty Feudal Pressure / Castle Rush",
+        "saison": "Saison 13",
+        "maj": "2026-07-12"
       }
     },
     {
@@ -374,6 +377,7 @@
       "but": "agressif",
       "objectif": "Cerfs dès le départ, Hippodrome impérial vers 2:45, cavaliers et forteresse varègue, puis Âge III vers 9-10 min.",
       "quand": "la carte est ouverte et que l'éco adverse est exposée.",
+      "patch": null,
       "plan": [
         {
           "age": 2,
@@ -503,7 +507,9 @@
       "source": {
         "url": "https://aoe4guides.com/builds/HuzXbYxxy3LMgjhXA9n0",
         "auteur": "Valdemar1902",
-        "titre": "Hippodrome Aggro Into Age 3 Timing (2026)"
+        "titre": "Hippodrome Aggro Into Age 3 Timing (2026)",
+        "saison": "Saison 12",
+        "maj": "2026-02-13"
       }
     },
     {
@@ -513,6 +519,7 @@
       "but": "tardif",
       "objectif": "Six niveaux d'amélioration et une armée payée en argent.",
       "quand": "tu tiens plusieurs gisements et que la partie s'allonge.",
+      "patch": null,
       "plan": [
         {
           "age": 3,

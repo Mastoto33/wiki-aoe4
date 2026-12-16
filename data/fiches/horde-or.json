@@ -252,6 +252,7 @@
       "but": "agressif",
       "objectif": "Ovoo puis Tente dorée, passage à 2:50, Khan, torguuds et kheshigs dès 4:40 pour harceler.",
       "quand": "l'adversaire démarre lentement (Delhi, Chinois, Abbassides).",
+      "patch": null,
       "plan": [
         {
           "age": 1,
@@ -404,7 +405,9 @@
       "source": {
         "url": "https://aoe4guides.com/builds/InVCf1SztRCvgzi1gEFf",
         "auteur": "Valdemar1902",
-        "titre": "(2026) Fast Keshik + Torguuds"
+        "titre": "(2026) Fast Keshik + Torguuds",
+        "saison": "Saison 12",
+        "maj": "2026-03-04"
       }
     },
     {
@@ -414,6 +417,7 @@
       "but": "eco",
       "objectif": "Monter une économie solide avant la grosse armée.",
       "quand": "l'adversaire se défend bien tôt et que tu veux le dépasser en économie.",
+      "patch": null,
       "plan": [
         {
           "age": 1,
@@ -513,6 +517,7 @@
       "but": "tardif",
       "objectif": "Submerger par le nombre.",
       "quand": "ta production tourne à plein et que la partie s'allonge.",
+      "patch": null,
       "plan": [
         {
           "age": 3,

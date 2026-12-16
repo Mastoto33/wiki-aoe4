@@ -277,6 +277,7 @@
       "but": "agressif",
       "objectif": "Dôme de la foi à 2:05, éléphants soigneurs dès l'Âge II avec lanciers et archers, puis attaque agressive soutenue par la forge.",
       "quand": "l'adversaire joue des archers ou laisse son économie exposée.",
+      "patch": null,
       "plan": [
         {
           "age": 1,
@@ -406,7 +407,9 @@
       "source": {
         "url": "https://aoe4guides.com/builds/GKdD2xU1gY5TCchyPzK0",
         "auteur": "Valdemar1902",
-        "titre": "1TC Healer Ele Aggro (2026)"
+        "titre": "1TC Healer Ele Aggro (2026)",
+        "saison": "Saison 12",
+        "maj": "2026-03-29"
       }
     },
     {
@@ -416,6 +419,7 @@
       "but": "eco",
       "objectif": "Éléphants de trait sur les baies et les moutons, Dôme de la foi à 2:05, fort Tughlaqabad vers 4:30 et 2e forum vers 5:15.",
       "quand": "la carte est calme et que tu as de la pierre à portée.",
+      "patch": null,
       "plan": [
         {
           "age": 2,
@@ -551,7 +555,9 @@
       "source": {
         "url": "https://aoe4guides.com/builds/xpvxxr73hj7CwnbqB5AK",
         "auteur": "Valdemar1902",
-        "titre": "Fast 2TC + Tughlaq Fort Build (2026)"
+        "titre": "Fast 2TC + Tughlaq Fort Build (2026)",
+        "saison": "Saison 12",
+        "maj": "2026-03-29"
       }
     },
     {
@@ -561,6 +567,7 @@
       "but": "tardif",
       "objectif": "Une armée d'éléphants complète et soignée.",
       "quand": "la partie s'allonge et que ton économie tient la nourriture et l'or.",
+      "patch": null,
       "plan": [
         {
           "age": 3,

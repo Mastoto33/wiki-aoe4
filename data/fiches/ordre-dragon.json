@@ -272,6 +272,7 @@
       "but": "chateau",
       "objectif": "Chapelle d'Aix-la-Chapelle à 2:55, cavaliers dorés, Cathédrale de Regnitz vers 7:00 puis prélats sur les reliques.",
       "quand": "l'adversaire n'attaque pas fort au Féodal : c'est le plan le plus naturel de la civ.",
+      "patch": null,
       "plan": [
         {
           "age": 1,
@@ -397,7 +398,9 @@
       "source": {
         "url": "https://aoe4guides.com/builds/Osr0kBDqupiejJsGQcFy",
         "auteur": "Valdemar1902",
-        "titre": "Fast Castle (2026)"
+        "titre": "Fast Castle (2026)",
+        "saison": "Saison 12",
+        "maj": "2025-12-21"
       }
     },
     {
@@ -407,6 +410,7 @@
       "but": "agressif",
       "objectif": "Gagner les premiers combats avec peu d'unités.",
       "quand": "l'adversaire joue de l'infanterie légère ou des archers au Féodal.",
+      "patch": null,
       "plan": [
         {
           "age": 2,
@@ -485,6 +489,7 @@
       "but": "chateau",
       "objectif": "Chapelle d'Aix-la-Chapelle, Âge III vers 6:20 avec le Palais du Burgrave, lanciers et arbalétriers dorés.",
       "quand": "la partie s'installe et que tes reliques financent l'armée.",
+      "patch": null,
       "plan": [
         {
           "age": 3,
@@ -602,7 +607,9 @@
       "source": {
         "url": "https://aoe4guides.com/builds/PjXOpx0TZPfmxV9zY546",
         "auteur": "murtuk, d'après Vortix",
-        "titre": "Vortix's Fast Burgrave"
+        "titre": "Vortix's Fast Burgrave",
+        "saison": "Saison 13",
+        "maj": "2026-08-06"
       }
     }
   ]

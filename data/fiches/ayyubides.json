@@ -295,6 +295,7 @@
       "but": "eco",
       "objectif": "Prendre de l'avance en villageois.",
       "quand": "l'adversaire n'attaque pas au Féodal : villageois gratuits, puis tu choisis.",
+      "patch": null,
       "plan": [
         {
           "age": 1,
@@ -416,6 +417,7 @@
       "but": "agressif",
       "objectif": "Une pression continue sans dépenser.",
       "quand": "l'adversaire joue lent ou que tu dois défendre tôt.",
+      "patch": null,
       "plan": [
         {
           "age": 2,
@@ -509,6 +511,7 @@
       "but": "chateau",
       "objectif": "Aile militaire Renforts pour les pillards du désert, puis Âge III vers 6:20 avec l'aile Croissance, derviches sur les reliques et archers-lanciers à chameau.",
       "quand": "la partie s'allonge et que ta base est compacte.",
+      "patch": null,
       "plan": [
         {
           "age": 3,
@@ -665,7 +668,9 @@
       "source": {
         "url": "https://aoe4guides.com/builds/zhLqmRvLHXcdL4pegLmW",
         "auteur": "Valdemar1902",
-        "titre": "Fast Castle Ayyubids Guide"
+        "titre": "Fast Castle Ayyubids Guide",
+        "saison": "Saison 7",
+        "maj": "2024-04-11"
       }
     }
   ]

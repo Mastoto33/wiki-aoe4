@@ -286,6 +286,7 @@
       "but": "agressif",
       "objectif": "Âge II avec la Salle du conseil, archers longs et lanciers en continu, puis béliers vers 11 min ou pression avec fermes.",
       "quand": "tu débutes, ou contre une civ lente à démarrer (Delhi, Chinois, Abbassides).",
+      "patch": null,
       "plan": [
         {
           "age": 1,
@@ -433,7 +434,9 @@
       "source": {
         "url": "https://aoe4guides.com/builds/oyUm3JIGLMqp2rxP34Qi",
         "auteur": "Valdemar1902",
-        "titre": "Longbow Rush Standard"
+        "titre": "Longbow Rush Standard",
+        "saison": "Saison 9",
+        "maj": "2024-12-30"
       }
     },
     {
@@ -443,6 +446,7 @@
       "but": "eco",
       "objectif": "Abbaye des rois, 2e forum vers 6:00, puis Tour blanche vers 9:00 et monastère pour les reliques.",
       "quand": "la carte est fermée ou l'adversaire joue lui-même l'économie.",
+      "patch": null,
       "plan": [
         {
           "age": 2,
@@ -576,7 +580,9 @@
       "source": {
         "url": "https://aoe4guides.com/builds/ZucKx4RGJveHStNgNuxG",
         "auteur": "Valdemar1902",
-        "titre": "2TC White Tower (2026)"
+        "titre": "2TC White Tower (2026)",
+        "saison": "Saison 12",
+        "maj": "2025-12-19"
       }
     },
     {
@@ -586,6 +592,7 @@
       "but": "tardif",
       "objectif": "Avancer en construisant, pour que chaque combat se déroule sous le Réseau de châteaux.",
       "quand": "la partie s'allonge contre une civ défensive ou à artillerie.",
+      "patch": null,
       "plan": [
         {
           "age": 3,

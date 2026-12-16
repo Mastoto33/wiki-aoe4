@@ -203,7 +203,7 @@ function viewCivLight(c, db) {
 const lvl = n => `<span class="pill">${['', 'Débutant', 'Intermédiaire', 'Avancé'][n]}</span>`;
 function boCard(c, b) {
   return `<a class="card bocard" href="#/bo/${c.slug}" data-scroll="bo-${b.id}">
-    <div style="display:flex;gap:6px;align-items:center;flex-wrap:wrap">${butTag(b)}${lvl(b.niveau)}${b.detail ? '<span class="pill acc">Pas à pas</span>' : ''}${b.source ? '<span class="pill srcp">Source aoe4guides</span>' : ''}</div>
+    <div style="display:flex;gap:6px;align-items:center;flex-wrap:wrap">${butTag(b)}${lvl(b.niveau)}${b.detail ? '<span class="pill acc">Pas à pas</span>' : ''}${boFresh(b)}</div>
     <h3>${esc(b.nom)}</h3><p>${esc(b.objectif)}</p>
     ${b.quand ? `<p class="quand"><b>À jouer si</b> ${esc(b.quand)}</p>` : ''}</a>`;
 }
@@ -218,7 +218,7 @@ function boDetail(c, b, head = true) {
     });
     html += '</div>';
     if (b.conseils?.length) html += `<div class="callout" style="margin-top:12px"><b>À savoir</b><ul style="margin:6px 0 0;padding-left:18px">${b.conseils.map(x => `<li>${esc(x)}</li>`).join('')}</ul></div>`;
-    if (b.source) html += `<p class="bosrc">${icon('ext')}D'après « ${esc(b.source.titre)} » (${esc(b.source.auteur)}) sur <a href="${esc(b.source.url)}" target="_blank" rel="noopener">aoe4guides.com ↗</a>, adapté et traduit.</p>`;
+    if (b.source) html += `<p class="bosrc">${icon('ext')}D'après « ${esc(b.source.titre)} » (${esc(b.source.auteur)}) sur <a href="${esc(b.source.url)}" target="_blank" rel="noopener">aoe4guides.com ↗</a>, adapté et traduit${b.source.maj ? `. Source mise à jour le ${fmtDate(b.source.maj)} (${esc(b.source.saison)})` : ''}${boOld(b) ? ' : elle a plus d’un an, les timings peuvent avoir bougé depuis' : ''}.</p>`;
   } else {
     html += `<div class="card plan">${b.plan.map(p => `<div class="age"><b>${AGE_SHORT[p.age]}</b><ul>${p.items.map(i => `<li>${(ic => ic ? `<span class="sics">${ic}</span>` : '')(gameIcons(c.slug, i, 2))}${esc(i)}</li>`).join('')}</ul></div>`).join('')}</div>`;
   }
@@ -254,7 +254,7 @@ async function viewBO(x, y) {
     <a class="btn sm" href="#/civ/${civ.slug}">Fiche complète →</a></div></div>
   <div class="buts mini">${Object.entries(BUTS).filter(([k]) => has.has(k)).map(([k, [l, i]]) => `<a class="butc but-${k} ${but === k ? 'on' : ''}" href="#/bo/${civ.slug}${but === k ? '' : '/' + k}">${icon(i)}<b>${l}</b><span>${f.bo.filter(b => b.but === k).length} build${f.bo.filter(b => b.but === k).length > 1 ? 's' : ''}</span></a>`).join('')}</div>
   <div class="bolist">${list.map((b, i) => `<details class="boacc" ${i === 0 ? 'open' : ''} id="bo-${b.id}"><summary>
-      <div class="bs-l">${butTag(b)}${lvl(b.niveau)}${b.detail ? '<span class="pill acc">Pas à pas</span>' : ''}${b.source ? '<span class="pill srcp">Source aoe4guides</span>' : ''}</div>
+      <div class="bs-l">${butTag(b)}${lvl(b.niveau)}${b.detail ? '<span class="pill acc">Pas à pas</span>' : ''}${boFresh(b)}</div>
       <h3>${esc(b.nom)}</h3><p>${esc(b.objectif)}</p>${b.quand ? `<p class="quand"><b>À jouer si</b> ${esc(b.quand)}</p>` : ''}<span class="chev">${icon('down')}</span></summary>
       <div class="boin">${boDetail(civ, b, false)}</div></details>`).join('')}</div>
   <div class="sec-title"><h2>Autre civ</h2></div>
@@ -269,6 +269,14 @@ const muBO = (me, ev) => { const f = D.fiches[me]; if (!f) return null;
   const pref = ev === '+' ? ['agressif', 'chateau', 'eco'] : ev === '-' ? ['defense', 'chateau', 'eco', 'tardif'] : ['eco', 'chateau', 'agressif'];
   for (const k of pref) { const b = f.bo.find(x => x.but === k); if (b) return b; } return f.bo[0]; };
 const doDont = (jouer, eviter, cls = '') => `<div class="dd ${cls}"><div class="do"><span class="ddl">${icon('check')}Joue</span><p>${esc(jouer)}</p></div><div class="dont"><span class="ddl">${icon('x')}Évite</span><p>${esc(eviter)}</p></div></div>`;
+/* fraîcheur d'un build : vérifié au patch en cours, source récente, ou à revérifier */
+const curPatch = () => (D.meta?.patch?.nom || '').replace(/^Patch\s*/, '');
+const boOld = b => !!(b.source?.maj && D.meta?.patch?.date && (new Date(D.meta.patch.date) - new Date(b.source.maj)) / 864e5 > 365);
+function boFresh(b) {
+  if (b.patch && b.patch === curPatch()) return `<span class="pill srcp">Vérifié patch ${esc(b.patch)}</span>`;
+  if (b.source) return boOld(b) ? `<span class="pill oldp" title="Source mise à jour le ${esc(fmtDate(b.source.maj))}">Source ${b.source.maj.slice(0, 4)}, à revérifier</span>` : '<span class="pill srcp">Source aoe4guides</span>';
+  return '<span class="pill oldp" title="Pas encore comparé à un build de référence sur le patch en cours">À vérifier</span>';
+}
 function viewMatchups(me, them) {
   const all = D.civs;
   me = me === '_' ? '' : (me || store.get('maCiv') || '');

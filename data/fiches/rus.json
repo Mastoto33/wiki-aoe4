@@ -275,6 +275,7 @@
       "but": "agressif",
       "objectif": "Porte dorée pour l'or des tickets, éclaireurs pro, puis chevaliers et archers en continu pour une poussée vers 11 min.",
       "quand": "l'adversaire joue de l'infanterie lente ou ouvre sur un boom.",
+      "patch": null,
       "plan": [
         {
           "age": 1,
@@ -425,7 +426,9 @@
       "source": {
         "url": "https://aoe4guides.com/builds/oThd30ZpTFKaKIXsbqI8",
         "auteur": "Valdemar1902",
-        "titre": "Rus Feudal Aggression (S10)"
+        "titre": "Rus Feudal Aggression (S10)",
+        "saison": "Saison 10",
+        "maj": "2025-06-10"
       }
     },
     {
@@ -435,6 +438,7 @@
       "but": "eco",
       "objectif": "2-3 éclaireurs depuis les cabanes pour la prime, Kremlin sur les cerfs, 2e forum vers 6:00, puis Haute maison de commerce ou Abbaye de la Trinité.",
       "quand": "la carte est riche en animaux et en forêts.",
+      "patch": null,
       "plan": [
         {
           "age": 1,
@@ -585,7 +589,9 @@
       "source": {
         "url": "https://aoe4guides.com/builds/1tfWsW7TmU88pmBMndSo",
         "auteur": "Munchy",
-        "titre": "Standard Rus 2TC"
+        "titre": "Standard Rus 2TC",
+        "saison": "Saison 13",
+        "maj": "2026-08-07"
       }
     },
     {
@@ -595,6 +601,7 @@
       "but": "tardif",
       "objectif": "Construire le milieu de partie autour de la Bénédiction du saint.",
       "quand": "la partie s'installe et la carte a des reliques.",
+      "patch": null,
       "plan": [
         {
           "age": 2,

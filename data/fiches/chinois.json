@@ -282,6 +282,7 @@
       "but": "eco",
       "objectif": "Lancer vite la dynastie Song puis un second forum pour une avance économique massive.",
       "quand": "l'adversaire ne montre pas d'agression précoce.",
+      "patch": null,
       "plan": [
         {
           "age": 1,
@@ -419,6 +420,7 @@
       "but": "chateau",
       "objectif": "Atteindre vite l'Âge III pour sortir un siège renforcé.",
       "quand": "la carte est fermée ou l'adversaire défensif.",
+      "patch": null,
       "plan": [
         {
           "age": 2,
@@ -527,6 +529,7 @@
       "but": "agressif",
       "objectif": "Académie impériale rapide, 4 fonctionnaires qui collectent l'impôt, puis production selon l'adversaire et éclaireurs pro pour les cerfs.",
       "quand": "l'adversaire joue des unités légères ou boome.",
+      "patch": null,
       "plan": [
         {
           "age": 2,
@@ -655,7 +658,9 @@
       "source": {
         "url": "https://aoe4guides.com/builds/gzZ29Jf9aytL113LZOEm",
         "auteur": "Valdemar1902",
-        "titre": "Fast Aggro Tax Build (2026)"
+        "titre": "Fast Aggro Tax Build (2026)",
+        "saison": "Saison 12",
+        "maj": "2026-01-12"
       }
     }
   ]

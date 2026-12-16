@@ -275,6 +275,7 @@
       "but": "eco",
       "objectif": "Ouverture standard Tour de la victoire, érudits sur les lieux sacrés, puis Féodal ou Âge III avec l'Enceinte du défenseur.",
       "quand": "la carte a des lieux sacrés accessibles.",
+      "patch": null,
       "plan": [
         {
           "age": 1,
@@ -419,7 +420,9 @@
       "source": {
         "url": "https://aoe4guides.com/builds/cuoaFU7jsHTcEfw46e27",
         "auteur": "Valdemar1902",
-        "titre": "Standard ToV Delhi Opener"
+        "titre": "Standard ToV Delhi Opener",
+        "saison": "Saison 5",
+        "maj": "2024-03-24"
       }
     },
     {
@@ -429,6 +432,7 @@
       "but": "agressif",
       "objectif": "Dôme de la foi sur les baies, Ghazi en continu depuis l'écurie dès 4:15, puis Âge III avec éléphants de guerre une fois 2 hardes de cerfs sécurisées.",
       "quand": "l'adversaire part sur un boom.",
+      "patch": null,
       "plan": [
         {
           "age": 2,
@@ -552,7 +556,9 @@
       "source": {
         "url": "https://aoe4guides.com/builds/S3FUuhz7WEB8VYUL5qPb",
         "auteur": "Valdemar1902",
-        "titre": "Delhi Fast Ghazi into Age 3 (2026)"
+        "titre": "Delhi Fast Ghazi into Age 3 (2026)",
+        "saison": "Saison 12",
+        "maj": "2026-02-19"
       }
     },
     {
@@ -562,6 +568,7 @@
       "but": "tardif",
       "objectif": "Tenir, tout rechercher gratuitement, puis écraser avec les éléphants.",
       "quand": "la partie s'annonce longue.",
+      "patch": null,
       "plan": [
         {
           "age": 3,

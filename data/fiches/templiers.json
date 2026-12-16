@@ -317,6 +317,7 @@
       "but": "agressif",
       "objectif": "Commanderie dès l'Âge II, Passage sécurisé, lanciers et archers avec quelques chevaliers, puis frères templiers à l'Âge III.",
       "quand": "l'adversaire est lent ou joue beaucoup de tireurs au Féodal.",
+      "patch": null,
       "plan": [
         {
           "age": 1,
@@ -441,7 +442,9 @@
       "source": {
         "url": "https://aoe4guides.com/builds/hxkP89iAWXrbpJJgkIxp",
         "auteur": "Spoonman",
-        "titre": "1TC Agression"
+        "titre": "1TC Agression",
+        "saison": "Saison 13",
+        "maj": "2026-10-03"
       }
     },
     {
@@ -451,6 +454,7 @@
       "but": "eco",
       "objectif": "Âge II avec les Chevaliers hospitaliers à 2:20, 6 au bois et 6 à la pierre, 2e forum vers 4:30.",
       "quand": "l'adversaire est agressif ou défensif et que les sites sacrés sont proches.",
+      "patch": null,
       "plan": [
         {
           "age": 2,
@@ -555,7 +559,9 @@
       "source": {
         "url": "https://aoe4guides.com/builds/ragP5grVn0xaWCinXA9L",
         "auteur": "Valdemar1902",
-        "titre": "(2026) Templar 2TC"
+        "titre": "(2026) Templar 2TC",
+        "saison": "Saison 12",
+        "maj": "2026-03-19"
       }
     },
     {
@@ -565,6 +571,7 @@
       "but": "tardif",
       "objectif": "Compenser l'absence de poudre en fin de partie.",
       "quand": "la partie va à l'Âge IV face à une civ qui se fortifie.",
+      "patch": null,
       "plan": [
         {
           "age": 4,

@@ -287,6 +287,7 @@
       "but": "agressif",
       "objectif": "Ovoo dès le départ, passage à 2:35 avec l'Arbre d'argent ou les Pierres à cerf, 2 kheshigs immédiats puis archers et commerce.",
       "quand": "l'adversaire part sur un boom ou une économie lente.",
+      "patch": null,
       "plan": [
         {
           "age": 1,
@@ -418,7 +419,9 @@
       "source": {
         "url": "https://aoe4guides.com/builds/rFzvQhcpWLGIfxkA740u",
         "auteur": "Valdemar1902",
-        "titre": "4:30 Feudal Rush Mongol"
+        "titre": "4:30 Feudal Rush Mongol",
+        "saison": "Saison 5",
+        "maj": "2024-03-24"
       }
     },
     {
@@ -428,6 +431,7 @@
       "but": "agressif",
       "objectif": "Garder la pierre de l'Ovoo pour doubler la production à l'Âge II et prendre la carte.",
       "quand": "tu veux une armée qui grossit plus vite que celle d'en face.",
+      "patch": null,
       "plan": [
         {
           "age": 1,
@@ -529,6 +533,7 @@
       "but": "eco",
       "objectif": "En équipe ou sur carte fermée, une économie de marchands protégée par la mobilité.",
       "quand": "les routes commerciales sont sûres.",
+      "patch": null,
       "plan": [
         {
           "age": 2,
