@@ -69,31 +69,37 @@
   "unites": [
     {
       "nom": "Éléphant de trait",
+      "id": "worker-elephant",
       "role": "Dépôt mobile",
       "cap": "25 N, 50 B. Aucune population, 20 maximum ; bonus sur les ressources déposées."
     },
     {
       "nom": "Éléphant de combat",
+      "id": "raider-elephant",
       "role": "Éléphant rapide, Âge II",
       "cap": "180 N, 40 B. Raid et anti-tireurs ; Piétinement pour traverser les unités."
     },
     {
       "nom": "Éléphant soigneur",
+      "id": "healer-elephant",
       "role": "Soutien",
       "cap": "120 N, 220 O (patch 17.1). Deux imams qui soignent ; plus de dégâts près de l'infanterie de mêlée."
     },
     {
       "nom": "Éléphant à baliste",
+      "id": "ballista-elephant",
       "role": "Tir perforant, Âge III",
       "cap": "250 N, 350 O. Touche plusieurs cibles, bonus contre la mêlée."
     },
     {
       "nom": "Éléphant de guerre",
+      "id": "war-elephant",
       "role": "Cavalerie très lourde, Âge III",
       "cap": "400 N, 350 O. Contre cavalerie, siège, murs et bâtiments."
     },
     {
       "nom": "Imam",
+      "id": "imam",
       "role": "Religieux",
       "cap": "150 O. Soigne, convertit, prend les reliques et les sites sacrés."
     }
@@ -124,6 +130,7 @@
     {
       "age": 2,
       "nom": "Dôme de la foi",
+      "id": "dome-of-the-faith",
       "effet": "Sert de mosquée ; éléphants soigneurs plus tôt ; imams et éléphants soigneurs à -65 or.",
       "conseil": "Pour un jeu religieux (sites sacrés) et une armée qui se soigne.",
       "reco": false
@@ -131,6 +138,7 @@
     {
       "age": 2,
       "nom": "Tour de la victoire",
+      "id": "tower-of-victory",
       "effet": "+20 % de vitesse d'attaque pour les éléphants produits dans sa zone.",
       "conseil": "Le choix agressif : écuries à côté.",
       "reco": true
@@ -138,6 +146,7 @@
     {
       "age": 3,
       "nom": "Enceinte du défenseur",
+      "id": "compound-of-the-defender",
       "effet": "Bâtiments à -25 % de pierre ; une amélioration de plus pour chaque fort (vie et gouverneur renforcés).",
       "conseil": "Si tu multiplies les forts.",
       "reco": true
@@ -145,6 +154,7 @@
     {
       "age": 3,
       "nom": "Maison du savoir",
+      "id": "house-of-learning",
       "effet": "Pas de bonus immédiat, mais de nombreuses technologies uniques.",
       "conseil": "Pour profiter de la recherche instantanée.",
       "reco": false
@@ -152,6 +162,7 @@
     {
       "age": 4,
       "nom": "Académie d'Hisar",
+      "id": "hisar-academy",
       "effet": "Sert de madrasa ; 70 nourriture et 70 or par minute par gouverneur actif.",
       "conseil": "Plus tu as de gouverneurs, plus elle rapporte.",
       "reco": true
@@ -159,6 +170,7 @@
     {
       "age": 4,
       "nom": "Palais du sultan",
+      "id": "palace-of-the-sultan",
       "effet": "Accueille un gouverneur et donne tout de suite son bonus de quatrième niveau.",
       "conseil": "Pour un gros pic de puissance immédiat.",
       "reco": false
@@ -166,6 +178,7 @@
     {
       "age": 4,
       "nom": "Grand palais d'Agra",
+      "id": "great-palace-of-agra",
       "tag": "Merveille",
       "effet": "Condition de victoire par merveille.",
       "conseil": "À défendre jusqu'au bout du compte à rebours.",

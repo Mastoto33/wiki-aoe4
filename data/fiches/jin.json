@@ -69,36 +69,43 @@
   "unites": [
     {
       "nom": "Villageois à cheval",
+      "id": "mounted-villager",
       "role": "Économie",
       "cap": "70 N, 50 O. Récolte et construit plus vite ; 20 maximum, +3 par tributaire."
     },
     {
       "nom": "Pagode de fer",
+      "id": "iron-pagoda",
       "role": "Cavalerie lourde, Âge II",
       "cap": "115 N, 125 O. Dégâts de zone à chaque attaque, grosse armure de mêlée."
     },
     {
       "nom": "Membre de la tribu Mohe",
+      "id": "mohe-tribesman",
       "role": "Archer monté, Âge II",
       "cap": "35 N, 35 B. Bon marché, rapide, fort contre l'infanterie légère de mêlée."
     },
     {
       "nom": "Arbalète à support",
+      "id": "bed-crossbow",
       "role": "Siège anti-infanterie, Âge II",
       "cap": "125 B, 100 O. Tire sans installation des carreaux qui traversent plusieurs unités."
     },
     {
       "nom": "Émissaire",
+      "id": "emissary",
       "role": "Soutien, Âge III",
       "cap": "150 O, 2 maximum. Établit des tributaires et soudoie des unités ennemies."
     },
     {
       "nom": "Fantassin à zhanma",
+      "id": "zhanma-swordsman",
       "role": "Infanterie anti-cavalerie, Âge IV",
       "cap": "90 N, 80 O."
     },
     {
       "nom": "Érupteur",
+      "id": "eruptor",
       "role": "Infanterie à poudre, Âge IV",
       "cap": "120 N, 150 O."
     }
@@ -125,6 +132,7 @@
     {
       "age": 2,
       "nom": "Pagode des fleurs",
+      "id": "flower-pagoda",
       "effet": "Permet de planter un jardin de fleurs : récolte des villageois et vitesse d'attaque des unités améliorées à l'intérieur.",
       "conseil": "Le choix économique, jardin sur une zone de récolte.",
       "reco": false
@@ -132,6 +140,7 @@
     {
       "age": 2,
       "nom": "Grande pâture",
+      "id": "great-pasture",
       "effet": "Sert d'écurie de guerre et de prairie.",
       "conseil": "Le choix agressif : cavalerie tout de suite.",
       "reco": true
@@ -139,6 +148,7 @@
     {
       "age": 3,
       "nom": "Pavillon du Dragon",
+      "id": "dragon-pavilion",
       "effet": "Emplacement Meng'an Mouke gratuit sur tous les centres-villes ; émissaires à -33 % (plus d'émissaire offert depuis le patch 17.1).",
       "conseil": "Pour sécuriser la base et lancer les tributaires.",
       "reco": true
@@ -146,6 +156,7 @@
     {
       "age": 3,
       "nom": "Hall de la montagne",
+      "id": "mountain-hall",
       "effet": "Sert de monastère, monastères à -50 % ; le karma accumulé en récoltant près des monastères déclenche une bénédiction de 60 s.",
       "conseil": "Pour un jeu religieux et économique.",
       "reco": false
@@ -153,6 +164,7 @@
     {
       "age": 4,
       "nom": "Bastion de la Grande Muraille",
+      "id": "great-wall-bastion",
       "effet": "Donjon armé de 4 arbalètes à support ; +3 dégâts pour tous les carreaux d'arbalète à support.",
       "conseil": "Si tu joues beaucoup d'arbalètes à support.",
       "reco": true
@@ -160,6 +172,7 @@
     {
       "age": 4,
       "nom": "Forêt de pagodes",
+      "id": "pagoda-forest",
       "effet": "Fait apparaître de petites forêts de pagodes (jusqu'à 15) qui donnent du bois et ralentissent les ennemis de 20 %.",
       "conseil": "Pour une base difficile à assiéger.",
       "reco": false
@@ -167,6 +180,7 @@
     {
       "age": 4,
       "nom": "Enclave de l'empereur",
+      "id": "enclave-of-the-emperor",
       "tag": "Merveille",
       "effet": "Condition de victoire par merveille.",
       "conseil": "À défendre jusqu'au bout du compte à rebours.",

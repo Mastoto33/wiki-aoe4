@@ -69,31 +69,37 @@
   "unites": [
     {
       "nom": "Frère templier",
+      "id": "templar-brother",
       "role": "Cavalerie lourde, Âge III",
       "cap": "120 N, 140 O. Plus cher qu'un chevalier, mais plus de vie et de dégâts."
     },
     {
       "nom": "Chevalier hospitalier",
+      "id": "hospitaller-knight",
       "role": "Infanterie lourde, Âge II",
       "cap": "50 N, 60 O. Soigne les unités alliées proches."
     },
     {
       "nom": "Chevalier compagnon",
+      "id": "chevalier-confrere",
       "role": "Cavalerie lourde, Âge II",
       "cap": "90 N, 80 O. Moins cher qu'un chevalier ; gagne de la vie avec la cavalerie lourde proche."
     },
     {
       "nom": "Sergent",
+      "id": "serjeant",
       "role": "Infanterie lourde, Âge II",
       "cap": "70 N, 50 O. Lance des haches (dégâts de mêlée à distance)."
     },
     {
       "nom": "Jinete",
+      "id": "genitour",
       "role": "Javelinier monté, Âge III",
       "cap": "60 N, 60 B. Excellent contre les tireurs."
     },
     {
       "nom": "Chevalier teutonique",
+      "id": "teutonic-knight",
       "role": "Infanterie d'élite, Âge IV",
       "cap": "80 N, 100 O. Réduit l'armure des ennemis proches, se renforce à chaque ennemi vaincu."
     }
@@ -200,6 +206,7 @@
     {
       "age": 4,
       "nom": "Notre-Dame",
+      "id": "notre-dame",
       "tag": "Merveille",
       "effet": "Condition de victoire par merveille.",
       "conseil": "À défendre jusqu'au bout du compte à rebours.",

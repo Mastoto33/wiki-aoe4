@@ -54,31 +54,37 @@
   "unites": [
     {
       "nom": "Officier impérial",
+      "id": "imperial-official",
       "role": "Administration, Âge I",
       "cap": "Collecte les impôts et supervise un bâtiment."
     },
     {
       "nom": "Chu ko nu",
+      "id": "zhuge-nu",
       "role": "Infanterie légère à distance",
       "cap": "Tir en rafale, excellent contre les unités légères. Débloqué par la dynastie Song."
     },
     {
       "nom": "Garde du palais",
+      "id": "palace-guard",
       "role": "Infanterie lourde",
       "cap": "Remplace l'homme d'armes : moins d'armure, plus de vitesse."
     },
     {
       "nom": "Nid d'abeilles",
+      "id": "nest-of-bees",
       "role": "Siège anti-masse",
       "cap": "Remplace le mangonneau : salve de roquettes en zone."
     },
     {
       "nom": "Lancier de feu",
+      "id": "fire-lancer",
       "role": "Cavalerie légère",
       "cap": "Charge explosive contre le siège et les bâtiments, grande vision. Débloqué par la dynastie Yuan."
     },
     {
       "nom": "Grenadier",
+      "id": "grenadier",
       "role": "Infanterie à poudre",
       "cap": "Grenades à dégâts de zone. Débloqué par la dynastie Ming."
     }
@@ -113,6 +119,7 @@
     {
       "age": 2,
       "nom": "Académie impériale",
+      "id": "imperial-academy",
       "effet": "Bâtiments proches : +50 % d'impôts sur les dépôts, +100 % sur la production et la recherche. Officiers 15 % moins chers, dépôt d'impôts.",
       "conseil": "Au cœur de la base, entourée de bâtiments de production.",
       "reco": true
@@ -120,6 +127,7 @@
     {
       "age": 2,
       "nom": "Barbacane du soleil",
+      "id": "barbican-of-the-sun",
       "effet": "Tir de couleuvrine longue portée, archières en garnison, vision dans les forêts denses ; dépôt d'impôts.",
       "conseil": "Sous pression, ou sur une ressource à protéger.",
       "reco": false
@@ -127,6 +135,7 @@
     {
       "age": 3,
       "nom": "Horloge astronomique",
+      "id": "astronomical-clocktower",
       "effet": "Atelier de siège ; engins de siège avec +50 % de santé.",
       "conseil": "Quasi incontournable pour jouer le siège.",
       "reco": true
@@ -134,6 +143,7 @@
     {
       "age": 3,
       "nom": "Palais impérial",
+      "id": "imperial-palace",
       "effet": "Vision de 28 cases, capacité Espions impériaux : révèle les travailleurs ennemis 15 s ; dépôt d'impôts.",
       "conseil": "Le second, pour la dynastie Yuan et le harcèlement ciblé.",
       "reco": false
@@ -141,6 +151,7 @@
     {
       "age": 4,
       "nom": "Allée des esprits",
+      "id": "spirit-way",
       "effet": "Technologies de dynastie -50 % et +150 % plus rapides ; quand une unité de dynastie meurt, les voisines gagnent +20 % de vitesse d'attaque et +20 PV.",
       "conseil": "Excellent avec chu ko nu, lanciers de feu et grenadiers.",
       "reco": true
@@ -148,6 +159,7 @@
     {
       "age": 4,
       "nom": "Porterie de la Grande Muraille",
+      "id": "great-wall-gatehouse",
       "effet": "Sur un mur de pierre ; emplacement de nid d'abeilles, +25 % de dégâts à distance pour les unités sur les murs.",
       "conseil": "Sur une carte à passages étroits, ou pour la dynastie Ming.",
       "reco": false
@@ -155,6 +167,7 @@
     {
       "age": 4,
       "nom": "Enclave de l'empereur",
+      "id": "enclave-of-the-emperor",
       "tag": "Merveille",
       "effet": "Condition de victoire par merveille.",
       "conseil": "À défendre jusqu'au bout du compte à rebours.",

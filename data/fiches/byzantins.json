@@ -49,26 +49,31 @@
   "unites": [
     {
       "nom": "Limitanei",
+      "id": "limitanei",
       "role": "Infanterie anti-cavalerie",
       "cap": "Remplace le lancier. Mur de boucliers : plus d'armure à distance au prix de la vitesse."
     },
     {
       "nom": "Garde varègue",
+      "id": "varangian-guard",
       "role": "Infanterie lourde d'élite",
       "cap": "Remplace l'homme d'armes. Fureur guerrière : plus de dégâts, moins d'armure. Construit les navires de transport."
     },
     {
       "nom": "Cataphractaire",
+      "id": "cataphract",
       "role": "Cavalerie lourde",
       "cap": "Remplace le chevalier. Piétinement : une charge qui blesse tout ce qui se trouve sur sa trajectoire."
     },
     {
       "nom": "Cheirosiphon",
+      "id": "cheirosiphon",
       "role": "Bélier incendiaire",
       "cap": "Attaque au feu grégeois à courte portée, laisse un sol brûlant."
     },
     {
       "nom": "Dromon",
+      "id": "dromon",
       "role": "Navire de guerre",
       "cap": "Remplace le navire à espringale, équipé de feu grégeois."
     },
@@ -108,6 +113,7 @@
     {
       "age": 2,
       "nom": "Hippodrome impérial",
+      "id": "imperial-hippodrome",
       "effet": "Écurie. Capacité Triomphe payée en points de ravitaillement : +dégâts de mêlée, vitesse et régénération pour la cavalerie. 10 points au départ, 1 toutes les 25 s, plus en tuant des ennemis.",
       "conseil": "Pour un plan cataphractaires agressif.",
       "reco": false
@@ -115,6 +121,7 @@
     {
       "age": 2,
       "nom": "Grand vignoble",
+      "id": "grand-winery",
       "effet": "Moulin et monastère : +60 % d'huile d'olive sur les baies et oliveraies proches ; les reliques donnent de l'huile au lieu de l'or.",
       "conseil": "Le choix économique pour financer les mercenaires.",
       "reco": true
@@ -122,6 +129,7 @@
     {
       "age": 3,
       "nom": "Tour de la Corne d'Or",
+      "id": "golden-horn-tower",
       "effet": "Produit périodiquement et gratuitement les mercenaires débloqués.",
       "conseil": "Une pression constante sans y penser.",
       "reco": true
@@ -129,6 +137,7 @@
     {
       "age": 3,
       "nom": "Citerne de la Première colline",
+      "id": "cistern-of-the-first-hill",
       "effet": "Citerne qui débloque les Gourdes de pèlerin : +25 PV/s pendant 6 s, recharge toutes les 30 s, jusqu'à 20 gourdes.",
       "conseil": "Pour prolonger les combats d'infanterie.",
       "reco": false
@@ -136,6 +145,7 @@
     {
       "age": 4,
       "nom": "Société d'ingénierie étrangère",
+      "id": "foreign-engineering-company",
       "effet": "Nids d'abeilles, huihui pao et canons royaux contre de l'huile d'olive ; technologies uniques pour les mercenaires.",
       "conseil": "Fin de partie orientée siège lourd.",
       "reco": false
@@ -143,6 +153,7 @@
     {
       "age": 4,
       "nom": "École palatine",
+      "id": "palatine-school",
       "effet": "30 % de chance qu'un limitanei, garde varègue, cataphractaire ou cheirosiphon entraîné en fasse apparaître un second gratuit ici.",
       "conseil": "Pour faire boule de neige avec les unités uniques.",
       "reco": true
@@ -150,6 +161,7 @@
     {
       "age": 4,
       "nom": "Cathédrale de la Sagesse divine",
+      "id": "cathedral-of-divine-wisdom",
       "tag": "Merveille",
       "effet": "Condition de victoire par merveille.",
       "conseil": "À défendre jusqu'au bout du compte à rebours.",

@@ -54,26 +54,31 @@
   "unites": [
     {
       "nom": "Chevalier royal",
+      "id": "royal-knight",
       "role": "Cavalerie lourde (Âge II)",
       "cap": "+3 dégâts 5 s après une charge (+10 avec Selles à troussequin). 140 N, 100 O."
     },
     {
       "nom": "Arbalétrier français",
+      "id": "arbaletrier",
       "role": "Tir anti-blindés (Âge III)",
       "cap": "Pavois : +5 armure à distance et +1 portée pendant 30 s. 80 N, 40 O."
     },
     {
       "nom": "Canon",
+      "id": "cannon",
       "role": "Siège à poudre (Âge IV)",
       "cap": "Remplace la bombarde, tire sans se déployer."
     },
     {
       "nom": "Canon et ribaudequin royaux",
+      "id": "royal-ribauldequin",
       "role": "Siège d'élite",
       "cap": "École d'artillerie : +30 % dégâts, 25 % d'or en moins."
     },
     {
       "nom": "Galéasse",
+      "id": "galleass",
       "role": "Navire (Âge III)",
       "cap": "Bombarde à l'avant, longue portée, efficace contre les bâtiments."
     }
@@ -104,6 +109,7 @@
     {
       "age": 2,
       "nom": "École de cavalerie",
+      "id": "school-of-cavalry",
       "effet": "Sert d'écurie ; toutes les écuries produisent 20 % plus vite.",
       "conseil": "Le choix standard : chevaliers royaux tout de suite.",
       "reco": true
@@ -111,12 +117,14 @@
     {
       "age": 2,
       "nom": "Chambre de commerce",
+      "id": "chamber-of-commerce",
       "effet": "Sert de marché ; un marchand gratuit par techno éco recherchée.",
       "conseil": "Carte fermée avec un comptoir bien placé."
     },
     {
       "age": 3,
       "nom": "Institut royal",
+      "id": "royal-institute",
       "effet": "Technos uniques −30 %, sans condition d'âge.",
       "conseil": "Pour frapper fort à l'Âge III.",
       "reco": true
@@ -124,12 +132,14 @@
     {
       "age": 3,
       "nom": "Hall de guilde",
+      "id": "guild-hall",
       "effet": "Génère et stocke une ressource au choix ; le stock grossit de plus en plus vite.",
       "conseil": "Pour une partie longue."
     },
     {
       "age": 4,
       "nom": "Palais rouge",
+      "id": "red-palace",
       "effet": "Donjon à arbalètes lourdes ; arbalète sur tous les donjons et forums.",
       "conseil": "Le meilleur choix la plupart du temps.",
       "reco": true
@@ -137,12 +147,14 @@
     {
       "age": 4,
       "nom": "École d'artillerie",
+      "id": "college-of-artillery",
       "effet": "Canons et ribaudequins royaux, production et recherche 50 % plus rapides.",
       "conseil": "Pour casser des défenses solides."
     },
     {
       "age": 4,
       "nom": "Notre-Dame",
+      "id": "notre-dame",
       "tag": "Merveille",
       "effet": "Condition de victoire par merveille.",
       "conseil": "À défendre jusqu'au bout du compte à rebours.",

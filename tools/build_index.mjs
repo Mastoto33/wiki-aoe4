@@ -35,15 +35,16 @@ for (const c of civs) {
 }
 
 for (const c of civs.filter(c => c.fiche)) {
-  const f = read(`data/fiches/${c.slug}.json`);
+  const f = read(`data/fiches/${c.slug}.json`), db = read(`data/db/${c.slug}.json`);
   for (const l of f.landmarks) {
     if (l.tag === 'Merveille') { const m = out.find(e => e.k === 'merveille' && e.n === l.nom); if (m) { m.c.push(c.slug); m.s = 'Merveille · ' + m.c.map(s => court(civs.find(x => x.slug === s))).join(', '); continue; } }
-    out.push({ k: l.tag === 'Merveille' ? 'merveille' : 'landmark', n: l.nom, s: l.tag === 'Merveille' ? `Merveille · ${court(c)}` : `${court(c)} · ${AGES[l.age]}${l.reco ? ' · conseillé' : ''} · ${l.effet}`, u: `#/civ/${c.slug}/landmarks`, c: [c.slug] });
+    const x = l.id && db.batiments.find(b => b.id === l.id); // icône du landmark, par son identifiant dans la base
+    out.push({ k: l.tag === 'Merveille' ? 'merveille' : 'landmark', n: l.nom, s: l.tag === 'Merveille' ? `Merveille · ${court(c)}` : `${court(c)} · ${AGES[l.age]}${l.reco ? ' · conseillé' : ''} · ${l.effet}`, u: `#/civ/${c.slug}/landmarks`, c: [c.slug], ...(x ? { ic: [[c.slug, x.i, x.id]] } : {}) });
   }
-  /* noms de la fiche (« Ghillie (éclaireur) ») : alias de l'objet de la base, pour la recherche */
+  /* noms de la fiche (« Ghillie (éclaireur) ») : alias de l'objet de la base, retrouvé par son identifiant */
   for (const u of f.unites) {
-    const g = [...groups.values()].find(g => g.k === 'unite' && g.ic.some(x => x[0] === c.slug) && g.n !== u.nom && u.nom.toLowerCase().includes(g.n.toLowerCase()));
-    if (g) (g.alias ||= new Set()).add(u.nom);
+    const g = u.id && [...groups.values()].find(g => g.k === 'unite' && g.ic.some(x => x[0] === c.slug && x[2] === u.id));
+    if (g && g.n !== u.nom) (g.alias ||= new Set()).add(u.nom);
   }
   for (const b of f.bo) out.push({ k: 'bo', n: b.nom, s: `${court(c)} · ${b.objectif}`, u: `#/bo/${c.slug}`, sc: `bo-${b.id}`, c: [c.slug] });
 }

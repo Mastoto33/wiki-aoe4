@@ -69,31 +69,37 @@
   "unites": [
     {
       "nom": "Officier impérial",
+      "id": "imperial-official",
       "role": "Soutien économique",
       "cap": "100 N, 50 O. Ramasse les impôts ; supervise un bâtiment (+150 % de vitesse, ou +20 % de ressources déposées)."
     },
     {
       "nom": "Chu ko nu",
+      "id": "zhuge-nu",
       "role": "Tireur à rafales",
       "cap": "30 N, 30 B, 20 O. Efficace contre les unités légères."
     },
     {
       "nom": "Garde du palais",
+      "id": "palace-guard",
       "role": "Infanterie lourde rapide, Âge II",
       "cap": "90 N, 25 O. Plus rapide qu'un homme d'armes, moins d'armure."
     },
     {
       "nom": "Moine Shaolin",
+      "id": "shaolin-monk",
       "role": "Moine combattant, Âge III",
       "cap": "200 N. Fort contre les tireurs, se soigne seul."
     },
     {
       "nom": "Grenadier",
+      "id": "grenadier",
       "role": "Infanterie à poudre, Âge III",
       "cap": "100 N, 60 B, 60 O. Dégâts de zone."
     },
     {
       "nom": "Pilleur yuan",
+      "id": "yuan-raider",
       "role": "Cavalerie de raid, Âge IV",
       "cap": "Débloqué avec le garde impérial par Protecteurs dynastiques (Bibliothèque de Zhu Xi)."
     }
@@ -128,6 +134,7 @@
     {
       "age": 2,
       "nom": "Tour du Jiangnan",
+      "id": "jiangnan-tower",
       "effet": "Dépôt d'impôts ; la production militaire dans sa zone donne des armées gratuites (jusqu'à 12).",
       "conseil": "Le choix militaire : casernes autour de la tour.",
       "reco": false
@@ -135,6 +142,7 @@
     {
       "age": 2,
       "nom": "Jardins de méditation",
+      "id": "meditation-gardens",
       "effet": "Augmente peu à peu la valeur des gisements d'or, de pierre et des baies proches (jusqu'à +60 %).",
       "conseil": "Le choix économique, près de plusieurs ressources.",
       "reco": true
@@ -142,6 +150,7 @@
     {
       "age": 3,
       "nom": "Académie du mont Lu",
+      "id": "mount-lu-academy",
       "effet": "Impôts ramassés deux fois plus souvent, 20 % des impôts aussi en nourriture ; améliorations des officiers.",
       "conseil": "Indispensable pour une économie d'impôts.",
       "reco": true
@@ -149,6 +158,7 @@
     {
       "age": 3,
       "nom": "Monastère Shaolin",
+      "id": "shaolin-monastery",
       "effet": "Monastère unique qui produit les moines Shaolin.",
       "conseil": "Pour une pression militaire à l'Âge III.",
       "reco": false
@@ -156,6 +166,7 @@
     {
       "age": 4,
       "nom": "Temple du soleil",
+      "id": "temple-of-the-sun",
       "effet": "Capacités activables : vitesse, dégâts, portée ou régénération pour certaines unités.",
       "conseil": "À adapter à ta composition.",
       "reco": false
@@ -163,6 +174,7 @@
     {
       "age": 4,
       "nom": "Bibliothèque de Zhu Xi",
+      "id": "zhu-xis-library",
       "effet": "Technologies très puissantes, mais 2 seulement ; débloque pilleurs yuan et gardes impériaux.",
       "conseil": "Choisis selon l'adversaire.",
       "reco": true
@@ -170,6 +182,7 @@
     {
       "age": 4,
       "nom": "Enclave de l'empereur",
+      "id": "enclave-of-the-emperor",
       "tag": "Merveille",
       "effet": "Condition de victoire par merveille.",
       "conseil": "À défendre jusqu'au bout du compte à rebours.",

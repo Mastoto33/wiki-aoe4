@@ -41,8 +41,17 @@ for (const c of civs) {
   for (const k of ['intro', 'forces', 'faiblesses', 'unites', 'landmarks', 'phases', 'matchups', 'tips', 'bo', 'histoire']) if (!f[k]) errs.push(`${p} : champ ${k} manquant`);
   for (const v of f.variantes || []) if (!slugs.has(v)) errs.push(`${p} : variante inconnue ${v}`);
   const db = read(`data/db/${c.slug}.json`), idx = dbIndex(db);
-  for (const u of f.unites) if (!HORS_BASE.has(u.nom) && !known(idx, u.nom, ['unites'])) errs.push(`${p} : unité « ${u.nom} » introuvable dans la base (nom officiel ?)`);
-  for (const l of f.landmarks) if (!HORS_BASE.has(l.nom) && !TAGS_HORS_BASE.test(l.tag || '') && !known(idx, l.nom, ['batiments'])) errs.push(`${p} : landmark « ${l.nom} » introuvable dans la base (nom officiel ?)`);
+  /* unités et landmarks des fiches : reliés à la base par leur identifiant (champ id) */
+  const byId = t => new Set(db[t].map(x => x.id));
+  const uIds = byId('unites'), bIds = byId('batiments');
+  for (const u of f.unites) {
+    if (u.id) { if (!uIds.has(u.id)) errs.push(`${p} : unité « ${u.nom} », id ${u.id} absent de la base`); }
+    else if (!HORS_BASE.has(u.nom)) errs.push(`${p} : unité « ${u.nom} » sans id${known(idx, u.nom, ['unites']) ? '' : ' et introuvable dans la base (nom officiel ?)'}`);
+  }
+  for (const l of f.landmarks) {
+    if (l.id) { if (!bIds.has(l.id)) errs.push(`${p} : landmark « ${l.nom} », id ${l.id} absent de la base`); }
+    else if (!HORS_BASE.has(l.nom) && !TAGS_HORS_BASE.test(l.tag || '')) errs.push(`${p} : landmark « ${l.nom} » sans id${known(idx, l.nom, ['batiments']) ? '' : ' et introuvable dans la base (nom officiel ?)'}`);
+  }
   const merv = db.batiments.filter(b => /^Merveille/.test(b.cl)).map(b => b.n);
   for (const m of merv) if (!f.landmarks.some(l => l.tag === 'Merveille' && stemT(l.nom) === stemT(m))) errs.push(`${p} : merveille « ${m} » absente des landmarks`);
   const names = new Map();

@@ -39,7 +39,7 @@ async function viewSavoir(a) {
     return `<div class="dbhead" style="background-image:url(${cover('chinois')})"><div><div><div class="k">Encyclopédie</div><h1>Index des landmarks</h1><span>Tous les monuments du jeu, par âge et par civ, avec le conseil de choix.</span></div></div></div>
       <div class="dbbar" style="margin-top:14px"><input type="search" placeholder="Chercher un landmark, une civ…" data-gq aria-label="Chercher un landmark"></div>
       ${[1, 2, 3, 4].map(age => `<div class="sec-title"><h2>${AGES[age]}</h2></div><div class="lmidx">${withF.map(c => { const l = D.fiches[c.slug].landmarks.filter(x => x.age === age); return l.length ? `<div class="card lmc" data-gt="${esc(norm(c.nom + ' ' + l.map(x => x.nom + ' ' + x.effet).join(' ')))}"><a class="lmh" href="#/civ/${c.slug}/landmarks">${badge(c, 'sm')}<b>${esc(nomCourt(c))}</b></a>
-        ${l.map(x => `<div class="lmi ${x.reco ? 'reco' : ''}">${gameIcon(c.slug, x.nom) || `<span class="mi bat">${icon('castle')}</span>`}<div><b>${esc(x.nom)}</b>${x.reco ? '<span class="pill acc">Conseillé</span>' : ''}<p>${esc(x.effet)}</p></div></div>`).join('')}</div>` : ''; }).join('')}</div>`).join('')}`;
+        ${l.map(x => `<div class="lmi ${x.reco ? 'reco' : ''}">${ficheIcon(c.slug, x, 'batiments') || `<span class="mi bat">${icon('castle')}</span>`}<div><b>${esc(x.nom)}</b>${x.reco ? '<span class="pill acc">Conseillé</span>' : ''}<p>${esc(x.effet)}</p></div></div>`).join('')}</div>` : ''; }).join('')}</div>`).join('')}`;
   }
   const F = FOCUS.find(f => f[0] === a);
   if (F) {

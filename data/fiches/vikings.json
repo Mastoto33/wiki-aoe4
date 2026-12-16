@@ -47,31 +47,37 @@
   "unites": [
     {
       "nom": "Bondi",
+      "id": "bondi",
       "role": "Lancier unique, ligne de front",
       "cap": "85 N, 15 B (patch 17.1). Mur de boucliers : plus de vie quand plusieurs Bondi sont proches. Produit aussi par les maisons longues."
     },
     {
       "nom": "Berserk",
+      "id": "berserker",
       "role": "Infanterie de choc rapide",
       "cap": "Deux haches, gros dégâts ; sa Fureur à faible vie le régénère et augmente ses dégâts."
     },
     {
       "nom": "Hirdman précoce",
+      "id": "hirdman",
       "role": "Infanterie lourde",
       "cap": "Très robuste mais lente et chère ; -1 armure de mêlée au Féodal depuis le 17.1."
     },
     {
       "nom": "Völur",
+      "id": "volur",
       "role": "Soutien économique",
       "cap": "Booste les extensions de maison longue ; se sacrifie sur une relique pour créer un Verger sacré qui produit des Berserks."
     },
     {
       "nom": "Skjaldmö",
+      "id": "shield-maiden",
       "role": "Défense à distance",
       "cap": "Plus forte près des bâtiments alliés ; +1 armure à distance au 17.1."
     },
     {
       "nom": "Bateau long et drakkar",
+      "id": "longship",
       "role": "Marine",
       "cap": "Le bateau long transporte et tire plus de flèches par unité embarquée ; le drakkar lance des filets."
     }
@@ -110,6 +116,7 @@
     {
       "age": 2,
       "nom": "Baugr Fort",
+      "id": "baugr-fort",
       "effet": "Caserne améliorée : +25 % de production, -15 % sur ses technologies, Bondi et Berserks passent aguerris gratuitement ; recherche des paliers Bondi plus rapide (17.1).",
       "conseil": "Pour presser dès le Féodal.",
       "reco": true
@@ -117,6 +124,7 @@
     {
       "age": 2,
       "nom": "Grande halle Konungr",
+      "id": "konungr-hall",
       "effet": "Festin régulier de nourriture (selon les maisons longues), recrute des Skjaldmö avec un ralliement spécial.",
       "conseil": "Pour stabiliser l'éco avec une option défensive.",
       "reco": false
@@ -124,6 +132,7 @@
     {
       "age": 3,
       "nom": "Temple de Gullinn",
+      "id": "gullinn-temple",
       "effet": "Agit comme un Verger sacré, débloque la saga du Dreki.",
       "conseil": "Quand la carte est calme : production passive de Berserks.",
       "reco": true
@@ -131,6 +140,7 @@
     {
       "age": 3,
       "nom": "Château de Valdemar",
+      "id": "valdemar-castle",
       "effet": "Danevirke gratuit ; les Chevaliers du Jutland rapportent de l'or à leur mort (15 depuis le 17.1).",
       "conseil": "Si tu es sous pression.",
       "reco": false
@@ -138,6 +148,7 @@
     {
       "age": 4,
       "nom": "Château de Rikets Nyckel",
+      "id": "rikets-nyckel-castle",
       "effet": "+10 population max, -50 % sur les paliers d'unités, 10 Archers de Skåne gratuits.",
       "conseil": "Dernier boost militaire immédiat.",
       "reco": true
@@ -145,6 +156,7 @@
     {
       "age": 4,
       "nom": "Cathédrale de Kongens Dør",
+      "id": "kongens-d-r-cathedral",
       "effet": "Population +10, dîme d'or par maison longue, débloque Folkekirken.",
       "conseil": "Pour les parties longues.",
       "reco": false
@@ -152,6 +164,7 @@
     {
       "age": 4,
       "nom": "Église à piliers Dreki",
+      "id": "dreki-stave-church",
       "tag": "Merveille",
       "effet": "Condition de victoire par merveille.",
       "conseil": "À défendre jusqu'au bout du compte à rebours.",

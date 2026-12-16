@@ -131,7 +131,7 @@ async function viewCiv(slug, tab = 'apercu') {
 
   const aside = `<aside class="aside">
     <div class="card"><h3>À retenir</h3><p style="margin:0">${esc(c.retenir || c.style)}</p></div>
-    <div class="card"><h3>Landmarks conseillés</h3><ul class="list">${[1, 2, 3, 4].map(a => { const l = f.landmarks.find(x => x.age === a && x.reco); return l ? `<li class="lml">${gameIcon(slug, l.nom)}<div><span class="muted" style="font-size:12px">${AGE_SHORT[a]}</span><b>${esc(l.nom)}</b></div></li>` : ''; }).join('')}</ul></div>
+    <div class="card"><h3>Landmarks conseillés</h3><ul class="list">${[1, 2, 3, 4].map(a => { const l = f.landmarks.find(x => x.age === a && x.reco); return l ? `<li class="lml">${ficheIcon(slug, l, 'batiments')}<div><span class="muted" style="font-size:12px">${AGE_SHORT[a]}</span><b>${esc(l.nom)}</b></div></li>` : ''; }).join('')}</ul></div>
     <div class="card"><h3>Matchups</h3><ul class="list">${f.matchups.map(m => `<li style="display:flex;justify-content:space-between;gap:8px;align-items:center"><span style="color:var(--ink);font-size:14px">${esc(m.type)}</span><span class="ev ${EVAL[m.eval][0]}">${EVAL[m.eval][1]}</span></li>`).join('')}</ul></div>
     ${focusOf(slug).map(F => `<a class="card focc" href="#/savoir/${F[0]}">${focusIco(F)}<div><small>Focus mécanique</small><b>${esc(F[1])}</b></div></a>`).join('')}
     ${f.variantes.length ? `<div class="card"><h3>Variantes</h3><div class="exs">${f.variantes.map(civLink).join('')}</div></div>` : ''}
@@ -148,7 +148,7 @@ async function viewCiv(slug, tab = 'apercu') {
       <div class="sec-title"><h2>${hic("clock")}Stratégie par âge</h2></div>
       <div class="tw"><table><tr><th>Âge</th><th>Priorités</th><th>Focus</th></tr>${f.phases.map(p => `<tr><td><b>${AGE_SHORT[p.age]}</b></td><td><div class="prio">${(ic => ic ? `<span class="sics">${ic}</span>` : '')(gameIcons(slug, p.prio, 3))}<span>${esc(p.prio)}</span></div></td><td><span class="pill">${esc(p.focus)}</span></td></tr>`).join('')}</table></div>
       <div class="sec-title"><h2>${hic("helmet")}Unités clés</h2></div>
-      <div class="meca">${f.unites.map(u => `<div class="mc">${gameIcon(slug, u.nom) || `<span class="mi mil">${icon('helmet')}</span>`}<div><b>${esc(u.nom)}</b> <span class="muted" style="font-size:13px">${esc(u.role)}</span><p>${hl(u.cap)}</p></div></div>`).join('')}</div>
+      <div class="meca">${f.unites.map(u => `<div class="mc">${ficheIcon(slug, u, 'unites') || `<span class="mi mil">${icon('helmet')}</span>`}<div><b>${esc(u.nom)}</b> <span class="muted" style="font-size:13px">${esc(u.role)}</span><p>${hl(u.cap)}</p></div></div>`).join('')}</div>
       <div class="sec-title"><h2>${hic('starf', 'gold')}Mécaniques uniques</h2><span class="muted" style="font-size:13px">survole une icône pour le détail</span></div>
       ${mecaFusion(slug, f, db)}
       ${db ? `<details class="offi"><summary>${icon('scroll')}Bonus de civilisation chiffrés (texte officiel du jeu)</summary>${officielGroupes(slug, db, true)}</details>` : ''}
@@ -162,7 +162,7 @@ async function viewCiv(slug, tab = 'apercu') {
     const lAges = [1, 2, 3, 4].filter(a => f.landmarks.some(l => l.age === a));
     body = lAges.map((a, k) => `<div class="sec-title" style="${k === 0 ? 'margin-top:0' : ''}"><h2>${AGES[a]}</h2></div>
       <div class="grid g2">${f.landmarks.filter(l => l.age === a).map(l => `<div class="card" style="${l.reco ? 'border-color:var(--accent)' : ''}">
-        <div style="display:flex;justify-content:space-between;gap:8px;align-items:center"><div class="lmt">${gameIcon(slug, l.nom) || `<span class="mi bat">${icon('castle')}</span>`}<h3 style="font-size:16px">${esc(l.nom)}</h3></div>${l.reco ? '<span class="pill acc">Conseillé</span>' : l.tag ? `<span class="pill">${esc(l.tag)}</span>` : ''}</div>
+        <div style="display:flex;justify-content:space-between;gap:8px;align-items:center"><div class="lmt">${ficheIcon(slug, l, 'batiments') || `<span class="mi bat">${icon('castle')}</span>`}<h3 style="font-size:16px">${esc(l.nom)}</h3></div>${l.reco ? '<span class="pill acc">Conseillé</span>' : l.tag ? `<span class="pill">${esc(l.tag)}</span>` : ''}</div>
         <p style="margin:8px 0;font-size:14px">${esc(l.effet)}</p><p class="muted" style="margin:0;font-size:13.5px">→ ${esc(l.conseil)}</p></div>`).join('')}</div>`).join('');
   } else if (tab === 'matchups') {
     body = `<p class="lead" style="margin-top:0">Tendances générales, sans pourcentage : les taux de victoire bougent à chaque patch (<a href="https://aoe4world.com/" target="_blank" rel="noopener">AoE4 World</a> pour les stats à jour).</p>
@@ -308,7 +308,7 @@ function viewMatchups(me, them) {
       </div>` : ''}
     <div class="muboth">
       ${tf ? `<div class="card"><h3>${icon('target')}Leurs failles à exploiter</h3><ul class="mul ok">${li(tf.faiblesses.slice(0, 3))}</ul></div>` : ''}
-      ${tf ? `<div class="card"><h3>${icon('helmet')}Leurs unités clés</h3><ul class="mul">${tf.unites.slice(0, 4).map(u => `<li class="uli">${gameIcon(them, u.nom)}<div><b>${esc(u.nom)}</b><span>${esc(u.role)}</span></div></li>`).join('')}</ul></div>` : ''}
+      ${tf ? `<div class="card"><h3>${icon('helmet')}Leurs unités clés</h3><ul class="mul">${tf.unites.slice(0, 4).map(u => `<li class="uli">${ficheIcon(them, u, 'unites')}<div><b>${esc(u.nom)}</b><span>${esc(u.role)}</span></div></li>`).join('')}</ul></div>` : ''}
       ${bo ? `<a class="card mubo" href="#/bo/${me}" data-scroll="bo-${bo.id}"><h3>${icon('bo')}Ton build conseillé</h3><b>${esc(bo.nom)}</b><p>${esc(bo.objectif)}</p><span class="btn sm">Voir le build →</span></a>` : (me ? '' : `<div class="card"><h3>${icon('bo')}Ton build conseillé</h3><p class="muted">Choisis ta civ en haut pour un build adapté à ce matchup.</p></div>`)}
     </div>
     ${me ? `<div class="mutools"><a class="card" href="#/contres/${me}/${them}">${icon('vs')}<div><b>Tableau des contres</b><span>Quelle unité contre chacune des leurs</span></div></a><a class="card" href="#/comparer/civs/${me}/${them}">${icon('scale')}<div><b>Comparer les deux civs</b><span>Forces, uniques, taux de victoire</span></div></a></div>` : ''}

@@ -40,3 +40,8 @@ function iconHits(civ, txt, max = 3, skipVil = false) {
 }
 const gameIcons = (civ, txt, max = 3, cls = 'sm', skipVil = true) => iconHits(civ, txt, max, skipVil).map(h => tipIco(civ, h.type, h.x, cls)).join('');
 function gameIcon(civ, txt) { const h = iconHits(civ, txt, 1)[0]; return h ? tipIco(civ, h.type, h.x) : ''; }
+/* unité ou landmark d'une fiche : par son identifiant dans la base (champ id), sinon par son nom */
+function ficheIcon(civ, o, type) {
+  const x = o.id && D.db[civ]?.[type]?.find(e => e.id === o.id);
+  return x ? tipIco(civ, type, x) : gameIcon(civ, o.nom);
+}

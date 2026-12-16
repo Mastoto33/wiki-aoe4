@@ -43,31 +43,37 @@
   "unites": [
     {
       "nom": "Ghillie (éclaireur)",
+      "id": "scout",
       "role": "Éclaireur unique",
       "cap": "Peut se camoufler en terrain découvert."
     },
     {
       "nom": "Piquier",
+      "id": "pikeman",
       "role": "Infanterie de ligne",
       "cap": "Portée augmentée, forme le schiltron."
     },
     {
       "nom": "Cateran",
+      "id": "cateran",
       "role": "Infanterie de raid",
       "cap": "Bonus contre villageois et bâtiments, faible contre l'armée."
     },
     {
       "nom": "Archer des Highlands",
+      "id": "highland-archer",
       "role": "Tir",
       "cap": "Portée réduite mais dégâts accrus ; plus de Nourriture, moins de Bois."
     },
     {
       "nom": "Gallowglass",
+      "id": "gallowglass",
       "role": "Infanterie lourde",
       "cap": "Encaisse les charges, dégâts de zone."
     },
     {
       "nom": "Border Reiver",
+      "id": "border-reiver",
       "role": "Cavalerie légère à poudre",
       "cap": "Excellente contre la cavalerie à distance, torche les bâtiments."
     }
@@ -98,6 +104,7 @@
     {
       "age": 2,
       "nom": "Pierre du Destin",
+      "id": "stone-of-destiny",
       "tag": "Lowlands",
       "effet": "Rembourse 30 % du coût des bâtiments proches en or ; Kirkman plus tôt.",
       "conseil": "Pour accélérer la montée éco.",
@@ -106,6 +113,7 @@
     {
       "age": 2,
       "nom": "Abbaye d'Iona",
+      "id": "abbey-of-the-isles",
       "tag": "Highlands",
       "effet": "Relique de saint : soin de zone, +135 % de vitesse dans le bâtiment où tu la mets.",
       "conseil": "Pour accélérer techs ou production."
@@ -113,6 +121,7 @@
     {
       "age": 3,
       "nom": "Porte de Snowdoun",
+      "id": "snowdoun-gate",
       "tag": "Lowlands",
       "effet": "Produit gratuitement l'infanterie choisie.",
       "conseil": "Production gratuite en jeu patient.",
@@ -121,6 +130,7 @@
     {
       "age": 3,
       "nom": "Tour de Skye",
+      "id": "tower-of-skye",
       "tag": "Highlands",
       "effet": "Maison-tour qui crée une forêt camouflante (+15 % dégâts infanterie dedans).",
       "conseil": "Pour jouer la guérilla."
@@ -128,6 +138,7 @@
     {
       "age": 4,
       "nom": "Dhùn Èideann",
+      "id": "dhun-eideann",
       "tag": "Lowlands",
       "effet": "Canons « Sept Sœurs », siège à poudre −100 or, +1 portée.",
       "conseil": "Sous pression ou pour du siège."
@@ -135,6 +146,7 @@
     {
       "age": 4,
       "nom": "Le Belvédère des Trois Lochs",
+      "id": "three-loch-lookout",
       "tag": "Highlands",
       "effet": "+3 charges de rassemblement, +75 % d'unités reçues.",
       "conseil": "Dernier boost de rassemblement."
@@ -142,6 +154,7 @@
     {
       "age": 4,
       "nom": "Gardien de l’Écosse",
+      "id": "guardian-of-scotland",
       "tag": "Merveille",
       "effet": "Condition de victoire par merveille.",
       "conseil": "À défendre jusqu'au bout du compte à rebours.",

@@ -69,31 +69,37 @@
   "unites": [
     {
       "nom": "Pilleur du désert",
+      "id": "desert-raider",
       "role": "Chamelier polyvalent, Âge II",
       "cap": "80 N, 50 B, 50 O. Bascule entre tir (contre l'infanterie légère) et mêlée (contre la cavalerie)."
     },
     {
       "nom": "Lancier chamelier",
+      "id": "camel-lancer",
       "role": "Chameau lourd, Âge III",
       "cap": "130 N, 110 O. Charge très puissante, plus mobile qu'un lancier."
     },
     {
       "nom": "Derviche",
+      "id": "dervish",
       "role": "Religieux monté, Âge II",
       "cap": "60 N, 140 O. Soin de masse, rapide."
     },
     {
       "nom": "Ghulam",
+      "id": "ghulam",
       "role": "Infanterie lourde, Âge III",
       "cap": "110 N, 30 O. Deux attaques rapides d'affilée."
     },
     {
       "nom": "Manjaniq",
+      "id": "manjaniq",
       "role": "Mangonneau unique, Âge III",
       "cap": "400 B, 200 O. Mode incendiaire : zone de dégâts très élargie."
     },
     {
       "nom": "Tour du Sultan",
+      "id": "tower-of-the-sultan",
       "role": "Tour de siège géante, Âge III",
       "cap": "650 B, 350 O. Transporte l'infanterie, tire des flèches, attaque bâtiments et murs."
     }
@@ -124,6 +130,7 @@
     {
       "age": 1,
       "nom": "Maison de la sagesse",
+      "id": "house-of-wisdom",
       "tag": "Seul landmark",
       "effet": "50 bois. Chaque aile construite fait passer à l'âge suivant et donne son bonus.",
       "conseil": "Au centre de ta base, pour l'Âge d'or.",
@@ -180,6 +187,7 @@
     {
       "age": 4,
       "nom": "Salle de prière d'Oqba",
+      "id": "prayer-hall-of-uqba",
       "tag": "Merveille",
       "effet": "Condition de victoire par merveille.",
       "conseil": "À défendre jusqu'au bout du compte à rebours.",

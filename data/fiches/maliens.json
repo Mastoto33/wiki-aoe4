@@ -55,31 +55,37 @@
   "unites": [
     {
       "nom": "Donso",
+      "id": "donso",
       "role": "Infanterie anti-cavalerie, Âge I",
       "cap": "60 N 30 B. Remplace le lancier : plus de santé et d'armure de mêlée, lance un javelot avant le contact."
     },
     {
       "nom": "Lanceur de javelot",
+      "id": "javelin-thrower",
       "role": "Infanterie anti-tir",
       "cap": "80 N 40 O. Longue portée, spécialiste contre les unités à distance."
     },
     {
       "nom": "Guerrière musofadi",
+      "id": "musofadi-warrior",
       "role": "Infanterie d'embuscade",
       "cap": "45 N 30 O. Rapide, efficace contre les unités lourdes, furtive."
     },
     {
       "nom": "Sofa",
+      "id": "sofa",
       "role": "Cavalerie lourde",
       "cap": "120 N 60 O. Plus rapide et moins chère qu'un chevalier, moins résistante."
     },
     {
       "nom": "Éclaireur guerrier",
+      "id": "warrior-scout",
       "role": "Cavalerie légère",
       "cap": "Éclaireur améliorable en dégâts, vitesse, santé et régénération."
     },
     {
       "nom": "Artilleuse musofadi",
+      "id": "musofadi-gunner",
       "role": "Infanterie à poudre, Âge IV",
       "cap": "110 N 130 O. Escopettière plus rapide, furtive."
     }
@@ -114,6 +120,7 @@
     {
       "age": 2,
       "nom": "Carrière de Mansa",
+      "id": "mansa-quarry",
       "effet": "75 or par minute, ou de la pierre à la place.",
       "conseil": "Le choix le plus simple et le plus sûr.",
       "reco": true
@@ -121,6 +128,7 @@
     {
       "age": 2,
       "nom": "Réseau commercial saharien",
+      "id": "saharan-trade-network",
       "effet": "Poste à péage avec javelots défensifs ; les marchands taxés ici rapportent aussi de la nourriture égale à l'or taxé (50 % aux autres postes).",
       "conseil": "Si tu joues les marchands, surtout en équipe.",
       "reco": false
@@ -128,6 +136,7 @@
     {
       "age": 3,
       "nom": "Garnison de Farimba",
+      "id": "farimba-garrison",
       "effet": "Enrôle gratuitement une unité d'élite au choix (musofadi mansa, lanceur mansa ou guerrier né libre), les deux autres contre un coût.",
       "conseil": "Pour presser au milieu de partie.",
       "reco": true
@@ -135,6 +144,7 @@
     {
       "age": 3,
       "nom": "Grand corral peul",
+      "id": "grand-fulani-corral",
       "effet": "Le bétail proche fournit 16 nourriture par minute.",
       "conseil": "Pour une nourriture passive sur la durée.",
       "reco": false
@@ -142,6 +152,7 @@
     {
       "age": 4,
       "nom": "Fort de la Chasseresse",
+      "id": "fort-of-the-huntress",
       "effet": "Donjon à flèches empoisonnées ; l'infanterie proche devient furtive 30 s ; les musofadi frappent plus fort en sortant de la furtivité.",
       "conseil": "Pour tenir une position et tendre des pièges.",
       "reco": false
@@ -149,6 +160,7 @@
     {
       "age": 4,
       "nom": "Griot Bara",
+      "id": "griot-bara",
       "effet": "Festival à 300 or : bonus global à la récolte de nourriture, à la production ou aux dégâts de torche et de siège, un seul à la fois.",
       "conseil": "Le choix généraliste qui s'adapte au moment.",
       "reco": true
@@ -156,6 +168,7 @@
     {
       "age": 4,
       "nom": "Grande Mosquée",
+      "id": "great-mosque",
       "tag": "Merveille",
       "effet": "Condition de victoire par merveille.",
       "conseil": "À défendre jusqu'au bout du compte à rebours.",

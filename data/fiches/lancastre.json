@@ -61,31 +61,37 @@
   "unites": [
     {
       "nom": "Yeoman",
+      "id": "yeoman",
       "role": "Archer (remplace l'archer long)",
       "cap": "50 N, 45 B. Plus rapide, longue portée ; Projectiles synchronisés (volée sur une zone)."
     },
     {
       "nom": "Garde du comte",
+      "id": "earls-guard",
       "role": "Infanterie lourde",
       "cap": "Lance des dagues ; 3 gratuits par donjon."
     },
     {
       "nom": "Hobelar",
+      "id": "hobelar",
       "role": "Cavalerie légère (remplace le cavalier)",
       "cap": "75 N, 20 O. Formation en côtes : +125 % dégâts de charge."
     },
     {
       "nom": "Demi-lancer",
+      "id": "demilancer",
       "role": "Cavalerie lourde",
       "cap": "Obtenu par les landmarks et les levées ; solide en première ligne."
     },
     {
       "nom": "Seigneur de Lancastre",
+      "id": "lord-of-lancaster",
       "role": "Meneur d'infanterie",
       "cap": "100 N, 60 O. +5 % de vie max aux unités proches ; 4 maximum (Abbaye des rois)."
     },
     {
       "nom": "Escopettier primitif",
+      "id": "handcannoneer",
       "role": "Tireur à poudre, Âge III",
       "cap": "Débloqué par Imports de Bourgogne, à -25 %."
     }
@@ -116,6 +122,7 @@
     {
       "age": 2,
       "nom": "Abbaye des rois",
+      "id": "abbey-of-kings",
       "effet": "Soigne les unités proches hors combat ; permet d'ordonner jusqu'à 4 seigneurs de Lancastre (le premier est gratuit).",
       "conseil": "Le choix militaire : une aura de vie dès l'Âge II.",
       "reco": false
@@ -123,6 +130,7 @@
     {
       "age": 2,
       "nom": "Château de Lancastre",
+      "id": "lancaster-castle",
       "effet": "Une levée d'unités par âge (moins chère avec chaque manoir) ; manoirs +500 vie et une meurtrière.",
       "conseil": "Le choix sûr si tu comptes sur beaucoup de manoirs.",
       "reco": true
@@ -130,6 +138,7 @@
     {
       "age": 3,
       "nom": "King's College",
+      "id": "kings-college",
       "effet": "-20 % sur toutes les recherches ; technologies militaires uniques.",
       "conseil": "Pour les escopettiers tôt et les bonus de dégâts.",
       "reco": true
@@ -137,6 +146,7 @@
     {
       "age": 3,
       "nom": "La tour blanche",
+      "id": "the-white-tower",
       "effet": "Sert de donjon ; donne 3 gardes du comte.",
       "conseil": "Si tu es sous pression.",
       "reco": false
@@ -144,6 +154,7 @@
     {
       "age": 4,
       "nom": "Palais du Berkshire",
+      "id": "berkshire-palace",
       "effet": "Donjon renforcé à longue portée ; Une maison unifiée portée à +6 ; 3 gardes du comte.",
       "conseil": "Pour une armée de gardes et de demi-lanciers.",
       "reco": true
@@ -151,6 +162,7 @@
     {
       "age": 4,
       "nom": "Palais de Wynguard",
+      "id": "wynguard-palace",
       "effet": "Produit 4 bataillons complets.",
       "conseil": "Pour reconstituer une armée variée d'un clic.",
       "reco": false
@@ -158,6 +170,7 @@
     {
       "age": 4,
       "nom": "Cathédrale Saint-Thomas",
+      "id": "cathedral-of-st-thomas",
       "tag": "Merveille",
       "effet": "Condition de victoire par merveille.",
       "conseil": "À défendre jusqu'au bout du compte à rebours.",

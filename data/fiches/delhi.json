@@ -53,26 +53,31 @@
   "unites": [
     {
       "nom": "Érudit",
+      "id": "scholar",
       "role": "Religieux de soutien, Âge I",
       "cap": "135 O. En garnison dans une mosquée, une madrasa ou un port, accélère la recherche ; soigne, prend reliques et lieux sacrés."
     },
     {
       "nom": "Pilleur ghazi",
+      "id": "ghazi-raider",
       "role": "Cavalerie légère",
       "cap": "110 N 30 B. Cavalier rapide à la masse d'armes, meilleur contre les unités lourdes que le cavalier classique."
     },
     {
       "nom": "Éléphant de guerre",
+      "id": "war-elephant",
       "role": "Cavalerie lourde de mêlée, Âge III",
       "cap": "400 N 350 O. Monté par un lancier, santé énorme, forte attaque de siège."
     },
     {
       "nom": "Éléphant avec tour",
+      "id": "tower-elephant",
       "role": "Cavalerie lourde à distance, Âge III",
       "cap": "400 N 600 O. Deux archers qui tirent en mouvement."
     },
     {
       "nom": "Éléphant avec tour d'élite du sultan",
+      "id": "sultans-elite-tower-elephant",
       "role": "Unité de landmark",
       "cap": "Produit automatiquement par le Palais du sultan."
     }
@@ -107,6 +112,7 @@
     {
       "age": 2,
       "nom": "Dôme de la foi",
+      "id": "dome-of-the-faith",
       "effet": "Sert de mosquée ; érudits produits avec 55 O de réduction.",
       "conseil": "Le choix standard : plus d'érudits, plus vite.",
       "reco": true
@@ -114,6 +120,7 @@
     {
       "age": 2,
       "nom": "Tour de la victoire",
+      "id": "tower-of-victory",
       "effet": "Sert de forge ; l'infanterie produite dans l'influence de la tour, d'une mosquée ou d'une madrasa gagne +20 % de vitesse d'attaque.",
       "conseil": "Pour une pression d'infanterie à l'Âge II.",
       "reco": false
@@ -121,6 +128,7 @@
     {
       "age": 3,
       "nom": "Enceinte du défenseur",
+      "id": "compound-of-the-defender",
       "effet": "L'infanterie construit murs, portes et tours en pierre ; pierre des bâtiments et emplacements -35 % ; technologies défensives sans prérequis.",
       "conseil": "Pour verrouiller la base ou une position avancée.",
       "reco": false
@@ -128,6 +136,7 @@
     {
       "age": 3,
       "nom": "Maison du savoir",
+      "id": "house-of-learning",
       "effet": "Aucun bonus immédiat, mais de nombreuses technologies uniques.",
       "conseil": "Rentable si tu as assez d'érudits pour les rechercher vite.",
       "reco": true
@@ -135,6 +144,7 @@
     {
       "age": 4,
       "nom": "Académie d'Hisar",
+      "id": "hisar-academy",
       "effet": "Sert de madrasa ; +12 nourriture par minute pour chaque technologie recherchée.",
       "conseil": "Pour une partie très longue où tu recherches tout.",
       "reco": false
@@ -142,6 +152,7 @@
     {
       "age": 4,
       "nom": "Palais du sultan",
+      "id": "palace-of-the-sultan",
       "effet": "Produit automatiquement des éléphants avec tour d'élite ; jusqu'à 4 érudits en garnison pour accélérer.",
       "conseil": "Des éléphants gratuits en continu.",
       "reco": true
@@ -149,6 +160,7 @@
     {
       "age": 4,
       "nom": "Grand palais d'Agra",
+      "id": "great-palace-of-agra",
       "tag": "Merveille",
       "effet": "Condition de victoire par merveille.",
       "conseil": "À défendre jusqu'au bout du compte à rebours.",

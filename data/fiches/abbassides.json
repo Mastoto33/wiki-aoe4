@@ -57,26 +57,31 @@
   "unites": [
     {
       "nom": "Archer sur chameau",
+      "id": "camel-archer",
       "role": "Cavalerie légère à distance, Âge II",
       "cap": "170 N 60 B. Bonus contre l'infanterie légère de mêlée, aura anti-cavalerie."
     },
     {
       "nom": "Chamelier",
+      "id": "camel-rider",
       "role": "Cavalerie légère anti-cavalerie, Âge III",
       "cap": "Dégâts bonus contre toute la cavalerie."
     },
     {
       "nom": "Ghulam",
+      "id": "ghulam",
       "role": "Infanterie lourde, Âge III",
       "cap": "110 N 30 O. Double frappe, remplace l'homme d'armes."
     },
     {
       "nom": "Imam",
+      "id": "imam",
       "role": "Religieux",
       "cap": "Soigne, prend les reliques ; avec Prosélytisme, convertit une unité sans relique."
     },
     {
       "nom": "Caravane marchande",
+      "id": "trade-caravan",
       "role": "Marchand terrestre",
       "cap": "33 % moins chère que le marchand classique."
     }
@@ -111,6 +116,7 @@
     {
       "age": 1,
       "nom": "Maison de la sagesse",
+      "id": "house-of-wisdom",
       "tag": "Seul landmark",
       "effet": "Construite à l'Âge I. Chaque aile ajoutée fait passer à l'âge suivant et débloque des technologies ; les quatre ailes se construisent dans l'ordre de ton choix.",
       "conseil": "Au centre de la future base, pour l'Âge d'or.",
@@ -151,6 +157,7 @@
     {
       "age": 4,
       "nom": "Salle de prière d'Oqba",
+      "id": "prayer-hall-of-uqba",
       "tag": "Merveille",
       "effet": "Condition de victoire par merveille.",
       "conseil": "À défendre jusqu'au bout du compte à rebours.",
