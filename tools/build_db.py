@@ -42,6 +42,15 @@ CIBLES = {
     'fortified': 'fortifiés', 'wall': 'murs', 'gate': 'portes', 'tower': 'tours', 'keep': 'donjons', 'landmark': 'monuments',
     'military': 'militaires', 'land_military': 'militaires terrestres', 'human': 'humains', 'warship': 'navires de guerre',
 }
+# Groupes de classes traduits d'un bloc (prioritaires sur la traduction mot à mot)
+GROUPES = {
+    ('naval', 'unit'): 'navires', ('war', 'elephant'): 'éléphants de guerre', ('worker', 'elephant'): 'éléphants de trait',
+    ('light', 'melee', 'infantry'): 'infanterie légère de mêlée', ('melee', 'infantry'): 'infanterie de mêlée',
+    ('infantry', 'light'): 'infanterie légère', ('archer', 'ship'): 'navires archers', ('light', 'gunpowder'): 'poudre légère',
+    ('light', 'gunpowder', 'infantry'): 'infanterie à poudre légère', ('naval', 'fireship'): 'brûlots',
+    ('animal', 'huntable'): 'gibier', ('cavalry', 'archer'): 'archers montés', ('scout',): 'éclaireurs',
+    ('massive',): 'unités massives', ('gaia',): 'nature',
+}
 WTYPE = {'melee': 'Mêlée', 'ranged': 'Distance', 'siege': 'Siège', 'fire': 'Feu'}
 
 
@@ -73,8 +82,12 @@ def loc(kind, *ids, en=''):
 
 def cible(t):
     cls = (t or {}).get('class') or []
-    parts = [' '.join(CIBLES.get(c, c.replace('_', ' ')) for c in group) for group in cls]
+    parts = [GROUPES.get(tuple(group)) or ' '.join(CIBLES.get(c, c.replace('_', ' ')) for c in group) for group in cls]
     return ' / '.join(parts) or 'cibles'
+
+
+def jetons(t):
+    return [sorted({p for c in g for p in c.split('_')}) for g in ((t or {}).get('class') or [])]
 
 
 def weapons(ws):
@@ -82,7 +95,7 @@ def weapons(ws):
     for w in ws or []:
         if not w or w.get('type') not in WTYPE or not w.get('damage'):
             continue
-        b = [[cible(m.get('target')), m['value']] for m in w.get('modifiers', []) if m.get('effect') == 'change' and m.get('value')]
+        b = [[cible(m.get('target')), m['value'], jetons(m.get('target'))] for m in w.get('modifiers', []) if m.get('effect') == 'change' and m.get('value')]
         rng = (w.get('range') or {}).get('max') or 0
         out.append({'n': loc('weapons', w.get('id')).get('name') or w.get('name'), 't': WTYPE[w['type']], 'dmg': w['damage'],
                     'spd': w.get('speed'), 'rng': round(rng, 2) if rng > 1 else 0, **({'b': b} if b else {})})
@@ -148,6 +161,8 @@ def build(civ, src):
                         uniq.append(v)
                 e['v'] = uniq
                 e['by'] = x.get('producedBy', [])
+                if kind == 'units':
+                    e['k'] = sorted({p for c in (x.get('classes') or []) if not c.startswith(('find_', 'annihilation', 'included_by', 'formational')) for p in c.split('_')})
             items[key].append(e)
 
     # producteurs en noms français

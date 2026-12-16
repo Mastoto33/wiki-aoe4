@@ -1,0 +1,219 @@
+{
+ "cats": [
+  [
+   "bases",
+   "Les bases du jeu"
+  ],
+  [
+   "voc",
+   "Le vocabulaire des joueurs"
+  ],
+  [
+   "meca",
+   "Les mécaniques propres à certaines civs"
+  ]
+ ],
+ "termes": [
+  {
+   "c": "bases",
+   "t": "Âge",
+   "d": "Les quatre paliers d'une partie : Sombre (I), Féodal (II), Château (III), Impérial (IV). Chaque passage débloque unités, bâtiments et technologies. Chez la plupart des civs, on passe en construisant un landmark.",
+   "i": "francais:Forum"
+  },
+  {
+   "c": "bases",
+   "t": "Landmark",
+   "d": "Monument unique à chaque civ, construit par des villageois pour changer d'Âge. Tu choisis entre deux landmarks à chaque Âge, et ce choix oriente ta partie (économie, armée, défense).",
+   "i": "francais:Palais rouge",
+   "l": "#/savoir/landmarks"
+  },
+  {
+   "c": "bases",
+   "t": "Merveille",
+   "d": "Bâtiment géant de l'Âge IV. S'il tient 15 minutes sans être détruit, tu gagnes la partie. Très cher, à défendre à tout prix.",
+   "i": "francais:Notre-Dame"
+  },
+  {
+   "c": "bases",
+   "t": "Relique et site sacré",
+   "d": "Les reliques se ramassent avec un moine et se déposent dans un monastère : elles rapportent de l'or en continu. Les sites sacrés se capturent avec un moine ; les tenir tous fait gagner la partie.",
+   "i": "francais:Moine"
+  },
+  {
+   "c": "bases",
+   "t": "Avant-poste",
+   "d": "Petite tour de guet qui donne de la vision et peut être améliorée pour tirer. Utile pour surveiller une ressource ou une route de commerce.",
+   "i": "francais:Poste avancé"
+  },
+  {
+   "c": "bases",
+   "t": "Commerce",
+   "d": "Des marchands font l'aller-retour entre ton marché et un comptoir neutre. Plus le trajet est long, plus il rapporte d'or. C'est la ressource de fin de partie quand l'or des mines s'épuise.",
+   "i": "francais:Marchand"
+  },
+  {
+   "c": "bases",
+   "t": "Forum",
+   "d": "Le bâtiment principal (Town Center, ou TC) : il forme les villageois et sert de dépôt. Le garder actif en permanence est la règle numéro un.",
+   "i": "francais:Forum"
+  },
+  {
+   "c": "voc",
+   "t": "Boom",
+   "d": "Investir à fond dans l'économie (villageois, second forum, technos de récolte) au lieu de l'armée, pour être bien plus riche ensuite. Risqué si l'adversaire attaque tôt.",
+   "s": "up"
+  },
+  {
+   "c": "voc",
+   "t": "Rush",
+   "d": "Attaque très précoce, souvent à l'Âge I ou au début du II, pour gêner l'économie adverse avant qu'il soit prêt.",
+   "s": "target"
+  },
+  {
+   "c": "voc",
+   "t": "Timing",
+   "d": "Moment précis où ton armée est plus forte que celle d'en face, par exemple juste après une techno ou un passage d'Âge. Une attaque « timing » vise cette fenêtre.",
+   "s": "clock"
+  },
+  {
+   "c": "voc",
+   "t": "Counter",
+   "d": "Unité qui bat une autre efficacement grâce à ses bonus de dégâts ou à son armure : les lanciers contre la cavalerie, par exemple.",
+   "s": "vs",
+   "l": "#/contres"
+  },
+  {
+   "c": "voc",
+   "t": "Harcèlement",
+   "d": "Petites attaques répétées sur les villageois adverses (cavalerie légère, archers montés) pour ralentir son économie sans chercher la grosse bataille.",
+   "i": "francais:Cavalier"
+  },
+  {
+   "c": "voc",
+   "t": "Macro et micro",
+   "d": "La macro, c'est la gestion de l'économie et de la production. La micro, c'est le contrôle des unités en combat. À bas niveau, la macro fait gagner la grande majorité des parties.",
+   "s": "guide",
+   "l": "#/guide"
+  },
+  {
+   "c": "voc",
+   "t": "Fast Castle (FC)",
+   "d": "Passer à l'Âge III le plus vite possible en sautant presque tout le Féodal, pour arriver avec des unités ou un bonus que l'adversaire n'a pas encore.",
+   "s": "castle"
+  },
+  {
+   "c": "voc",
+   "t": "Pop (population)",
+   "d": "Le nombre d'unités que tu possèdes, limité par tes maisons (200 maximum). Dans les build orders, la pop sert de repère pour savoir quand faire chaque action.",
+   "i": "francais:Habitation"
+  },
+  {
+   "c": "meca",
+   "t": "Ailes",
+   "d": "Abbassides et Ayyubides : pas de landmark à choisir, on ajoute une aile à la Maison de la sagesse pour monter d'Âge. Chaque aile ouvre ses propres technologies.",
+   "civ": [
+    "abbassides",
+    "ayyubides"
+   ],
+   "l": "#/savoir/maison-sagesse"
+  },
+  {
+   "c": "meca",
+   "t": "Âge d'or",
+   "d": "Abbassides et Ayyubides : plus il y a de bâtiments autour de la Maison de la sagesse, plus les bonus de collecte et de recherche grimpent.",
+   "civ": [
+    "abbassides",
+    "ayyubides"
+   ],
+   "l": "#/savoir/maison-sagesse"
+  },
+  {
+   "c": "meca",
+   "t": "Gouverneur",
+   "d": "Tughluq : chaque fort de Tughlaqabad accueille un gouverneur, au choix économique, militaire ou de recherche.",
+   "civ": [
+    "tughluq"
+   ],
+   "l": "#/savoir/tughluq"
+  },
+  {
+   "c": "meca",
+   "t": "Édit",
+   "d": "Horde d'Or : un édit actif à la Tente dorée change les bonus des avant-postes fortifiés.",
+   "civ": [
+    "horde-or"
+   ],
+   "l": "#/savoir/tente-doree"
+  },
+  {
+   "c": "meca",
+   "t": "Dynastie",
+   "d": "Chinois et Zhu Xi : construire les deux landmarks d'un Âge fait entrer dans une nouvelle dynastie, avec bâtiments et unités spéciaux.",
+   "civ": [
+    "chinois",
+    "zhu-xi"
+   ],
+   "l": "#/savoir/impot-chinois"
+  },
+  {
+   "c": "meca",
+   "t": "Points de vizir",
+   "d": "Ottomans : former des unités et monter d'Âge remplit une jauge, dépensée au Conseil impérial pour des bonus uniques.",
+   "civ": [
+    "ottomans"
+   ],
+   "l": "#/savoir/ottomans"
+  },
+  {
+   "c": "meca",
+   "t": "Commanderie",
+   "d": "Templiers : à chaque Âge, tu choisis une commanderie qui débloque une unité et un bonus pour toute la partie.",
+   "civ": [
+    "templiers"
+   ],
+   "l": "#/savoir/templiers"
+  },
+  {
+   "c": "meca",
+   "t": "Saga et maison longue",
+   "d": "Vikings : les sagas sont des quêtes qui donnent des bonus, les maisons longues font grandir la population et produisent des villageois automatiquement.",
+   "civ": [
+    "vikings"
+   ],
+   "l": "#/savoir/vikings"
+  },
+  {
+   "c": "meca",
+   "t": "Furtivité",
+   "d": "Maliens (et quelques unités d'autres civs) : certaines unités deviennent invisibles dans les forêts tant qu'elles n'attaquent pas, parfait pour les embuscades.",
+   "civ": [
+    "maliens"
+   ]
+  },
+  {
+   "c": "meca",
+   "t": "Mine de fosse",
+   "d": "Maliens : mine construite directement sur un gisement d'or. Les villageois y récoltent, et les maisons construites autour accélèrent la collecte.",
+   "civ": [
+    "maliens"
+   ]
+  },
+  {
+   "c": "meca",
+   "t": "Poste de péage",
+   "d": "Maliens : avant-poste qui rapporte de l'or quand les marchands passent à proximité. Il pousse à jouer le commerce.",
+   "civ": [
+    "maliens"
+   ]
+  },
+  {
+   "c": "meca",
+   "t": "Éléphant de trait",
+   "d": "Tughluq : éléphant qui sert de dépôt de ressources mobile et suit tes villageois, sans coût de population.",
+   "civ": [
+    "tughluq"
+   ],
+   "l": "#/savoir/tughluq"
+  }
+ ]
+}

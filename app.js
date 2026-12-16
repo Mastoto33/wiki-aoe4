@@ -71,16 +71,6 @@ function theme(t) {
   for (const th of THEMES) { const n = (t.match(new RegExp(th[3].source, 'gi')) || []).length; if (n > score) { score = n; best = th; } }
   return best;
 }
-function gameIcon(civ, txt) {
-  const d = D.db[civ]; if (!d) return '';
-  const t = norm(txt);
-  let hit = null, ht = '';
-  for (const type of ['unites', 'batiments', 'technos']) for (const x of d[type]) {
-    const n = norm(x.n);
-    if (n.length > 3 && t.includes(n) && (!hit || n.length > norm(hit.n).length)) { hit = x; ht = type; }
-  }
-  return hit ? `<span class="tipic" data-tip="${civ}|${ht}|${hit.id}" data-dbi="${civ}|${ht}|${hit.id}" role="button" tabindex="0">${ico(civ, hit.i)}</span>` : '';
-}
 function meca(civ, items) {
   return `<div class="meca">${items.map(x => {
     const th = theme((x.t || '') + ' ' + x.d);
@@ -232,7 +222,7 @@ function mdHist(src, c) {
 const ICO = 44;
 function ico(civ, i, cls = '') {
   const d = D.db[civ]; if (!d || i < 0) return `<span class="ico ${cls}"></span>`;
-  const s = cls === 'lg' ? 72 : ICO, c = d.sprite.cols;
+  const s = cls === 'lg' ? 72 : cls === 'sm' ? 30 : ICO, c = d.sprite.cols;
   return `<span class="ico ${cls}" style="background-image:url(img/db/${civ}.webp);background-size:${c * s}px auto;background-position:-${(i % c) * s}px -${Math.floor(i / c) * s}px"></span>`;
 }
 const COST = [['f', 'food'], ['w', 'wood'], ['g', 'goldr'], ['s', 'stone']];
@@ -330,10 +320,10 @@ function civCard(c) {
 
 /* ---------- navigation ---------- */
 const NAV = [
-  ['', 'home', 'Accueil'], ['civs', 'civs', 'Civilisations', 'Civs'], ['bo', 'bo', 'Build orders', 'Builds'], ['matchups', 'vs', 'Matchups'], ['db', 'db', 'Base de données', 'Données'], ['guide', 'guide', 'Bien jouer', 'Guide'], ['profil', 'user', 'Mon profil', 'Profil']
+  ['', 'home', 'Accueil'], ['civs', 'civs', 'Civilisations', 'Civs'], ['bo', 'bo', 'Build orders', 'Builds'], ['matchups', 'vs', 'Matchups'], ['contres', 'vs', 'Contres', 'Contres', 1], ['comparer', 'scale', 'Comparateur', 'Comparer', 1], ['db', 'db', 'Base de données', 'Données'], ['guide', 'guide', 'Bien jouer', 'Guide', 1], ['savoir', 'book', 'Savoir', 'Savoir'], ['profil', 'user', 'Mon profil', 'Profil']
 ];
 function renderNav(route) {
-  const html = NAV.map(([r, i, l, s]) => `<a href="#/${r}" class="${route === r || (r === 'civs' && route === 'civ') || (r === 'profil' && route === 'quiz') ? 'on' : ''}">${icon(i)}<span class="nl">${l}</span><span class="ns">${s || l}</span></a>`).join('');
+  const html = NAV.map(([r, i, l, s, dk]) => `<a href="#/${r}" class="${dk ? 'dk ' : ''}${route === r || (r === 'civs' && route === 'civ') || (r === 'profil' && route === 'quiz') ? 'on' : ''}">${icon(i)}<span class="nl">${l}</span><span class="ns">${s || l}</span></a>`).join('');
   $$('[data-nav]').forEach(n => n.innerHTML = html);
   const f = favs();
   $('[data-mine]').innerHTML = f.length ? `<h4>${f.length > 1 ? 'Mes civs' : 'Ma civ'}</h4>${f.map((s, i) => `<a class="mine" href="#/civ/${s}">${badge(D.bySlug[s], 'sm')}<b>${esc(nomCourt(D.bySlug[s]))}</b>${i ? '' : '<small>principale</small>'}</a>`).join('')}` : '';
@@ -412,10 +402,10 @@ function metaBlock() {
       ${M.tendances.map(t => `<div class="tr ${t.ton}"><div class="trf">${t.civs.map(s => D.bySlug[s] ? badge(D.bySlug[s], 'sm') : '').join('')}</div><div><b>${esc(t.t)}</b><p>${esc(t.d)}</p></div></div>`).join('')}
     </div>
     <div class="card ladder">
-      <h3>Taux de victoire <small>${esc(M.source.detail)}</small></h3>
+      <h3>Taux de victoire <small>${M.live ? '<span class="live"></span>en direct · classé 1v1, tous niveaux' : esc(M.source.detail)}</small></h3>
       <div class="wrhead"><span></span><span>Victoires (50 % au centre)</span><span>Joué</span></div>
       ${st.map(row).join('')}
-      <p class="src">Source : <a href="${esc(M.source.url)}" target="_blank" rel="noopener">${esc(M.source.nom)}</a>, relevé du ${fmtDate(M.maj)}. Un taux de victoire n'est pas une difficulté : une civ peu jouée par des spécialistes gagne plus.</p>
+      <p class="src">Source : <a href="${esc(M.source.url)}" target="_blank" rel="noopener">${esc(M.source.nom)}</a>, ${M.live ? `données en direct (${Math.round(M.live.n / 1000)} k parties du patch en cours, mises à jour toutes les 3 h)` : `relevé du ${fmtDate(M.maj)}`}. Un taux de victoire n'est pas une difficulté : une civ peu jouée par des spécialistes gagne plus.</p>
     </div>
   </div>
   <div class="sec-title"><h2>Stratégies du moment</h2></div>
@@ -455,7 +445,10 @@ function viewHome() {
     <a class="card" href="#/bo">${icon('bo')}<b>Build orders</b><span>Par civ et par objectif</span></a>
     <a class="card" href="#/matchups">${icon('vs')}<b>Matchups</b><span>Ma civ contre la sienne</span></a>
     <a class="card" href="#/db">${icon('db')}<b>Base de données</b><span>Unités, bâtiments, technos</span></a>
+    <a class="card" href="#/contres">${icon('vs')}<b>Tableau des contres</b><span>Quelle unité contre laquelle</span></a>
+    <a class="card" href="#/comparer">${icon('scale')}<b>Comparateur</b><span>Deux unités ou deux civs</span></a>
     <a class="card" href="#/guide">${icon('guide')}<b>Bien jouer</b><span>Macro, timings, erreurs</span></a>
+    <a class="card" href="#/savoir">${icon('book')}<b>Savoir</b><span>Glossaire, focus, chronologie</span></a>
     <a class="card" href="#/profil">${icon('user')}<b>Mon profil</b><span>Mes civs, mon compte, le quiz</span></a>
     <a class="card" href="#/quiz/nouveau">${icon('quiz')}<b>Quiz</b><span>Quelle civ est faite pour toi ?</span></a>
   </div>
@@ -508,8 +501,9 @@ async function viewCiv(slug, tab = 'apercu') {
 
   const aside = `<aside class="aside">
     <div class="card"><h3>À retenir</h3><p style="margin:0">${esc(c.retenir || c.style)}</p></div>
-    <div class="card"><h3>Landmarks conseillés</h3><ul class="list">${[1, 2, 3, 4].map(a => { const l = f.landmarks.find(x => x.age === a && x.reco); return l ? `<li><span class="muted" style="font-size:12px">${AGE_SHORT[a]}</span><b>${esc(l.nom)}</b></li>` : ''; }).join('')}</ul></div>
+    <div class="card"><h3>Landmarks conseillés</h3><ul class="list">${[1, 2, 3, 4].map(a => { const l = f.landmarks.find(x => x.age === a && x.reco); return l ? `<li class="lml">${gameIcon(slug, l.nom)}<div><span class="muted" style="font-size:12px">${AGE_SHORT[a]}</span><b>${esc(l.nom)}</b></div></li>` : ''; }).join('')}</ul></div>
     <div class="card"><h3>Matchups</h3><ul class="list">${f.matchups.map(m => `<li style="display:flex;justify-content:space-between;gap:8px;align-items:center"><span style="color:var(--ink);font-size:14px">${esc(m.type)}</span><span class="ev ${EVAL[m.eval][0]}">${EVAL[m.eval][1]}</span></li>`).join('')}</ul></div>
+    ${focusOf(slug).map(F => `<a class="card focc" href="#/savoir/${F[0]}">${focusIco(F)}<div><small>Focus mécanique</small><b>${esc(F[1])}</b></div></a>`).join('')}
     ${f.variantes.length ? `<div class="card"><h3>Variantes</h3><div class="exs">${f.variantes.map(civLink).join('')}</div></div>` : ''}
   </aside>`;
 
@@ -522,14 +516,14 @@ async function viewCiv(slug, tab = 'apercu') {
         <div class="card"><h2 style="font-size:16px;margin-bottom:12px">${hic("down","bad")}Faiblesses</h2><ul class="list">${f.faiblesses.map(x => `<li class="fb bad"><b>${esc(x.t)}</b><span>${esc(x.d)}</span></li>`).join('')}</ul></div>
       </div>
       <div class="sec-title"><h2>${hic("clock")}Stratégie par âge</h2></div>
-      <div class="tw"><table><tr><th>Âge</th><th>Priorités</th><th>Focus</th></tr>${f.phases.map(p => `<tr><td><b>${AGE_SHORT[p.age]}</b></td><td>${esc(p.prio)}</td><td><span class="pill">${esc(p.focus)}</span></td></tr>`).join('')}</table></div>
+      <div class="tw"><table><tr><th>Âge</th><th>Priorités</th><th>Focus</th></tr>${f.phases.map(p => `<tr><td><b>${AGE_SHORT[p.age]}</b></td><td><div class="prio">${(ic => ic ? `<span class="sics">${ic}</span>` : '')(gameIcons(slug, p.prio, 3))}<span>${esc(p.prio)}</span></div></td><td><span class="pill">${esc(p.focus)}</span></td></tr>`).join('')}</table></div>
       <div class="sec-title"><h2>${hic("helmet")}Unités clés</h2></div>
       <div class="meca">${f.unites.map(u => `<div class="mc">${gameIcon(slug, u.nom) || `<span class="mi mil">${icon('helmet')}</span>`}<div><b>${esc(u.nom)}</b> <span class="muted" style="font-size:13px">${esc(u.role)}</span><p>${hl(u.cap)}</p></div></div>`).join('')}</div>
       <div class="sec-title"><h2>${hic('starf', 'gold')}Mécaniques uniques</h2><span class="muted" style="font-size:13px">survole une icône pour le détail</span></div>
       ${mecaFusion(slug, f, db)}
       ${db ? `<details class="offi"><summary>${icon('scroll')}Bonus de civilisation chiffrés (texte officiel du jeu)</summary>${officielGroupes(slug, db, true)}</details>` : ''}
       <div class="sec-title"><h2>${hic("bulb")}Pro tips</h2></div>
-      <div class="grid g2">${f.tips.map(t => `<div class="card tip"><b>${esc(t.t)}</b><div style="font-size:14px;margin-top:4px">${esc(t.d)}</div></div>`).join('')}</div>`;
+      <div class="grid g2">${f.tips.map(t => `<div class="card tip">${gameIcon(slug, t.t + ' ' + t.d) || `<span class="mi">${icon('bulb')}</span>`}<div><b>${esc(t.t)}</b><div style="font-size:14px;margin-top:4px">${esc(t.d)}</div></div></div>`).join('')}</div>`;
   } else if (tab === 'bo') {
     body = `<p class="lead" style="margin-top:0">Choisis le build selon ce que tu veux faire de ta partie, puis suis le tableau étape par étape : population, villageois par ressource et action à faire.</p>
       <div class="grid g2" style="margin-top:14px">${f.bo.map(b => boCard(c, b)).join('')}</div>
@@ -538,7 +532,7 @@ async function viewCiv(slug, tab = 'apercu') {
     const lAges = [1, 2, 3, 4].filter(a => f.landmarks.some(l => l.age === a));
     body = lAges.map((a, k) => `<div class="sec-title" style="${k === 0 ? 'margin-top:0' : ''}"><h2>${AGES[a]}</h2></div>
       <div class="grid g2">${f.landmarks.filter(l => l.age === a).map(l => `<div class="card" style="${l.reco ? 'border-color:var(--accent)' : ''}">
-        <div style="display:flex;justify-content:space-between;gap:8px;align-items:center"><h3 style="font-size:16px">${esc(l.nom)}</h3>${l.reco ? '<span class="pill acc">Conseillé</span>' : l.tag ? `<span class="pill">${esc(l.tag)}</span>` : ''}</div>
+        <div style="display:flex;justify-content:space-between;gap:8px;align-items:center"><div class="lmt">${gameIcon(slug, l.nom) || `<span class="mi bat">${icon('castle')}</span>`}<h3 style="font-size:16px">${esc(l.nom)}</h3></div>${l.reco ? '<span class="pill acc">Conseillé</span>' : l.tag ? `<span class="pill">${esc(l.tag)}</span>` : ''}</div>
         <p style="margin:8px 0;font-size:14px">${esc(l.effet)}</p><p class="muted" style="margin:0;font-size:13.5px">→ ${esc(l.conseil)}</p></div>`).join('')}</div>`).join('');
   } else if (tab === 'matchups') {
     body = `<p class="lead" style="margin-top:0">Tendances générales, sans pourcentage : les taux de victoire bougent à chaque patch (<a href="https://aoe4world.com/" target="_blank" rel="noopener">AoE4 World</a> pour les stats à jour).</p>
@@ -570,6 +564,7 @@ function viewCivLight(c, db) {
   <aside class="aside">
     <div class="card"><h3>À retenir</h3><p style="margin:0">${esc(c.retenir || c.style)}</p>${db?.axes ? `<p class="muted" style="margin:8px 0 0;font-size:13.5px">Axes officiels : ${esc(db.axes)}</p>` : ''}</div>
     ${uq.length ? `<div class="card"><h3>Unités uniques</h3><div class="uql">${uq.map(u => `<button class="dbi" data-dbi="${c.slug}|unites|${u.id}">${ico(c.slug, u.i)}<div><b>${esc(u.n)}</b><span>${esc(u.cl)}</span></div></button>`).join('')}</div></div>` : ''}
+    ${focusOf(c.slug).map(F => `<a class="card focc" href="#/savoir/${F[0]}">${focusIco(F)}<div><small>Focus mécanique</small><b>${esc(F[1])}</b></div></a>`).join('')}
     ${kids.length ? `<div class="card"><h3>Variantes</h3><div class="exs">${kids.map(k => civLink(k.slug)).join('')}</div></div>` : ''}
     ${vs ? `<div class="card"><h3>En bref</h3><ul class="list"><li><span>À jouer</span><b>${esc(vs.jouer)}</b></li><li><span>À éviter</span><b>${esc(vs.eviter)}</b></li></ul></div>` : ''}
   </aside></div>`;
@@ -589,13 +584,13 @@ function boDetail(c, b, head = true) {
     let age = 0;
     b.etapes.forEach(s => {
       if (s.age !== age) { age = s.age; html += `<div class="agebar">${AGES[age]}</div>`; }
-      html += `<div class="step ${s.cle ? 'cle' : ''}"><div class="when"><b>${s.pop}</b>pop${s.t ? `<br>${esc(s.t)}` : ''}</div><div>${esc(s.txt)}</div>${vils(s.vils)}</div>`;
+      html += `<div class="step ${s.cle ? 'cle' : ''}"><div class="when"><b>${s.pop}</b>pop${s.t ? `<br>${esc(s.t)}` : ''}</div><div class="stx"><span>${esc(s.txt)}</span>${(ic => ic ? `<span class="sics">${ic}</span>` : '')(gameIcons(c.slug, s.txt, 3))}</div>${vils(s.vils)}</div>`;
     });
     html += '</div>';
     if (b.conseils?.length) html += `<div class="callout" style="margin-top:12px"><b>À savoir</b><ul style="margin:6px 0 0;padding-left:18px">${b.conseils.map(x => `<li>${esc(x)}</li>`).join('')}</ul></div>`;
     if (b.source) html += `<p class="bosrc">${icon('ext')}D'après « ${esc(b.source.titre)} » (${esc(b.source.auteur)}) sur <a href="${esc(b.source.url)}" target="_blank" rel="noopener">aoe4guides.com ↗</a>, adapté et traduit.</p>`;
   } else {
-    html += `<div class="card plan">${b.plan.map(p => `<div class="age"><b>${AGE_SHORT[p.age]}</b><ul>${p.items.map(i => `<li>${esc(i)}</li>`).join('')}</ul></div>`).join('')}</div>`;
+    html += `<div class="card plan">${b.plan.map(p => `<div class="age"><b>${AGE_SHORT[p.age]}</b><ul>${p.items.map(i => `<li>${(ic => ic ? `<span class="sics">${ic}</span>` : '')(gameIcons(c.slug, i, 2))}${esc(i)}</li>`).join('')}</ul></div>`).join('')}</div>`;
   }
   return html;
 }
@@ -620,6 +615,7 @@ async function viewBO(x, y) {
     <div class="sec-title"><h2>Variantes</h2></div><div class="botiles">${sorted('variante').map(tile).join('')}</div>
     <p class="muted" style="margin-top:18px;font-size:13.5px">Les civs sans fiche complète n'ont pas encore de build orders : elles arrivent au fil des mises à jour.</p>`;
   }
+  await dbCiv(civ.slug);
   const f = D.fiches[civ.slug];
   const list = f.bo.filter(b => !but || b.but === but);
   const has = new Set(f.bo.map(b => b.but));
@@ -674,9 +670,10 @@ function viewMatchups(me, them) {
       </div>` : ''}
     <div class="muboth">
       ${tf ? `<div class="card"><h3>${icon('target')}Leurs failles à exploiter</h3><ul class="mul ok">${li(tf.faiblesses.slice(0, 3))}</ul></div>` : ''}
-      ${tf ? `<div class="card"><h3>${icon('helmet')}Leurs unités clés</h3><ul class="mul">${tf.unites.slice(0, 4).map(u => `<li><b>${esc(u.nom)}</b><span>${esc(u.role)}</span></li>`).join('')}</ul></div>` : ''}
+      ${tf ? `<div class="card"><h3>${icon('helmet')}Leurs unités clés</h3><ul class="mul">${tf.unites.slice(0, 4).map(u => `<li class="uli">${gameIcon(them, u.nom)}<div><b>${esc(u.nom)}</b><span>${esc(u.role)}</span></div></li>`).join('')}</ul></div>` : ''}
       ${bo ? `<a class="card mubo" href="#/bo/${me}" data-scroll="bo-${bo.id}"><h3>${icon('bo')}Ton build conseillé</h3><b>${esc(bo.nom)}</b><p>${esc(bo.objectif)}</p><span class="btn sm">Voir le build →</span></a>` : (me ? '' : `<div class="card"><h3>${icon('bo')}Ton build conseillé</h3><p class="muted">Choisis ta civ en haut pour un build adapté à ce matchup.</p></div>`)}
     </div>
+    ${me ? `<div class="mutools"><a class="card" href="#/contres/${me}/${them}">${icon('vs')}<div><b>Tableau des contres</b><span>Quelle unité contre chacune des leurs</span></div></a><a class="card" href="#/comparer/civs/${me}/${them}">${icon('scale')}<div><b>Comparer les deux civs</b><span>Forces, uniques, taux de victoire</span></div></a></div>` : ''}
     <div class="muother"><a class="gcard" href="#/civ/${them}"><div class="gc" style="background-image:url(${cover(them)})">${badge(t, 'gf')}</div><div class="gb"><b>Fiche ${esc(nomCourt(t))}</b><p>${esc(t.style)}</p></div></a></div>`;
   }
   const mine = me && D.fiches[me];
@@ -846,6 +843,7 @@ async function loadPlayer() {
       <span class="wv ${d >= 2 ? 'up' : d <= -2 ? 'dn' : ''}">${pct(x.wr)}</span>${f.includes(c.slug) ? `<span class="pill">${icon('check')}Dans mes civs</span>` : `<button class="btn sm" data-fav="${c.slug}">${icon('star')}Ajouter</button>`}</div>`; }).join('')}</div>
     ${best ? `<p class="tipline">${icon('bulb')}<span>Ta civ la plus efficace en ce moment : <b>${esc(nomCourt(best.c))}</b> (${pct(best.wr)} sur ${best.n} parties).</span></p>` : ''}` : ''}
     ${hard.length ? `<h4 class="ph4">Tes matchups les plus durs <span class="muted">(1v1, au moins 3 parties)</span></h4><div class="hardmu">${hard.map(x => `<a class="card" href="#/matchups/${(cv[0]?.c.slug) || '_'}/${x.c.slug}">${badge(x.c, 'sm')}<div><b>Contre ${esc(nomCourt(x.c))}</b><span class="wv dn">${x.w} victoire${x.w > 1 ? 's' : ''} sur ${x.n}</span></div><em>Voir le matchup →</em></a>`).join('')}</div>` : ''}
+    ${analyse(GS, p)}
     ${games ? `<h4 class="ph4">Dernières parties <span class="muted">(clique pour ouvrir le matchup)</span></h4><div class="games">${games}</div>` : ''}`;
   } catch (e) {
     box.innerHTML = `<p class="muted">Impossible de charger ton compte (${esc(e.message)}). <button class="btn sm" data-unlink>Changer de compte</button></p>`;
@@ -935,12 +933,328 @@ function viewQuiz() {
     <p class="muted fine">Pour le fun : le quiz croise tes réponses avec le profil de chaque civ (style, difficulté officielle, région). La méta du moment n'entre pas en compte.</p></div>`;
 }
 
+
+/* ---------- icônes dans le texte (BO, conseils, landmarks…) ---------- */
+const stemW = w => w.replace(/aux$/, 'al').replace(/(.{3})[sx]$/, '$1');
+const stemT = t => ' ' + norm(t).replace(/[^a-z0-9]+/g, ' ').trim().split(' ').map(stemW).join(' ') + ' ';
+const ALIAS = { 'maison': 'Habitation', 'forge': 'Atelier de forgeron', 'camp de tir': "Camp de tir à l'arc", 'tc': 'Forum', 'camp de bois': 'Camp de bûcherons', "camp d'or": 'Camp de mineurs', 'mineurs': 'Camp de mineurs', 'chevaliers': 'Chevalier', 'hommes d\'armes': "Homme d'armes", 'arbaletriers': 'Arbalétrier', 'porte-bannière': 'Porte-bannière' };
+const IDX = {};
+function iconIndex(civ) {
+  if (IDX[civ]) return IDX[civ];
+  const d = D.db[civ]; if (!d) return [];
+  const out = [];
+  for (const type of ['unites', 'batiments', 'technos']) for (const x of d[type]) {
+    const s = stemT(x.n).trim(); if (s.length > 3) out.push({ s, x, type });
+  }
+  for (const [a, target] of Object.entries(ALIAS)) {
+    const nt = norm(target);
+    const hit = out.find(e => norm(e.x.n) === nt) || out.find(e => e.type === 'unites' && norm(e.x.n).startsWith(nt));
+    if (hit && !out.some(e => e.s === stemT(a).trim())) out.push({ s: stemT(a).trim(), x: hit.x, type: hit.type });
+  }
+  out.sort((a, b) => b.s.length - a.s.length || (a.type === 'technos') - (b.type === 'technos'));
+  return IDX[civ] = out;
+}
+const tipIco = (civ, type, x, cls = '') => `<span class="tipic" data-tip="${civ}|${type}|${x.id}" data-dbi="${civ}|${type}|${x.id}" role="button" tabindex="0" aria-label="${esc(x.n)}">${ico(civ, x.i, cls)}</span>`;
+function iconHits(civ, txt, max = 3, skipVil = false) {
+  let s = stemT(txt); const hits = [];
+  for (const e of iconIndex(civ)) {
+    if (hits.length >= max * 3) break;
+    const k = s.indexOf(' ' + e.s + ' ');
+    if (k < 0) continue;
+    s = s.slice(0, k + 1) + ' '.repeat(e.s.length) + s.slice(k + 1 + e.s.length);
+    if (skipVil && e.x.id === 'villager') continue;
+    if (hits.some(h => h.x.id === e.x.id)) continue;
+    hits.push({ ...e, k });
+  }
+  return hits.sort((a, b) => a.k - b.k).slice(0, max);
+}
+const gameIcons = (civ, txt, max = 3, cls = 'sm', skipVil = true) => iconHits(civ, txt, max, skipVil).map(h => tipIco(civ, h.type, h.x, cls)).join('');
+function gameIcon(civ, txt) { const h = iconHits(civ, txt, 1)[0]; return h ? tipIco(civ, h.type, h.x) : ''; }
+
+/* ---------- modèle de combat (contres, comparateur) ---------- */
+const uvar = (u, age) => { const v = u.v || []; let r = null; v.forEach(x => { if (x.a <= age) r = x; }); return r || v[0]; };
+const mainW = v => (v?.w || []).find(w => w.t !== 'Feu');
+const armorOf = (w, v) => w.t === 'Mêlée' ? v.ar[0] : w.t === 'Distance' ? v.ar[1] : 0;
+const bonusList = (w, k) => (w.b || []).filter(b => b[2] && b[2].some(g => g.every(t => k.includes(t))));
+const bonusOn = (w, k) => bonusList(w, k).reduce((s, b) => s + b[1], 0);
+const resCost = v => (v.c[0] || 0) + (v.c[1] || 0) + (v.c[2] || 0) + (v.c[3] || 0) || 1;
+const isRanged = w => w && w.rng >= 2;
+function hitOn(A, B) {
+  const w = mainW(A.v); if (!w) return null;
+  const b = bonusOn(w, B.u.k || []);
+  return { w, b, dmg: Math.max(1, w.dmg + b - armorOf(w, B.v)) };
+}
+function ttk(A, B) {
+  const h = hitOn(A, B); if (!h || !B.v.hp) return Infinity;
+  const hits = Math.ceil(B.v.hp / h.dmg);
+  return (hits - 1) * (h.w.spd || 1) + 0.01;
+}
+/* rapport d'efficacité entre deux armées de même valeur (1 500 ressources) : loi de Lanchester,
+   tir groupé et portée des tireurs (exposants et coefficient calés sur les contres connus du jeu) */
+const canHit = X => mainW(X.v) && !['ram', 'trebuchet', 'tower'].some(t => (X.u.k || []).includes(t));
+function duel(A, B) {
+  if (!canHit(A)) return 0;
+  if (!canHit(B)) return 9;
+  const wa = mainW(A.v), wb = mainW(B.v), ra = isRanged(wa), rb = isRanged(wb);
+  let al = hitOn(A, B).dmg / (wa.spd || 1) / B.v.hp, be = hitOn(B, A).dmg / (wb.spd || 1) / A.v.hp;
+  if (ra) al *= 1.6; if (rb) be *= 1.6;
+  const NA = 1500 / resCost(A.v), NB = 1500 / resCost(B.v);
+  return (al * NA ** (ra ? 1.5 : 1.25)) / (be * NB ** (rb ? 1.5 : 1.25));
+}
+const VERD = r => r >= 2 ? ['pp', 'Écrase'] : r >= 1.25 ? ['p', 'Bat'] : r > 0.8 ? ['e', 'Égal'] : r > 0.5 ? ['m', 'Perd'] : ['mm', 'Écrasé'];
+function fighters(civ, age, asAttacker) {
+  const d = D.db[civ]; if (!d) return [];
+  return d.unites.filter(u => u.a <= age && (u.k || []).includes('land') && (u.k || []).includes('military') && !(u.k || []).includes('worker'))
+    .map(u => ({ u, v: uvar(u, age) })).filter(x => x.v?.hp && x.v.c.slice(0, 4).some(Boolean) && (!asAttacker || (canHit(x) && !(x.u.k || []).includes('siege'))));
+}
+const fmtN = x => String(Math.round(x * 10) / 10).replace('.', ',');
+
+/* ---------- tableau des contres ---------- */
+const civOpts = (sel, ph) => `${ph ? `<option value="">${ph}</option>` : ''}` + ['principale', 'variante'].map(t => `<optgroup label="${t === 'principale' ? 'Principales' : 'Variantes'}">${D.civs.filter(c => c.type === t).map(c => `<option value="${c.slug}" ${c.slug === sel ? 'selected' : ''}>${esc(c.nom)}</option>`).join('')}</optgroup>`).join('');
+async function viewContres(me, them, age) {
+  me = D.bySlug[me] ? me : (store.get('maCiv') || 'francais');
+  them = D.bySlug[them] ? them : (me === 'anglais' ? 'francais' : 'anglais');
+  age = [2, 3, 4].includes(+age) ? +age : 3;
+  await Promise.all([dbCiv(me), dbCiv(them)]);
+  const mine = fighters(me, age, true), theirs = fighters(them, age, false).sort((a, b) => (b.u.u - a.u.u) || a.u.a - b.u.a);
+  const theirsAtk = fighters(them, age, true);
+  const eligible = (A, B) => { const w = mainW(A.v); return w && (!(A.u.k || []).includes('siege') || bonusOn(w, B.u.k || []) > 0); };
+  const mc = D.bySlug[me], tc = D.bySlug[them];
+  const head = `<h1 style="font-size:34px">Tableau des contres</h1>
+  <p class="lead">Qui bat qui entre tes unités et les siennes, calculé à partir des vraies stats du jeu : bonus de dégâts, armure, points de vie, cadence, portée et coût.</p>
+  <div class="card picker" style="margin-top:16px">
+    <label>Je joue<select data-ct="me">${civOpts(me)}</select></label><div class="vs">VS</div>
+    <label>Contre<select data-ct="them">${civOpts(them)}</select></label>
+  </div>
+  <div class="dbbar" style="margin-top:12px">${[2, 3, 4].map(a => `<a class="chip ${a === age ? 'on' : ''}" href="#/contres/${me}/${them}/${a}">${AGES[a]}</a>`).join('')}</div>`;
+  if (!theirs.length || !mine.length) return head + '<p class="muted">Pas assez d\'unités à cet âge.</p>';
+  const R = new Map();
+  const r = (A, B) => { const key = A.u.id + '>' + B.u.id + (A === B); if (!R.has(key)) R.set(key, duel(A, B)); return R.get(key); };
+  const matrix = `<div class="ctmx"><table><tr><th class="cn"><span>Toi ↓ · Lui →</span></th>${theirs.map(B => `<th>${tipIco(them, 'unites', B.u, 'sm')}<small>${esc(B.u.n)}</small></th>`).join('')}</tr>
+    ${mine.filter(A => theirs.some(B => eligible(A, B))).map(A => `<tr><th class="rn">${tipIco(me, 'unites', A.u, 'sm')}<span>${esc(A.u.n)}</span></th>${theirs.map(B => { if (!eligible(A, B)) return '<td class="na">·</td>'; const x = r(A, B); const [k, l] = VERD(x); return `<td class="v-${k}" title="${esc(A.u.n)} contre ${esc(B.u.n)} : ${l.toLowerCase()} (×${fmtN(x)})">${{ pp: '++', p: '+', e: '=', m: '−', mm: '−−' }[k]}</td>`; }).join('')}</tr>`).join('')}</table></div>
+    <div class="ctleg"><span class="v-pp">++</span>écrase <span class="v-p">+</span>bat <span class="v-e">=</span>égal <span class="v-m">−</span>perd <span class="v-mm">−−</span>écrasé · à ressources égales, sans améliorations de forge</div>`;
+  const cards = theirs.map(B => {
+    const best = mine.filter(A => eligible(A, B)).map(A => ({ A, x: r(A, B), h: hitOn(A, B) })).sort((a, b) => b.x - a.x);
+    const good = best.filter(o => o.x >= 1.25).slice(0, 3);
+    const BA = theirsAtk.find(x => x.u.id === B.u.id);
+    const fear = BA ? mine.map(A => ({ A, x: r(BA, A) })).filter(o => o.x >= 1.25).sort((a, b) => b.x - a.x).slice(0, 3) : [];
+    const li = (o, them2) => `<li>${tipIco(me, 'unites', o.A.u, 'sm')}<div><b>${esc(o.A.u.n)}</b>${them2 ? '' : (o.h?.b ? `<span class="bon">+${o.h.b} contre ${esc(bonusList(o.h.w, B.u.k || []).map(b => b[0]).join(', '))}</span>` : '')}</div><span class="verd ${VERD(them2 ? 1 / o.x : o.x)[0].replace(/(.)\1/, '$1')} sm">${them2 ? 'perd' : VERD(o.x)[1]}</span></li>`;
+    return `<div class="card ctc"><div class="ctt">${tipIco(them, 'unites', B.u)}<div><b>${esc(B.u.n)}${B.u.u ? '<span class="uq">Unique</span>' : ''}</b><span>${esc(B.u.cl)} · ${B.v.hp} PV · armure ${B.v.ar[0]}/${B.v.ar[1]}</span></div></div>
+      <h4 class="ok">${icon('check')}Contre-le avec</h4>${good.length ? `<ul>${good.map(o => li(o)).join('')}</ul>` : `<p class="muted">Aucune unité ne le bat nettement à coût égal. Le moins mauvais : <b>${esc(best[0]?.A.u.n || '?')}</b>. Joue le nombre, les tours ou le siège.</p>`}
+      ${fear.length ? `<h4 class="ko">${icon('x')}Ne lui envoie pas</h4><ul>${fear.map(o => li(o, true)).join('')}</ul>` : ''}</div>`;
+  }).join('');
+  return head + `<div class="sec-title"><h2>${hic('vs')}Le tableau</h2><span class="muted" style="font-size:13px">${esc(nomCourt(mc))} en lignes, ${esc(nomCourt(tc))} en colonnes</span></div>${matrix}
+    <div class="sec-title"><h2>${hic('target')}Unité par unité</h2></div><div class="ctgrid">${cards}</div>
+    <div class="callout" style="margin-top:18px"><b>Comment c'est calculé.</b> Pour chaque paire, on simule une bataille entre deux armées de même valeur (1 500 ressources) avec les stats officielles de l'âge choisi : dégâts + bonus − armure, cadence, points de vie et coût, en tenant compte du tir groupé des unités à distance. Le modèle est calé sur les contres connus (lanciers contre cavalerie, arbalétriers contre blindés, etc.). Les engins de siège sont listés comme cibles mais pas comme attaquants : leurs dégâts de zone ne se résument pas à un duel. Ça ne prend pas en compte la forge, les technos, le micro ni les formations : c'est une tendance, pas une vérité absolue. <a href="#/matchups/${me}/${them}">Voir le plan de matchup →</a></div>`;
+}
+
+/* ---------- comparateur ---------- */
+const CMPROWS = [
+  ['Coût total', v => resCost(v), 'lo'], ['Temps de production', v => v.c[4], 'lo', ' s'], ['Points de vie', v => v.hp, 'hi'],
+  ['Armure mêlée', v => v.ar[0], 'hi'], ['Armure distance', v => v.ar[1], 'hi'], ['Dégâts par coup', v => mainW(v)?.dmg, 'hi'],
+  ['Cadence', v => mainW(v)?.spd, 'lo', ' s'], ['Dégâts par seconde', v => { const w = mainW(v); return w ? w.dmg / (w.spd || 1) : null; }, 'hi'],
+  ['Portée', v => mainW(v)?.rng, 'hi'], ['Vitesse', v => v.mv, 'hi'],
+];
+function unitOpts(civ, sel) {
+  const d = D.db[civ];
+  return [1, 2, 3, 4].map(a => { const l = d.unites.filter(u => u.a === a && u.v?.[0]?.hp); return l.length ? `<optgroup label="${AGES[a]}">${l.map(u => `<option value="${u.id}" ${u.id === sel ? 'selected' : ''}>${esc(u.n)}</option>`).join('')}</optgroup>` : ''; }).join('');
+}
+const defUnit = civ => (D.db[civ].unites.find(u => u.id === 'man-at-arms') || D.db[civ].unites.find(u => (u.k || []).includes('manatarms')) || D.db[civ].unites.find(u => (u.k || []).includes('military') && u.v?.[0]?.hp))?.id;
+async function viewComparer(a, b, c, d, e) {
+  const tabs = k => `<nav class="tabs"><a href="#/comparer" class="${k === 'u' ? 'on' : ''}">Unités</a><a href="#/comparer/civs" class="${k === 'c' ? 'on' : ''}">Civilisations</a></nav>`;
+  const head = `<h1 style="font-size:34px">Comparateur</h1><p class="lead">Mets deux unités ou deux civilisations côte à côte : stats, coûts, duel simulé, forces et taux de victoire du moment.</p>`;
+  if (a === 'civs') {
+    const x = D.bySlug[b] ? b : (store.get('maCiv') || 'francais'), y = D.bySlug[c] ? c : (x === 'anglais' ? 'francais' : 'anglais');
+    await Promise.all([x, y].flatMap(s => [fiche(s), dbCiv(s)]));
+    if (x !== y) await fiche(x);
+    return head + tabs('c') + compareCivs(x, y);
+  }
+  const ca = D.bySlug[a] ? a : (store.get('maCiv') || 'francais'), cb = D.bySlug[c] ? c : (ca === 'anglais' ? 'francais' : 'anglais');
+  await Promise.all([dbCiv(ca), dbCiv(cb)]);
+  const ua = D.db[ca].unites.find(u => u.id === b) || D.db[ca].unites.find(u => u.id === defUnit(ca));
+  const ub = D.db[cb].unites.find(u => u.id === d) || D.db[cb].unites.find(u => u.id === defUnit(cb));
+  const age = [1, 2, 3, 4].includes(+e) ? Math.max(+e, ua.a, ub.a) : Math.max(3, ua.a, ub.a);
+  const A = { u: ua, v: uvar(ua, age) }, B = { u: ub, v: uvar(ub, age) };
+  const side = (civ, u, v, k) => `<div class="cmps">${badge(D.bySlug[civ], 'sm')}<select data-cmp="c${k}" aria-label="Civilisation">${civOpts(civ)}</select><select data-cmp="u${k}" aria-label="Unité">${unitOpts(civ, u.id)}</select>
+    <div class="cmph">${tipIco(civ, 'unites', u, 'lg')}<div><b>${esc(v.n || u.n)}</b><span>${esc(u.cl)}</span>${costs(v.c)}</div></div></div>`;
+  const rows = CMPROWS.map(([l, f, best, unit = '']) => { const x = f(A.v), y = f(B.v); if (x == null && y == null) return '';
+    const win = x == null || y == null || x === y ? 0 : (best === 'hi' ? x > y : x < y) ? 1 : 2;
+    return `<tr><td class="${win === 1 ? 'win' : ''}">${x == null ? '–' : fmtN(x) + unit}</td><th>${l}</th><td class="${win === 2 ? 'win' : ''}">${y == null ? '–' : fmtN(y) + unit}</td></tr>`; }).join('');
+  const bon = (X) => (mainW(X.v)?.b || []).map(b => `+${b[1]} contre ${esc(b[0])}`).join('<br>') || '–';
+  const ha = hitOn(A, B), hb = hitOn(B, A);
+  const ta = ttk(A, B), tb = ttk(B, A), x = duel(A, B);
+  const v = VERD(x);
+  const line = (X, Y, h, t) => h ? `<p><b>${esc(X.u.n)}</b> inflige <b class="num">${h.dmg}</b> par coup à ${esc(Y.u.n)}${h.b ? ` (dont <b class="num">+${h.b}</b> de bonus)` : ''} : il le tue en <b class="num">${Math.ceil(Y.v.hp / h.dmg)}</b> coups, environ <b class="num">${fmtN(t)} s</b>.</p>` : `<p><b>${esc(X.u.n)}</b> ne peut pas attaquer ${esc(Y.u.n)}.</p>`;
+  return head + tabs('u') + `<div class="dbbar" style="margin-top:10px">${[1, 2, 3, 4].map(k => `<a class="chip ${k === age ? 'on' : ''} ${k < Math.max(ua.a, ub.a) ? 'off' : ''}" href="#/comparer/${ca}/${ua.id}/${cb}/${ub.id}/${k}">${AGES[k]}</a>`).join('')}</div>
+  <div class="cmpgrid">${side(ca, ua, A.v, 'a')}<div class="cmpvs">VS</div>${side(cb, ub, B.v, 'b')}</div>
+  <div class="tw cmpt"><table>${rows}<tr><td>${bon(A)}</td><th>Bonus</th><td>${bon(B)}</td></tr></table></div>
+  <div class="card cmpduel"><h3>${icon('vs')}Bataille à ressources égales</h3><span class="verd ${v[0].replace(/(.)\1/, '$1')}">${esc(A.u.n)} : ${v[1].toLowerCase()}</span>
+    ${line(A, B, ha, ta)}${line(B, A, hb, tb)}
+    <p class="muted" style="font-size:13.5px;margin:8px 0 0">Coefficient d'efficacité : <b>×${fmtN(x)}</b> pour deux armées de 1 500 ressources (au-dessus de 1, ${esc(A.u.n)} gagne). Sans forge ni technos ni micro.</p></div>
+  <p style="margin-top:14px"><a class="btn" href="#/contres/${ca}/${cb}/${Math.max(2, age)}">Tout le tableau des contres ${esc(nomCourt(D.bySlug[ca]))} contre ${esc(nomCourt(D.bySlug[cb]))} →</a></p>`;
+}
+function compareCivs(a, b) {
+  a = D.bySlug[a] ? a : (store.get('maCiv') || 'francais'); b = D.bySlug[b] ? b : (a === 'anglais' ? 'francais' : 'anglais');
+  const st = (D.meta?.stats || []).slice().sort((x, y) => y.wr - x.wr);
+  const col = s => {
+    const c = D.bySlug[s], f = D.fiches[s], db = D.db[s], m = st.find(x => x.civ === s);
+    const uq = db ? db.unites.filter(u => u.u) : [];
+    return `<div class="card cmpc"><div class="cmpch" style="background-image:url(${cover(s)})">${badge(c, 'lg')}</div>
+      <select data-cmpc="${s === a ? 'a' : 'b'}" aria-label="Civilisation">${civOpts(s)}</select>
+      <dl class="kv"><dt>Difficulté</dt><dd>${stars(c.diff)}</dd><dt>Style</dt><dd>${esc(c.style)}</dd><dt>Période</dt><dd>${esc(c.periode)} · ${esc(c.origine)}</dd>
+      ${m ? `<dt>Victoires</dt><dd><b class="wv ${m.wr >= 51 ? 'up' : m.wr <= 49 ? 'dn' : ''}">${m.wr.toFixed(1).replace('.', ',')} %</b> · ${st.indexOf(m) + 1}<sup>e</sup>/${st.length}</dd><dt>Jouée</dt><dd>${m.pr.toFixed(1).replace('.', ',')} % des parties</dd>` : ''}
+      ${f ? `<dt>Build orders</dt><dd>${f.bo.length}</dd>` : ''}</dl>
+      ${f ? `<h4 class="ok">${icon('up')}Forces</h4><ul class="mul">${f.forces.slice(0, 3).map(x => `<li><b>${esc(x.t)}</b></li>`).join('')}</ul><h4 class="ko">${icon('down')}Faiblesses</h4><ul class="mul">${f.faiblesses.slice(0, 3).map(x => `<li><b>${esc(x.t)}</b></li>`).join('')}</ul>` : ''}
+      ${uq.length ? `<h4>${icon('starf')}Unités uniques</h4><div class="uqi">${uq.map(u => tipIco(s, 'unites', u)).join('')}</div>` : ''}
+      <a class="btn sm" href="#/civ/${s}" style="margin-top:12px">Fiche complète →</a></div>`;
+  };
+  const row = muRow(a, b);
+  return `<div class="cmpcivs">${col(a)}<div class="cmpvs">VS</div>${col(b)}</div>
+    ${row ? `<div class="card mukey" style="margin-top:14px"><h3>${icon('target')}Le matchup en une phrase</h3><p><span class="ev ${EVAL[row.eval][0]}">${EVAL[row.eval][1]}</span> ${esc(row.comment)}</p></div>` : ''}
+    <p style="margin-top:14px;display:flex;gap:8px;flex-wrap:wrap"><a class="btn" href="#/matchups/${a}/${b}">Plan de matchup →</a><a class="btn" href="#/contres/${a}/${b}">Tableau des contres →</a></p>`;
+}
+
+/* ---------- méta en direct (AoE4 World) ---------- */
+async function liveMeta() {
+  if (!D.meta) return;
+  let m = null;
+  try { m = JSON.parse(sessionStorage.getItem('codex.live') || 'null'); } catch { m = null; }
+  if (!m || Date.now() - m.t > 3 * 3600e3) {
+    try {
+      const d = await a4w('/stats/rm_solo/civilizations');
+      const stats = (d.data || []).map(x => ({ civ: A4W_CIV[x.civilization], wr: x.win_rate, pr: x.pick_rate, n: x.games_count, dur: x.duration_median })).filter(x => x.civ && D.bySlug[x.civ]);
+      m = { t: Date.now(), stats, n: stats.reduce((s, x) => s + x.n, 0) };
+      sessionStorage.setItem('codex.live', JSON.stringify(m));
+    } catch (e) { return; }
+  }
+  if (m.stats.length < 10) return;
+  D.meta.stats = m.stats; D.meta.live = m;
+  const r = location.hash.replace(/^#\/?/, '').split('/')[0];
+  if (r === '') { const y = scrollY; $('#view').innerHTML = viewHome(); scrollTo(0, y); }
+}
+
+/* ---------- analyse des parties ---------- */
+function analyse(GS, p) {
+  const solo = GS.filter(x => x.solo && x.gm.duration >= 180);
+  if (solo.length < 5) return '';
+  const B = [[0, 15, 'Moins de 15 min'], [15, 25, '15 à 25 min'], [25, 35, '25 à 35 min'], [35, 999, 'Plus de 35 min']].map(([a, b, l]) => {
+    const g = solo.filter(x => x.gm.duration / 60 >= a && x.gm.duration / 60 < b); return { l, n: g.length, w: g.filter(x => x.win).length };
+  });
+  const maps = {}; solo.forEach(x => { const k = x.gm.map || '?'; (maps[k] ||= { n: 0, w: 0 }).n++; if (x.win) maps[k].w++; });
+  const mapL = Object.entries(maps).filter(([, v]) => v.n >= 3).map(([k, v]) => ({ k, ...v, wr: v.w / v.n * 100 })).sort((a, b) => b.n - a.n).slice(0, 5);
+  const rated = solo.filter(x => x.me.rating && x.opp[0]?.rating);
+  const up = rated.filter(x => x.opp[0].rating > x.me.rating + 25), dn = rated.filter(x => x.opp[0].rating < x.me.rating - 25);
+  const wr = a => a.length ? a.filter(x => x.win).length / a.length * 100 : null;
+  const trend = GS.filter(x => x.gm.kind === 'rm_1v1' && x.me.rating).slice().reverse();
+  const losses = solo.filter(x => !x.win && x.me.result === 'loss');
+  const shortL = losses.filter(x => x.gm.duration < 15 * 60).length, longL = losses.filter(x => x.gm.duration >= 30 * 60).length;
+  const main = favs()[0] || solo[0].mc?.slug;
+  const f = main && D.fiches[main];
+  const boOf = k => f?.bo.find(b => b.but === k);
+  const adv = [];
+  if (losses.length >= 3 && shortL / losses.length >= 0.35) { const b = boOf('defense'); adv.push(['down', `<b>${shortL} de tes ${losses.length} défaites durent moins de 15 minutes.</b> Tu te fais surprendre tôt : éclaire dès la 1re minute, garde des lanciers ou des archers sous ton forum et pense palissade contre les civs agressives.`, b ? `#/bo/${main}` : '#/guide', b ? `Build défensif : ${b.nom}` : 'Revoir les fondamentaux']); }
+  if (losses.length >= 3 && longL / losses.length >= 0.35) { const b = boOf('tardif') || boOf('eco'); adv.push(['clock', `<b>${longL} défaites après 30 minutes.</b> Ta fin de partie coince : technos de forge et d'Âge IV, commerce ou reliques pour l'or, et siège lourd pour finir.`, b ? `#/bo/${main}` : '#/guide', b ? `Build : ${b.nom}` : 'Voir le guide']); }
+  const bestB = B.filter(x => x.n >= 3).sort((a, b) => b.w / b.n - a.w / a.n)[0];
+  if (bestB) adv.push(['up', `Tu gagnes surtout les parties de <b>${bestB.l.toLowerCase()}</b> (${pct(bestB.w / bestB.n * 100)}). Joue vers ce rythme : ${/Moins|15 à/.test(bestB.l) ? 'mets la pression tôt plutôt que de laisser traîner' : 'sécurise les premières minutes et emmène la partie vers le late'}.`]);
+  const badMap = mapL.filter(m => m.wr < 40).sort((a, b) => a.wr - b.wr)[0];
+  if (badMap) adv.push(['compass', `Sur <b>${esc(badMap.k)}</b>, tu ne gagnes que ${badMap.w} partie${badMap.w > 1 ? 's' : ''} sur ${badMap.n}. Prépare un plan spécifique (ou bannis-la si tu peux).`]);
+  if (up.length >= 3 && wr(up) >= 40) adv.push(['starf', `Contre des joueurs mieux classés, tu tiens ${pct(wr(up))} de victoires : ton niveau réel est sans doute au-dessus de ton classement actuel.`]);
+  if (dn.length >= 3 && wr(dn) < 55) adv.push(['target', `Contre des joueurs moins bien classés, seulement ${pct(wr(dn))} de victoires : souvent un manque de régularité (forum qui s'arrête, maisons en retard) plus qu'un problème de stratégie.`, '#/guide', 'Les règles de macro']);
+  const spark = trend.length >= 4 ? (() => { const ys = trend.map(x => x.me.rating), lo = Math.min(...ys), hi = Math.max(...ys), W = 300, H = 60, sx = W / (ys.length - 1);
+    const pts = ys.map((y, i) => `${(i * sx).toFixed(1)},${(H - 6 - (y - lo) / ((hi - lo) || 1) * (H - 12)).toFixed(1)}`).join(' ');
+    const dlt = ys[ys.length - 1] - ys[0];
+    return `<div class="spark"><div><small>Ton classement 1v1 sur tes ${ys.length} dernières parties classées</small><b class="wv ${dlt > 0 ? 'up' : dlt < 0 ? 'dn' : ''}">${dlt > 0 ? '+' : ''}${dlt} pts</b><span class="muted">de ${ys[0]} à ${ys[ys.length - 1]}</span></div>
+      <svg viewBox="0 0 ${W} ${H}" preserveAspectRatio="none" aria-hidden="true"><polyline points="${pts}" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"/></svg></div>`; })() : '';
+  const bar = x => { const w = x.n ? x.w / x.n * 100 : 0; return `<div class="ab"><span>${x.l}</span><span class="abar"><i class="${w >= 50 ? 'p' : 'n'}" style="width:${x.n ? Math.max(4, w) : 0}%"></i></span><b>${x.n ? pct(w) : '–'}</b><em>${x.n} partie${x.n > 1 ? 's' : ''}</em></div>`; };
+  return `<h4 class="ph4">Analyse de tes parties <span class="muted">(${solo.length} parties en 1v1)</span></h4>
+  <div class="anal">
+    <div class="card"><h3>${icon('clock')}Victoires selon la durée</h3>${B.map(bar).join('')}</div>
+    ${mapL.length ? `<div class="card"><h3>${icon('compass')}Par carte</h3>${mapL.map(m => bar({ l: esc(m.k), n: m.n, w: m.w })).join('')}</div>` : ''}
+    ${rated.length >= 5 ? `<div class="card"><h3>${icon('vs')}Selon le niveau d'en face</h3>${bar({ l: 'Mieux classé', n: up.length, w: up.filter(x => x.win).length })}${bar({ l: 'Niveau proche', n: rated.length - up.length - dn.length, w: rated.filter(x => !up.includes(x) && !dn.includes(x) && x.win).length })}${bar({ l: 'Moins bien classé', n: dn.length, w: dn.filter(x => x.win).length })}</div>` : ''}
+  </div>
+  ${spark}
+  ${adv.length ? `<div class="advs">${adv.map(([i, t, l, lt]) => `<div class="adv">${icon(i)}<div><p>${t}</p>${l ? `<a href="${l}">${lt} →</a>` : ''}</div></div>`).join('')}</div>` : ''}
+  <p class="muted fine">Les temps de passage d'âge et le détail des builds ne sont pas fournis par l'API publique d'AoE4 World : l'analyse se base sur la durée, la carte, l'adversaire et le classement de chaque partie.</p>`;
+}
+
+/* ---------- savoir : glossaire, focus, chronologie, landmarks ---------- */
+const FOCUS = [
+  ['maison-sagesse', 'La Maison de la sagesse', 'Ailes, Âge d\'or : monter d\'Âge en construisant', ['abbassides', 'ayyubides'], 'Maison de la sagesse'],
+  ['tughluq', 'Forts et gouverneurs des Tughluq', 'Un donjon qui gouverne, des éléphants qui transportent', ['tughluq'], 'Fort'],
+  ['tente-doree', 'La Tente dorée et les édits', 'Un seul landmark, des bonus par zone', ['horde-or'], 'Tente dorée'],
+  ['impot-chinois', 'Dynasties et impôt chinois', 'Deux landmarks, une dynastie, de l\'or partout', ['chinois', 'zhu-xi'], 'Fonctionnaire impérial'],
+  ['templiers', 'Commanderies et pèlerins', 'Un ordre qui choisit ses alliés', ['templiers'], 'Pèlerin'],
+  ['ottomans', 'Conseil impérial et écoles militaires', 'Points de vizir et armée gratuite', ['ottomans'], 'École militaire'],
+  ['vikings', 'Sagas et maisons longues', 'Quêtes, villageois automatiques, raids', ['vikings'], 'Maison longue'],
+];
+const focusOf = slug => FOCUS.filter(f => f[3].includes(slug));
+const focusIco = f => { const civ = f[3][0]; return gameIcon(civ, f[4]) || `<span class="mi bat">${icon('scroll')}</span>`; };
+const EVTS = [[1066, 'Hastings'], [1206, 'Gengis Khan'], [1258, 'Sac de Bagdad'], [1347, 'Peste noire'], [1429, 'Orléans'], [1453, 'Constantinople']];
+async function viewSavoir(a) {
+  if (a === 'glossaire') {
+    const G = D.glossaire ||= await getJSON('data/savoir/glossaire.json');
+    await dbCiv('francais');
+    const ti = t => { if (t.i) { const [civ, n] = t.i.split(':'); const h = gameIcon(civ, n); if (h) return h; } if (t.civ) return `<span class="gflags">${t.civ.map(s => badge(D.bySlug[s], 'sm')).join('')}</span>`; return `<span class="mi">${icon(t.s || 'bulb')}</span>`; };
+    return `<div class="dbhead" style="background-image:url(${cover('francais')})"><div><div><div class="k">Savoir</div><h1>Glossaire</h1><span>Les mots du jeu et des joueurs, expliqués simplement.</span></div></div></div>
+      <div class="dbbar" style="margin-top:14px"><input type="search" placeholder="Chercher un mot…" data-gq aria-label="Chercher un mot"></div>
+      ${G.cats.map(([k, l]) => `<div class="sec-title"><h2>${l}</h2></div><div class="gloss">${G.termes.filter(t => t.c === k).map(t => `<div class="card gt" data-gt="${esc(norm(t.t + ' ' + t.d))}">${ti(t)}<div><b>${esc(t.t)}</b><p>${esc(t.d)}</p>${t.l ? `<a href="${t.l}">En savoir plus →</a>` : ''}</div></div>`).join('')}</div>`).join('')}`;
+  }
+  if (a === 'chronologie') {
+    const L = 300, Rr = 1720, x = y => ((y - L) / (Rr - L) * 100).toFixed(2) + '%';
+    const rows = D.civs.map(c => { const [s, e] = c.periode.split('-').map(Number); return { c, s, e }; }).sort((p, q) => p.s - q.s || p.e - q.e);
+    return `<div class="dbhead" style="background-image:url(${cover('byzantins')})"><div><div><div class="k">Savoir</div><h1>Chronologie des civilisations</h1><span>Quand chaque civ du jeu a existé, et les grands repères du Moyen Âge.</span></div></div></div>
+      <div class="chrono"><div class="chx">${[400, 600, 800, 1000, 1200, 1400, 1600].map(y => `<i style="left:${x(y)}">${y}</i>`).join('')}${EVTS.map(([y, l]) => `<div class="chev" style="left:${x(y)}"><span>${y} · ${l}</span></div>`).join('')}</div>
+      ${rows.map(({ c, s, e }) => `<a class="chr" href="#/civ/${c.slug}"><span class="chn">${badge(c, 'sm')}${esc(nomCourt(c))}</span><span class="cht"><i class="${c.type}" style="left:${x(s)};width:max(${x(e - s + L)},6px)" title="${s}–${e}"><em>${s}–${e}</em></i></span></a>`).join('')}</div>
+      <p class="muted fine">Les dates suivent les bornes choisies par le jeu pour chaque civ : de la fondation du royaume ou de la dynastie à sa fin (ou à la dernière période représentée). Les variantes couvrent souvent un épisode plus court.</p>
+      <div class="sec-title"><h2>${hic('clock')}Les repères</h2></div>
+      <div class="md"><ul>
+        <li><b>1066, Hastings</b> : Guillaume de Normandie bat Harold. C'est la fin de l'ère viking telle que le jeu la représente et le début de l'Angleterre normande.</li>
+        <li><b>1206, Gengis Khan</b> : Temüjin est proclamé khan de tous les Mongols. En deux générations, son empire touche la Chine, la Perse et la Russie.</li>
+        <li><b>1258, sac de Bagdad</b> : les Mongols détruisent la capitale abbasside. Le califat survit au Caire, sous la protection des Mamelouks.</li>
+        <li><b>1347, Peste noire</b> : un tiers à la moitié de l'Europe meurt en quelques années.</li>
+        <li><b>1429, Orléans</b> : Jeanne d'Arc fait lever le siège, tournant de la guerre de Cent Ans.</li>
+        <li><b>1453, Constantinople</b> : Mehmed II prend la ville ; fin de l'Empire byzantin. Même année, fin de la guerre de Cent Ans.</li>
+      </ul></div>`;
+  }
+  if (a === 'landmarks') {
+    const withF = D.civs.filter(c => c.fiche);
+    await Promise.all(withF.map(c => Promise.all([fiche(c.slug), dbCiv(c.slug)])));
+    return `<div class="dbhead" style="background-image:url(${cover('chinois')})"><div><div><div class="k">Savoir</div><h1>Index des landmarks</h1><span>Tous les monuments du jeu, par âge et par civ, avec le conseil de choix.</span></div></div></div>
+      <div class="dbbar" style="margin-top:14px"><input type="search" placeholder="Chercher un landmark, une civ…" data-gq aria-label="Chercher un landmark"></div>
+      ${[1, 2, 3, 4].map(age => `<div class="sec-title"><h2>${AGES[age]}</h2></div><div class="lmidx">${withF.map(c => { const l = D.fiches[c.slug].landmarks.filter(x => x.age === age); return l.length ? `<div class="card lmc" data-gt="${esc(norm(c.nom + ' ' + l.map(x => x.nom + ' ' + x.effet).join(' ')))}"><a class="lmh" href="#/civ/${c.slug}/landmarks">${badge(c, 'sm')}<b>${esc(nomCourt(c))}</b></a>
+        ${l.map(x => `<div class="lmi ${x.reco ? 'reco' : ''}">${gameIcon(c.slug, x.nom) || `<span class="mi bat">${icon('castle')}</span>`}<div><b>${esc(x.nom)}</b>${x.reco ? '<span class="pill acc">Conseillé</span>' : ''}<p>${esc(x.effet)}</p></div></div>`).join('')}</div>` : ''; }).join('')}</div>`).join('')}`;
+  }
+  const F = FOCUS.find(f => f[0] === a);
+  if (F) {
+    const src = await fetch(`data/savoir/${F[0]}.md`).then(r => { if (!r.ok) throw new Error(r.status); return r.text(); });
+    await Promise.all(F[3].map(dbCiv));
+    return `<div class="dbhead" style="background-image:url(${cover(F[3][0])})"><div>${F[3].map(s => badge(D.bySlug[s], 'lg')).join('')}<div><div class="k">Focus mécanique</div><h1>${esc(F[1])}</h1><span>${esc(F[2])}</span></div></div></div>
+      <div class="layout"><div>${md(src)}</div><aside class="aside">
+        <div class="card"><h3>Civs concernées</h3>${F[3].map(s => `<a class="mine" href="#/civ/${s}">${badge(D.bySlug[s], 'sm')}<b>${esc(D.bySlug[s].nom)}</b></a>`).join('')}</div>
+        <div class="card"><h3>Dans le jeu</h3><div class="uqi">${F[3].flatMap(s => (D.db[s]?.unites || []).filter(u => u.u).slice(0, 4).map(u => tipIco(s, 'unites', u))).join('')}</div></div>
+        <div class="card"><h3>Autres focus</h3><ul class="list">${FOCUS.filter(f => f !== F).map(f => `<li><a href="#/savoir/${f[0]}">${esc(f[1])}</a></li>`).join('')}</ul></div>
+      </aside></div>`;
+  }
+  return `<div class="dbhead" style="background-image:url(${cover('abbassides')})"><div><div><div class="k">Savoir</div><h1>Comprendre le jeu</h1><span>Glossaire, focus sur les mécaniques historiques, chronologie et index des landmarks.</span></div></div></div>
+    <div class="sec-title"><h2>${hic('guide')}Les références</h2></div>
+    <div class="quick sv">
+      <a class="card" href="#/savoir/glossaire">${icon('scroll')}<b>Glossaire</b><span>Boom, timing, landmark, édit…</span></a>
+      <a class="card" href="#/savoir/chronologie">${icon('clock')}<b>Chronologie</b><span>Les 25 civs sur une frise</span></a>
+      <a class="card" href="#/savoir/landmarks">${icon('castle')}<b>Index des landmarks</b><span>Tous les monuments par âge</span></a>
+      <a class="card" href="#/guide">${icon('guide')}<b>Bien jouer</b><span>Macro, timings, erreurs</span></a>
+      <a class="card" href="#/contres">${icon('vs')}<b>Tableau des contres</b><span>Qui bat qui, en vrais chiffres</span></a>
+      <a class="card" href="#/comparer">${icon('scale')}<b>Comparateur</b><span>Deux unités ou deux civs</span></a>
+    </div>
+    <div class="sec-title"><h2>${hic('starf', 'gold')}Focus mécaniques</h2><span class="muted" style="font-size:13px">l'Histoire derrière les mécaniques uniques</span></div>
+    <div class="grid g2">${FOCUS.map(f => `<a class="card strat" href="#/savoir/${f[0]}"><div class="sc" style="background-image:url(${cover(f[3][0])})">${badge(D.bySlug[f[3][0]], 'gf')}</div><div><div style="display:flex;gap:6px;flex-wrap:wrap">${f[3].map(s => `<span class="pill">${esc(nomCourt(D.bySlug[s]))}</span>`).join('')}</div><b>${esc(f[1])}</b><p>${esc(f[2])}</p></div></a>`).join('')}</div>`;
+}
+
 /* ---------- retour ---------- */
 let navN = 0;
 addEventListener('hashchange', () => navN++);
 function parentOf() {
   const [r = '', a] = location.hash.replace(/^#\/?/, '').split('/');
-  return r === 'civ' ? '#/civs' : r === 'quiz' ? '#/profil' : r === 'db' && a ? '#/db' : r === 'matchups' && a ? '#/matchups' : r === 'bo' && a ? (b && D.bySlug[a] ? '#/bo/' + a : '#/bo') : '#/';
+  return r === 'civ' ? '#/civs' : r === 'quiz' ? '#/profil' : r === 'savoir' && a ? '#/savoir' : r === 'db' && a ? '#/db' : r === 'matchups' && a ? '#/matchups' : r === 'bo' && a ? (b && D.bySlug[a] ? '#/bo/' + a : '#/bo') : '#/';
 }
 function goBack() {
   if (navN > 0) { navN -= 2; history.back(); } else location.hash = parentOf();
@@ -960,8 +1274,11 @@ async function route() {
     else if (r === 'civs') html = viewCivs();
     else if (r === 'civ') html = await viewCiv(a, b);
     else if (r === 'bo') html = await viewBO(a, b);
-    else if (r === 'matchups') { const me = a === '_' ? '' : (a || store.get('maCiv')); if (me) await fiche(me); if (b && D.bySlug[b]?.fiche) await fiche(b); html = viewMatchups(a, b); }
+    else if (r === 'matchups') { const me = a === '_' ? '' : (a || store.get('maCiv')); if (me) await fiche(me); if (b && D.bySlug[b]?.fiche) await fiche(b); if (b && D.bySlug[b]) await dbCiv(b); html = viewMatchups(a, b); }
     else if (r === 'guide') html = await viewGuide();
+    else if (r === 'contres') html = await viewContres(a, b, parts[3]);
+    else if (r === 'comparer') html = await viewComparer(a, b, parts[3], parts[4], parts[5]);
+    else if (r === 'savoir') html = await viewSavoir(a);
     else if (r === 'db') html = await viewDB(a, b);
     else if (r === 'profil') html = viewProfil();
     else if (r === 'quiz') { if (a === 'nouveau') quizState = null; html = viewQuiz(); }
@@ -1031,8 +1348,17 @@ document.addEventListener('submit', e => {
   e.preventDefault(); runSearch(e.target.q.value.trim());
 });
 function rerender() { $('#view').innerHTML = `<div class="backbar">${backBtn}</div>` + viewQuiz(); window.scrollTo(0, 0); }
-document.addEventListener('input', e => { if (e.target.matches('[data-dbq]')) refreshDb(); });
+document.addEventListener('input', e => {
+  if (e.target.matches('[data-dbq]')) refreshDb();
+  if (e.target.matches('[data-gq]')) { const q = norm(e.target.value.trim()); $$('[data-gt]').forEach(el => el.hidden = !!q && !el.dataset.gt.includes(q)); }
+});
 document.addEventListener('change', e => {
+  const ct = e.target.closest('[data-ct]');
+  if (ct) { const age = location.hash.split('/')[4] || ''; location.hash = `#/contres/${$('[data-ct="me"]').value}/${$('[data-ct="them"]').value}${age ? '/' + age : ''}`; return; }
+  const cp = e.target.closest('[data-cmp]');
+  if (cp) { const v = k => $(`[data-cmp="${k}"]`).value; const k = cp.dataset.cmp; location.hash = `#/comparer/${v('ca')}/${k === 'ca' ? '_' : v('ua')}/${v('cb')}/${k === 'cb' ? '_' : v('ub')}`; return; }
+  const cc = e.target.closest('[data-cmpc]');
+  if (cc) { location.hash = `#/comparer/civs/${$('[data-cmpc="a"]').value}/${$('[data-cmpc="b"]').value}`; return; }
   const s = e.target.closest('[data-mu]');
   if (!s) return;
   const me = $('[data-mu="me"]').value, them = $('[data-mu="them"]').value;
@@ -1059,6 +1385,7 @@ async function init() {
   setupSearch();
   addEventListener('hashchange', route);
   route();
+  liveMeta();
   if ('serviceWorker' in navigator && location.protocol === 'https:') navigator.serviceWorker.register('sw.js').catch(() => {});
 }
 init();
