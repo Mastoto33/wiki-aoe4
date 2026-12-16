@@ -42,7 +42,7 @@
   ],
   "unites": [
     {
-      "nom": "Ghillie",
+      "nom": "Ghillie (éclaireur)",
       "role": "Éclaireur unique",
       "cap": "Peut se camoufler en terrain découvert."
     },
@@ -134,10 +134,18 @@
     },
     {
       "age": 4,
-      "nom": "Belvédère des Trois Lochs",
+      "nom": "Le Belvédère des Trois Lochs",
       "tag": "Highlands",
       "effet": "+3 charges de rassemblement, +75 % d'unités reçues.",
       "conseil": "Dernier boost de rassemblement."
+    },
+    {
+      "age": 4,
+      "nom": "Gardien de l’Écosse",
+      "tag": "Merveille",
+      "effet": "Condition de victoire par merveille.",
+      "conseil": "À défendre jusqu'au bout du compte à rebours.",
+      "reco": false
     }
   ],
   "phases": [

@@ -58,7 +58,7 @@
       "cap": "+3 dégâts 5 s après une charge (+10 avec Selles à troussequin). 140 N, 100 O."
     },
     {
-      "nom": "Arbalétrier",
+      "nom": "Arbalétrier français",
       "role": "Tir anti-blindés (Âge III)",
       "cap": "Pavois : +5 armure à distance et +1 portée pendant 30 s. 80 N, 40 O."
     },
@@ -139,6 +139,14 @@
       "nom": "École d'artillerie",
       "effet": "Canons et ribaudequins royaux, production et recherche 50 % plus rapides.",
       "conseil": "Pour casser des défenses solides."
+    },
+    {
+      "age": 4,
+      "nom": "Notre-Dame",
+      "tag": "Merveille",
+      "effet": "Condition de victoire par merveille.",
+      "conseil": "À défendre jusqu'au bout du compte à rebours.",
+      "reco": false
     }
   ],
   "phases": [

@@ -54,7 +54,7 @@
       "d": "Chaque manoir coûte 175 bois et 100 pierre : l'investissement retarde ta première armée."
     },
     {
-      "t": "Demi-lanciers hors production normale",
+      "t": "Demi-lancers hors production normale",
       "d": "Ils viennent des landmarks et des levées, pas d'une écurie classique."
     }
   ],
@@ -75,7 +75,7 @@
       "cap": "75 N, 20 O. Formation en côtes : +125 % dégâts de charge."
     },
     {
-      "nom": "Demi-lancier",
+      "nom": "Demi-lancer",
       "role": "Cavalerie lourde",
       "cap": "Obtenu par les landmarks et les levées ; solide en première ligne."
     },

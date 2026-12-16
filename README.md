@@ -4,31 +4,46 @@ Le compagnon de partie tiré du **Wiki AoE4** : une web app installable pour avo
 
 ## Ce que fait l'app
 
-- **Civilisations** : les 25 civs (14 principales, 11 variantes), filtrables par origine, difficulté officielle et type. Les civs avec une **fiche** ont tout dans l'app (forces/faiblesses, unités, bonus, landmarks, stratégie par âge, matchups, pro tips, histoire complète avec frise des âges) ; les autres affichent le résumé et les bonus officiels du jeu, le style de jeu et comment les affronter.
+- **Civilisations** : les 25 civs (14 principales, 11 variantes), filtrables par origine, difficulté officielle et extension. Chaque civ a une fiche complète : forces et faiblesses, unités clés, mécaniques uniques, landmarks, stratégie par âge, matchups, pro tips, histoire avec frise des âges.
+- **Build orders** : 3 ou 4 builds *pas à pas* par civ (étapes, population, villageois par ressource, icônes des unités), filtrables par objectif. Une partie est recalée sur les builds les mieux notés d'aoe4guides, source affichée.
+- **Matchups** : « je joue X contre Y » → verdict, plan adverse, menace, quoi jouer et comment, build conseillé.
+- **Tableau des contres** et **comparateur** : qui bat qui entre deux civs à un âge donné, calculé depuis les stats officielles (modèle simplifié : sans forge, technos ni micro) ; deux unités ou deux civs côte à côte.
 - **Base de données** : unités, bâtiments et technologies des 25 civs avec noms officiels FR, coûts, PV, armures, armes et bonus par âge, producteurs.
-- **Build orders** : des builds *pas à pas* (étapes, population, répartition des villageois Nourriture/Bois/Or/Pierre) et des *plans de jeu* par âge.
-- **Mode partie** : plein écran, une étape à la fois, en gros. Espace ou → pour avancer, ← pour revenir, C pour le chrono, Échap pour quitter. Sur mobile, gros boutons et écran qui reste allumé.
-- **Matchups** : « je joue X contre Y » → le conseil de ta fiche + le plan adverse, la menace, quoi jouer et comment.
-- **Bien jouer** : les réflexes macro, apprendre un build, repères de timings, erreurs fréquentes, triangle des unités.
-- **Ma civ** épinglée, recherche rapide (touche `/` sur PC), thème sombre ou clair, fonctionne hors ligne une fois ouverte.
+- **Bien jouer** et **Savoir** : réflexes macro, timings, erreurs fréquentes, triangle des unités ; glossaire, focus sur les mécaniques historiques, chronologie, index des landmarks.
+- **Accueil et méta** : patch en cours, taux de victoire en direct (API publique AoE4 World), stratégies du moment.
+- **Mon profil** : 1 à 3 civs préférées, compte AoE4 World lié (classement, analyse des dernières parties), quiz « quelle civ pour toi ».
+- Recherche des civs (touche `/` sur PC), thème clair ou sombre, installable. Hors ligne : les fiches, histoires et pages Savoir sont disponibles une fois l'app ouverte ; la base de données et les icônes seulement pour les civs déjà consultées.
 
-Vue PC : barre latérale, fiche + colonne « en bref » à droite. Vue mobile : barre d'onglets en bas.
+Vue PC : barre latérale, fiche + colonne « en bref » à droite. Vue mobile : barre d'onglets en bas, thème et ressources dans l'en-tête et en pied de page.
 
 ## Organisation
 
 ```
 index.html            styles + squelette
 app.js                routeur et vues (aucune dépendance)
-data/civs.json        liste des civs (métadonnées tirées des bases Notion)
+data/civs.json        liste des civs (métadonnées, période, difficulté, extension)
 data/fiches/*.json    fiches complètes (une par civ)
 data/histoire/*.md    histoire et focus historiques (Markdown simple, blocs :::frise et :::info)
+data/savoir/          glossaire et focus mécaniques
 data/db/*.json        base de données du jeu, générée par tools/build_db.py depuis aoe4world/data
 img/db/*.webp         planches d'icônes (une par civ)
 data/matchups.json    fiche « Quoi jouer contre qui ? »
 data/guides.json      section « Bien jouer »
+data/meta.json        patch en cours, notes et stratégies du moment
 tools/check.mjs       vérifie les données (node tools/check.mjs)
+tools/smoke.mjs       tests de fumée : ouvre toutes les pages, PC et mobile (voir plus bas)
 sw.js                 hors ligne
 ```
+
+## Vérifier avant de publier
+
+```
+node tools/check.mjs          # cohérence des données (fichiers, noms d'unités et de landmarks, périodes)
+python3 -m http.server 8000   # dans un autre terminal
+node tools/smoke.mjs          # toutes les routes, PC et mobile : zéro erreur JavaScript attendue
+```
+
+`smoke.mjs` utilise Playwright (`npm i -g playwright` puis `npx playwright install chromium` si besoin) ; l'adresse se change avec `BASE=http://localhost:8000/ node tools/smoke.mjs`.
 
 ## Ajouter une civ
 

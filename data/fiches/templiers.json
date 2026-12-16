@@ -196,6 +196,14 @@
       "effet": "Condottière : infanterie rapide payée en or, forte contre la poudre ; galère et marchand vénitiens.",
       "conseil": "Contre les civs à poudre en fin de partie.",
       "reco": false
+    },
+    {
+      "age": 4,
+      "nom": "Notre-Dame",
+      "tag": "Merveille",
+      "effet": "Condition de victoire par merveille.",
+      "conseil": "À défendre jusqu'au bout du compte à rebours.",
+      "reco": false
     }
   ],
   "phases": [
