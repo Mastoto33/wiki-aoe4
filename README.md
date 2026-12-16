@@ -9,6 +9,7 @@ Le compagnon de partie tiré du **Wiki AoE4** : une web app installable pour avo
 - **Préparer un matchup** (3 onglets) : plan de jeu « je joue X contre Y » (verdict, plan adverse, menace, quoi jouer, build conseillé) ; contres d'unités, qui bat qui à un âge donné, calculé depuis les stats officielles (modèle simplifié : sans forge, technos ni micro) ; les deux civs côte à côte.
 - **Comparateur d'unités** : deux unités côte à côte, duel à ressources égales.
 - **Base de données** : unités, bâtiments et technologies des 25 civs avec noms officiels FR, coûts, PV, armures, armes et bonus par âge, producteurs.
+- **Encyclopédie** : une page par unité, bâtiment, technologie et landmark (`#/e/<type>/<id>/<civ>`) : civs qui l'ont, stats âge par âge, conseil de la fiche pour un landmark, et pour une unité ses bonus, ses points faibles et ses duels contre les unités de base.
 - **Bien jouer** et **Savoir** : réflexes macro, timings, erreurs fréquentes, triangle des unités ; glossaire, focus sur les mécaniques historiques, chronologie, index des landmarks.
 - **Accueil et méta** : patch en cours, taux de victoire en direct (API publique AoE4 World), stratégies du moment.
 - **Mon profil** : 1 à 3 civs préférées, compte AoE4 World lié (classement, analyse des dernières parties), quiz « quelle civ pour toi ».
@@ -25,7 +26,7 @@ index.html            squelette (barre latérale, barre d'onglets mobile, icône
 styles.css            styles, thème clair et sombre
 js/*.js               scripts sans dépendance, chargés dans l'ordre par index.html :
                       core (utilitaires, données) · contenu (Markdown, mécaniques) · db · icones
-                      nav (menu, recherche) · vues · profil · combat · meta · savoir · piliers · app (routeur)
+                      nav (menu, recherche) · vues · profil · combat · meta · savoir · piliers · encyclo · app (routeur)
 data/civs.json        liste des civs (métadonnées, période, difficulté, extension, identifiant AoE4 World a4w)
 data/quiz.json        quiz « quelle civ pour toi » : questions, traits, profil de chaque civ
 data/fiches/*.json    fiches complètes (une par civ)

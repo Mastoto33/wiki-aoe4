@@ -9,6 +9,7 @@ function parentOf() {
   if (r === 'civ') return '#/civs';
   if (r === 'bo' && a) return b && D.bySlug[a] ? '#/bo/' + a : '#/bo';
   if (r === 'db') return a ? '#/db' : '#/encyclopedie';
+  if (r === 'e') return '#/encyclopedie';
   if (r === 'savoir') return a === 'landmarks' || a === 'chronologie' ? '#/encyclopedie' : '#/apprendre';
   if (r === 'guide') return '#/apprendre';
   if (r === 'matchups' && a) return '#/matchups';
@@ -44,6 +45,7 @@ async function route() {
     else if (r === 'encyclopedie') html = viewEncyclopedie();
     else if (r === 'outils') html = viewOutils();
     else if (r === 'plus') html = viewPlus();
+    else if (r === 'e') html = await viewEncyclo(a, b, parts[3]);
     else if (r === 'recherche') html = await viewRecherche(a || '');
     else if (r === 'profil') html = viewProfil();
     else if (r === 'quiz') { if (a === 'nouveau') quizState = null; html = viewQuiz(); }

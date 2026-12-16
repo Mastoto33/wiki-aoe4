@@ -20,7 +20,7 @@ function navKey(r, a) {
   if (r === 'matchups' || r === 'contres' || (r === 'comparer' && a === 'civs')) return 'mu';
   if (r === 'comparer') return 'cmpu';
   if (r === 'profil') return 'moi';
-  return { bo: 'bo', guide: 'guide', db: 'db', quiz: 'quiz', apprendre: 'apprendre', encyclopedie: 'encyclopedie', outils: 'outils', plus: 'plus' }[r] || '';
+  return { bo: 'bo', guide: 'guide', db: 'db', e: 'db', quiz: 'quiz', apprendre: 'apprendre', encyclopedie: 'encyclopedie', outils: 'outils', plus: 'plus' }[r] || '';
 }
 const PILLAR = { home: 'home', civs: 'civs', bo: 'bo', guide: 'apprendre', focus: 'apprendre', gloss: 'apprendre', apprendre: 'apprendre' };
 function renderNav(r, a) {
@@ -58,7 +58,7 @@ function pickCiv(e) {
 function hitUrl(e) {
   if (e.u) return e.u;
   const p = pickCiv(e); const T = { unite: 'unites', batiment: 'batiments', techno: 'technos' }[e.k];
-  return `#/db/${p[0]}/${T}/${encodeURIComponent(p[2])}`;
+  return eUrl(T, p[2], p[0]);
 }
 function hitIcon(e) {
   if (e.k === 'civ') return badge(D.bySlug[e.c[0]], 'sm');

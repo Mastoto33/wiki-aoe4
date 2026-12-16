@@ -17,6 +17,7 @@ const ROUTES = [
   'contres', 'contres/francais/anglais/2', 'comparer', 'comparer/civs', 'db', 'guide',
   'savoir', 'savoir/glossaire', 'savoir/chronologie', 'savoir/landmarks', 'savoir/tughluq', 'profil', 'quiz', 'page-inconnue',
   'apprendre', 'encyclopedie', 'outils', 'plus', 'comparer/civs/japonais/francais', 'contres/_/_',
+  'e/unites/samurai/japonais', 'e/unites/spearman', 'e/batiments/floating-gate/japonais', 'e/technos/daimyo-manor/japonais', 'e/unites/inconnu',
   'recherche', 'recherche/lancier', 'recherche/notre%20dame', 'recherche/zzzz', 'db/francais/unites/spearman',
   ...civs.flatMap(s => [`civ/${s}`, `bo/${s}`]),
   ...['bo', 'landmarks', 'matchups', 'unites', 'batiments', 'technos', 'histoire'].map(t => `civ/japonais/${t}`),
@@ -44,7 +45,7 @@ for (const [name, opts] of VIEWPORTS) {
     if (wide) fails.push(`${name} #/${r} : débordement horizontal`);
   }
   /* bouton Retour sur une page ouverte directement (lien partagé, appli installée) */
-  for (const [from, to] of [['bo/japonais', '#/bo'], ['bo/japonais/eco', '#/bo/japonais'], ['civ/japonais/bo', '#/civs'], ['savoir/glossaire', '#/apprendre'], ['contres/francais/anglais/2', '#/outils'], ['db/francais', '#/db']]) {
+  for (const [from, to] of [['bo/japonais', '#/bo'], ['bo/japonais/eco', '#/bo/japonais'], ['civ/japonais/bo', '#/civs'], ['savoir/glossaire', '#/apprendre'], ['contres/francais/anglais/2', '#/outils'], ['db/francais', '#/db'], ['e/unites/spearman', '#/encyclopedie']]) {
     errs = [];
     const p2 = await ctx.newPage();
     p2.on('pageerror', e => errs.push(e.message));
@@ -60,5 +61,5 @@ for (const [name, opts] of VIEWPORTS) {
 }
 await browser.close();
 const n = ROUTES.length * VIEWPORTS.length;
-console.log(fails.length ? `ÉCHEC (${fails.length}) :\n` + fails.join('\n') : `OK : ${n} pages et 12 retours testés, aucune erreur`);
+console.log(fails.length ? `ÉCHEC (${fails.length}) :\n` + fails.join('\n') : `OK : ${n} pages et 14 retours testés, aucune erreur`);
 process.exit(fails.length ? 1 : 0);

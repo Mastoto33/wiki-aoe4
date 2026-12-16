@@ -39,7 +39,7 @@ for (const c of civs.filter(c => c.fiche)) {
   for (const l of f.landmarks) {
     if (l.tag === 'Merveille') { const m = out.find(e => e.k === 'merveille' && e.n === l.nom); if (m) { m.c.push(c.slug); m.s = 'Merveille · ' + m.c.map(s => court(civs.find(x => x.slug === s))).join(', '); continue; } }
     const x = l.id && db.batiments.find(b => b.id === l.id); // icône du landmark, par son identifiant dans la base
-    out.push({ k: l.tag === 'Merveille' ? 'merveille' : 'landmark', n: l.nom, s: l.tag === 'Merveille' ? `Merveille · ${court(c)}` : `${court(c)} · ${AGES[l.age]}${l.reco ? ' · conseillé' : ''} · ${l.effet}`, u: `#/civ/${c.slug}/landmarks`, c: [c.slug], ...(x ? { ic: [[c.slug, x.i, x.id]] } : {}) });
+    out.push({ k: l.tag === 'Merveille' ? 'merveille' : 'landmark', n: l.nom, s: l.tag === 'Merveille' ? `Merveille · ${court(c)}` : `${court(c)} · ${AGES[l.age]}${l.reco ? ' · conseillé' : ''} · ${l.effet}`, u: x ? `#/e/batiments/${x.id}/${c.slug}` : `#/civ/${c.slug}/landmarks`, c: [c.slug], ...(x ? { ic: [[c.slug, x.i, x.id]] } : {}) });
   }
   /* noms de la fiche (« Ghillie (éclaireur) ») : alias de l'objet de la base, retrouvé par son identifiant */
   for (const u of f.unites) {

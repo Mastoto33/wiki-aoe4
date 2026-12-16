@@ -148,7 +148,7 @@ async function viewCiv(slug, tab = 'apercu') {
       <div class="sec-title"><h2>${hic("clock")}Stratégie par âge</h2></div>
       <div class="tw"><table><tr><th>Âge</th><th>Priorités</th><th>Focus</th></tr>${f.phases.map(p => `<tr><td><b>${AGE_SHORT[p.age]}</b></td><td><div class="prio">${(ic => ic ? `<span class="sics">${ic}</span>` : '')(gameIcons(slug, p.prio, 3))}<span>${esc(p.prio)}</span></div></td><td><span class="pill">${esc(p.focus)}</span></td></tr>`).join('')}</table></div>
       <div class="sec-title"><h2>${hic("helmet")}Unités clés</h2></div>
-      <div class="meca">${f.unites.map(u => `<div class="mc">${ficheIcon(slug, u, 'unites') || `<span class="mi mil">${icon('helmet')}</span>`}<div><b>${esc(u.nom)}</b> <span class="muted" style="font-size:13px">${esc(u.role)}</span><p>${hl(u.cap)}</p></div></div>`).join('')}</div>
+      <div class="meca">${f.unites.map(u => `<div class="mc">${ficheIcon(slug, u, 'unites') || `<span class="mi mil">${icon('helmet')}</span>`}<div><b>${u.id ? `<a class="elink" href="${eUrl('unites', u.id, slug)}">${esc(u.nom)}</a>` : esc(u.nom)}</b> <span class="muted" style="font-size:13px">${esc(u.role)}</span><p>${hl(u.cap)}</p></div></div>`).join('')}</div>
       <div class="sec-title"><h2>${hic('starf', 'gold')}Mécaniques uniques</h2><span class="muted" style="font-size:13px">survole une icône pour le détail</span></div>
       ${mecaFusion(slug, f, db)}
       ${db ? `<details class="offi"><summary>${icon('scroll')}Bonus de civilisation chiffrés (texte officiel du jeu)</summary>${officielGroupes(slug, db, true)}</details>` : ''}
@@ -162,7 +162,7 @@ async function viewCiv(slug, tab = 'apercu') {
     const lAges = [1, 2, 3, 4].filter(a => f.landmarks.some(l => l.age === a));
     body = lAges.map((a, k) => `<div class="sec-title" style="${k === 0 ? 'margin-top:0' : ''}"><h2>${AGES[a]}</h2></div>
       <div class="grid g2">${f.landmarks.filter(l => l.age === a).map(l => `<div class="card" style="${l.reco ? 'border-color:var(--accent)' : ''}">
-        <div style="display:flex;justify-content:space-between;gap:8px;align-items:center"><div class="lmt">${ficheIcon(slug, l, 'batiments') || `<span class="mi bat">${icon('castle')}</span>`}<h3 style="font-size:16px">${esc(l.nom)}</h3></div>${l.reco ? '<span class="pill acc">Conseillé</span>' : l.tag ? `<span class="pill">${esc(l.tag)}</span>` : ''}</div>
+        <div style="display:flex;justify-content:space-between;gap:8px;align-items:center"><div class="lmt">${ficheIcon(slug, l, 'batiments') || `<span class="mi bat">${icon('castle')}</span>`}<h3 style="font-size:16px">${l.id ? `<a class="elink" href="${eUrl('batiments', l.id, slug)}">${esc(l.nom)}</a>` : esc(l.nom)}</h3></div>${l.reco ? '<span class="pill acc">Conseillé</span>' : l.tag ? `<span class="pill">${esc(l.tag)}</span>` : ''}</div>
         <p style="margin:8px 0;font-size:14px">${esc(l.effet)}</p><p class="muted" style="margin:0;font-size:13.5px">→ ${esc(l.conseil)}</p></div>`).join('')}</div>`).join('');
   } else if (tab === 'matchups') {
     body = `<p class="lead" style="margin-top:0">Tendances générales, sans pourcentage : les taux de victoire bougent à chaque patch (<a href="https://aoe4world.com/" target="_blank" rel="noopener">AoE4 World</a> pour les stats à jour).</p>
