@@ -869,3 +869,7 @@ h4.ok{color:var(--good-tx)} h4.ko{color:var(--bad-tx)}
 @media (max-width:900px){ .path{grid-template-columns:1fr} }
 .callout.bopatch{margin:0 0 12px}
 .callout.bopatch ul{margin:6px 0 0;padding-left:18px}
+.emu{list-style:none;margin:8px 0 0;padding:0;display:flex;flex-direction:column;gap:6px}
+.emu li{display:flex;align-items:center;gap:10px}.emu li>div{display:flex;flex-direction:column;line-height:1.25}
+.emu li>div span{font-size:12.5px;color:var(--muted)}.emu li .verd{margin-left:auto}
+.elink{color:inherit;text-decoration:none;border-bottom:1px solid var(--line)}.elink:hover{color:var(--accent-tx);border-bottom-color:currentColor}

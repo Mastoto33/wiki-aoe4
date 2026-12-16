@@ -20,16 +20,12 @@ function dbList(civ, type, q = '', age = 0, uniq = false) {
 }
 function dbModal(civ, type, id) {
   const x = D.db[civ][type].find(y => y.id === id); if (!x) return;
-  const v = x.v || [];
-  const body = v.length ? v.map(s => `<div class="sec-title" style="margin:18px 0 6px"><h2 style="font-size:15px">${esc(s.n)}</h2><span class="pill">${AGE_SHORT[s.a]}</span></div>
-      ${costs(s.c)}
-      <div class="stat">${s.hp ? `<div><b>${s.hp}</b>Points de vie</div>` : ''}<div><b>${s.ar[0]}</b>Armure mêlée</div><div><b>${s.ar[1]}</b>Armure distance</div>${s.mv ? `<div><b>${String(Math.round(s.mv * 100) / 100).replace('.', ',')}</b>Vitesse</div>` : ''}</div>
-      ${(s.w || []).map(w => `<div class="wp"><b>${esc(w.n)}</b> · ${esc(w.t)} · <b>${w.dmg}</b> dégâts${w.spd ? ` toutes les ${w.spd} s` : ''}${w.rng ? ` · portée ${w.rng}` : ''}${(w.b || []).map(b => ` · <em>+${b[1]} contre ${esc(b[0])}</em>`).join('')}</div>`).join('')}`).join('')
-    : costs(x.c || []);
+  const body = dbVariants(x);
   const m = document.createElement('div'); m.className = 'modal'; m.dataset.modal = '';
   m.innerHTML = `<div class="box" role="dialog" aria-label="${esc(x.n)}"><div class="top">${ico(civ, x.i, 'lg')}<div><h2>${esc(x.n)}${x.u ? '<span class="uq">Unique</span>' : ''}</h2><div class="muted" style="font-size:14px">${esc(x.cl)} · dès l'${AGE_SHORT[x.a]}</div></div>
     <button class="btn sm x" data-close aria-label="Fermer">${icon('x')}</button></div>
     <p class="desc">${esc(x.d)}</p>${x.by?.length ? `<p class="muted" style="font-size:13.5px;margin:0">${type === 'batiments' ? 'Construit par' : type === 'technos' ? 'Recherché dans' : 'Produit par'} : ${x.by.map(esc).join(', ')}</p>` : ''}
+    <p style="margin:10px 0 0"><a class="btn sm" href="${eUrl(type, x.id, civ)}">Page complète →</a></p>
     ${body}</div>`;
   document.body.append(m); document.body.style.overflow = 'hidden';
 }
