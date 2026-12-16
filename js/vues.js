@@ -74,18 +74,12 @@ function viewHome() {
     </div>
   </div>
 
-  <div class="sec-title"><h2>Accès rapide</h2></div>
+  <div class="sec-title"><h2>Explorer</h2></div>
   <div class="quick">
-    <a class="card" href="#/civs">${icon('civs')}<b>Civilisations</b><span>${D.civs.filter(x => x.type === 'principale').length} principales, ${D.civs.filter(x => x.type === 'variante').length} variantes</span></a>
-    <a class="card" href="#/bo">${icon('bo')}<b>Build orders</b><span>Par civ et par objectif</span></a>
-    <a class="card" href="#/matchups">${icon('vs')}<b>Matchups</b><span>Ma civ contre la sienne</span></a>
-    <a class="card" href="#/db">${icon('db')}<b>Base de données</b><span>Unités, bâtiments, technos</span></a>
-    <a class="card" href="#/contres">${icon('vs')}<b>Tableau des contres</b><span>Quelle unité contre laquelle</span></a>
-    <a class="card" href="#/comparer">${icon('scale')}<b>Comparateur</b><span>Deux unités ou deux civs</span></a>
-    <a class="card" href="#/guide">${icon('guide')}<b>Bien jouer</b><span>Macro, timings, erreurs</span></a>
-    <a class="card" href="#/savoir">${icon('book')}<b>Savoir</b><span>Glossaire, focus, chronologie</span></a>
-    <a class="card" href="#/profil">${icon('user')}<b>Mon profil</b><span>Mes civs, mon compte, le quiz</span></a>
-    <a class="card" href="#/quiz/nouveau">${icon('quiz')}<b>Quiz</b><span>Quelle civ est faite pour toi ?</span></a>
+    ${tile('#/apprendre', 'guide', 'Apprendre', 'Builds, réflexes, glossaire, focus')}
+    ${tile('#/encyclopedie', 'db', 'Encyclopédie', 'Unités, bâtiments, technos, landmarks')}
+    ${tile('#/outils', 'target', 'Outils', 'Matchup, comparateur, quiz')}
+    ${tile('#/profil', 'user', 'Mon profil', 'Mes civs, mon compte, mes parties')}
   </div>
   ${metaBlock()}`;
 }
@@ -314,9 +308,9 @@ function viewMatchups(me, them) {
   const mine = me && D.fiches[me];
   const tiles = Object.entries(M.civs).map(([s, v]) => { const c = D.bySlug[s]; const r = muRow(me, s); return { s, v, c, r }; });
   if (mine) tiles.sort((a, b) => '+=-'.indexOf(a.r?.eval ?? '=') - '+=-'.indexOf(b.r?.eval ?? '='));
-  return `<h1 style="font-size:34px">Matchups</h1>
-  <p class="lead">« ${esc(M.citation)} » Choisis ta civ et celle d'en face.</p>
-  <div class="card picker" style="margin-top:16px">
+  return `${prepHead('plan', me, them)}
+  <p class="muted" style="margin:12px 0 0">« ${esc(M.citation)} » Choisis ta civ et celle d'en face.</p>
+  <div class="card picker" style="margin-top:12px">
     <label>Je joue<select data-mu="me">${opt(me, 'Ma civ…')}</select></label>
     <div class="vs">VS</div>
     <label>Contre<select data-mu="them">${opt(them, 'Adversaire…')}</select></label>

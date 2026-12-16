@@ -6,15 +6,17 @@ Le compagnon de partie tiré du **Wiki AoE4** : une web app installable pour avo
 
 - **Civilisations** : les 25 civs (14 principales, 11 variantes), filtrables par origine, difficulté officielle et extension. Chaque civ a une fiche complète : forces et faiblesses, unités clés, mécaniques uniques, landmarks, stratégie par âge, matchups, pro tips, histoire avec frise des âges.
 - **Build orders** : 3 ou 4 builds *pas à pas* par civ (étapes, population, villageois par ressource, icônes des unités), filtrables par objectif. Une partie est recalée sur les builds les mieux notés d'aoe4guides, source affichée.
-- **Matchups** : « je joue X contre Y » → verdict, plan adverse, menace, quoi jouer et comment, build conseillé.
-- **Tableau des contres** et **comparateur** : qui bat qui entre deux civs à un âge donné, calculé depuis les stats officielles (modèle simplifié : sans forge, technos ni micro) ; deux unités ou deux civs côte à côte.
+- **Préparer un matchup** (3 onglets) : plan de jeu « je joue X contre Y » (verdict, plan adverse, menace, quoi jouer, build conseillé) ; contres d'unités, qui bat qui à un âge donné, calculé depuis les stats officielles (modèle simplifié : sans forge, technos ni micro) ; les deux civs côte à côte.
+- **Comparateur d'unités** : deux unités côte à côte, duel à ressources égales.
 - **Base de données** : unités, bâtiments et technologies des 25 civs avec noms officiels FR, coûts, PV, armures, armes et bonus par âge, producteurs.
 - **Bien jouer** et **Savoir** : réflexes macro, timings, erreurs fréquentes, triangle des unités ; glossaire, focus sur les mécaniques historiques, chronologie, index des landmarks.
 - **Accueil et méta** : patch en cours, taux de victoire en direct (API publique AoE4 World), stratégies du moment.
 - **Mon profil** : 1 à 3 civs préférées, compte AoE4 World lié (classement, analyse des dernières parties), quiz « quelle civ pour toi ».
 - **Recherche universelle** (touche `/` sur PC) : civs, unités, bâtiments, technologies, landmarks, build orders, glossaire et pages, avec une page de résultats complète (`#/recherche/<texte>`). Thème clair ou sombre, installable. Hors ligne : les fiches, histoires et pages Savoir sont disponibles une fois l'app ouverte ; la base de données et les icônes seulement pour les civs déjà consultées.
 
-Vue PC : barre latérale, fiche + colonne « en bref » à droite. Vue mobile : barre d'onglets en bas, thème et ressources dans l'en-tête et en pied de page.
+Le site est rangé en **5 piliers** : Accueil, Civilisations, Apprendre (builds, Bien jouer, focus, glossaire), Encyclopédie (base de données, landmarks, chronologie), Outils (Préparer un matchup, comparateur d'unités, quiz), plus **Moi** (profil). Toutes les anciennes adresses restent valables.
+
+Vue PC : barre latérale groupée par pilier, fiche + colonne « en bref » à droite. Vue mobile : 5 onglets en bas (Accueil · Civs · Builds · Apprendre · Plus), profil et thème dans l'en-tête.
 
 ## Organisation
 
@@ -23,7 +25,7 @@ index.html            squelette (barre latérale, barre d'onglets mobile, icône
 styles.css            styles, thème clair et sombre
 js/*.js               scripts sans dépendance, chargés dans l'ordre par index.html :
                       core (utilitaires, données) · contenu (Markdown, mécaniques) · db · icones
-                      nav (menu, recherche) · vues · profil · combat · meta · savoir · app (routeur)
+                      nav (menu, recherche) · vues · profil · combat · meta · savoir · piliers · app (routeur)
 data/civs.json        liste des civs (métadonnées, période, difficulté, extension)
 data/fiches/*.json    fiches complètes (une par civ)
 data/histoire/*.md    histoire et focus historiques (Markdown simple, blocs :::frise et :::info)

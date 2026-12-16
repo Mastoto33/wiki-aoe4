@@ -1,13 +1,35 @@
 /* Codex AoE IV — Navigation et recherche.
    Scripts classiques chargés dans l'ordre par index.html : ils partagent la portée globale. */
 'use strict';
-/* ---------- navigation ---------- */
+/* ---------- navigation : 5 piliers + Moi ---------- */
+/* [clé, lien, icône, libellé] ; une section = [titre, page d'accueil du pilier, liens] */
 const NAV = [
-  ['', 'home', 'Accueil'], ['civs', 'civs', 'Civilisations', 'Civs'], ['bo', 'bo', 'Build orders', 'Builds'], ['matchups', 'vs', 'Matchups'], ['contres', 'vs', 'Contres', 'Contres', 1], ['comparer', 'scale', 'Comparateur', 'Comparer', 1], ['db', 'db', 'Base de données', 'Données'], ['guide', 'guide', 'Bien jouer', 'Guide', 1], ['savoir', 'book', 'Savoir', 'Savoir'], ['profil', 'user', 'Mon profil', 'Profil']
+  [null, null, [['home', '', 'home', 'Accueil'], ['civs', 'civs', 'civs', 'Civilisations'], ['bo', 'bo', 'bo', 'Build orders']]],
+  ['Apprendre', 'apprendre', [['guide', 'guide', 'guide', 'Bien jouer'], ['focus', 'savoir', 'book', 'Focus mécaniques'], ['gloss', 'savoir/glossaire', 'scroll', 'Glossaire']]],
+  ['Encyclopédie', 'encyclopedie', [['db', 'db', 'db', 'Base de données'], ['lm', 'savoir/landmarks', 'castle', 'Landmarks'], ['chrono', 'savoir/chronologie', 'clock', 'Chronologie']]],
+  ['Outils', 'outils', [['mu', 'matchups', 'vs', 'Préparer un matchup'], ['cmpu', 'comparer', 'scale', "Comparateur d'unités"], ['quiz', 'quiz', 'quiz', 'Quelle civ pour moi ?']]],
+  ['Moi', null, [['moi', 'profil', 'user', 'Mon profil']]],
 ];
-function renderNav(route) {
-  const html = NAV.map(([r, i, l, s, dk]) => `<a href="#/${r}" class="${dk ? 'dk ' : ''}${route === r || (r === 'civs' && route === 'civ') || (r === 'profil' && route === 'quiz') ? 'on' : ''}">${icon(i)}<span class="nl">${l}</span><span class="ns">${s || l}</span></a>`).join('');
-  $$('[data-nav]').forEach(n => n.innerHTML = html);
+/* barre d'onglets mobile : les 5 usages principaux, le reste dans « Plus » */
+const TABS = [['home', '', 'home', 'Accueil'], ['civs', 'civs', 'civs', 'Civs'], ['bo', 'bo', 'bo', 'Builds'], ['apprendre', 'apprendre', 'guide', 'Apprendre'], ['plus', 'plus', 'more', 'Plus']];
+/* quelle entrée du menu correspond à la page affichée */
+function navKey(r, a) {
+  if (r === '') return 'home';
+  if (r === 'civ' || r === 'civs') return 'civs';
+  if (r === 'savoir') return a === 'glossaire' ? 'gloss' : a === 'landmarks' ? 'lm' : a === 'chronologie' ? 'chrono' : 'focus';
+  if (r === 'matchups' || r === 'contres' || (r === 'comparer' && a === 'civs')) return 'mu';
+  if (r === 'comparer') return 'cmpu';
+  if (r === 'profil') return 'moi';
+  return { bo: 'bo', guide: 'guide', db: 'db', quiz: 'quiz', apprendre: 'apprendre', encyclopedie: 'encyclopedie', outils: 'outils', plus: 'plus' }[r] || '';
+}
+const PILLAR = { home: 'home', civs: 'civs', bo: 'bo', guide: 'apprendre', focus: 'apprendre', gloss: 'apprendre', apprendre: 'apprendre' };
+function renderNav(r, a) {
+  const k = navKey(r, a);
+  const link = ([key, href, ic, l]) => `<a href="#/${href}" class="${key === k ? 'on' : ''}"${key === k ? ' aria-current="page"' : ''}>${icon(ic)}<span>${l}</span></a>`;
+  $('.side [data-nav]').innerHTML = NAV.map(([t, hub, items]) => `<div class="ngroup">${t ? (hub ? `<a class="nh ${k === hub ? 'on' : ''}" href="#/${hub}">${t}</a>` : `<span class="nh">${t}</span>`) : ''}${items.map(link).join('')}</div>`).join('');
+  const tk = PILLAR[k] || 'plus';
+  $('[data-tabs]').innerHTML = TABS.map(([key, href, ic, l]) => `<a href="#/${href}" class="${key === tk ? 'on' : ''}"${key === tk ? ' aria-current="page"' : ''}>${icon(ic)}<span>${l}</span></a>`).join('');
+  $('.tbme')?.classList.toggle('on', k === 'moi');
   const f = favs();
   $('[data-mine]').innerHTML = f.length ? `<h4>${f.length > 1 ? 'Mes civs' : 'Ma civ'}</h4>${f.map((s, i) => `<a class="mine" href="#/civ/${s}">${badge(D.bySlug[s], 'sm')}<b>${esc(nomCourt(D.bySlug[s]))}</b>${i ? '' : '<small>principale</small>'}</a>`).join('')}` : '';
 }

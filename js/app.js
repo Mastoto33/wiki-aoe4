@@ -6,7 +6,15 @@ let navN = 0;
 addEventListener('hashchange', () => navN++);
 function parentOf() {
   const [r = '', a, b] = location.hash.replace(/^#\/?/, '').split('/');
-  return r === 'civ' ? '#/civs' : r === 'quiz' ? '#/profil' : r === 'savoir' && a ? '#/savoir' : r === 'db' && a ? '#/db' : r === 'matchups' && a ? '#/matchups' : r === 'bo' && a ? (b && D.bySlug[a] ? '#/bo/' + a : '#/bo') : '#/';
+  if (r === 'civ') return '#/civs';
+  if (r === 'bo' && a) return b && D.bySlug[a] ? '#/bo/' + a : '#/bo';
+  if (r === 'db') return a ? '#/db' : '#/encyclopedie';
+  if (r === 'savoir') return a === 'landmarks' || a === 'chronologie' ? '#/encyclopedie' : '#/apprendre';
+  if (r === 'guide') return '#/apprendre';
+  if (r === 'matchups' && a) return '#/matchups';
+  if (r === 'matchups' || r === 'contres' || r === 'comparer') return '#/outils';
+  if (r === 'quiz') return '#/profil';
+  return '#/';
 }
 function goBack() {
   if (navN > 0) { navN -= 2; history.back(); } else location.hash = parentOf();
@@ -18,7 +26,7 @@ async function route() {
   const parts = location.hash.replace(/^#\/?/, '').split('/').map(decodeURIComponent);
   const [r = '', a, b] = parts;
   closeModal();
-  renderNav(r);
+  renderNav(r, a);
   const view = $('#view');
   let html;
   try {
@@ -32,6 +40,10 @@ async function route() {
     else if (r === 'comparer') html = await viewComparer(a, b, parts[3], parts[4], parts[5]);
     else if (r === 'savoir') html = await viewSavoir(a);
     else if (r === 'db') html = await viewDB(a, b);
+    else if (r === 'apprendre') html = viewApprendre();
+    else if (r === 'encyclopedie') html = viewEncyclopedie();
+    else if (r === 'outils') html = viewOutils();
+    else if (r === 'plus') html = viewPlus();
     else if (r === 'recherche') html = await viewRecherche(a || '');
     else if (r === 'profil') html = viewProfil();
     else if (r === 'quiz') { if (a === 'nouveau') quizState = null; html = viewQuiz(); }

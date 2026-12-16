@@ -50,8 +50,7 @@ async function viewContres(me, them, age) {
   const theirsAtk = fighters(them, age, true);
   const eligible = (A, B) => { const w = mainW(A.v); return w && (!(A.u.k || []).includes('siege') || bonusOn(w, B.u.k || []) > 0); };
   const mc = D.bySlug[me], tc = D.bySlug[them];
-  const head = `<h1 style="font-size:34px">Tableau des contres</h1>
-  <p class="lead">Qui bat qui entre tes unités et les siennes, calculé à partir des vraies stats du jeu : bonus de dégâts, armure, points de vie, cadence, portée et coût.</p>
+  const head = `${prepHead('contres', me, them)}
   <div class="card picker" style="margin-top:16px">
     <label>Je joue<select data-ct="me">${civOpts(me)}</select></label><div class="vs">VS</div>
     <label>Contre<select data-ct="them">${civOpts(them)}</select></label>
@@ -91,13 +90,12 @@ function unitOpts(civ, sel) {
 }
 const defUnit = civ => (D.db[civ].unites.find(u => u.id === 'man-at-arms') || D.db[civ].unites.find(u => (u.k || []).includes('manatarms')) || D.db[civ].unites.find(u => (u.k || []).includes('military') && u.v?.[0]?.hp))?.id;
 async function viewComparer(a, b, c, d, e) {
-  const tabs = k => `<nav class="tabs"><a href="#/comparer" class="${k === 'u' ? 'on' : ''}">Unités</a><a href="#/comparer/civs" class="${k === 'c' ? 'on' : ''}">Civilisations</a></nav>`;
-  const head = `<h1 style="font-size:34px">Comparateur</h1><p class="lead">Mets deux unités ou deux civilisations côte à côte : stats, coûts, duel simulé, forces et taux de victoire du moment.</p>`;
+  const head = `<h1 style="font-size:34px">Comparateur d'unités</h1><p class="lead">Mets deux unités côte à côte : stats, coûts, bonus et duel simulé à ressources égales.</p>`;
   if (a === 'civs') {
     const x = D.bySlug[b] ? b : (store.get('maCiv') || 'francais'), y = D.bySlug[c] ? c : (x === 'anglais' ? 'francais' : 'anglais');
     await Promise.all([x, y].flatMap(s => [fiche(s), dbCiv(s)]));
     if (x !== y) await fiche(x);
-    return head + tabs('c') + compareCivs(x, y);
+    return prepHead('civs', x, y) + compareCivs(x, y);
   }
   const ca = D.bySlug[a] ? a : (store.get('maCiv') || 'francais'), cb = D.bySlug[c] ? c : (ca === 'anglais' ? 'francais' : 'anglais');
   await Promise.all([dbCiv(ca), dbCiv(cb)]);
@@ -115,7 +113,7 @@ async function viewComparer(a, b, c, d, e) {
   const ta = ttk(A, B), tb = ttk(B, A), x = duel(A, B);
   const v = VERD(x);
   const line = (X, Y, h, t) => h ? `<p><b>${esc(X.u.n)}</b> inflige <b class="num">${h.dmg}</b> par coup à ${esc(Y.u.n)}${h.b ? ` (dont <b class="num">+${h.b}</b> de bonus)` : ''} : il le tue en <b class="num">${Math.ceil(Y.v.hp / h.dmg)}</b> coups, environ <b class="num">${fmtN(t)} s</b>.</p>` : `<p><b>${esc(X.u.n)}</b> ne peut pas attaquer ${esc(Y.u.n)}.</p>`;
-  return head + tabs('u') + `<div class="dbbar" style="margin-top:10px">${[1, 2, 3, 4].map(k => `<a class="chip ${k === age ? 'on' : ''} ${k < Math.max(ua.a, ub.a) ? 'off' : ''}" href="#/comparer/${ca}/${ua.id}/${cb}/${ub.id}/${k}">${AGES[k]}</a>`).join('')}</div>
+  return head + `<div class="dbbar" style="margin-top:14px">${[1, 2, 3, 4].map(k => `<a class="chip ${k === age ? 'on' : ''} ${k < Math.max(ua.a, ub.a) ? 'off' : ''}" href="#/comparer/${ca}/${ua.id}/${cb}/${ub.id}/${k}">${AGES[k]}</a>`).join('')}</div>
   <div class="cmpgrid">${side(ca, ua, A.v, 'a')}<div class="cmpvs">VS</div>${side(cb, ub, B.v, 'b')}</div>
   <div class="tw cmpt"><table>${rows}<tr><td>${bon(A)}</td><th>Bonus</th><td>${bon(B)}</td></tr></table></div>
   <div class="card cmpduel"><h3>${icon('vs')}Bataille à ressources égales</h3><span class="verd ${v[0].replace(/(.)\1/, '$1')}">${esc(A.u.n)} : ${v[1].toLowerCase()}</span>

@@ -61,10 +61,15 @@ for (const f of read('data/savoir/focus.json')) out.push({ k: 'focus', n: f.titr
 
 const PAGES = [
   ['Build orders', 'Tous les builds, par civ et par objectif', '#/bo', 'bo build ordre ouverture'],
-  ['Matchups', 'Préparer une partie contre une civ', '#/matchups', 'contre adversaire vs'],
+  ['Apprendre', 'Par où commencer, builds, réflexes, glossaire, focus', '#/apprendre', 'debuter debutant progresser'],
+  ['Encyclopédie', 'Unités, bâtiments, technologies, landmarks', '#/encyclopedie', 'wiki donnees'],
+  ['Outils', 'Préparer un matchup, comparateur d’unités, quiz', '#/outils', 'outil'],
+  ['Préparer un matchup', 'Plan de jeu, contres d’unités et comparaison des deux civs', '#/matchups', 'matchups contre adversaire vs'],
   ['Tableau des contres', 'Quelle unité contre laquelle, calculé depuis les stats', '#/contres', 'counter contrer'],
-  ['Comparateur', 'Deux unités ou deux civs côte à côte', '#/comparer', 'comparer comparaison'],
+  ['Comparer deux civs', 'Forces, unités uniques et taux de victoire côte à côte', '#/comparer/civs', 'comparaison civilisations'],
+  ['Comparateur d’unités', 'Deux unités côte à côte, duel à ressources égales', '#/comparer', 'comparer comparaison duel'],
   ['Base de données', 'Unités, bâtiments, technologies de chaque civ', '#/db', 'bdd stats encyclopedie'],
+  ['Focus mécaniques', 'L’Histoire derrière les mécaniques uniques', '#/savoir', 'savoir histoire'],
   ['Bien jouer', 'Macro, apprendre un build, timings, erreurs, triangle des unités', '#/guide', 'guide debutant conseils macro'],
   ['Glossaire', 'Les mots du jeu et des joueurs', '#/savoir/glossaire', 'vocabulaire lexique'],
   ['Chronologie', 'Les 25 civs sur une frise historique', '#/savoir/chronologie', 'histoire frise dates'],
