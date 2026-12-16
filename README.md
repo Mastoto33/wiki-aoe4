@@ -19,8 +19,11 @@ Vue PC : barre latérale, fiche + colonne « en bref » à droite. Vue mobile : 
 ## Organisation
 
 ```
-index.html            styles + squelette
-app.js                routeur et vues (aucune dépendance)
+index.html            squelette (barre latérale, barre d'onglets mobile, icônes SVG)
+styles.css            styles, thème clair et sombre
+js/*.js               scripts sans dépendance, chargés dans l'ordre par index.html :
+                      core (utilitaires, données) · contenu (Markdown, mécaniques) · db · icones
+                      nav (menu, recherche) · vues · profil · combat · meta · savoir · app (routeur)
 data/civs.json        liste des civs (métadonnées, période, difficulté, extension)
 data/fiches/*.json    fiches complètes (une par civ)
 data/histoire/*.md    histoire et focus historiques (Markdown simple, blocs :::frise et :::info)

@@ -1,0 +1,143 @@
+/* Codex AoE IV — Retour, routeur, événements, démarrage.
+   Scripts classiques chargés dans l'ordre par index.html : ils partagent la portée globale. */
+'use strict';
+/* ---------- retour ---------- */
+let navN = 0;
+addEventListener('hashchange', () => navN++);
+function parentOf() {
+  const [r = '', a, b] = location.hash.replace(/^#\/?/, '').split('/');
+  return r === 'civ' ? '#/civs' : r === 'quiz' ? '#/profil' : r === 'savoir' && a ? '#/savoir' : r === 'db' && a ? '#/db' : r === 'matchups' && a ? '#/matchups' : r === 'bo' && a ? (b && D.bySlug[a] ? '#/bo/' + a : '#/bo') : '#/';
+}
+function goBack() {
+  if (navN > 0) { navN -= 2; history.back(); } else location.hash = parentOf();
+}
+const backBtn = `<button class="back" data-back>${icon('back')}Retour</button>`;
+
+/* ---------- routeur ---------- */
+async function route() {
+  const parts = location.hash.replace(/^#\/?/, '').split('/').map(decodeURIComponent);
+  const [r = '', a, b] = parts;
+  closeModal();
+  renderNav(r);
+  const view = $('#view');
+  let html;
+  try {
+    if (r === '') html = viewHome();
+    else if (r === 'civs') html = viewCivs();
+    else if (r === 'civ') html = await viewCiv(a, b);
+    else if (r === 'bo') html = await viewBO(a, b);
+    else if (r === 'matchups') { const me = a === '_' ? '' : (a || store.get('maCiv')); if (me) await fiche(me); if (b && D.bySlug[b]?.fiche) await fiche(b); if (b && D.bySlug[b]) await dbCiv(b); html = viewMatchups(a, b); }
+    else if (r === 'guide') html = await viewGuide();
+    else if (r === 'contres') html = await viewContres(a, b, parts[3]);
+    else if (r === 'comparer') html = await viewComparer(a, b, parts[3], parts[4], parts[5]);
+    else if (r === 'savoir') html = await viewSavoir(a);
+    else if (r === 'db') html = await viewDB(a, b);
+    else if (r === 'profil') html = viewProfil();
+    else if (r === 'quiz') { if (a === 'nouveau') quizState = null; html = viewQuiz(); }
+    else if (r === 'partie') { location.replace(`#/civ/${a}/bo`); return; }
+    else html = viewNotFound();
+  } catch (e) {
+    console.error(e);
+    html = `<h1>Oups</h1><p>Impossible de charger les données (${esc(e.message)}). Vérifie ta connexion et recharge.</p>`;
+  }
+  if (r !== '') html = html.includes('<div class="cover">') ? html.replace('<div class="cover">', '<div class="cover">' + backBtn)
+    : html.includes('<div class="dbhead"') ? html.replace(/(<div class="dbhead"[^>]*>)/, '$1' + backBtn) : html.includes('<div class="hhero"') ? html.replace(/(<div class="hhero"[^>]*>)/, '$1' + backBtn) : `<div class="backbar">${backBtn}</div>` + html;
+  view.innerHTML = html;
+  const c = r === 'civ' && D.bySlug[a];
+  document.title = c ? `${c.nom} · Codex AoE IV` : 'Codex AoE IV';
+  const pending = sessionStorage.getItem('codex.scroll');
+  if (pending && document.getElementById(pending)) { sessionStorage.removeItem('codex.scroll'); const el = document.getElementById(pending); if (el.tagName === 'DETAILS') { document.querySelectorAll('details.boacc[open]').forEach(d => d !== el && d.removeAttribute('open')); el.open = true; } el.scrollIntoView({ behavior: 'smooth', block: 'start' }); }
+  else window.scrollTo(0, 0);
+  if (r === 'profil') loadPlayer();
+}
+
+/* ---------- événements ---------- */
+document.addEventListener('click', e => {
+  const m = e.target.closest('[data-dbi],[data-close],[data-dbage],[data-dbuq]');
+  if (m) {
+    if (m.dataset.dbi) { const [c, ty, id] = m.dataset.dbi.split('|'); dbModal(c, ty, id); }
+    else if (m.dataset.close !== undefined) closeModal();
+    else { if (m.dataset.dbage) $$('[data-dbage]').forEach(x => x.classList.toggle('on', x === m)); else m.classList.toggle('on'); refreshDb(); }
+    return;
+  }
+  if (e.target.matches('.modal')) { closeModal(); return; }
+  const q = e.target.closest('[data-fav],[data-fav-main],[data-qa],[data-qback],[data-qreset],[data-link-player],[data-unlink]');
+  if (q) {
+    const ds = q.dataset;
+    if (ds.fav) { toggleFav(ds.fav) && route(); }
+    else if (ds.favMain) { setFavs([ds.favMain, ...favs().filter(s => s !== ds.favMain)]); route(); }
+    else if (ds.qa) { quizState.ans.push(+ds.qa); rerender(); }
+    else if (ds.qback !== undefined) { quizState.ans.pop(); rerender(); }
+    else if (ds.qreset !== undefined) { quizState = null; rerender(); }
+    else if (ds.linkPlayer) { store.set('joueur', { id: +ds.linkPlayer }); route(); }
+    else if (ds.unlink !== undefined) { store.set('joueur', null); route(); }
+    return;
+  }
+  const g = e.target.closest('[data-goto]');
+  if (g) { document.getElementById(g.dataset.goto)?.scrollIntoView({ behavior: 'smooth', block: 'start' }); return; }
+  const t = e.target.closest('[data-set-mine],[data-filter],[data-theme-toggle],[data-scroll],[data-back]');
+  if (!t) return;
+  if (t.dataset.back !== undefined) { goBack(); return; }
+  if (t.dataset.setMine !== undefined) { const s = t.dataset.setMine; setFavs(s ? [s, ...favs().filter(x => x !== s)] : favs().slice(1)); route(); }
+  else if (t.dataset.filter) {
+    const f = store.get('filtres', {}); const v = t.dataset.v;
+    f[t.dataset.filter] = t.dataset.filter === 'diff' ? +v : v; store.set('filtres', f); route();
+  }
+  else if (t.dataset.themeToggle !== undefined) { e.preventDefault(); const th = curTheme() === 'dark' ? 'light' : 'dark'; store.set('theme', th); applyTheme(); renderFoot(); }
+  else if (t.dataset.scroll) {
+    const el = document.getElementById(t.dataset.scroll);
+    if (el && location.hash === t.getAttribute('href')) { e.preventDefault(); el.scrollIntoView({ behavior: 'smooth', block: 'start' }); }
+    else sessionStorage.setItem('codex.scroll', t.dataset.scroll);
+  }
+});
+function refreshDb() {
+  const q = $('[data-dbq]'); if (!q) return;
+  const [c, ty] = q.dataset.dbq.split('|');
+  $('[data-dblist]').innerHTML = dbList(c, ty, q.value, +($('[data-dbage].on')?.dataset.dbage || 0), !!$('[data-dbuq].on'));
+}
+document.addEventListener('submit', e => {
+  if (!e.target.matches('[data-psearch]')) return;
+  e.preventDefault(); runSearch(e.target.q.value.trim());
+});
+function rerender() { $('#view').innerHTML = `<div class="backbar">${backBtn}</div>` + viewQuiz(); window.scrollTo(0, 0); }
+document.addEventListener('input', e => {
+  if (e.target.matches('[data-dbq]')) refreshDb();
+  if (e.target.matches('[data-gq]')) { const q = norm(e.target.value.trim()); $$('[data-gt]').forEach(el => el.hidden = !!q && !el.dataset.gt.includes(q)); }
+});
+document.addEventListener('change', e => {
+  const ct = e.target.closest('[data-ct]');
+  if (ct) { const age = location.hash.split('/')[4] || ''; location.hash = `#/contres/${$('[data-ct="me"]').value}/${$('[data-ct="them"]').value}${age ? '/' + age : ''}`; return; }
+  const cp = e.target.closest('[data-cmp]');
+  if (cp) { const v = k => $(`[data-cmp="${k}"]`).value; const k = cp.dataset.cmp; location.hash = `#/comparer/${v('ca')}/${k === 'ca' ? '_' : v('ua')}/${v('cb')}/${k === 'cb' ? '_' : v('ub')}`; return; }
+  const cc = e.target.closest('[data-cmpc]');
+  if (cc) { location.hash = `#/comparer/civs/${$('[data-cmpc="a"]').value}/${$('[data-cmpc="b"]').value}`; return; }
+  const s = e.target.closest('[data-mu]');
+  if (!s) return;
+  const me = $('[data-mu="me"]').value, them = $('[data-mu="them"]').value;
+  location.hash = `#/matchups/${me || '_'}${them ? '/' + them : ''}`;
+});
+document.addEventListener('keydown', e => {
+  if ($('[data-modal]') && e.key === 'Escape') closeModal();
+});
+
+const curTheme = () => store.get('theme', null) || 'light';
+function applyTheme() { document.documentElement.dataset.theme = curTheme(); }
+
+async function init() {
+  applyTheme();
+  try {
+    const [civs, mu, gd, meta] = await Promise.all([getJSON('data/civs.json'), getJSON('data/matchups.json'), getJSON('data/guides.json'), getJSON('data/meta.json').catch(() => null)]);
+    D.civs = civs.civs; D.liens = civs.liens; D.dlcs = civs.dlcs; D.matchups = mu; D.guides = gd; D.meta = meta;
+    D.civs.forEach(c => D.bySlug[c.slug] = c);
+  } catch (e) {
+    $('#view').innerHTML = `<h1>Oups</h1><p>Impossible de charger les données. Vérifie ta connexion et recharge.</p>`;
+    console.error(e); return;
+  }
+  renderFoot();
+  setupSearch();
+  addEventListener('hashchange', route);
+  route();
+  liveMeta();
+  if ('serviceWorker' in navigator && location.protocol === 'https:') navigator.serviceWorker.register('sw.js').catch(() => {});
+}
+init();

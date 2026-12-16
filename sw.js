@@ -1,7 +1,7 @@
 /* Codex AoE IV — service worker : l'appli marche hors ligne une fois ouverte.
    Réseau d'abord (pour recevoir les mises à jour du wiki), cache si hors ligne. */
-const V = 'codex-v12';
-const CORE = ['./', 'index.html', 'app.js', 'site.webmanifest', 'favicon.svg', 'icon-192.png', 'apple-touch-icon.png',
+const V = 'codex-v13';
+const CORE = ['./', 'index.html', 'styles.css', 'js/core.js', 'js/contenu.js', 'js/db.js', 'js/icones.js', 'js/nav.js', 'js/vues.js', 'js/profil.js', 'js/combat.js', 'js/meta.js', 'js/savoir.js', 'js/app.js', 'site.webmanifest', 'favicon.svg', 'icon-192.png', 'apple-touch-icon.png',
   'data/civs.json', 'data/matchups.json', 'data/guides.json', 'data/meta.json',
   'img/flags/francais.png', 'img/flags/japonais.png', 'img/flags/ecossais.png',
   'data/fiches/abbassides.json', 'data/fiches/anglais.json', 'data/fiches/ayyubides.json', 'data/fiches/byzantins.json', 'data/fiches/chinois.json', 'data/fiches/delhi.json', 'data/fiches/ecossais.json', 'data/fiches/francais.json', 'data/fiches/horde-or.json', 'data/fiches/japonais.json', 'data/fiches/jeanne.json', 'data/fiches/jin.json', 'data/fiches/lancastre.json', 'data/fiches/macedonienne.json', 'data/fiches/maliens.json', 'data/fiches/mongols.json', 'data/fiches/ordre-dragon.json', 'data/fiches/ottomans.json', 'data/fiches/rus.json', 'data/fiches/saint-empire.json', 'data/fiches/sengoku.json', 'data/fiches/templiers.json', 'data/fiches/tughluq.json', 'data/fiches/vikings.json', 'data/fiches/zhu-xi.json',

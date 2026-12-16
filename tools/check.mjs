@@ -4,7 +4,7 @@ const read = p => JSON.parse(fs.readFileSync(new URL('../' + p, import.meta.url)
 const civs = read('data/civs.json').civs;
 const slugs = new Set(civs.map(c => c.slug));
 const errs = [], warns = [];
-/* mêmes règles que l'app (app.js, stemT) pour rapprocher un nom de la base de données */
+/* mêmes règles que l'app (js/icones.js, stemT) pour rapprocher un nom de la base de données */
 const norm = t => String(t).normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase();
 const stemW = w => w.replace(/aux$/, 'al').replace(/(.{3})[sx]$/, '$1');
 const stemT = t => ' ' + norm(t).replace(/[^a-z0-9]+/g, ' ').trim().split(' ').map(stemW).join(' ') + ' ';
