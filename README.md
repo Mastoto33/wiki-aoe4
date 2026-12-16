@@ -69,7 +69,7 @@ node tools/smoke.mjs          # toutes les routes, PC et mobile : zéro erreur J
 
 `vils` = villageois sur Nourriture, Bois, Or, Pierre. `cle` surligne une étape clé (passage d'âge). `t` est optionnel.
 
-Chaque build porte aussi `"patch"` : le patch sur lequel il a été vérifié (`"17.1"`), ou `null` tant qu'il ne l'est pas. Un build repris d'aoe4guides garde sa `source` (`url`, `auteur`, `titre`, `saison`, `maj` = date de mise à jour de la source). L'app affiche « Vérifié patch 17.1 » quand `patch` vaut le patch en cours (data/meta.json), « Source 2024, à revérifier » quand la source a plus d'un an, « À vérifier » sinon. `check.mjs` en fait le compte.
+Chaque build porte aussi `"patch"` : le patch sur lequel il a été vérifié (`"17.1"`), ou `null` tant qu'il ne l'est pas. Un build repris d'aoe4guides garde sa `source` (`url`, `auteur`, `titre`, `saison`, `maj` = date de mise à jour de la source). L'app affiche « Vérifié patch 17.1 » quand `patch` vaut le patch en cours (data/meta.json), « Source 2024, à revérifier » quand la source a plus d'un an, « À vérifier » sinon. `check.mjs` en fait le compte. `notesPatch` (`{"patch": "17.1", "notes": […]}`) liste ce que le dernier patch change pour ce build ; un build est marqué vérifié quand sa source date de l'équilibrage du patch précédent ou plus récent et que les changements du patch en cours ont été relevés.
 
 Voir [SETUP.md](SETUP.md) pour la mise en ligne.
 

@@ -299,6 +299,12 @@
       "objectif": "Âge II avec la Salle du conseil, archers longs et lanciers en continu, puis béliers vers 11 min ou pression avec fermes.",
       "quand": "tu débutes, ou contre une civ lente à démarrer (Delhi, Chinois, Abbassides).",
       "patch": null,
+      "notesPatch": {
+        "patch": "17.1",
+        "notes": [
+          "Salle du conseil : -10 % sur toutes les unités qu'elle produit (avant -5 %) ; feu de camp : +15 % de vitesse de chasse (avant +10 %)."
+        ]
+      },
       "plan": [
         {
           "age": 1,
@@ -459,6 +465,12 @@
       "objectif": "Abbaye des rois, 2e forum vers 6:00, puis Tour blanche vers 9:00 et monastère pour les reliques.",
       "quand": "la carte est fermée ou l'adversaire joue lui-même l'économie.",
       "patch": null,
+      "notesPatch": {
+        "patch": "17.1",
+        "notes": [
+          "Salle du conseil : -10 % sur toutes les unités qu'elle produit (avant -5 %) ; feu de camp : +15 % de vitesse de chasse (avant +10 %)."
+        ]
+      },
       "plan": [
         {
           "age": 2,

@@ -290,6 +290,12 @@
       "objectif": "3 citernes reliées par aqueduc, Grand vignoble vers 3:00, limitanei, puis archers longs mercenaires et Tour de la Corne d'or.",
       "quand": "la carte est calme et riche en baies.",
       "patch": null,
+      "notesPatch": {
+        "patch": "17.1",
+        "notes": [
+          "Les Byzantins démarrent avec 200 de bois (avant 150) : citerne ou maison un peu plus tôt."
+        ]
+      },
       "plan": [
         {
           "age": 1,
@@ -469,6 +475,12 @@
       "objectif": "Pression cavalerie avec la capacité Triomphe.",
       "quand": "l'adversaire joue lent ou à l'infanterie légère.",
       "patch": null,
+      "notesPatch": {
+        "patch": "17.1",
+        "notes": [
+          "Les Byzantins démarrent avec 200 de bois (avant 150) : citerne ou maison un peu plus tôt."
+        ]
+      },
       "plan": [
         {
           "age": 2,
@@ -592,6 +604,12 @@
       "objectif": "Base solide en Praesidium, puis écraser avec cheirosiphons et siège mercenaire.",
       "quand": "la partie s'annonce longue.",
       "patch": null,
+      "notesPatch": {
+        "patch": "17.1",
+        "notes": [
+          "Les Byzantins démarrent avec 200 de bois (avant 150) : citerne ou maison un peu plus tôt."
+        ]
+      },
       "plan": [
         {
           "age": 2,

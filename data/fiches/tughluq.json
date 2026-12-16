@@ -291,6 +291,13 @@
       "objectif": "Dôme de la foi à 2:05, éléphants soigneurs dès l'Âge II avec lanciers et archers, puis attaque agressive soutenue par la forge.",
       "quand": "l'adversaire joue des archers ou laisse son économie exposée.",
       "patch": null,
+      "notesPatch": {
+        "patch": "17.1",
+        "notes": [
+          "Éléphant soigneur : 120 nourriture et 220 or (avant 150 nourriture) ; éléphants pilleurs un peu moins solides (225 PV, 16 de dégâts au départ).",
+          "Technos des éléphants de trait moins chères : Paniers tressés 50/50/200, Cadre de portage 100/100/300, Harnais 200/200/500."
+        ]
+      },
       "plan": [
         {
           "age": 1,
@@ -433,6 +440,13 @@
       "objectif": "Éléphants de trait sur les baies et les moutons, Dôme de la foi à 2:05, fort Tughlaqabad vers 4:30 et 2e forum vers 5:15.",
       "quand": "la carte est calme et que tu as de la pierre à portée.",
       "patch": null,
+      "notesPatch": {
+        "patch": "17.1",
+        "notes": [
+          "Amélioration du fort bienfaiteur : 50 or et 100 pierre (avant 200 pierre).",
+          "Technos des éléphants de trait moins chères : Paniers tressés 50/50/200, Cadre de portage 100/100/300, Harnais 200/200/500."
+        ]
+      },
       "plan": [
         {
           "age": 2,
@@ -581,6 +595,13 @@
       "objectif": "Une armée d'éléphants complète et soignée.",
       "quand": "la partie s'allonge et que ton économie tient la nourriture et l'or.",
       "patch": null,
+      "notesPatch": {
+        "patch": "17.1",
+        "notes": [
+          "Éléphant soigneur : 120 nourriture et 220 or (avant 150 nourriture) ; éléphants pilleurs un peu moins solides (225 PV, 16 de dégâts au départ).",
+          "Éléphant à baliste : 3 de population (avant 4), plus solide en mêlée et +2 dégâts contre l'infanterie de mêlée."
+        ]
+      },
       "plan": [
         {
           "age": 3,
