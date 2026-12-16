@@ -55,6 +55,7 @@ function viewHome() {
   return `
   <div class="homecover" aria-hidden="true"><i style="background-image:url(${cover(c ? c.slug : 'francais')})"></i></div>
   <div class="hero">
+    <div class="hl">
     <div class="card">
       <h1>Codex AoE IV</h1>
       <p class="lead">Ton compagnon de partie : la fiche d'une civ en deux secondes, des build orders à suivre étape par étape, quoi jouer contre qui, et toutes les unités et bâtiments du jeu.</p>
@@ -62,6 +63,13 @@ function viewHome() {
         <a class="btn primary" href="#/bo${c ? '/' + c.slug : ''}">${icon('bo')}Choisir un build order</a>
         <a class="btn" href="#/matchups">Préparer un matchup</a>
       </div>
+    </div>
+    <div class="quick hq">
+      ${tile('#/apprendre', 'guide', 'Apprendre', 'Builds, réflexes, glossaire, focus')}
+      ${tile('#/encyclopedie', 'db', 'Encyclopédie', 'Unités, bâtiments, technos, landmarks')}
+      ${tile('#/outils', 'target', 'Outils', 'Matchup, comparateur, quiz')}
+      ${tile('#/profil', 'user', 'Mon profil', 'Mes civs, mon compte, mes parties')}
+    </div>
     </div>
     <div class="card minecard">
       <div class="mclabel">Ma civ</div>
@@ -74,13 +82,6 @@ function viewHome() {
     </div>
   </div>
 
-  <div class="sec-title"><h2>Explorer</h2></div>
-  <div class="quick">
-    ${tile('#/apprendre', 'guide', 'Apprendre', 'Builds, réflexes, glossaire, focus')}
-    ${tile('#/encyclopedie', 'db', 'Encyclopédie', 'Unités, bâtiments, technos, landmarks')}
-    ${tile('#/outils', 'target', 'Outils', 'Matchup, comparateur, quiz')}
-    ${tile('#/profil', 'user', 'Mon profil', 'Mes civs, mon compte, mes parties')}
-  </div>
   ${metaBlock()}`;
 }
 

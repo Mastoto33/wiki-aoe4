@@ -184,6 +184,9 @@ a.nh:hover,a.nh.on{color:var(--ink)}
 /* Accueil */
 .hero{display:grid;grid-template-columns:1.4fr 1fr;gap:18px;align-items:stretch}
 .hero .card{padding:24px}
+.hero .hl{display:flex;flex-direction:column;gap:18px}
+.quick.hq{grid-template-columns:repeat(2,minmax(0,1fr));margin:0}
+.quick.hq .card{padding:16px}
 .hero h1{font-size:34px;margin-bottom:8px}
 .quick{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px}
 .quick a{display:flex;flex-direction:column;gap:6px;text-decoration:none;padding:16px}
