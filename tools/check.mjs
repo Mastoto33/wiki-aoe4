@@ -76,6 +76,14 @@ for (const c of civs) {
     } else if (!b.plan?.length) errs.push(`${p} ${b.id} : plan vide`);
   }
 }
+/* quiz : un profil par civ, des traits connus ; identifiants AoE4 World uniques */
+const quiz = read('data/quiz.json'), TR = new Set([...Object.keys(quiz.traits), 's', 'x', 'reg']);
+for (const c of civs) if (!quiz.profils[c.slug]) errs.push(`quiz : pas de profil pour ${c.slug}`);
+for (const [s, pr] of Object.entries(quiz.profils)) { if (!slugs.has(s)) errs.push(`quiz : civ inconnue ${s}`); for (const [k, v] of Object.entries(pr)) if (!quiz.traits[k] || !(v >= 0 && v <= 3)) errs.push(`quiz : ${s}, trait ${k}=${v} invalide`); }
+for (const q of quiz.questions) for (const r of q.r) for (const k in r.w) if (!TR.has(k)) errs.push(`quiz : « ${q.q} », trait inconnu ${k}`);
+const a4w = civs.map(c => c.a4w).filter(Boolean);
+if (new Set(a4w).size !== a4w.length) errs.push('civs.json : identifiant a4w en double');
+for (const c of civs) if (!c.a4w) errs.push(`civs.json : ${c.slug} sans identifiant AoE4 World (a4w)`);
 const mu = read('data/matchups.json');
 for (const s of [...Object.keys(mu.civs), ...Object.keys(mu.variantes)]) if (!slugs.has(s)) errs.push(`matchups : civ inconnue ${s}`);
 /* l'index de recherche doit être régénéré après toute modification des données */
