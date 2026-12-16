@@ -164,7 +164,7 @@ function setupSearch() {
     });
     input.addEventListener('blur', () => { ++seq; blurTimer = setTimeout(close,180); });
     box.addEventListener('click', e => { if (e.target.closest('a')) { input.value = ''; close(); } });
-    addEventListener('hashchange', close);
+    addEventListener('hashchange', () => { if (document.activeElement !== input) close(); });
   });
   document.addEventListener('keydown', e => {
     if ((e.key === '/' || ((e.ctrlKey || e.metaKey) && e.key.toLowerCase() === 'k')) && !document.activeElement.closest('input,select,textarea,[contenteditable]')) {

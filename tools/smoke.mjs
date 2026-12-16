@@ -26,6 +26,7 @@ const ROUTES = [
 const VIEWPORTS = [['PC', { viewport: { width: 1440, height: 900 } }], ['mobile', { viewport: { width: 390, height: 844 }, isMobile: true, hasTouch: true }]];
 
 const fails = [];
+process.on('uncaughtExceptionMonitor', () => { if (fails.length) console.error(fails.join('\n')); });
 const browser = await chromium.launch(process.env.CHROMIUM ? { executablePath: process.env.CHROMIUM } : {});
 for (const [name, opts] of VIEWPORTS) {
   const ctx = await browser.newContext(opts);
@@ -87,6 +88,7 @@ for (const [name, opts] of VIEWPORTS) {
   await search.press('ArrowDown');
   await search.press('Enter');
   await page.waitForURL('**/#/e/unites/spearman/**');
+  await page.waitForSelector('#view h1:has-text("Lancier")');
   await search.fill('lancire');
   await page.waitForSelector('.results .hit');
   await search.press('Escape');
