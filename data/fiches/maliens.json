@@ -276,10 +276,10 @@
   "bo": [
     {
       "id": "or-prioritaire",
-      "nom": "Économie d'or prioritaire",
+      "nom": "Mine à ciel ouvert rapide puis bétail",
       "niveau": 2,
       "but": "eco",
-      "objectif": "Une mine à ciel ouvert vite entourée de maisons pour un or qui ne tarit jamais.",
+      "objectif": "Mine à ciel ouvert entourée de maisons dès le début, Carrière de Mansa, puis boom au bétail avec donsos et lanceurs de javelot.",
       "quand": "la carte est calme.",
       "plan": [
         {
@@ -304,74 +304,131 @@
           "age": 1,
           "pop": 6,
           "vils": [
-            6,
             0,
+            5,
             0,
             0
           ],
-          "txt": "Moutons, éclaireur au repérage."
+          "txt": "5 villageois coupent 150 bois sur un arbre isolé puis vont à la nourriture. Le 6e pose la mine à ciel ouvert et 7 maisons autour."
         },
         {
           "age": 1,
-          "pop": 9,
+          "pop": 7,
           "vils": [
+            0,
             6,
             0,
-            3,
             0
           ],
-          "txt": "Mine à ciel ouvert sur le filon le plus proche, maisons dans son influence (bonus de récolte)."
+          "txt": "1 de plus coupe 25 bois sur un 2e arbre. Puis ralliement nourriture.",
+          "t": "≈ 0:20"
+        },
+        {
+          "age": 1,
+          "pop": 12,
+          "vils": [
+            12,
+            0,
+            0,
+            0
+          ],
+          "txt": "5 villageois construisent la Carrière de Mansa.",
+          "t": "≈ 2:45",
+          "cle": true
         },
         {
           "age": 1,
           "pop": 13,
           "vils": [
-            7,
-            2,
             4,
+            4,
+            0,
             0
           ],
-          "txt": "Moulin, premier bétail à engraisser."
+          "txt": "50 bois sur un arbre isolé, puis camp de bûcherons. Bois jusqu'à 10.",
+          "t": "≈ 2:50"
         },
         {
-          "age": 1,
-          "pop": 16,
+          "age": 2,
+          "pop": 19,
+          "vils": [
+            9,
+            9,
+            0,
+            0
+          ],
+          "txt": "Âge II : bâtisseurs aux moutons. Brouette et Double hache.",
+          "t": "≈ 4:10"
+        },
+        {
+          "age": 2,
+          "pop": 19,
           "vils": [
             8,
-            3,
-            5,
+            10,
+            0,
             0
           ],
-          "txt": "Carrière de Mansa.",
-          "t": "≈ 4:00",
-          "cle": true
+          "txt": "Caserne et donsos. Puis ralliement nourriture.",
+          "t": "≈ 4:35"
         },
         {
           "age": 2,
-          "pop": 22,
+          "pop": 20,
           "vils": [
             10,
-            5,
-            7,
+            10,
+            0,
             0
           ],
-          "txt": "Premier ranch, quelques donsos contre les raids."
+          "txt": "Camp de tir, lanceurs de javelot.",
+          "t": "≈ 5:00"
         },
         {
           "age": 2,
-          "pop": 28,
+          "pop": 23,
           "vils": [
-            12,
-            6,
+            13,
+            10,
+            0,
+            0
+          ],
+          "txt": "Avec 2 donsos et 2 lanceurs : 2e mine à ciel ouvert. Horticulture.",
+          "t": "≈ 5:50"
+        },
+        {
+          "age": 2,
+          "pop": 20,
+          "vils": [
+            11,
+            9,
+            0,
+            0
+          ],
+          "txt": "5 bergers vont sur les cerfs avec un avant-poste de péage.",
+          "t": "≈ 7:00"
+        },
+        {
+          "age": 3,
+          "pop": 41,
+          "vils": [
+            1,
+            30,
             10,
             0
           ],
-          "txt": "Bétail en continu, technos éco. Repère l'adversaire avant de choisir éco, défense ou attaque."
+          "txt": "Au moins 12 vaches avant l'Âge III. Puis archers et sofas, reliques, raids et expansion.",
+          "t": "≈ 12:15"
         }
       ],
       "conseils": [
         "L'or est ta ressource de base : ne laisse jamais la mine à ciel ouvert vide."
-      ]
+      ],
+      "source": {
+        "url": "https://aoe4guides.com/builds/0DSW4iLRlv22BXBjlirM",
+        "auteur": "Valdemar1902",
+        "titre": "Fast Pit Mine Into Cows (2026)"
+      }
     },
     {
       "id": "embuscade-musofadi",

@@ -282,10 +282,10 @@
   "bo": [
     {
       "id": "pression-age-1",
-      "nom": "Pression cavalerie dès l'Âge I",
+      "nom": "Féodal à 4:30 et kheshigs",
       "niveau": 2,
       "but": "agressif",
-      "objectif": "Harceler avant que l'adversaire ait la moindre défense.",
+      "objectif": "Ovoo dès le départ, passage à 2:35 avec l'Arbre d'argent ou les Pierres à cerf, 2 kheshigs immédiats puis archers et commerce.",
       "quand": "l'adversaire part sur un boom ou une économie lente.",
       "plan": [
         {
@@ -310,73 +310,116 @@
           "age": 1,
           "pop": 6,
           "vils": [
-            6,
+            5,
             0,
             0,
             0
           ],
-          "txt": "Moutons, ger à côté. Pas de maisons à construire."
+          "txt": "Le forum va près du bois. 1 villageois construit l'Ovoo puis va à l'or, 5 à la nourriture."
         },
         {
           "age": 1,
           "pop": 8,
           "vils": [
             6,
-            2,
             0,
+            2,
             0
           ],
-          "txt": "Ovoo sur l'affleurement de pierre le plus proche, 2 villageois dessus."
+          "txt": "1 de plus à la nourriture, 1 de plus à l'or.",
+          "t": "≈ 1:00"
+        },
+        {
+          "age": 1,
+          "pop": 9,
+          "vils": [
+            7,
+            0,
+            2,
+            0
+          ],
+          "txt": "Ralliement nourriture jusqu'au passage.",
+          "t": "≈ 1:20"
+        },
+        {
+          "age": 1,
+          "pop": 12,
+          "vils": [
+            10,
+            0,
+            2,
+            0
+          ],
+          "txt": "Passage avec 3 villageois : Arbre d'argent pour le commerce, ou Pierres à cerf si les comptoirs sont mal placés.",
+          "t": "≈ 2:35",
+          "cle": true
         },
         {
           "age": 1,
           "pop": 10,
           "vils": [
-            6,
-            2,
-            0,
-            2
-          ],
-          "txt": "Écurie dès que possible.",
-          "t": "≈ 2:00",
-          "cle": true
-        },
-        {
-          "age": 1,
-          "pop": 13,
-          "vils": [
-            7,
-            3,
-            1,
-            2
-          ],
-          "txt": "3-4 cavaliers avec le Khan : éclaireur, villageois isolés, chantiers."
-        },
-        {
-          "age": 1,
-          "pop": 16,
-          "vils": [
-            8,
+            4,
             4,
             2,
-            2
+            0
           ],
-          "txt": "Passage à l'Âge II (Pierres à cerf).",
+          "txt": "4 à la nourriture, 2 à l'or, le reste au bois jusqu'à l'écurie.",
+          "t": "≈ 2:45"
+        },
+        {
+          "age": 1,
+          "pop": 11,
+          "vils": [
+            9,
+            0,
+            2,
+            0
+          ],
+          "txt": "2 villageois construisent l'écurie. Ralliement nourriture jusqu'à 11, puis 2 à l'or.",
+          "t": "≈ 3:55"
+        },
+        {
+          "age": 2,
+          "pop": 18,
+          "vils": [
+            11,
+            3,
+            4,
+            0
+          ],
+          "txt": "Âge II : 2 kheshigs tout de suite. Bois jusqu'à 5.",
           "t": "≈ 4:30",
           "cle": true
         },
         {
           "age": 2,
-          "pop": 22,
+          "pop": 21,
           "vils": [
-            9,
-            5,
+            11,
+            6,
             4,
-            3
+            0
           ],
-          "txt": "Mangudaï ou kheshigs selon ce que l'adversaire produit, production doublée par l'Ovoo."
+          "txt": "Camp de tir : kheshigs et archers en continu.",
+          "t": "≈ 5:35"
+        },
+        {
+          "age": 2,
+          "pop": 30,
+          "vils": [
+            14,
+            11,
+            5,
+            0
+          ],
+          "txt": "Marchands dès que possible. Contrôle la carte, puis Âge III et améliorations de vétéran."
         }
-      ]
+      ],
+      "source": {
+        "url": "https://aoe4guides.com/builds/rFzvQhcpWLGIfxkA740u",
+        "auteur": "Valdemar1902",
+        "titre": "4:30 Feudal Rush Mongol"
+      }
     },
     {
       "id": "production-double",

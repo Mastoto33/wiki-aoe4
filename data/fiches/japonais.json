@@ -263,7 +263,7 @@
       "id": "fc-porte-flottante",
       "nom": "Château rapide Porte flottante",
       "niveau": 2,
-      "objectif": "Kura au Féodal pour l'éco, tenir avec peu d'unités, Château vers 9-10 min avec la Porte flottante, puis frapper en Castle (samouraïs montés / onna-musha). Le plan qui colle à ton jeu : solide en défense, et tu sautes la phase Féodal où tu te fais déborder.",
+      "objectif": "Monter à l'Âge II avec l'entrepôt Kura, tenir avec un avant-poste fortifié, puis Porte flottante vers 6:30 et samouraïs montés.",
       "detail": true,
       "etapes": [
         {
@@ -275,110 +275,127 @@
             0,
             0
           ],
-          "txt": "6 villageois sur les moutons. Éclaireur : ramène des moutons. Forum : villageois en continu."
+          "txt": "5 sur les moutons, 1 construit une maison de ferme (prends Towara)."
         },
         {
           "age": 1,
-          "pop": 8,
+          "pop": 7,
           "vils": [
             6,
-            2,
             0,
+            1,
             0
           ],
-          "txt": "Villageois 7 : maison de ferme près des baies (pop + dépôt Nourriture). Villageois 7-8 au bois."
+          "txt": "3 suivants à l'or."
+        },
+        {
+          "age": 1,
+          "pop": 9,
+          "vils": [
+            6,
+            0,
+            3,
+            0
+          ],
+          "txt": "Quand Towara est fini, les bergers passent aux baies.",
+          "t": "≈ 1:00"
+        },
+        {
+          "age": 1,
+          "pop": 10,
+          "vils": [
+            7,
+            0,
+            3,
+            0
+          ],
+          "txt": "Nouveaux villageois à la nourriture.",
+          "t": "≈ 1:20"
         },
         {
           "age": 1,
           "pop": 12,
           "vils": [
-            6,
-            2,
-            4,
+            9,
+            0,
+            3,
             0
           ],
-          "txt": "Villageois 9-12 : forge sur l'or (elle sert de camp de mineurs). Pas de villageois sur la pierre : elle vient avec l'or."
+          "txt": "Un villageois répare l'entrepôt Kura (passage à l'Âge II).",
+          "t": "≈ 2:20",
+          "cle": true
         },
         {
           "age": 1,
           "pop": 14,
           "vils": [
-            8,
-            2,
+            6,
+            3,
             4,
             0
           ],
-          "txt": "Villageois 13-14 : baies autour de la maison de ferme quand les moutons s'épuisent."
+          "txt": "3 au bois pour l'avant-poste.",
+          "t": "≈ 2:30"
         },
         {
           "age": 1,
-          "t": "≈ 4:00",
-          "pop": 15,
+          "pop": 17,
           "vils": [
             9,
-            2,
+            3,
             4,
             0
           ],
-          "txt": "Dès 400 N + 200 O : 2 villageois construisent l'Entrepôt Kura sous le forum.",
+          "txt": "Avant-poste sur l'or, Meurtrières et Avant-poste fortifié.",
+          "t": "≈ 3:55"
+        },
+        {
+          "age": 2,
+          "pop": 23,
+          "vils": [
+            18,
+            0,
+            5,
+            0
+          ],
+          "txt": "Âge II atteint. Nourriture à fond, 1 de plus à l'or.",
+          "t": "≈ 5:40"
+        },
+        {
+          "age": 2,
+          "pop": 25,
+          "vils": [
+            12,
+            0,
+            5,
+            0
+          ],
+          "txt": "Porte flottante avec 8 villageois pris sur la nourriture.",
+          "t": "≈ 6:30",
           "cle": true
         },
         {
           "age": 2,
-          "pop": 20,
+          "pop": 28,
           "vils": [
-            9,
+            7,
             5,
-            6,
-            0
-          ],
-          "txt": "Âge II : villageois au bois puis à l'or. Manoir Daimyo dès que la pierre le permet (+20 % fermes, villageois gratuit)."
-        },
-        {
-          "age": 2,
-          "pop": 24,
-          "vils": [
-            10,
-            6,
             8,
             0
           ],
-          "txt": "Défense minimale : 3-4 lanciers (ou une tour) si tu vois de la cavalerie. Contre Français : lanciers obligatoires. Technos éco (Scie, Chariots)."
-        },
-        {
-          "age": 2,
-          "t": "≈ 8:30",
-          "pop": 28,
-          "vils": [
-            12,
-            6,
-            10,
-            0
-          ],
-          "txt": "Dès 1200 N + 600 O : construis la Porte flottante, dans ta base, près de bâtiments à booster.",
-          "cle": true
+          "txt": "5 à 8 au bois : caserne si tu te fais all-in, écurie contre les chevaliers ou sans pression."
         },
         {
           "age": 3,
           "pop": 32,
           "vils": [
-            14,
-            8,
+            9,
+            6,
             10,
             0
           ],
-          "txt": "Âge III : 1er prêtre gratuit → reliques. Yorishiro dans un bâtiment clé (forum ou bâtiment militaire). Palais Daimyo, 2e forum quand c'est stable."
-        },
-        {
-          "age": 3,
-          "pop": 40,
-          "vils": [
-            16,
-            10,
-            12,
-            2
-          ],
-          "txt": "Armée Castle : samouraïs montés + onna-musha (anti-chevaliers) + porte-bannière à uma. Attaque une fois 10-12 unités réunies, pas avant."
+          "txt": "Écurie, samouraïs montés en continu, ramasse les reliques. Armée type : ashigaru à yumi et samouraïs montés.",
+          "t": "≈ 7:40"
         }
       ],
       "conseils": [
@@ -387,13 +404,18 @@
         "Si l'adversaire ne fait rien au Féodal, ajoute un 2e forum avant le Château."
       ],
       "but": "chateau",
-      "quand": "l'adversaire attaque au Féodal (Français, Anglais, Rus') : tu tiens avec peu d'unités, puis tu frappes plus fort à l'Âge III."
+      "quand": "l'adversaire attaque au Féodal (Français, Anglais, Rus') : tu tiens avec peu d'unités, puis tu frappes plus fort à l'Âge III.",
+      "source": {
+        "url": "https://aoe4guides.com/builds/yeDbJIwrrgHzUdJJb7gi",
+        "auteur": "Valdemar1902",
+        "titre": "Fast Castle (2026)"
+      }
     },
     {
       "id": "kura-daimyo",
-      "nom": "Économie Kura et forums Daimyo",
+      "nom": "2 forums Daimyo (Beasty)",
       "niveau": 1,
-      "objectif": "Construire une économie agricole sûre et la doper avec les améliorations de forum.",
+      "objectif": "Ouvrir à la pierre pour le Manoir Daimyo, monter avec l'entrepôt Kura et poser le 2e forum sur l'or vers 5:10.",
       "plan": [
         {
           "age": 1,
@@ -426,112 +448,150 @@
           "age": 1,
           "pop": 6,
           "vils": [
-            6,
+            3,
             0,
             0,
-            0
+            3
           ],
-          "txt": "Moutons."
+          "txt": "3 à la pierre (un répare la forge sur la pierre), 3 sur les moutons."
+        },
+        {
+          "age": 1,
+          "pop": 7,
+          "vils": [
+            3,
+            0,
+            0,
+            3
+          ],
+          "txt": "Le 7e répare la maison de ferme et récolte les baies."
         },
         {
           "age": 1,
           "pop": 9,
           "vils": [
-            6,
-            3,
+            4,
             0,
-            0
+            0,
+            5
           ],
-          "txt": "Bois. Maisons de ferme près de la nourriture."
+          "txt": "8e et 9e à la pierre.",
+          "t": "≈ 1:00"
         },
         {
           "age": 1,
           "pop": 13,
           "vils": [
             8,
-            3,
-            2,
-            0
+            0,
+            0,
+            5
           ],
-          "txt": "Forge sur l'or."
-        },
-        {
-          "age": 1,
-          "pop": 15,
-          "vils": [
-            8,
-            4,
-            3,
-            0
-          ],
-          "txt": "2-3 samouraïs si l'adversaire est agressif."
+          "txt": "À 300 de pierre : Manoir Daimyo.",
+          "t": "≈ 2:20",
+          "cle": true
         },
         {
           "age": 1,
           "pop": 16,
           "vils": [
-            8,
             4,
-            4,
-            0
+            3,
+            0,
+            5
           ],
-          "txt": "Entrepôt Kura sous le forum.",
-          "t": "≈ 3:45",
+          "txt": "4 villageois de la nourriture réparent l'entrepôt Kura. Les suivants au bois.",
+          "t": "≈ 3:30",
           "cle": true
         },
         {
-          "age": 2,
-          "pop": 22,
+          "age": 1,
+          "pop": 18,
           "vils": [
-            11,
-            6,
+            4,
+            10,
+            0,
+            0
+          ],
+          "txt": "À 350 de pierre, les 5 tailleurs passent au bois.",
+          "t": "≈ 4:15"
+        },
+        {
+          "age": 2,
+          "pop": 21,
+          "vils": [
             5,
+            8,
+            0,
             0
           ],
-          "txt": "Manoir Daimyo dès que la pierre le permet, premier porte-bannière à katana."
+          "txt": "Âge II : 8 bûcherons construisent le 2e forum sur l'or, puis le minent.",
+          "t": "≈ 5:10"
         },
         {
           "age": 2,
-          "pop": 30,
+          "pop": 26,
           "vils": [
-            14,
+            10,
             8,
-            7,
-            1
+            8,
+            0
           ],
-          "txt": "Fermes, technos éco."
+          "txt": "2e forum fini, ralliement nourriture. Caserne, onna-bugeisha et porte-bannière à katana.",
+          "t": "≈ 6:10"
         },
         {
           "age": 2,
-          "pop": 34,
+          "pop": 28,
           "vils": [
-            15,
-            9,
-            9,
-            1
+            12,
+            8,
+            8,
+            0
           ],
-          "txt": "Porte flottante, prêtres sur les reliques.",
-          "t": "≈ 10:00",
-          "cle": true
+          "txt": "Towara, Takezaiku, Double hache, Tatara, Pioche spécialisée.",
+          "t": "≈ 7:00"
+        },
+        {
+          "age": 2,
+          "pop": 46,
+          "vils": [
+            30,
+            8,
+            8,
+            0
+          ],
+          "txt": "Samouraïs et onna-bugeisha, lanciers contre les chevaliers. Repère avant de monter.",
+          "t": "≈ 10:00"
         },
         {
           "age": 3,
-          "pop": 42,
+          "pop": 57,
           "vils": [
-            17,
+            29,
+            9,
             11,
-            12,
-            2
+            8
           ],
-          "txt": "Palais Daimyo, 2e forum."
+          "txt": "Porte flottante avec 12 villageois, 2 forges à côté, reliques dedans.",
+          "t": "≈ 12:00",
+          "cle": true
         }
-      ]
+      ],
+      "conseils": [
+        "Le Château du Shogunat donne +70 % aux fermes : prépare la pierre à l'Âge III."
+      ],
+      "source": {
+        "url": "https://aoe4guides.com/builds/2v8gwhfalAINzo8Datcu",
+        "auteur": "megamind, d'après BeastyqtSC2",
+        "titre": "Japanese 2 TC (BeastyqtSC2)"
+      }
     },
     {
       "id": "pression-samourais",
-      "nom": "Pression samouraïs et bannières",
+      "nom": "Rush Onna-bugeisha au Féodal",
       "niveau": 2,
-      "objectif": "Attaquer dès l'Âge II avec des samouraïs soutenus par un porte-bannière.",
+      "objectif": "Âge II rapide avec l'entrepôt Kura, puis onna-bugeisha en continu et transition samouraïs vers 9-12 min.",
       "plan": [
         {
           "age": 1,
@@ -555,82 +615,127 @@
           "age": 1,
           "pop": 6,
           "vils": [
-            6,
+            5,
             0,
-            0,
+            1,
             0
           ],
-          "txt": "Moutons."
+          "txt": "5 sur les moutons, 1 à l'or : maison de ferme et forge sur l'or. Un de plus à l'or."
+        },
+        {
+          "age": 1,
+          "pop": 7,
+          "vils": [
+            5,
+            0,
+            2,
+            0
+          ],
+          "txt": "Tous les suivants à la nourriture."
         },
         {
           "age": 1,
           "pop": 12,
           "vils": [
-            7,
+            10,
+            0,
+            2,
+            0
+          ],
+          "txt": "Dépose la nourriture, entrepôt Kura au bord du forum.",
+          "t": "≈ 2:10",
+          "cle": true
+        },
+        {
+          "age": 1,
+          "pop": 9,
+          "vils": [
+            4,
             3,
             2,
             0
           ],
-          "txt": "Caserne (moitié prix) tôt."
+          "txt": "Rééquilibre : bois jusqu'à 150."
         },
         {
           "age": 1,
-          "pop": 14,
+          "pop": 11,
+          "vils": [
+            6,
+            3,
+            2,
+            0
+          ],
+          "txt": "Tatara.",
+          "t": "≈ 3:10"
+        },
+        {
+          "age": 1,
+          "pop": 11,
           "vils": [
             7,
             4,
-            3,
+            0,
             0
           ],
-          "txt": "Tatara à la forge (+1 de dégâts de mêlée)."
+          "txt": "Caserne avec les 2 mineurs, puis retour.",
+          "t": "≈ 3:30"
         },
         {
-          "age": 1,
-          "pop": 16,
+          "age": 2,
+          "pop": 14,
           "vils": [
-            8,
+            10,
             4,
-            4,
+            0,
             0
           ],
-          "txt": "Passage à l'Âge II.",
-          "t": "≈ 3:45",
+          "txt": "Onna-bugeisha en continu. Chaque ferme du Kura reçoit un villageois de la nourriture.",
+          "t": "≈ 3:50",
           "cle": true
         },
         {
           "age": 2,
           "pop": 20,
           "vils": [
-            9,
-            5,
-            6,
-            0
-          ],
-          "txt": "Samouraïs et ashigaru à yumi, porte-bannière à katana derrière la ligne."
-        },
-        {
-          "age": 2,
-          "pop": 26,
-          "vils": [
-            11,
-            6,
-            8,
-            0
-          ],
-          "txt": "Béliers pour menacer les bâtiments."
-        },
-        {
-          "age": 2,
-          "pop": 30,
-          "vils": [
-            12,
             7,
-            9,
-            1
+            5,
+            3,
+            5
           ],
-          "txt": "Manoir Daimyo pour un 2e porte-bannière."
+          "txt": "5 à la pierre pour le Manoir Daimyo, ils y restent jusqu'au Palais Daimyo.",
+          "t": "≈ 5:00"
+        },
+        {
+          "age": 2,
+          "pop": 21,
+          "vils": [
+            8,
+            6,
+            2,
+            5
+          ],
+          "txt": "Hizukuri, puis camp de tir ou écurie selon ses défenses.",
+          "t": "≈ 5:40"
+        },
+        {
+          "age": 3,
+          "pop": 34,
+          "vils": [
+            14,
+            8,
+            10,
+            2
+          ],
+          "txt": "Âge III vers 9-12 min avec samouraïs, sinon l'effet de surprise est perdu.",
+          "t": "≈ 10:30"
         }
-      ]
+      ],
+      "source": {
+        "url": "https://aoe4guides.com/builds/GCCKUzy9o8JOXhXiFUKU",
+        "auteur": "Valdemar1902",
+        "titre": "Feudal Rush (Onna Bugeisha)"
+      }
     },
     {
       "id": "poudre",

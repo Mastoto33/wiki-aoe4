@@ -273,10 +273,10 @@
   "bo": [
     {
       "id": "cavalerie-age2",
-      "nom": "Cavalerie à l'Âge II",
+      "nom": "Chevaliers en 4 minutes",
       "niveau": 2,
       "but": "agressif",
-      "objectif": "Harceler tôt avec une cavalerie renforcée par les chevaux.",
+      "objectif": "3 villageois à cheval au départ, Âge II vers 3:10, pagodes de fer tout de suite puis tribus Mohe pour harceler.",
       "quand": "l'adversaire joue des archers ou une économie lente.",
       "plan": [
         {
@@ -296,80 +296,85 @@
       "etapes": [
         {
           "age": 1,
-          "pop": 6,
+          "pop": 3,
           "vils": [
-            6,
+            2,
             0,
-            0,
+            1,
             0
           ],
-          "txt": "Moutons."
+          "txt": "Villageois à cheval sur les cerfs du forum, 1 répare un camp de mineurs sur l'or."
+        },
+        {
+          "age": 1,
+          "pop": 8,
+          "vils": [
+            7,
+            0,
+            1,
+            0
+          ],
+          "txt": "Production continue, nourriture."
         },
         {
           "age": 1,
           "pop": 10,
           "vils": [
-            7,
+            6,
+            0,
             2,
-            1,
             0
           ],
-          "txt": "Chasse collective pour les rennes."
+          "txt": "Ralliement nourriture jusqu'à 11, 1 de plus à l'or."
         },
         {
-          "age": 1,
-          "pop": 14,
+          "age": 2,
+          "pop": 15,
           "vils": [
-            8,
-            3,
-            3,
-            0
-          ],
-          "txt": "Quelques villageois à cheval sur l'or."
-        },
-        {
-          "age": 1,
-          "pop": 16,
-          "vils": [
-            9,
+            11,
+            0,
             4,
-            3,
             0
           ],
-          "txt": "Passage à l'Âge II.",
-          "t": "≈ 4:00",
+          "txt": "Âge II : une pagode de fer tout de suite, puis une tribu Mohe.",
+          "t": "≈ 3:10",
           "cle": true
+        },
+        {
+          "age": 2,
+          "pop": 15,
+          "vils": [
+            11,
+            0,
+            4,
+            0
+          ],
+          "txt": "Pagodes de fer en continu, quelques Mohe pour harceler."
         },
         {
           "age": 2,
           "pop": 20,
           "vils": [
-            10,
+            11,
             5,
-            5,
+            4,
             0
           ],
-          "txt": "Grande pâture, prairie."
-        },
-        {
-          "age": 2,
-          "pop": 26,
-          "vils": [
-            12,
-            6,
-            7,
-            0
-          ],
-          "txt": "Tribus Mohe sur les villageois, pagodes de fer en soutien."
+          "txt": "Forge, Sous-maille de fer."
         }
-      ]
+      ],
+      "source": {
+        "url": "https://aoe4guides.com/builds/rFQKdRKPXyH7nqZqugo7",
+        "auteur": "Jitterbug, d'après Swaggy Professor",
+        "titre": "4 Min Knight Rush"
+      }
     },
     {
       "id": "villageois-cheval",
-      "nom": "Villageois à cheval et tributaires",
+      "nom": "Démarrage Jin (Swaggy)",
       "niveau": 3,
       "but": "eco",
-      "objectif": "Une économie rapide et étendue.",
+      "objectif": "Villageois à cheval sur l'or puis les cerfs, Grande pâture vers 2:45, pagodes de fer pour la pression, 20 villageois à cheval et Pavillon du Dragon vers 10:10.",
       "quand": "la carte a des comptoirs neutres et que l'adversaire ne presse pas tôt.",
       "plan": [
         {
@@ -389,6 +394,29 @@
       "etapes": [
         {
           "age": 1,
+          "pop": 3,
+          "vils": [
+            0,
+            0,
+            3,
+            0
+          ],
+          "txt": "3 villageois à cheval à l'or avec un camp de mineurs. Ralliement cerfs."
+        },
+        {
+          "age": 1,
+          "pop": 4,
+          "vils": [
+            1,
+            0,
+            3,
+            0
+          ],
+          "txt": "Production continue de villageois à cheval.",
+          "t": "≈ 0:35"
+        },
+        {
+          "age": 1,
           "pop": 6,
           "vils": [
             6,
@@ -396,55 +424,102 @@
             0,
             0
           ],
-          "txt": "Moutons."
+          "txt": "À 400 d'or ramassé, tout le monde sur les cerfs. 1re maison.",
+          "t": "≈ 2:00"
         },
         {
           "age": 1,
-          "pop": 15,
+          "pop": 6,
           "vils": [
-            8,
-            4,
-            3,
+            1,
+            0,
+            2,
             0
           ],
-          "txt": "Bois, baies, or."
-        },
-        {
-          "age": 1,
-          "pop": 16,
-          "vils": [
-            8,
-            5,
-            3,
-            0
-          ],
-          "txt": "Pagode des fleurs.",
-          "t": "≈ 4:00",
+          "txt": "3 chasseurs construisent la Grande pâture, puis 1 or, 2 nourriture.",
+          "t": "≈ 2:45",
           "cle": true
         },
         {
           "age": 2,
-          "pop": 24,
+          "pop": 9,
           "vils": [
-            11,
-            7,
-            6,
+            3,
+            2,
+            4,
             0
           ],
-          "txt": "Jardin de fleurs sur la récolte, villageois à cheval (70 N 50 O)."
+          "txt": "Pagode de fer dès que possible et pression.",
+          "t": "≈ 3:55",
+          "cle": true
+        },
+        {
+          "age": 2,
+          "pop": 10,
+          "vils": [
+            4,
+            2,
+            4,
+            0
+          ],
+          "txt": "1 bûcheron construit une prairie, 1 chasseur passe à l'or.",
+          "t": "≈ 4:30"
+        },
+        {
+          "age": 2,
+          "pop": 11,
+          "vils": [
+            5,
+            1,
+            5,
+            0
+          ],
+          "txt": "Contre des lanciers : tribus Mohe.",
+          "t": "≈ 5:00"
+        },
+        {
+          "age": 2,
+          "pop": 14,
+          "vils": [
+            8,
+            1,
+            5,
+            0
+          ],
+          "txt": "8 sur la nourriture : sanglier et cerfs. Ascendance Mohe au moulin.",
+          "t": "≈ 6:30"
+        },
+        {
+          "age": 2,
+          "pop": 20,
+          "vils": [
+            8,
+            1,
+            4,
+            0
+          ],
+          "txt": "20 villageois à cheval : Pavillon du Dragon avec 7 mineurs.",
+          "t": "≈ 10:10",
+          "cle": true
         },
         {
           "age": 3,
-          "pop": 34,
+          "pop": 22,
           "vils": [
-            14,
-            9,
-            9,
-            1
+            8,
+            7,
+            7,
+            0
           ],
-          "txt": "20 villageois à cheval ; Pavillon du Dragon, émissaires sur les comptoirs, marchands."
+          "txt": "Émissaire vers un marché neutre.",
+          "t": "≈ 11:10"
         }
-      ]
+      ],
+      "source": {
+        "url": "https://aoe4guides.com/builds/tu8Z6S1y6myRbMBsEfWO",
+        "auteur": "murtuk, d'après Swaggy Professor",
+        "titre": "Swaggy's Jin Starter"
+      }
     },
     {
       "id": "zhanma-siege",

@@ -282,10 +282,10 @@
   "bo": [
     {
       "id": "ecole-militaire",
-      "nom": "Écoles militaires et pression féodale",
+      "nom": "École militaire et Minarets jumeaux",
       "niveau": 2,
       "but": "agressif",
-      "objectif": "Une école militaire dès l'Âge I pour une pression gratuite pendant que l'économie se développe.",
+      "objectif": "École militaire à 0:30, Minarets jumeaux pour monter, sipahis depuis l'écurie et 2e école vers 5:20.",
       "quand": "tu veux garder l'initiative sans sacrifier l'économie.",
       "plan": [
         {
@@ -310,78 +310,136 @@
           "age": 1,
           "pop": 6,
           "vils": [
-            6,
             0,
             0,
-            0
+            0,
+            5
           ],
-          "txt": "Moutons (pas de sanglier)."
+          "txt": "5 villageois ramènent 50 de pierre (longue distance), 1 construit une maison."
         },
         {
           "age": 1,
-          "pop": 10,
+          "pop": 7,
           "vils": [
-            6,
-            4,
+            1,
+            5,
             0,
             0
           ],
-          "txt": "Bois."
+          "txt": "Ils prennent ensuite 50 bois sur un arbre isolé : École militaire.",
+          "t": "≈ 0:30"
+        },
+        {
+          "age": 1,
+          "pop": 8,
+          "vils": [
+            7,
+            0,
+            0,
+            0
+          ],
+          "txt": "Les bûcherons vont à la nourriture jusqu'à 8.",
+          "t": "≈ 0:55"
+        },
+        {
+          "age": 1,
+          "pop": 11,
+          "vils": [
+            8,
+            0,
+            3,
+            0
+          ],
+          "txt": "3 à l'or, puis ralliement nourriture.",
+          "t": "≈ 1:05"
+        },
+        {
+          "age": 1,
+          "pop": 14,
+          "vils": [
+            11,
+            0,
+            3,
+            0
+          ],
+          "txt": "4 villageois de la nourriture construisent les Minarets jumeaux.",
+          "t": "≈ 2:50",
+          "cle": true
         },
         {
           "age": 1,
           "pop": 12,
           "vils": [
-            6,
             4,
-            2,
-            0
+            5,
+            0,
+            3
           ],
-          "txt": "École militaire dès que possible, réglée sur l'infanterie."
+          "txt": "Les mineurs d'or passent à la pierre (3), 5 au bois. Maison, camp de bûcherons.",
+          "t": "≈ 3:00"
         },
         {
-          "age": 1,
-          "pop": 16,
+          "age": 2,
+          "pop": 19,
           "vils": [
             8,
-            4,
-            4,
-            0
+            8,
+            0,
+            3
           ],
-          "txt": "Sultanhani ou Minarets jumeaux.",
-          "t": "≈ 4:15",
+          "txt": "Âge II : bâtisseurs à la nourriture.",
+          "t": "≈ 4:30"
+        },
+        {
+          "age": 2,
+          "pop": 20,
+          "vils": [
+            8,
+            9,
+            0,
+            3
+          ],
+          "txt": "Écurie, sipahis en continu.",
+          "t": "≈ 4:45",
           "cle": true
         },
         {
           "age": 2,
           "pop": 22,
           "vils": [
-            10,
-            6,
-            6,
-            0
+            8,
+            11,
+            0,
+            3
           ],
-          "txt": "Deuxième école près d'une forge, harcèlement continu."
+          "txt": "2e école militaire. 100 de pierre en plus pour le Campus militaire, puis bois.",
+          "t": "≈ 5:20"
         },
         {
           "age": 2,
-          "pop": 28,
+          "pop": 21,
           "vils": [
-            12,
-            7,
             8,
-            1
+            13,
+            0,
+            0
           ],
-          "txt": "Premiers points de vizir sur un bonus militaire."
+          "txt": "Forge. Ensuite : armée ou Âge III, reliques, 2e forum.",
+          "t": "≈ 5:30"
         }
-      ]
+      ],
+      "source": {
+        "url": "https://aoe4guides.com/builds/V125Ljbch5hAHFBNTg7F",
+        "auteur": "Valdemar1902",
+        "titre": "Ottomans (2026)"
+      }
     },
     {
       "id": "sultanhani-conseil",
       "nom": "Marchands et Conseil impérial",
       "niveau": 3,
       "but": "eco",
-      "objectif": "De l'or passif tôt pour faire grossir le Conseil impérial plus vite que l'adversaire.",
+      "objectif": "École militaire de lanciers tôt, Réseau commercial Sultanhani, sipahis, puis marchands et Palais impérial d'Istanbul.",
       "quand": "la carte est calme.",
       "plan": [
         {
@@ -406,58 +464,96 @@
           "age": 1,
           "pop": 6,
           "vils": [
-            6,
             0,
             0,
-            0
+            0,
+            5
           ],
-          "txt": "Moutons."
+          "txt": "5 villageois ramènent 50 de pierre, 1 construit une maison."
         },
         {
           "age": 1,
-          "pop": 15,
+          "pop": 7,
           "vils": [
-            8,
-            4,
-            3,
+            1,
+            5,
+            0,
             0
           ],
-          "txt": "Bois, or, école militaire."
+          "txt": "50 bois sur un arbre isolé : École militaire (lanciers pour pousser les cerfs chez toi).",
+          "t": "≈ 0:30"
         },
         {
           "age": 1,
-          "pop": 16,
+          "pop": 10,
           "vils": [
             8,
-            4,
-            4,
+            0,
+            2,
             0
           ],
-          "txt": "Réseau commercial Sultanhani.",
-          "t": "≈ 4:15",
+          "txt": "Nourriture jusqu'à 8, 2 à l'or, puis nourriture.",
+          "t": "≈ 1:05"
+        },
+        {
+          "age": 1,
+          "pop": 14,
+          "vils": [
+            12,
+            0,
+            2,
+            0
+          ],
+          "txt": "4 villageois de la nourriture construisent le Réseau commercial Sultanhani.",
+          "t": "≈ 2:50",
           "cle": true
+        },
+        {
+          "age": 1,
+          "pop": 12,
+          "vils": [
+            4,
+            5,
+            0,
+            3
+          ],
+          "txt": "Mineurs d'or à la pierre (3), 5 au bois.",
+          "t": "≈ 3:00"
+        },
+        {
+          "age": 2,
+          "pop": 20,
+          "vils": [
+            8,
+            9,
+            0,
+            3
+          ],
+          "txt": "Âge II : écurie et sipahis.",
+          "t": "≈ 4:45"
         },
         {
           "age": 2,
           "pop": 22,
           "vils": [
-            10,
-            6,
-            5,
-            0
+            8,
+            11,
+            0,
+            3
           ],
-          "txt": "Marché, marchands (jusqu'à 10 en garnison dans le caravansérail)."
+          "txt": "2e école, forge.",
+          "t": "≈ 5:20"
         },
         {
           "age": 2,
           "pop": 30,
           "vils": [
+            11,
             12,
-            7,
-            8,
-            1
+            5,
+            0
           ],
-          "txt": "Deuxième école militaire."
+          "txt": "Marché, marchands (jusqu'à 10 en garnison)."
         },
         {
           "age": 3,
@@ -470,7 +566,12 @@
           ],
           "txt": "Palais impérial d'Istanbul, sipahis, janissaires et mehters."
         }
-      ]
+      ],
+      "source": {
+        "url": "https://aoe4guides.com/builds/YzmsZAlYeuZDEq4XoCcD",
+        "auteur": "Valdemar1902",
+        "titre": "Military School Feudal Standard Build (S9)"
+      }
     },
     {
       "id": "siege-lourd",

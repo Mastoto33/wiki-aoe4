@@ -259,10 +259,10 @@
   "bo": [
     {
       "id": "cavalerie-precoce",
-      "nom": "Cavalerie précoce",
+      "nom": "Kheshigs et torguuds rapides",
       "niveau": 2,
       "but": "agressif",
-      "objectif": "Profiter des écuries dès l'Âge I et des lots de deux.",
+      "objectif": "Ovoo puis Tente dorée, passage à 2:50, Khan, torguuds et kheshigs dès 4:40 pour harceler.",
       "quand": "l'adversaire démarre lentement (Delhi, Chinois, Abbassides).",
       "plan": [
         {
@@ -282,73 +282,142 @@
       "etapes": [
         {
           "age": 1,
-          "pop": 6,
+          "pop": 5,
           "vils": [
-            6,
+            4,
             0,
             0,
             0
           ],
-          "txt": "Moutons, enclos à bétail."
+          "txt": "4 sur les moutons, 1 construit l'Ovoo, la Tente dorée puis un ger sur l'or et y reste."
         },
         {
           "age": 1,
-          "pop": 10,
+          "pop": 7,
           "vils": [
             6,
-            2,
+            0,
+            0,
+            0
+          ],
+          "txt": "Nourriture jusqu'à 7.",
+          "t": "≈ 0:40"
+        },
+        {
+          "age": 1,
+          "pop": 9,
+          "vils": [
+            7,
+            0,
             2,
             0
           ],
-          "txt": "Écurie tôt."
+          "txt": "Puis 2 à l'or.",
+          "t": "≈ 1:15"
+        },
+        {
+          "age": 1,
+          "pop": 11,
+          "vils": [
+            9,
+            0,
+            2,
+            0
+          ],
+          "txt": "Ralliement moutons jusqu'au passage.",
+          "t": "≈ 1:50"
         },
         {
           "age": 1,
           "pop": 13,
           "vils": [
-            7,
-            3,
-            3,
+            11,
+            0,
+            2,
             0
           ],
-          "txt": "Premiers cavaliers par deux sur l'éclaireur et les villageois adverses."
+          "txt": "Passage avec le Khan de la Tente dorée.",
+          "t": "≈ 2:50",
+          "cle": true
         },
         {
           "age": 1,
           "pop": 15,
           "vils": [
+            5,
             8,
-            3,
-            4,
+            2,
             0
           ],
-          "txt": "Passage à l'Âge II.",
-          "t": "≈ 3:30",
-          "cle": true
+          "txt": "Répartition : 8 au bois. Ralliement nourriture.",
+          "t": "≈ 3:00"
+        },
+        {
+          "age": 1,
+          "pop": 19,
+          "vils": [
+            9,
+            8,
+            2,
+            0
+          ],
+          "txt": "Envoie les bûcherons vers la 2e pierre pour un Ovoo.",
+          "t": "≈ 4:25"
         },
         {
           "age": 2,
           "pop": 18,
           "vils": [
             9,
-            4,
-            5,
+            7,
+            2,
             0
           ],
-          "txt": "Batu Khan et torguuds avec la pierre du premier ovoo."
+          "txt": "Ovoo et écurie tout de suite : Khan et torguuds.",
+          "t": "≈ 4:40",
+          "cle": true
         },
         {
           "age": 2,
-          "pop": 24,
+          "pop": 21,
           "vils": [
-            10,
-            5,
-            7,
+            11,
+            8,
+            2,
             0
           ],
-          "txt": "Kheshigs en soutien, raids continus."
+          "txt": "Kheshigs. Avec 2 kheshigs, 2 torguuds et le Khan, harcèle.",
+          "t": "≈ 5:15"
+        },
+        {
+          "age": 2,
+          "pop": 23,
+          "vils": [
+            8,
+            8,
+            2,
+            0
+          ],
+          "txt": "5 villageois sur les cerfs avec un avant-poste fortifié.",
+          "t": "≈ 5:35"
+        },
+        {
+          "age": 2,
+          "pop": 30,
+          "vils": [
+            11,
+            9,
+            6,
+            0
+          ],
+          "txt": "Il fait des unités : reste au Féodal. Il monte : refuse-lui les ressources, puis monte après lui."
         }
-      ]
+      ],
+      "source": {
+        "url": "https://aoe4guides.com/builds/InVCf1SztRCvgzi1gEFf",
+        "auteur": "Valdemar1902",
+        "titre": "(2026) Fast Keshik + Torguuds"
+      }
     },
     {
       "id": "enclos-or",

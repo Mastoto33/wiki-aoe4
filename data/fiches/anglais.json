@@ -281,10 +281,10 @@
   "bo": [
     {
       "id": "archers-feodal",
-      "nom": "Archers longs à l'Âge II",
+      "nom": "Rush archers longs",
       "niveau": 1,
       "but": "agressif",
-      "objectif": "Passer vite à l'Âge II avec la Salle de conseil et prendre le contrôle de la carte aux archers longs.",
+      "objectif": "Âge II avec la Salle du conseil, archers longs et lanciers en continu, puis béliers vers 11 min ou pression avec fermes.",
       "quand": "tu débutes, ou contre une civ lente à démarrer (Delhi, Chinois, Abbassides).",
       "plan": [
         {
@@ -309,115 +309,139 @@
           "age": 1,
           "pop": 6,
           "vils": [
+            5,
+            0,
+            0,
+            0
+          ],
+          "txt": "1 villageois construit une maison, puis nourriture. 2 suivants à l'or."
+        },
+        {
+          "age": 1,
+          "pop": 7,
+          "vils": [
             6,
             0,
             0,
             0
           ],
-          "txt": "6 villageois sur les moutons, éclaireur qui ramène des moutons."
+          "txt": "Camp de mineurs.",
+          "t": "≈ 0:20"
         },
         {
           "age": 1,
           "pop": 9,
           "vils": [
-            6,
-            3,
+            7,
             0,
-            0
-          ],
-          "txt": "Villageois 7-9 : maison, camp de bûcherons, bois."
-        },
-        {
-          "age": 1,
-          "pop": 13,
-          "vils": [
-            8,
-            3,
             2,
             0
           ],
-          "txt": "Villageois 10-13 : moulin aux baies ou moutons ; 2 sur l'or."
+          "txt": "Ralliement nourriture jusqu'au passage.",
+          "t": "≈ 1:00"
         },
         {
           "age": 1,
-          "pop": 15,
+          "pop": 12,
           "vils": [
-            8,
-            4,
-            3,
+            6,
+            2,
+            0,
             0
           ],
-          "txt": "1 homme d'armes d'avant-garde si tu prévois une agression adverse."
+          "txt": "4 villageois de la nourriture construisent la Salle du conseil ; les 2 mineurs posent un camp de bûcherons.",
+          "t": "≈ 2:10",
+          "cle": true
+        },
+        {
+          "age": 1,
+          "pop": 12,
+          "vils": [
+            6,
+            2,
+            0,
+            0
+          ],
+          "txt": "Ralliement bois jusqu'à 11.",
+          "t": "≈ 2:20"
         },
         {
           "age": 1,
           "pop": 16,
           "vils": [
-            8,
-            4,
-            4,
+            6,
+            6,
+            0,
             0
           ],
-          "txt": "Salle de conseil (Âge II) avec 2 villageois du bois.",
-          "t": "≈ 3:30",
-          "cle": true
+          "txt": "Un bâtisseur pose la caserne, un autre une maison, puis nourriture.",
+          "t": "≈ 3:25"
         },
         {
           "age": 2,
           "pop": 18,
           "vils": [
-            8,
-            5,
-            5,
-            0
-          ],
-          "txt": "Camp de tir, archers longs en continu depuis la Salle de conseil (produit en double)."
-        },
-        {
-          "age": 2,
-          "pop": 22,
-          "vils": [
             10,
-            6,
-            6,
-            0
-          ],
-          "txt": "Lanciers en protection contre la cavalerie ; pieux avant chaque combat."
-        },
-        {
-          "age": 2,
-          "pop": 26,
-          "vils": [
-            12,
             8,
-            6,
+            0,
             0
           ],
-          "txt": "8-10 archers longs : vise les villageois sur le bois et l'or adverses, pas les bâtiments.",
-          "t": "≈ 6:30"
+          "txt": "Archers longs et lanciers en continu.",
+          "t": "≈ 4:05",
+          "cle": true
         },
         {
           "age": 2,
-          "pop": 30,
+          "pop": 25,
           "vils": [
+            11,
+            11,
+            3,
+            0
+          ],
+          "txt": "11 nourriture / 11 bois, puis 3 à l'or.",
+          "t": "≈ 5:30"
+        },
+        {
+          "age": 2,
+          "pop": 28,
+          "vils": [
+            11,
             14,
-            10,
-            6,
+            2,
             0
           ],
-          "txt": "Ferme et maison derrière ; prépare la suite (Âge III ou 2e forum)."
+          "txt": "Avant-poste, forge : Flèches en acier, Sous-maille de fer, Ingénierie de siège si tu fais des béliers.",
+          "t": "≈ 7:30"
+        },
+        {
+          "age": 2,
+          "pop": 32,
+          "vils": [
+            13,
+            15,
+            4,
+            0
+          ],
+          "txt": "Béliers et attaque, ou pression continue en équilibrant avec des fermes.",
+          "t": "≈ 11:00"
         }
       ],
       "conseils": [
         "Les archers longs se placent derrière les lanciers ; recule dès que des chevaliers arrivent sans lances."
-      ]
+      ],
+      "source": {
+        "url": "https://aoe4guides.com/builds/oyUm3JIGLMqp2rxP34Qi",
+        "auteur": "Valdemar1902",
+        "titre": "Longbow Rush Standard"
+      }
     },
     {
       "id": "deux-forums",
-      "nom": "Croissance agricole à deux forums",
+      "nom": "2 forums et Tour blanche",
       "niveau": 2,
       "but": "eco",
-      "objectif": "Profiter des fermes moitié prix pour une économie que l'adversaire ne peut pas harceler.",
+      "objectif": "Abbaye des rois, 2e forum vers 6:00, puis Tour blanche vers 9:00 et monastère pour les reliques.",
       "quand": "la carte est fermée ou l'adversaire joue lui-même l'économie.",
       "plan": [
         {
@@ -447,89 +471,113 @@
             0,
             0
           ],
-          "txt": "Moutons, éclaireur."
+          "txt": "6 sur la nourriture, une maison. 2 suivants à l'or."
         },
         {
           "age": 1,
-          "pop": 10,
+          "pop": 9,
           "vils": [
-            6,
-            4,
+            7,
             0,
-            0
-          ],
-          "txt": "Bois : il en faut beaucoup pour le 2e forum."
-        },
-        {
-          "age": 1,
-          "pop": 14,
-          "vils": [
-            8,
-            4,
             2,
             0
           ],
-          "txt": "Moulin et fermes près du forum (fermes anglaises bon marché), or pour le passage."
+          "txt": "Nourriture jusqu'à 8.",
+          "t": "≈ 1:00"
         },
         {
           "age": 1,
-          "pop": 16,
+          "pop": 11,
           "vils": [
             8,
-            4,
-            4,
-            0
+            0,
+            2,
+            1
           ],
-          "txt": "Salle de conseil ou Abbaye des rois.",
-          "t": "≈ 3:45",
+          "txt": "1 à la pierre, 1 au bois, puis 3 de plus à la pierre.",
+          "t": "≈ 1:40"
+        },
+        {
+          "age": 1,
+          "pop": 15,
+          "vils": [
+            4,
+            4,
+            0,
+            4
+          ],
+          "txt": "3 villageois de la nourriture construisent l'Abbaye des rois. Bois jusqu'à 6.",
+          "t": "≈ 2:40",
           "cle": true
+        },
+        {
+          "age": 2,
+          "pop": 19,
+          "vils": [
+            4,
+            11,
+            0,
+            4
+          ],
+          "txt": "Âge II : bâtisseurs au bois, ralliement nourriture.",
+          "t": "≈ 4:20"
         },
         {
           "age": 2,
           "pop": 20,
           "vils": [
-            10,
-            6,
+            5,
+            9,
+            0,
+            0
+          ],
+          "txt": "Les tailleurs construisent le 2e forum, ralliement dessus. Moulin et fermes.",
+          "t": "≈ 5:00",
+          "cle": true
+        },
+        {
+          "age": 2,
+          "pop": 30,
+          "vils": [
+            13,
             4,
+            7,
             0
           ],
-          "txt": "2e forum dès 400 bois (et pierre). Tours et avant-postes près des ressources pour le Réseau de châteaux."
+          "txt": "2e forum fini : ralliement or et nourriture pour l'Âge III rapide.",
+          "t": "≈ 6:00"
         },
         {
           "age": 2,
-          "pop": 28,
+          "pop": 38,
           "vils": [
-            14,
-            8,
-            6,
-            0
-          ],
-          "txt": "Fermes autour des moulins dès que les moutons s'épuisent ; archers longs pour tenir."
-        },
-        {
-          "age": 2,
-          "pop": 36,
-          "vils": [
-            18,
+            13,
             10,
-            8,
+            9,
             0
           ],
-          "txt": "Pierre et or pour l'Âge III.",
-          "t": "≈ 10:00"
+          "txt": "Tour blanche avec 8 villageois de la nourriture. Prépare le bois du monastère, camp de tir et caserne.",
+          "t": "≈ 9:00",
+          "cle": true
         },
         {
           "age": 3,
-          "pop": 45,
+          "pop": 44,
           "vils": [
-            20,
-            12,
-            12,
-            1
+            16,
+            17,
+            11,
+            0
           ],
-          "txt": "Palais du roi (3e point de production de villageois), archers longs, hommes d'armes, trébuchets."
+          "txt": "Monastère et production. Sécurise les mines d'or du centre et les reliques.",
+          "t": "≈ 10:15"
         }
-      ]
+      ],
+      "source": {
+        "url": "https://aoe4guides.com/builds/ZucKx4RGJveHStNgNuxG",
+        "auteur": "Valdemar1902",
+        "titre": "2TC White Tower (2026)"
+      }
     },
     {
       "id": "avancee-fortifiee",

@@ -268,7 +268,7 @@
       "nom": "Chevaliers royaux et Jeanne en renfort",
       "niveau": 1,
       "but": "agressif",
-      "objectif": "Mettre la pression dès l'Âge II, comme les Français, pendant que Jeanne prend ses niveaux.",
+      "objectif": "Jeanne construit l'École de cavalerie, chevaliers royaux en continu, Jeanne niveau 3 au Féodal avec une armée.",
       "quand": "tu veux le plan le plus simple : il marche contre les civs lentes à démarrer.",
       "plan": [
         {
@@ -303,66 +303,126 @@
             0,
             0
           ],
-          "txt": "Moutons. Jeanne récolte et construit avec les villageois."
+          "txt": "5 villageois sur les moutons. Jeanne construit une maison puis va aux moutons."
+        },
+        {
+          "age": 1,
+          "pop": 11,
+          "vils": [
+            7,
+            0,
+            4,
+            0
+          ],
+          "txt": "Le suivant : camp de mineurs, puis 3 de plus à l'or."
+        },
+        {
+          "age": 1,
+          "pop": 13,
+          "vils": [
+            9,
+            0,
+            4,
+            0
+          ],
+          "txt": "2 de plus sur les moutons."
         },
         {
           "age": 1,
           "pop": 13,
           "vils": [
             8,
-            3,
-            2,
-            0
-          ],
-          "txt": "Bois, baies, or."
-        },
-        {
-          "age": 1,
-          "pop": 15,
-          "vils": [
-            8,
+            0,
             4,
-            3,
             0
           ],
-          "txt": "École de cavalerie.",
-          "t": "≈ 3:15",
+          "txt": "Jeanne construit l'École de cavalerie. Un berger pose un moulin sur les baies.",
           "cle": true
         },
         {
-          "age": 2,
+          "age": 1,
           "pop": 18,
           "vils": [
-            9,
+            8,
+            4,
+            4,
+            0
+          ],
+          "txt": "Ralliement bois : maison et camp de bûcherons. Brouette dès que possible."
+        },
+        {
+          "age": 1,
+          "pop": 19,
+          "vils": [
+            7,
             5,
             4,
             0
           ],
-          "txt": "Chevaliers royaux sur les villageois adverses ; Jeanne niveau 2 accompagne."
+          "txt": "À 60-70 %, un berger aide Jeanne à finir l'école."
+        },
+        {
+          "age": 2,
+          "pop": 20,
+          "vils": [
+            8,
+            8,
+            4,
+            0
+          ],
+          "txt": "Chevaliers royaux en continu, Double hache, Pioche spécialisée.",
+          "cle": true
+        },
+        {
+          "age": 2,
+          "pop": 20,
+          "vils": [
+            8,
+            8,
+            4,
+            0
+          ],
+          "txt": "Jeanne passe niveau 2 (Voie du guerrier) : elle chasse pour gagner de l'expérience."
+        },
+        {
+          "age": 2,
+          "pop": 23,
+          "vils": [
+            7,
+            9,
+            5,
+            0
+          ],
+          "txt": "Camp de tir ou caserne selon l'adversaire, maison, forge."
         },
         {
           "age": 2,
           "pop": 26,
           "vils": [
+            9,
             12,
-            7,
-            6,
+            5,
             0
           ],
-          "txt": "Forge, maisons, 2e forum si les dégâts sont faits."
+          "txt": "Consécration sur le forum, l'école puis le camp. Ralliement nourriture."
         },
         {
-          "age": 3,
-          "pop": 34,
+          "age": 2,
+          "pop": 27,
           "vils": [
-            14,
-            9,
             10,
-            1
+            12,
+            5,
+            0
           ],
-          "txt": "Institut royal ; compagnons selon l'adversaire."
+          "txt": "Attaque avec Jeanne, chevaliers et archers ou lanciers. Ne la laisse jamais mourir."
         }
-      ]
+      ],
+      "source": {
+        "url": "https://aoe4guides.com/builds/DScmlWgGVjboZFJshXSK",
+        "auteur": "RMSeba13, d'après Beastyqt",
+        "titre": "Jeanne d'Arc Fast Feudal Level 3 Hero"
+      }
     },
     {
       "id": "commerce-jeanne",

@@ -257,9 +257,9 @@
   "bo": [
     {
       "id": "turtle-lowlands",
-      "nom": "Turtle économique Lowlands",
+      "nom": "Démarrage écossais (Swaggy)",
       "niveau": 2,
-      "objectif": "Développer bétail et viviers derrière des maisons-tours, en misant sur les landmarks Lowlands.",
+      "objectif": "Maison-tour sur l'or, 5 bœufs des Highlands sur les baies, Pierre du Destin vers 3:20, puis caserne, Kirkman et viviers.",
       "plan": [
         {
           "age": 1,
@@ -281,7 +281,7 @@
           ]
         }
       ],
-      "but": "defense",
+      "but": "eco",
       "quand": "l'adversaire est agressif : tu encaisses derrière les maisons-tours et tu grossis en sécurité.",
       "detail": true,
       "etapes": [
@@ -289,96 +289,119 @@
           "age": 1,
           "pop": 6,
           "vils": [
-            6,
-            0,
-            0,
-            0
-          ],
-          "txt": "Moutons, éclaireur."
-        },
-        {
-          "age": 1,
-          "pop": 10,
-          "vils": [
-            6,
-            4,
-            0,
-            0
-          ],
-          "txt": "Bois, première maison-tour près des ressources."
-        },
-        {
-          "age": 1,
-          "pop": 13,
-          "vils": [
-            9,
-            4,
-            0,
-            0
-          ],
-          "txt": "Premier bétail sur un buisson de baies proche d'une maison-tour."
-        },
-        {
-          "age": 1,
-          "pop": 15,
-          "vils": [
-            9,
-            4,
             2,
+            3,
+            0,
             0
           ],
-          "txt": "Or pour le passage."
+          "txt": "2 à la nourriture, 3 font un aller au bois, 1 bœuf sur les baies. 1 construit une maison-tour et un camp de mineurs sur l'or."
+        },
+        {
+          "age": 1,
+          "pop": 7,
+          "vils": [
+            5,
+            0,
+            0,
+            0
+          ],
+          "txt": "Après un aller, les bûcherons passent à la nourriture.",
+          "t": "≈ 0:30"
+        },
+        {
+          "age": 1,
+          "pop": 9,
+          "vils": [
+            6,
+            0,
+            3,
+            0
+          ],
+          "txt": "Maison-tour finie : 5 bœufs de plus vers les baies. Ralliement nourriture.",
+          "t": "≈ 1:05"
         },
         {
           "age": 1,
           "pop": 16,
           "vils": [
-            9,
-            5,
-            2,
+            0,
+            8,
+            3,
             0
           ],
-          "txt": "Pierre du Destin (remboursement en or, Kirkman plus tôt).",
-          "t": "≈ 4:00",
+          "txt": "Pierre du Destin avec 5 cueilleurs. Ralliement bois.",
+          "t": "≈ 3:20",
           "cle": true
         },
         {
-          "age": 2,
-          "pop": 22,
+          "age": 1,
+          "pop": 19,
           "vils": [
+            0,
             11,
-            7,
-            4,
+            3,
             0
           ],
-          "txt": "Maisons-tours et viviers en sécurité, quelques piquiers."
+          "txt": "Caserne.",
+          "t": "≈ 4:30"
         },
         {
           "age": 2,
-          "pop": 30,
+          "pop": 20,
           "vils": [
-            14,
-            9,
-            6,
-            1
+            5,
+            12,
+            3,
+            0
           ],
-          "txt": "Économie à l'abri ; pierre pour la suite."
+          "txt": "Âge II : 2 Kirkman, camp de tir, ralliement nourriture.",
+          "t": "≈ 4:55"
         },
         {
-          "age": 3,
-          "pop": 38,
+          "age": 2,
+          "pop": 21,
           "vils": [
-            16,
-            11,
-            9,
-            2
+            6,
+            12,
+            3,
+            0
           ],
-          "txt": "Porte de Snowdoun pour l'infanterie gratuite."
+          "txt": "Caterans, une maison.",
+          "t": "≈ 5:10"
+        },
+        {
+          "age": 2,
+          "pop": 23,
+          "vils": [
+            7,
+            13,
+            3,
+            0
+          ],
+          "txt": "Vivier près du bois et des moutons avec un Kirkman.",
+          "t": "≈ 5:45"
+        },
+        {
+          "age": 2,
+          "pop": 24,
+          "vils": [
+            7,
+            14,
+            0,
+            0
+          ],
+          "txt": "Le Kirkman récolte de l'or au vivier. Les 3 mineurs posent une 2e maison-tour sur les cerfs.",
+          "t": "≈ 6:00"
         }
       ],
       "conseils": [
         "Joue sous tes défenses : tu gagnes la partie longue si tu ne perds pas de villageois."
-      ]
+      ],
+      "source": {
+        "url": "https://aoe4guides.com/builds/csMtOxSj34hz7RldJzBs",
+        "auteur": "murtuk, d'après Swaggy Professor",
+        "titre": "Swaggy's Scot Starter"
+      }
     },
     {
       "id": "embuscade-highlands",
@@ -495,9 +518,9 @@
     },
     {
       "id": "hall-intensif",
-      "nom": "Hall de rassemblement intensif",
+      "nom": "Boom bétail, cavaliers et archers (Beasty)",
       "niveau": 2,
-      "objectif": "Plusieurs bâtiments militaires autour du Hall pour lever vite des armées complètes.",
+      "objectif": "Bétail sur les baies dès le départ (6 à 9 bœufs), Pierre du Destin vers 3:30, cavaliers et archers en continu puis Hall de rassemblement.",
       "plan": [
         {
           "age": 2,
@@ -527,82 +550,130 @@
           "age": 1,
           "pop": 6,
           "vils": [
-            6,
-            0,
+            3,
+            2,
             0,
             0
           ],
-          "txt": "Moutons."
+          "txt": "Bœuf sur les baies, 2 au bois, 1 construit une maison-tour de l'autre côté des baies."
         },
         {
           "age": 1,
-          "pop": 14,
+          "pop": 9,
           "vils": [
-            8,
-            4,
+            6,
+            0,
             2,
             0
           ],
-          "txt": "Bois, baies, or."
+          "txt": "Après 50 bois, les bûcherons vont à l'or avec un camp de mineurs.",
+          "t": "≈ 0:45"
         },
         {
           "age": 1,
-          "pop": 16,
+          "pop": 11,
           "vils": [
             8,
-            5,
+            0,
             3,
             0
           ],
-          "txt": "Passage à l'Âge II.",
-          "t": "≈ 3:45",
+          "txt": "3 à l'or pour payer les bœufs (un bœuf rapporte environ 0,75 villageois). Bœufs en continu jusqu'à 6.",
+          "t": "≈ 1:20"
+        },
+        {
+          "age": 1,
+          "pop": 19,
+          "vils": [
+            16,
+            0,
+            3,
+            0
+          ],
+          "txt": "5 bœufs à ce stade.",
+          "t": "≈ 3:00"
+        },
+        {
+          "age": 1,
+          "pop": 23,
+          "vils": [
+            6,
+            10,
+            3,
+            0
+          ],
+          "txt": "4 villageois construisent la Pierre du Destin dans un espace ouvert (on bâtit autour pour le remboursement en or).",
+          "t": "≈ 3:30",
+          "cle": true
+        },
+        {
+          "age": 1,
+          "pop": 25,
+          "vils": [
+            8,
+            10,
+            3,
+            0
+          ],
+          "txt": "Une maison-tour sur un autre buisson. Bœufs jusqu'à 9.",
+          "t": "≈ 4:30"
+        },
+        {
+          "age": 2,
+          "pop": 28,
+          "vils": [
+            15,
+            9,
+            3,
+            0
+          ],
+          "txt": "Âge II : Kirkman, écurie dans la zone de la Pierre du Destin.",
+          "t": "≈ 5:00",
           "cle": true
         },
         {
           "age": 2,
-          "pop": 18,
+          "pop": 30,
           "vils": [
-            9,
-            6,
-            3,
+            16,
+            8,
+            4,
             0
           ],
-          "txt": "Hall de rassemblement, 3 structures militaires autour (niveau 1)."
+          "txt": "Camp de tir, vivier avec le Kirkman. Cavaliers et archers en continu.",
+          "t": "≈ 5:30"
         },
         {
           "age": 2,
-          "pop": 24,
+          "pop": 36,
           "vils": [
-            11,
-            7,
-            5,
+            19,
+            13,
+            4,
             0
           ],
-          "txt": "Rassemblement de piquiers, Caterans ou archers selon le besoin (10 par rassemblement depuis le 17.1)."
+          "txt": "Moulin, Horticulture, 2e écurie et 2e camp de tir.",
+          "t": "≈ 7:00"
         },
         {
-          "age": 3,
-          "pop": 34,
+          "age": 2,
+          "pop": 42,
           "vils": [
-            13,
-            9,
-            9,
-            1
+            20,
+            17,
+            4,
+            0
           ],
-          "txt": "6 puis 10 structures (niveaux 2 et 3)."
-        },
-        {
-          "age": 4,
-          "pop": 44,
-          "vils": [
-            15,
-            11,
-            13,
-            2
-          ],
-          "txt": "Belvédère des Trois Lochs pour les charges en plus."
+          "txt": "Forge, Hall de rassemblement près des écuries : 9 cavaliers et 12 archers, raid.",
+          "t": "≈ 9:00",
+          "cle": true
         }
-      ]
+      ],
+      "source": {
+        "url": "https://aoe4guides.com/builds/wSxw5DnqUmpt4xH0MZta",
+        "auteur": "daltor, d'après Beastyqt",
+        "titre": "Beasty build"
+      }
     }
   ]
 }

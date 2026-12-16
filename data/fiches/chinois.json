@@ -522,10 +522,10 @@
     },
     {
       "id": "chu-ko-nu",
-      "nom": "Attaque aux chu ko nu",
+      "nom": "Académie impériale et impôts",
       "niveau": 2,
       "but": "agressif",
-      "objectif": "Pression féodale difficile à gérer pour les civs fragiles.",
+      "objectif": "Académie impériale rapide, 4 fonctionnaires qui collectent l'impôt, puis production selon l'adversaire et éclaireurs pro pour les cerfs.",
       "quand": "l'adversaire joue des unités légères ou boome.",
       "plan": [
         {
@@ -548,78 +548,115 @@
             0,
             0
           ],
-          "txt": "Moutons, officier impérial."
+          "txt": "6 villageois posent un moulin vers la forêt (laisse la place au camp de bûcherons et à l'Académie)."
         },
         {
           "age": 1,
+          "pop": 8,
+          "vils": [
+            6,
+            0,
+            2,
+            0
+          ],
+          "txt": "2 à l'or.",
+          "t": "≈ 0:20"
+        },
+        {
+          "age": 1,
+          "pop": 9,
+          "vils": [
+            7,
+            0,
+            2,
+            0
+          ],
+          "txt": "Ralliement nourriture jusqu'au passage.",
+          "t": "≈ 1:00"
+        },
+        {
+          "age": 1,
+          "pop": 12,
+          "vils": [
+            10,
+            0,
+            2,
+            0
+          ],
+          "txt": "Académie impériale avec 5 villageois, tournée vers le bois et le moulin.",
+          "t": "≈ 2:15",
+          "cle": true
+        },
+        {
+          "age": 1,
+          "pop": 8,
+          "vils": [
+            6,
+            0,
+            2,
+            0
+          ],
+          "txt": "35 d'or pour un fonctionnaire, puis les mineurs vont aux arbres. Ralliement bois.",
+          "t": "≈ 2:20"
+        },
+        {
+          "age": 2,
           "pop": 15,
           "vils": [
+            7,
             8,
-            4,
-            3,
+            0,
             0
           ],
-          "txt": "Bois, baies, or."
-        },
-        {
-          "age": 1,
-          "pop": 16,
-          "vils": [
-            8,
-            4,
-            4,
-            0
-          ],
-          "txt": "Premier landmark de l'Âge II.",
-          "t": "≈ 3:45",
+          "txt": "Fonctionnaires en file jusqu'à 4 : supervision du moulin et du camp de bûcherons.",
+          "t": "≈ 3:10",
           "cle": true
         },
         {
           "age": 2,
-          "pop": 18,
+          "pop": 16,
           "vils": [
+            7,
             9,
-            6,
-            3,
+            0,
             0
           ],
-          "txt": "Second landmark tout de suite : dynastie Song (chu ko nu débloqué)."
+          "txt": "Village.",
+          "t": "≈ 3:45"
         },
         {
           "age": 2,
-          "pop": 22,
+          "pop": 19,
           "vils": [
-            10,
-            6,
-            5,
+            8,
+            11,
+            0,
             0
           ],
-          "txt": "2 camps de tir, un supervisé par l'officier."
+          "txt": "Camp de tir, caserne ou écurie selon le besoin. Ralliement nourriture.",
+          "t": "≈ 4:20"
         },
         {
           "age": 2,
-          "pop": 28,
+          "pop": 26,
           "vils": [
             12,
-            8,
-            7,
-            0
-          ],
-          "txt": "Chu ko nu en masse sur l'éco adverse ; lanciers contre la cavalerie.",
-          "t": "≈ 7:00"
-        },
-        {
-          "age": 2,
-          "pop": 32,
-          "vils": [
             14,
-            9,
-            8,
+            0,
             0
           ],
-          "txt": "Béliers si l'avantage se confirme."
+          "txt": "Éclaireurs professionnels, écurie et 4 éclaireurs pour les cerfs. Forge.",
+          "t": "≈ 6:50"
         }
-      ]
+      ],
+      "conseils": [
+        "Les impôts paient tes technos : collecte-les régulièrement avec les fonctionnaires."
+      ],
+      "source": {
+        "url": "https://aoe4guides.com/builds/gzZ29Jf9aytL113LZOEm",
+        "auteur": "Valdemar1902",
+        "titre": "Fast Aggro Tax Build (2026)"
+      }
     }
   ]
 }

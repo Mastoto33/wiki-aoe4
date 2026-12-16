@@ -307,7 +307,7 @@
       "nom": "Royaume de France : cavalerie à l'Âge II",
       "niveau": 1,
       "but": "agressif",
-      "objectif": "Mettre la pression tôt avec des chevaliers compagnons bon marché.",
+      "objectif": "Commanderie dès l'Âge II, Passage sécurisé, lanciers et archers avec quelques chevaliers, puis frères templiers à l'Âge III.",
       "quand": "l'adversaire est lent ou joue beaucoup de tireurs au Féodal.",
       "plan": [
         {
@@ -334,91 +334,114 @@
       "etapes": [
         {
           "age": 1,
-          "pop": 6,
+          "pop": 8,
           "vils": [
             6,
             0,
-            0,
+            2,
             0
           ],
-          "txt": "Moutons."
+          "txt": "6 sur les moutons, une maison, 2 à l'or."
         },
         {
           "age": 1,
-          "pop": 10,
+          "pop": 13,
           "vils": [
-            6,
-            4,
+            11,
             0,
+            2,
             0
           ],
-          "txt": "Bois sans camp de bûcherons (bonus templier)."
+          "txt": "Ralliement nourriture jusqu'au passage (13 villageois).",
+          "t": "≈ 2:20"
         },
         {
           "age": 1,
-          "pop": 14,
+          "pop": 13,
           "vils": [
-            7,
-            4,
             3,
+            10,
+            0,
             0
           ],
-          "txt": "Or pour la commanderie."
+          "txt": "Passage avec la commanderie. 3 restent à la nourriture, le reste au bois.",
+          "t": "≈ 2:30",
+          "cle": true
         },
         {
-          "age": 1,
+          "age": 2,
           "pop": 16,
           "vils": [
-            8,
-            4,
-            4,
+            5,
+            10,
+            1,
             0
           ],
-          "txt": "Passage à l'Âge II, commanderie Royaume de France.",
-          "t": "≈ 3:45",
-          "cle": true
+          "txt": "Passage sécurisé, puis 2 villageois.",
+          "t": "≈ 3:30"
         },
         {
           "age": 2,
           "pop": 20,
           "vils": [
-            9,
-            5,
-            5,
+            8,
+            10,
+            2,
             0
           ],
-          "txt": "Écurie, chevaliers compagnons en groupe (ils se renforcent entre eux)."
+          "txt": "Moulin pour Horticulture et Brouette. Caserne, camp de tir, forge.",
+          "t": "≈ 5:00"
         },
         {
           "age": 2,
-          "pop": 26,
+          "pop": 24,
           "vils": [
+            9,
             11,
-            6,
-            7,
+            4,
             0
           ],
-          "txt": "Passage sécurisé pour les pèlerins."
+          "txt": "Lanciers, archers et quelques chevaliers de la commanderie.",
+          "t": "≈ 6:00",
+          "cle": true
+        },
+        {
+          "age": 2,
+          "pop": 30,
+          "vils": [
+            12,
+            12,
+            6,
+            0
+          ],
+          "txt": "Flèches en acier, Sous-maille de fer.",
+          "t": "≈ 8:00"
         },
         {
           "age": 3,
-          "pop": 34,
+          "pop": 38,
           "vils": [
-            13,
-            8,
+            14,
+            12,
             10,
-            1
+            0
           ],
-          "txt": "Frères templiers, Règle des Templiers pour les charges groupées."
+          "txt": "Tout au Féodal, ou Âge III : frères templiers et 3 écuries.",
+          "t": "≈ 10:00"
         }
-      ]
+      ],
+      "source": {
+        "url": "https://aoe4guides.com/builds/hxkP89iAWXrbpJJgkIxp",
+        "auteur": "Spoonman",
+        "titre": "1TC Agression"
+      }
     },
     {
       "id": "pelerins-forteresses",
-      "nom": "Pèlerins et forteresses",
+      "nom": "Hospitaliers et 2 forums",
       "niveau": 2,
-      "but": "defense",
-      "objectif": "Installer l'or des pèlerinages et tenir le terrain.",
+      "but": "eco",
+      "objectif": "Âge II avec les Chevaliers hospitaliers à 2:20, 6 au bois et 6 à la pierre, 2e forum vers 4:30.",
       "quand": "l'adversaire est agressif ou défensif et que les sites sacrés sont proches.",
       "plan": [
         {
@@ -446,55 +469,86 @@
             0,
             0
           ],
-          "txt": "Moutons."
+          "txt": "6 sur les moutons, une maison."
         },
         {
           "age": 1,
-          "pop": 16,
+          "pop": 7,
           "vils": [
-            9,
-            4,
-            3,
+            6,
+            0,
+            1,
             0
           ],
-          "txt": "Passage à l'Âge II.",
-          "t": "≈ 4:00",
+          "txt": "2 à l'or.",
+          "t": "≈ 0:20"
+        },
+        {
+          "age": 1,
+          "pop": 9,
+          "vils": [
+            7,
+            0,
+            2,
+            0
+          ],
+          "txt": "Ralliement moutons jusqu'au passage.",
+          "t": "≈ 1:00"
+        },
+        {
+          "age": 1,
+          "pop": 13,
+          "vils": [
+            1,
+            6,
+            0,
+            6
+          ],
+          "txt": "Passage avec les Chevaliers hospitaliers. 1 reste à la nourriture, 6 au bois, 6 à la pierre.",
+          "t": "≈ 2:20",
           "cle": true
         },
         {
           "age": 2,
-          "pop": 22,
+          "pop": 14,
           "vils": [
-            10,
+            2,
             6,
-            5,
-            1
+            0,
+            6
           ],
-          "txt": "Chevaliers hospitaliers ou Principauté d'Antioche."
+          "txt": "Quand la pierre est à 850/1 200, les tailleurs construisent le 2e forum.",
+          "t": "≈ 4:30",
+          "cle": true
         },
         {
           "age": 2,
-          "pop": 28,
+          "pop": 24,
           "vils": [
-            12,
-            7,
-            6,
-            2
+            10,
+            8,
+            4,
+            0
           ],
-          "txt": "Passage sécurisé, première forteresse sur la route."
+          "txt": "Passage sécurisé pour les pèlerins, première forteresse sur la route."
         },
         {
           "age": 3,
-          "pop": 38,
+          "pop": 36,
           "vils": [
             14,
             9,
             9,
             3
           ],
-          "txt": "Deuxième forteresse, Tours de trésors, Citadelles du désert (+1/+1 d'armure près des forteresses)."
+          "txt": "Deuxième forteresse, Citadelles du désert."
         }
-      ]
+      ],
+      "source": {
+        "url": "https://aoe4guides.com/builds/ragP5grVn0xaWCinXA9L",
+        "auteur": "Valdemar1902",
+        "titre": "(2026) Templar 2TC"
+      }
     },
     {
       "id": "trebuchets-elite",

@@ -261,10 +261,10 @@
   "bo": [
     {
       "id": "reliques-regnitz",
-      "nom": "Reliques et Cathédrale de Regnitz",
+      "nom": "Château rapide, reliques et Regnitz",
       "niveau": 2,
       "but": "eco",
-      "objectif": "Passer vite à l'Âge III, prendre un maximum de reliques et doubler leur or.",
+      "objectif": "Chapelle d'Aix-la-Chapelle, fermes tôt, Cathédrale de Regnitz vers 6:20, puis chevaliers pour sécuriser les reliques.",
       "quand": "la carte a des reliques accessibles et l'adversaire ne presse pas fort au Féodal.",
       "plan": [
         {
@@ -295,37 +295,52 @@
           "age": 1,
           "pop": 6,
           "vils": [
-            6,
-            0,
-            0,
-            0
-          ],
-          "txt": "Moutons."
-        },
-        {
-          "age": 1,
-          "pop": 8,
-          "vils": [
-            6,
-            2,
-            0,
-            0
-          ],
-          "txt": "Premier prélat au forum dès que possible."
-        },
-        {
-          "age": 1,
-          "pop": 14,
-          "vils": [
-            8,
             3,
+            0,
             3,
             0
           ],
-          "txt": "Inspiration en boucle sur la nourriture puis l'or. Éclaireur sur les reliques."
+          "txt": "3 sur les moutons, 3 à l'or (maison et camp de mineurs). Ralliement nourriture."
         },
         {
           "age": 1,
+          "pop": 6,
+          "vils": [
+            3,
+            0,
+            3,
+            0
+          ],
+          "txt": "Le prélat inspire une fois les 3 mineurs, puis retourne sur la nourriture.",
+          "t": "≈ 1:00"
+        },
+        {
+          "age": 1,
+          "pop": 10,
+          "vils": [
+            3,
+            3,
+            3,
+            0
+          ],
+          "txt": "4 villageois de la nourriture construisent la Chapelle d'Aix-la-Chapelle, à 2 cases entre le bois et le forum.",
+          "t": "≈ 2:00",
+          "cle": true
+        },
+        {
+          "age": 1,
+          "pop": 11,
+          "vils": [
+            4,
+            3,
+            4,
+            0
+          ],
+          "txt": "3 au bois (un arbre entier), 1 de plus à l'or. Avant-poste sur l'or.",
+          "t": "≈ 3:10"
+        },
+        {
+          "age": 2,
           "pop": 16,
           "vils": [
             8,
@@ -333,53 +348,83 @@
             4,
             0
           ],
-          "txt": "Chapelle d'Aix-la-Chapelle au milieu des ressources, un prélat en garnison.",
-          "t": "≈ 4:00",
+          "txt": "Âge II : bâtisseurs au bois. Maison, Meurtrières, un 2e prélat sur l'or. Fermes dès 75 bois.",
+          "t": "≈ 4:00"
+        },
+        {
+          "age": 2,
+          "pop": 22,
+          "vils": [
+            6,
+            4,
+            4,
+            0
+          ],
+          "txt": "8 bergers construisent la Cathédrale de Regnitz.",
+          "t": "≈ 6:20",
           "cle": true
         },
         {
           "age": 2,
-          "pop": 24,
+          "pop": 17,
           "vils": [
-            10,
-            6,
-            7,
+            9,
+            4,
+            4,
             0
           ],
-          "txt": "Défense légère (lanciers, tours), priorité à l'or."
+          "txt": "Écurie. Les 2 prélats partent sur les reliques si la carte est sûre.",
+          "t": "≈ 7:00"
         },
         {
           "age": 3,
-          "pop": 32,
+          "pop": 27,
           "vils": [
+            11,
             12,
+            4,
+            0
+          ],
+          "txt": "Âge III : prélats et chevaliers pour sécuriser les reliques.",
+          "t": "≈ 7:30"
+        },
+        {
+          "age": 3,
+          "pop": 30,
+          "vils": [
+            15,
             8,
-            10,
-            1
+            4,
+            3
           ],
-          "txt": "Cathédrale de Regnitz.",
-          "t": "≈ 10:30",
-          "cle": true
+          "txt": "3 à la pierre, 2e écurie si besoin, tours pour stocker les reliques.",
+          "t": "≈ 9:00"
         },
         {
           "age": 3,
-          "pop": 38,
+          "pop": 43,
           "vils": [
-            13,
-            9,
-            12,
-            2
+            14,
+            10,
+            4,
+            3
           ],
-          "txt": "2-3 prélats escortés sur les reliques, reliques en plus dans les donjons."
+          "txt": "Âge IV avec quelques chevaliers, ou reste au Château si l'adversaire attaque.",
+          "t": "≈ 11:30"
         }
-      ]
+      ],
+      "source": {
+        "url": "https://aoe4guides.com/builds/KHFPSUZVPY3RVIf8WeGY",
+        "auteur": "Valdemar1902",
+        "titre": "HRE Fast Castle / IMP"
+      }
     },
     {
       "id": "burgrave",
-      "nom": "Vague d'infanterie du Burgrave",
+      "nom": "Meinwerk : pression Féodal puis Château",
       "niveau": 3,
       "but": "agressif",
-      "objectif": "Une attaque massive à l'Âge III grâce à la production du Palais du Burgrave.",
+      "objectif": "Palais de Meinwerk dès 2:10 pour les améliorations à moitié prix, lanciers, hommes d'armes et archers, puis Palais du Burgrave à l'Âge III.",
       "quand": "il n'y a pas de reliques faciles, ou l'adversaire boome derrière des défenses.",
       "plan": [
         {
@@ -403,73 +448,91 @@
           "age": 1,
           "pop": 6,
           "vils": [
-            6,
+            3,
             0,
-            0,
+            3,
             0
           ],
-          "txt": "Moutons, prélat."
+          "txt": "3 sur les moutons, 3 à l'or (maison et camp de mineurs). Ralliement nourriture."
         },
         {
           "age": 1,
-          "pop": 16,
+          "pop": 9,
+          "vils": [
+            6,
+            0,
+            3,
+            0
+          ],
+          "txt": "Le prélat inspire une fois les mineurs, puis la nourriture.",
+          "t": "≈ 1:00"
+        },
+        {
+          "age": 1,
+          "pop": 13,
+          "vils": [
+            3,
+            7,
+            0,
+            0
+          ],
+          "txt": "Les 3 mineurs construisent le Palais de Meinwerk. 3 à la nourriture, 7 au bois.",
+          "t": "≈ 2:10",
+          "cle": true
+        },
+        {
+          "age": 1,
+          "pop": 14,
+          "vils": [
+            4,
+            7,
+            0,
+            0
+          ],
+          "txt": "Cerfs proches : 5 villageois dessus et Techniques de survie. Sinon moutons.",
+          "t": "≈ 2:40"
+        },
+        {
+          "age": 2,
+          "pop": 18,
           "vils": [
             8,
-            4,
-            4,
+            7,
+            3,
             0
           ],
-          "txt": "Palais de Meinwerk (améliorations à moitié prix).",
-          "t": "≈ 4:00",
+          "txt": "Bâtisseurs à l'or. Caserne et camp de tir : lanciers et archers contre un château rapide, lanciers-archers-hommes d'armes contre la cavalerie.",
+          "t": "≈ 4:05",
           "cle": true
         },
         {
           "age": 2,
-          "pop": 22,
-          "vils": [
-            9,
-            6,
-            6,
-            0
-          ],
-          "txt": "Hommes d'armes primitifs et lanciers pour tenir la carte."
-        },
-        {
-          "age": 2,
-          "pop": 30,
+          "pop": 26,
           "vils": [
             11,
-            7,
             9,
-            1
+            6,
+            0
           ],
-          "txt": "Passage à l'Âge III.",
-          "t": "≈ 9:30",
-          "cle": true
+          "txt": "Technos éco, sanglier."
         },
         {
           "age": 3,
-          "pop": 36,
+          "pop": 34,
           "vils": [
             12,
-            8,
+            9,
             11,
             1
           ],
-          "txt": "Palais du Burgrave, production continue d'hommes d'armes et de lansquenets."
-        },
-        {
-          "age": 3,
-          "pop": 42,
-          "vils": [
-            13,
-            9,
-            13,
-            2
-          ],
-          "txt": "Guerriers inspirés, béliers pour ouvrir la base."
+          "txt": "Âge III une fois les dégâts faits : Palais du Burgrave, hommes d'armes et lansquenets."
         }
-      ]
+      ],
+      "source": {
+        "url": "https://aoe4guides.com/builds/PZycr2KliA5cvZCB5gWI",
+        "auteur": "Valdemar1902",
+        "titre": "HRE Feudal Aggro Into Castle (2026)"
+      }
     },
     {
       "id": "croissance-iv",

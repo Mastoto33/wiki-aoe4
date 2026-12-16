@@ -272,10 +272,10 @@
   "bo": [
     {
       "id": "elephants-combat",
-      "nom": "Éléphants de combat à l'Âge II",
+      "nom": "Éléphants soigneurs : agression 1 forum",
       "niveau": 2,
       "but": "agressif",
-      "objectif": "Raider tôt avec une unité que l'adversaire n'attend pas si vite.",
+      "objectif": "Dôme de la foi à 2:05, éléphants soigneurs dès l'Âge II avec lanciers et archers, puis attaque agressive soutenue par la forge.",
       "quand": "l'adversaire joue des archers ou laisse son économie exposée.",
       "plan": [
         {
@@ -303,62 +303,118 @@
             0,
             0
           ],
-          "txt": "Moutons. Éléphant de trait sur le bois et les baies."
+          "txt": "6 sur les baies avec l'éléphant de trait. Un 2e éléphant ramasse les moutons."
         },
         {
           "age": 1,
-          "pop": 14,
+          "pop": 7,
           "vils": [
-            8,
-            3,
-            3,
+            7,
+            0,
+            0,
             0
           ],
-          "txt": "Or pour le landmark."
+          "txt": "1 sur les moutons.",
+          "t": "≈ 0:20"
         },
         {
           "age": 1,
-          "pop": 16,
+          "pop": 8,
           "vils": [
-            8,
-            4,
-            4,
+            7,
+            0,
+            1,
             0
           ],
-          "txt": "Tour de la victoire.",
-          "t": "≈ 4:00",
+          "txt": "3 suivants à l'or.",
+          "t": "≈ 0:40"
+        },
+        {
+          "age": 1,
+          "pop": 11,
+          "vils": [
+            8,
+            0,
+            3,
+            0
+          ],
+          "txt": "Ralliement moutons jusqu'au passage.",
+          "t": "≈ 1:40"
+        },
+        {
+          "age": 1,
+          "pop": 12,
+          "vils": [
+            9,
+            0,
+            3,
+            0
+          ],
+          "txt": "Passage avec le Dôme de la foi (3 bergers).",
+          "t": "≈ 2:05",
+          "cle": true
+        },
+        {
+          "age": 1,
+          "pop": 13,
+          "vils": [
+            6,
+            1,
+            3,
+            0
+          ],
+          "txt": "Ralliement bois jusqu'à 8, 3e éléphant de trait.",
+          "t": "≈ 2:10"
+        },
+        {
+          "age": 2,
+          "pop": 18,
+          "vils": [
+            7,
+            8,
+            3,
+            0
+          ],
+          "txt": "Éléphant soigneur en file, ralliement nourriture.",
+          "t": "≈ 4:05",
           "cle": true
         },
         {
           "age": 2,
-          "pop": 20,
+          "pop": 19,
           "vils": [
-            9,
-            5,
-            5,
+            8,
+            6,
+            3,
             0
           ],
-          "txt": "Écurie dans sa zone, éléphants de combat sur les villageois et les tireurs."
+          "txt": "Bâtiments de production : par défaut lanciers, archers et éléphants soigneurs, sinon contre ses unités.",
+          "t": "≈ 4:20"
         },
         {
           "age": 2,
           "pop": 26,
           "vils": [
             11,
-            6,
-            7,
+            9,
+            5,
             0
           ],
-          "txt": "Lanciers en soutien contre la cavalerie adverse."
+          "txt": "Attaque dès les premières unités, technos de forge et pousse."
         }
-      ]
+      ],
+      "source": {
+        "url": "https://aoe4guides.com/builds/GKdD2xU1gY5TCchyPzK0",
+        "auteur": "Valdemar1902",
+        "titre": "1TC Healer Ele Aggro (2026)"
+      }
     },
     {
       "id": "forts-gouverneurs",
-      "nom": "Forts et gouverneurs",
+      "nom": "2 forums rapides et fort Tughlaqabad",
       "niveau": 2,
       "but": "eco",
-      "objectif": "Installer une économie soutenue par les gouverneurs.",
+      "objectif": "Éléphants de trait sur les baies et les moutons, Dôme de la foi à 2:05, fort Tughlaqabad vers 4:30 et 2e forum vers 5:15.",
       "quand": "la carte est calme et que tu as de la pierre à portée.",
       "plan": [
         {
@@ -391,66 +447,112 @@
             0,
             0
           ],
-          "txt": "Moutons."
+          "txt": "4 sur les baies avec l'éléphant de trait, 2 sur les moutons. Un 2e éléphant ramasse les moutons."
         },
         {
           "age": 1,
-          "pop": 15,
+          "pop": 7,
           "vils": [
-            8,
-            4,
+            6,
+            0,
+            1,
+            0
+          ],
+          "txt": "2 suivants à l'or.",
+          "t": "≈ 0:20"
+        },
+        {
+          "age": 1,
+          "pop": 9,
+          "vils": [
+            7,
+            0,
             2,
-            1
+            0
           ],
-          "txt": "Pierre tôt."
+          "txt": "Ralliement moutons jusqu'au passage.",
+          "t": "≈ 1:00"
         },
         {
           "age": 1,
-          "pop": 16,
+          "pop": 12,
           "vils": [
-            8,
-            4,
-            3,
-            1
+            10,
+            0,
+            2,
+            0
           ],
-          "txt": "Passage à l'Âge II.",
-          "t": "≈ 4:00",
+          "txt": "Passage avec le Dôme de la foi (2 bergers).",
+          "t": "≈ 2:05",
+          "cle": true
+        },
+        {
+          "age": 1,
+          "pop": 8,
+          "vils": [
+            4,
+            0,
+            0,
+            2
+          ],
+          "txt": "Mineurs d'or et éléphant de trait à la pierre.",
+          "t": "≈ 2:05"
+        },
+        {
+          "age": 1,
+          "pop": 10,
+          "vils": [
+            4,
+            4,
+            0,
+            2
+          ],
+          "txt": "4 bergers aux 3 arbres isolés. Ralliement pierre.",
+          "t": "≈ 2:10"
+        },
+        {
+          "age": 2,
+          "pop": 17,
+          "vils": [
+            4,
+            4,
+            0,
+            9
+          ],
+          "txt": "2 villageois construisent le fort Tughlaqabad, entre le futur forum et le principal (8 cases d'écart).",
+          "t": "≈ 4:30",
           "cle": true
         },
         {
           "age": 2,
-          "pop": 22,
+          "pop": 21,
           "vils": [
-            10,
-            5,
             4,
-            3
+            4,
+            0,
+            11
           ],
-          "txt": "Premier fort de Tughlaqabad avec un gouverneur économique."
+          "txt": "À 470 de pierre restante, les tailleurs vont construire le 2e forum sur l'or.",
+          "t": "≈ 5:15",
+          "cle": true
         },
         {
-          "age": 3,
-          "pop": 34,
+          "age": 2,
+          "pop": 26,
           "vils": [
-            13,
             8,
-            8,
-            4
+            7,
+            6,
+            2
           ],
-          "txt": "Enceinte du défenseur, deuxième et troisième forts, améliorations de forts."
-        },
-        {
-          "age": 4,
-          "pop": 46,
-          "vils": [
-            15,
-            10,
-            12,
-            5
-          ],
-          "txt": "Académie d'Hisar."
+          "txt": "Repère l'adversaire : armée s'il attaque, château rapide s'il boome aussi."
         }
-      ]
+      ],
+      "source": {
+        "url": "https://aoe4guides.com/builds/xpvxxr73hj7CwnbqB5AK",
+        "auteur": "Valdemar1902",
+        "titre": "Fast 2TC + Tughlaq Fort Build (2026)"
+      }
     },
     {
       "id": "armee-elephants",

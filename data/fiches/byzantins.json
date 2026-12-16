@@ -272,10 +272,10 @@
   "bo": [
     {
       "id": "citernes-vignoble",
-      "nom": "Citernes et Vignoble",
+      "nom": "Grand vignoble, ouverture 3 pierre",
       "niveau": 3,
       "but": "eco",
-      "objectif": "Réseau de citernes dès le début, huile d'olive à flot et grosse armée de mercenaires au milieu de partie.",
+      "objectif": "3 citernes reliées par aqueduc, Grand vignoble vers 3:00, limitanei, puis archers longs mercenaires et Tour de la Corne d'or.",
       "quand": "la carte est calme et riche en baies.",
       "plan": [
         {
@@ -306,104 +306,145 @@
           "age": 1,
           "pop": 6,
           "vils": [
-            6,
+            1,
             0,
-            0,
-            0
+            1,
+            3
           ],
-          "txt": "6 villageois sur les moutons (200 bois de départ depuis le 17.1)."
+          "txt": "3 à la pierre, 1 à l'or, 1 construit une citerne et une maison, le reste sur les moutons."
         },
         {
           "age": 1,
-          "pop": 9,
+          "pop": 10,
           "vils": [
             6,
-            3,
             0,
-            0
+            1,
+            2
           ],
-          "txt": "Camp de bûcherons, citerne près du bois et des baies."
+          "txt": "2e citerne reliée par un aqueduc.",
+          "t": "≈ 1:20"
+        },
+        {
+          "age": 1,
+          "pop": 13,
+          "vils": [
+            8,
+            0,
+            1,
+            3
+          ],
+          "txt": "3e citerne.",
+          "t": "≈ 2:40"
         },
         {
           "age": 1,
           "pop": 13,
           "vils": [
             9,
-            3,
+            0,
+            1,
+            3
+          ],
+          "txt": "4 bergers construisent le Grand vignoble.",
+          "t": "≈ 3:00",
+          "cle": true
+        },
+        {
+          "age": 1,
+          "pop": 14,
+          "vils": [
+            4,
+            5,
             1,
             0
           ],
-          "txt": "Moulin aux baies : l'huile d'olive vient avec la nourriture des baies (50 %)."
+          "txt": "Les tailleurs vont aux arbres isolés, 4e citerne.",
+          "t": "≈ 3:15"
         },
         {
           "age": 1,
-          "pop": 15,
+          "pop": 19,
           "vils": [
-            9,
-            4,
-            2,
+            6,
+            8,
+            0,
             0
           ],
-          "txt": "Or pour le passage."
+          "txt": "Maison, caserne, limitanei en continu.",
+          "t": "≈ 4:25"
         },
         {
-          "age": 1,
-          "pop": 16,
+          "age": 2,
+          "pop": 18,
           "vils": [
             9,
-            4,
-            3,
+            8,
+            0,
             0
           ],
-          "txt": "Grand vignoble (+60 % d'huile sur baies et oliveraies proches).",
-          "t": "≈ 4:00",
+          "txt": "Âge II : tous les cueilleurs sur les baies près du vignoble.",
+          "t": "≈ 4:40"
+        },
+        {
+          "age": 2,
+          "pop": 19,
+          "vils": [
+            10,
+            8,
+            0,
+            0
+          ],
+          "txt": "Maison des mercenaires : archers longs par défaut, lanceurs de javelot contre les civs à chevaliers.",
+          "t": "≈ 4:50",
           "cle": true
         },
         {
           "age": 2,
-          "pop": 20,
+          "pop": 25,
           "vils": [
-            10,
-            5,
+            13,
+            8,
             4,
             0
           ],
-          "txt": "Maison des mercenaires : contrat selon l'adversaire (irréversible)."
+          "txt": "Forge : Flèches en acier, Sous-maille de fer.",
+          "t": "≈ 6:00"
         },
         {
           "age": 2,
-          "pop": 26,
-          "vils": [
-            12,
-            7,
-            6,
-            0
-          ],
-          "txt": "Citernes en Dialecticus pendant les recherches ; aqueducs pour monter le niveau d'eau."
-        },
-        {
-          "age": 2,
-          "pop": 32,
+          "pop": 27,
           "vils": [
             14,
-            9,
             8,
-            1
+            5,
+            0
           ],
-          "txt": "Premiers mercenaires payés en huile."
+          "txt": "Avant-poste, moulin et 5e citerne sur le 2e buisson. Brouette.",
+          "t": "≈ 7:00"
         },
         {
-          "age": 3,
-          "pop": 40,
+          "age": 2,
+          "pop": 41,
           "vils": [
-            16,
-            11,
-            10,
-            2
+            23,
+            3,
+            15,
+            0
           ],
-          "txt": "Tour de la Corne d'Or ; citernes en Conscriptio pour l'armée."
+          "txt": "Stop unités : Tour de la Corne d'or avec 8-12 villageois, écurie. Puis cataphractes et archers longs, reliques.",
+          "t": "≈ 11:00",
+          "cle": true
         }
-      ]
+      ],
+      "conseils": [
+        "Ouverture fragile contre les rushs : contre Français, Jeanne ou Maliens, prends une ouverture au moulin."
+      ],
+      "source": {
+        "url": "https://aoe4guides.com/builds/dbmBFjUqxyRYFSWCVHXH",
+        "auteur": "Valdemar1902",
+        "titre": "Grand Winery 3 Stone Opener"
+      }
     },
     {
       "id": "cavalerie-hippodrome",

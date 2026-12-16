@@ -280,7 +280,7 @@
       "nom": "Garde varègue à l'Âge II",
       "niveau": 2,
       "but": "agressif",
-      "objectif": "Presser avec une infanterie lourde précoce et améliorée.",
+      "objectif": "Camp de guerre varègue tôt, Hippodrome impérial vers 2:20, cavaliers pour harceler, puis Tour de la Corne d'or avec les mineurs.",
       "quand": "l'adversaire démarre lentement ou joue des archers au Féodal.",
       "plan": [
         {
@@ -304,78 +304,75 @@
           "age": 1,
           "pop": 6,
           "vils": [
-            6,
+            5,
             0,
             0,
             0
           ],
-          "txt": "Moutons."
+          "txt": "5 sur les moutons, 1 construit le camp de guerre varègue puis va aux moutons. 2 à l'or, puis moutons."
         },
         {
           "age": 1,
           "pop": 12,
           "vils": [
-            7,
-            3,
+            10,
+            0,
             2,
             0
           ],
-          "txt": "Bois, or tôt (il donne aussi de l'argent)."
-        },
-        {
-          "age": 1,
-          "pop": 15,
-          "vils": [
-            8,
-            3,
-            4,
-            0
-          ],
-          "txt": "Citadelle varègue.",
-          "t": "≈ 3:45",
+          "txt": "4 bergers construisent l'Hippodrome impérial. 2 posent un camp de bûcherons, 4 suivants au bois.",
+          "t": "≈ 2:15",
           "cle": true
         },
         {
           "age": 2,
-          "pop": 18,
+          "pop": 17,
           "vils": [
-            8,
-            4,
             5,
-            1
-          ],
-          "txt": "Arsenal varègue près du camp de mineurs."
-        },
-        {
-          "age": 2,
-          "pop": 24,
-          "vils": [
-            10,
-            5,
-            7,
-            2
-          ],
-          "txt": "Gardes varègues précoces ; Soudage de motifs et Cotte de mailles boutonnée."
-        },
-        {
-          "age": 2,
-          "pop": 28,
-          "vils": [
-            11,
             6,
-            8,
-            2
+            2,
+            0
           ],
-          "txt": "Bogmaðr en soutien, camp de guerre pour les renforts."
+          "txt": "Ralliement or.",
+          "t": "≈ 2:25"
+        },
+        {
+          "age": 2,
+          "pop": 31,
+          "vils": [
+            15,
+            6,
+            10,
+            0
+          ],
+          "txt": "Bâtisseurs à l'or. Un cavalier si tu joues prudent, 2-3 si l'adversaire peut être harcelé.",
+          "t": "≈ 3:55",
+          "cle": true
+        },
+        {
+          "age": 3,
+          "pop": 41,
+          "vils": [
+            15,
+            6,
+            10,
+            0
+          ],
+          "txt": "10 mineurs construisent la Tour de la Corne d'or. Protège ressources et base."
         }
-      ]
+      ],
+      "source": {
+        "url": "https://aoe4guides.com/builds/ERCgHHDK6yRyxPPJcdBN",
+        "auteur": "siberian_wolf, d'après Beastyqt",
+        "titre": "S13 Beasty Feudal Pressure / Castle Rush"
+      }
     },
     {
       "id": "hippodrome",
-      "nom": "Hippodrome et cavalerie",
+      "nom": "Hippodrome, pression puis Âge III",
       "niveau": 2,
       "but": "agressif",
-      "objectif": "Harceler avec les champions gratuits.",
+      "objectif": "Cerfs dès le départ, Hippodrome impérial vers 2:45, cavaliers et forteresse varègue, puis Âge III vers 9-10 min.",
       "quand": "la carte est ouverte et que l'éco adverse est exposée.",
       "plan": [
         {
@@ -402,55 +399,112 @@
             0,
             0
           ],
-          "txt": "Moutons."
+          "txt": "6 sur les moutons, l'éclaireur cherche les cerfs."
         },
         {
           "age": 1,
-          "pop": 15,
+          "pop": 7,
           "vils": [
-            8,
-            4,
+            6,
+            0,
+            1,
+            0
+          ],
+          "txt": "3 suivants à l'or. Cerfs trouvés : 5 bergers dessus, Techniques de survie.",
+          "t": "≈ 0:20"
+        },
+        {
+          "age": 1,
+          "pop": 10,
+          "vils": [
+            7,
+            0,
             3,
             0
           ],
-          "txt": "Bois, or."
+          "txt": "Ralliement moutons jusqu'au passage.",
+          "t": "≈ 1:20"
         },
         {
           "age": 1,
-          "pop": 16,
+          "pop": 13,
           "vils": [
-            8,
-            4,
-            4,
+            5,
+            1,
+            3,
             0
           ],
-          "txt": "Hippodrome impérial.",
-          "t": "≈ 3:45",
+          "txt": "Hippodrome impérial avec 4 villageois.",
+          "t": "≈ 2:45",
+          "cle": true
+        },
+        {
+          "age": 1,
+          "pop": 9,
+          "vils": [
+            5,
+            1,
+            3,
+            0
+          ],
+          "txt": "8 au bois.",
+          "t": "≈ 2:50"
+        },
+        {
+          "age": 2,
+          "pop": 19,
+          "vils": [
+            9,
+            7,
+            3,
+            0
+          ],
+          "txt": "Âge II : bâtisseurs aux moutons. Brouette et cavaliers.",
+          "t": "≈ 4:20"
+        },
+        {
+          "age": 2,
+          "pop": 21,
+          "vils": [
+            10,
+            8,
+            3,
+            0
+          ],
+          "txt": "Double hache. Les chasseurs construisent la forteresse varègue et un avant-poste.",
+          "t": "≈ 5:10",
           "cle": true
         },
         {
           "age": 2,
-          "pop": 22,
+          "pop": 24,
           "vils": [
-            10,
-            5,
-            6,
-            1
+            13,
+            8,
+            3,
+            0
           ],
-          "txt": "Champions sur les villageois adverses, Incrustation de lame."
+          "txt": "Arsenal varègue sur l'or : armure de cavalerie, dégâts des archers. Sécurise le sanglier et la 2e harde.",
+          "t": "≈ 6:00"
         },
         {
           "age": 3,
-          "pop": 32,
+          "pop": 34,
           "vils": [
+            13,
+            6,
             12,
-            7,
-            10,
-            2
+            1
           ],
-          "txt": "Riddari, Citerne de la Première colline."
+          "txt": "Vers 9-10 min, les bûcherons passent à l'or pour l'Âge III.",
+          "t": "≈ 10:00"
         }
-      ]
+      ],
+      "source": {
+        "url": "https://aoe4guides.com/builds/HuzXbYxxy3LMgjhXA9n0",
+        "auteur": "Valdemar1902",
+        "titre": "Hippodrome Aggro Into Age 3 Timing (2026)"
+      }
     },
     {
       "id": "argent",

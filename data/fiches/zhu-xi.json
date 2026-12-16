@@ -273,10 +273,10 @@
   "bo": [
     {
       "id": "song-eco",
-      "nom": "Dynastie Song et économie",
+      "nom": "Song 2 forums",
       "niveau": 2,
       "but": "eco",
-      "objectif": "Les deux landmarks de l'Âge II pour des bâtiments économiques moins chers.",
+      "objectif": "Jardins de méditation pour monter, Tour du Jiangnan, 2e forum vers 5:30.",
       "quand": "la partie est calme au Féodal et que tu veux la meilleure économie.",
       "plan": [
         {
@@ -302,6 +302,17 @@
       "etapes": [
         {
           "age": 1,
+          "pop": 5,
+          "vils": [
+            5,
+            0,
+            0,
+            0
+          ],
+          "txt": "Les 5 villageois de départ posent un moulin sur les baies."
+        },
+        {
+          "age": 1,
           "pop": 6,
           "vils": [
             6,
@@ -309,55 +320,102 @@
             0,
             0
           ],
-          "txt": "Moutons, officier impérial en supervision."
+          "txt": "Village entre le moulin et le forum.",
+          "t": "≈ 0:20"
+        },
+        {
+          "age": 1,
+          "pop": 7,
+          "vils": [
+            7,
+            0,
+            0,
+            0
+          ],
+          "txt": "Nourriture jusqu'à 8, puis or jusqu'à 4.",
+          "t": "≈ 0:40"
+        },
+        {
+          "age": 1,
+          "pop": 12,
+          "vils": [
+            7,
+            0,
+            4,
+            0
+          ],
+          "txt": "Passage avec les Jardins de méditation sur un groupe de ressources (1 villageois).",
+          "t": "≈ 2:30",
+          "cle": true
+        },
+        {
+          "age": 1,
+          "pop": 13,
+          "vils": [
+            7,
+            1,
+            4,
+            0
+          ],
+          "txt": "Ralliement bois.",
+          "t": "≈ 2:40"
         },
         {
           "age": 1,
           "pop": 15,
           "vils": [
-            8,
-            4,
+            7,
             3,
-            0
+            0,
+            4
           ],
-          "txt": "Bois, or."
+          "txt": "Les 4 mineurs d'or passent à la pierre.",
+          "t": "≈ 3:25"
         },
         {
           "age": 1,
-          "pop": 16,
+          "pop": 17,
           "vils": [
-            8,
             4,
-            4,
-            0
+            5,
+            0,
+            4
           ],
-          "txt": "Premier landmark (-15 % grâce aux Tang).",
+          "txt": "3 cueilleurs construisent la Tour du Jiangnan. Le fonctionnaire supervise la pierre.",
           "t": "≈ 4:00",
           "cle": true
         },
         {
           "age": 2,
-          "pop": 24,
+          "pop": 20,
           "vils": [
-            11,
-            6,
-            6,
-            1
+            7,
+            9,
+            0,
+            4
           ],
-          "txt": "Second landmark : dynastie Song, silos à grain, villages pour la population."
+          "txt": "Tour finie : bâtisseurs à la nourriture.",
+          "t": "≈ 5:15"
         },
         {
-          "age": 3,
-          "pop": 34,
+          "age": 2,
+          "pop": 21,
           "vils": [
-            14,
-            8,
-            9,
-            2
+            7,
+            10,
+            0,
+            4
           ],
-          "txt": "Académie du mont Lu, deuxième forum."
+          "txt": "2e forum.",
+          "t": "≈ 5:30",
+          "cle": true
         }
-      ]
+      ],
+      "source": {
+        "url": "https://aoe4guides.com/builds/uKhbeD49dz5DnwZYkcDD",
+        "auteur": "Valdemar1902",
+        "titre": "Song 2TC (2026)"
+      }
     },
     {
       "id": "gardes-palais",
@@ -379,9 +437,9 @@
       "etapes": [
         {
           "age": 1,
-          "pop": 6,
+          "pop": 5,
           "vils": [
-            6,
+            5,
             0,
             0,
             0
@@ -438,10 +496,10 @@
     },
     {
       "id": "ming",
-      "nom": "Dynastie Ming",
+      "nom": "Château super rapide (Shaolin)",
       "niveau": 3,
-      "but": "tardif",
-      "objectif": "+20 % de dégâts sur toutes les unités uniques.",
+      "but": "chateau",
+      "objectif": "Jardins de méditation à 2:30, Monastère Shaolin vers 5:15 avec les mineurs, moines Shaolin et contrôle des reliques.",
       "quand": "la partie va à l'Âge IV et que tes impôts tournent.",
       "plan": [
         {
@@ -460,39 +518,119 @@
       "detail": true,
       "etapes": [
         {
+          "age": 1,
+          "pop": 5,
+          "vils": [
+            5,
+            0,
+            0,
+            0
+          ],
+          "txt": "Les 5 villageois de départ posent un moulin sur les baies."
+        },
+        {
+          "age": 1,
+          "pop": 6,
+          "vils": [
+            6,
+            0,
+            0,
+            0
+          ],
+          "txt": "Village entre le moulin et le forum.",
+          "t": "≈ 0:20"
+        },
+        {
+          "age": 1,
+          "pop": 9,
+          "vils": [
+            8,
+            0,
+            1,
+            0
+          ],
+          "txt": "Nourriture jusqu'à 8, puis or jusqu'à 4.",
+          "t": "≈ 1:20"
+        },
+        {
+          "age": 1,
+          "pop": 12,
+          "vils": [
+            7,
+            0,
+            4,
+            0
+          ],
+          "txt": "Passage avec les Jardins de méditation (1 villageois de la nourriture).",
+          "t": "≈ 2:30",
+          "cle": true
+        },
+        {
+          "age": 1,
+          "pop": 12,
+          "vils": [
+            8,
+            0,
+            4,
+            0
+          ],
+          "txt": "Ralliement nourriture jusqu'à l'Âge III.",
+          "t": "≈ 2:40"
+        },
+        {
           "age": 2,
-          "pop": 28,
+          "pop": 21,
+          "vils": [
+            17,
+            0,
+            4,
+            0
+          ],
+          "txt": "Monastère Shaolin avec les 4 mineurs.",
+          "t": "≈ 5:15",
+          "cle": true
+        },
+        {
+          "age": 2,
+          "pop": 21,
           "vils": [
             12,
-            7,
-            7,
-            1
+            5,
+            0,
+            0
           ],
-          "txt": "Ouverture éco, dynastie Song."
+          "txt": "5 cueilleurs au bois.",
+          "t": "≈ 5:20"
         },
         {
           "age": 3,
-          "pop": 38,
+          "pop": 23,
           "vils": [
             14,
-            9,
-            10,
-            2
+            5,
+            4,
+            0
           ],
-          "txt": "Grenadiers précoces, Bombes à enveloppe rigide, nids d'abeilles."
+          "txt": "1 à 3 moines Shaolin. Écurie pour les lanciers et la carte, ou caserne sous pression.",
+          "t": "≈ 6:15"
         },
         {
-          "age": 4,
-          "pop": 50,
+          "age": 3,
+          "pop": 32,
           "vils": [
             16,
-            11,
-            14,
-            3
+            8,
+            8,
+            0
           ],
-          "txt": "Les deux landmarks, Protecteurs dynastiques, 10 000 carreaux."
+          "txt": "Masse d'unités, reliques et lieux sacrés, jeu agressif."
         }
-      ]
+      ],
+      "source": {
+        "url": "https://aoe4guides.com/builds/axY2p0OCUpKZgZelOlux",
+        "auteur": "Valdemar1902",
+        "titre": "Superfast Castle (2026)"
+      }
     }
   ]
 }

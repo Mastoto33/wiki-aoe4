@@ -271,10 +271,10 @@
   "bo": [
     {
       "id": "raid-feodal",
-      "nom": "Raid précoce à l'Âge II",
+      "nom": "Bondi en Âge I, Baugr Fort et infanterie",
       "niveau": 1,
       "but": "agressif",
-      "objectif": "Profiter des villageois automatiques pour envoyer une infanterie de raid dès le début de l'Âge II.",
+      "objectif": "Harceler dès l'Âge I avec 2 Bondi, monter avec le Baugr Fort, puis raids Hirdman et Berserks soutenus par les Völur.",
       "quand": "l'adversaire démarre lentement (Chinois, Delhi, Abbassides, Maliens).",
       "plan": [
         {
@@ -304,7 +304,20 @@
             0,
             0
           ],
-          "txt": "3 moutons de départ, forum en automatique (villageois gratuits)."
+          "txt": "Une maison longue près du forum. Les villageois arrivent seuls : 2 au bois, puis les suivants à la nourriture."
+        },
+        {
+          "age": 1,
+          "pop": 8,
+          "vils": [
+            6,
+            2,
+            0,
+            0
+          ],
+          "txt": "2 Bondi en Âge I, direct sur l'or adverse. Garde-les en vie : ils servent tout l'Âge II.",
+          "t": "≈ 1:00",
+          "cle": true
         },
         {
           "age": 1,
@@ -315,65 +328,94 @@
             2,
             0
           ],
-          "txt": "Villageois répartis nourriture, bois, or. Éclaireur sur les routes d'attaque."
+          "txt": "6 villageois sur les cerfs avec un moulin : la saga économique demande 2 500 de nourriture de chasse ou de pêche."
+        },
+        {
+          "age": 1,
+          "pop": 13,
+          "vils": [
+            8,
+            0,
+            5,
+            0
+          ],
+          "txt": "Garde 50 bois pour le camp de mineurs, puis passe les bûcherons sur l'or : 8 nourriture, 5 or."
         },
         {
           "age": 1,
           "pop": 14,
           "vils": [
             7,
-            3,
-            4,
-            0
-          ],
-          "txt": "Baugr Fort.",
-          "t": "≈ 3:30",
-          "cle": true
-        },
-        {
-          "age": 2,
-          "pop": 16,
-          "vils": [
-            7,
-            4,
+            2,
             5,
             0
           ],
-          "txt": "1-2 maisons longues pour la capacité, quelques Bondi."
+          "txt": "Passage avec le Baugr Fort. Pendant ce temps, détruis 2 bâtiments éco adverses pour la saga de réduction des technos.",
+          "t": "≈ 4:00",
+          "cle": true
         },
         {
           "age": 2,
           "pop": 20,
           "vils": [
             8,
-            5,
             6,
+            5,
             0
           ],
-          "txt": "Raids constants Bondi et Berserks, soin sur la nourriture sauvage."
+          "txt": "Techniques de survie, maison longue avant la limite. Hirdman puis Hirdman et Berserks, quelques Bondi contre la cavalerie."
         },
         {
           "age": 2,
-          "pop": 24,
+          "pop": 22,
           "vils": [
-            9,
+            10,
             6,
-            8,
+            5,
             0
           ],
-          "txt": "Sagas de raid (Ulfr, Björn)."
+          "txt": "3 Völur sur les reliques : chaque Bosquet sacré donne des Berserks gratuits. Soigne les blessés sur la nourriture adverse."
+        },
+        {
+          "age": 2,
+          "pop": 29,
+          "vils": [
+            16,
+            6,
+            7,
+            0
+          ],
+          "txt": "Pâturage et Métier, forge, brouette. Ajoute une caserne.",
+          "t": "≈ 7:00"
+        },
+        {
+          "age": 3,
+          "pop": 34,
+          "vils": [
+            16,
+            7,
+            10,
+            0
+          ],
+          "txt": "Pour monter : pause militaire, plus de villageois à l'or, Temple de Gullinn. Protège tes Bosquets."
         }
       ],
       "conseils": [
-        "Les villageois arrivent seuls : passe ton temps sur l'armée, pas au forum."
-      ]
+        "Les villageois arrivent seuls : passe ton temps sur l'armée, pas au forum.",
+        "Moins efficace contre Anglais et Lancastre, qui défendent bien leurs villageois."
+      ],
+      "source": {
+        "url": "https://aoe4guides.com/builds/9UNixlhUDJXE1Dzm6ZJt",
+        "auteur": "Krayt, d'après Beastyqt",
+        "titre": "Vikings - Beastyqt - 1 TC Aggression"
+      }
     },
     {
       "id": "deux-forums",
-      "nom": "Boom à 2 forums",
+      "nom": "Boom à 2 forums (Konungr)",
       "niveau": 2,
       "but": "eco",
-      "objectif": "Doubler l'économie gratuite et transformer l'avance en armée plus grosse vers l'Âge III.",
+      "objectif": "Monter avec la Grande halle Konungr, poser le 2e forum vers 5:00 et laisser les deux forums produire des villageois gratuits.",
       "quand": "l'adversaire ne presse pas tôt : c'est le plan le plus fort du moment.",
       "plan": [
         {
@@ -407,66 +449,103 @@
             0,
             0
           ],
-          "txt": "Forum en automatique."
+          "txt": "6 sur les moutons, 3 suivants à l'or, un villageois répare une maison longue."
         },
         {
           "age": 1,
-          "pop": 12,
+          "pop": 10,
           "vils": [
-            7,
-            4,
+            6,
             1,
-            0
-          ],
-          "txt": "Maisons longues régulières pour monter la capacité."
-        },
-        {
-          "age": 1,
-          "pop": 16,
-          "vils": [
-            8,
-            5,
             3,
             0
           ],
-          "txt": "Passage à l'Âge II.",
-          "t": "≈ 4:00",
+          "txt": "Les suivants au bois, directement sur les arbres (pas de camp de bûcherons).",
+          "t": "≈ 1:30"
+        },
+        {
+          "age": 1,
+          "pop": 11,
+          "vils": [
+            0,
+            9,
+            0,
+            0
+          ],
+          "txt": "À 200 d'or, les 3 mineurs vont au bois. Dépose la nourriture : tout le monde au bois.",
+          "t": "≈ 1:55"
+        },
+        {
+          "age": 1,
+          "pop": 11,
+          "vils": [
+            0,
+            9,
+            0,
+            0
+          ],
+          "txt": "Grande halle Konungr avec 2 villageois.",
+          "t": "≈ 1:55",
+          "cle": true
+        },
+        {
+          "age": 1,
+          "pop": 14,
+          "vils": [
+            0,
+            7,
+            0,
+            5
+          ],
+          "txt": "Les suivants à la pierre jusqu'à 5, en prenant 3 bûcherons.",
+          "t": "≈ 2:20"
+        },
+        {
+          "age": 2,
+          "pop": 17,
+          "vils": [
+            0,
+            9,
+            0,
+            0
+          ],
+          "txt": "Âge II. À 300 de pierre, 8 villageois construisent le 2e forum.",
+          "t": "≈ 4:20",
           "cle": true
         },
         {
           "age": 2,
           "pop": 20,
           "vils": [
-            9,
-            6,
-            4,
+            0,
+            11,
+            0,
             0
           ],
-          "txt": "2e forum dès que possible."
+          "txt": "2e forum fini : maisons longues, puis 2 ruches pour l'or dès que le bois suit.",
+          "t": "≈ 5:00"
         },
         {
           "age": 2,
-          "pop": 28,
+          "pop": 26,
           "vils": [
-            12,
-            8,
-            6,
+            0,
+            26,
+            0,
             0
           ],
-          "txt": "Grande halle Konungr pour les festins, quelques Bondi pour tenir."
-        },
-        {
-          "age": 3,
-          "pop": 40,
-          "vils": [
-            15,
-            10,
-            11,
-            1
-          ],
-          "txt": "Temple de Gullinn, Bondi, Hirdman, Berserk avec forge et métiers à tisser."
+          "txt": "3e maison longue avec une forge dessus, puis rééquilibre nourriture et or.",
+          "t": "≈ 6:15"
         }
-      ]
+      ],
+      "conseils": [
+        "Monte la capacité avec les maisons longues avant de bloquer, sinon les forums s'arrêtent."
+      ],
+      "source": {
+        "url": "https://aoe4guides.com/builds/eDD62wG5UJ5InP5OygNR",
+        "auteur": "murtuk, d'après Swaggy Professor",
+        "titre": "Swaggy's 2TC Viking Starter"
+      }
     },
     {
       "id": "sagas-verger",
@@ -572,10 +651,10 @@
     },
     {
       "id": "valdemar-naval",
-      "nom": "Défense Valdemar et marine",
+      "nom": "2 Bondi, 2 forums, Château de Valdemar",
       "niveau": 2,
-      "but": "defense",
-      "objectif": "Sécuriser la base avec Danevirke pendant que la marine bon marché prend l'eau.",
+      "but": "chateau",
+      "objectif": "Harceler avec 2 Bondi, poser un 2e forum vers 5:00, puis monter à l'Âge III avec le Château de Valdemar autour de 10:00.",
       "quand": "carte d'eau ou forte pression terrestre adverse.",
       "plan": [
         {
@@ -603,60 +682,106 @@
           "age": 1,
           "pop": 6,
           "vils": [
-            6,
+            5,
             0,
             0,
             0
           ],
-          "txt": "Forum en automatique."
+          "txt": "5 sur les moutons, 1 construit une maison longue."
+        },
+        {
+          "age": 1,
+          "pop": 7,
+          "vils": [
+            6,
+            1,
+            0,
+            0
+          ],
+          "txt": "2 nouveaux au bois. 2 Bondi pour harceler (or, pierre, cerfs)."
+        },
+        {
+          "age": 1,
+          "pop": 10,
+          "vils": [
+            6,
+            0,
+            4,
+            0
+          ],
+          "txt": "2 nouveaux à l'or, camp de mineurs ; les bûcherons rejoignent l'or.",
+          "t": "≈ 1:30"
+        },
+        {
+          "age": 1,
+          "pop": 11,
+          "vils": [
+            7,
+            0,
+            4,
+            0
+          ],
+          "txt": "Nourriture jusqu'au passage. À 200 d'or, les mineurs passent à la pierre."
+        },
+        {
+          "age": 1,
+          "pop": 10,
+          "vils": [
+            1,
+            5,
+            0,
+            4
+          ],
+          "txt": "Passage avec la Grande halle Konungr (2-3 villageois). Camp sur la pierre, nouveaux au bois.",
+          "t": "≈ 2:30",
+          "cle": true
         },
         {
           "age": 1,
           "pop": 16,
           "vils": [
-            8,
-            6,
-            2,
-            0
+            0,
+            7,
+            0,
+            4
           ],
-          "txt": "Passage à l'Âge II.",
-          "t": "≈ 4:00",
-          "cle": true
+          "txt": "Envoie 9 bûcherons poser le 2e forum sur des cerfs.",
+          "t": "≈ 4:30"
         },
         {
           "age": 2,
-          "pop": 24,
+          "pop": 21,
           "vils": [
-            10,
-            8,
             4,
+            8,
+            0,
             0
           ],
-          "txt": "Maisons longues près des ports (réduction navale), docks."
+          "txt": "2e forum, maison longue dès que possible.",
+          "t": "≈ 5:25"
         },
         {
           "age": 3,
-          "pop": 34,
+          "pop": 32,
           "vils": [
             12,
             10,
-            8,
+            9,
             1
           ],
-          "txt": "Château de Valdemar, flotte de bateaux longs et drakkars."
-        },
-        {
-          "age": 4,
-          "pop": 46,
-          "vils": [
-            14,
-            12,
-            12,
-            2
-          ],
-          "txt": "Chevaliers du Jutland, contre-attaque depuis une base solide."
+          "txt": "Château de Valdemar, puis armée.",
+          "t": "≈ 10:00",
+          "cle": true
         }
-      ]
+      ],
+      "conseils": [
+        "Ne coupe jamais les maisons longues : la capacité limite tes villageois gratuits."
+      ],
+      "source": {
+        "url": "https://aoe4guides.com/builds/iwsk3L0UqUcRrOt4pKML",
+        "auteur": "Valdemar1902",
+        "titre": "The OP 'Valdemar Castle' Strategy"
+      }
     }
   ]
 }

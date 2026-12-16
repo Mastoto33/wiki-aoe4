@@ -270,10 +270,10 @@
   "bo": [
     {
       "id": "chevaliers-feodaux",
-      "nom": "Chevaliers féodaux",
+      "nom": "Porte dorée : chevaliers et archers",
       "niveau": 2,
       "but": "agressif",
-      "objectif": "Profiter du chevalier primitif pour harceler l'économie adverse dès l'Âge II.",
+      "objectif": "Porte dorée pour l'or des tickets, éclaireurs pro, puis chevaliers et archers en continu pour une poussée vers 11 min.",
       "quand": "l'adversaire joue de l'infanterie lente ou ouvre sur un boom.",
       "plan": [
         {
@@ -304,89 +304,136 @@
           "age": 1,
           "pop": 6,
           "vils": [
-            6,
             0,
+            5,
             0,
             0
           ],
-          "txt": "Moutons, éclaireur sur les cerfs (prime de chasse)."
+          "txt": "5 villageois prennent 50 bois sur un arbre isolé puis vont aux moutons. Le 6e construit une cabane sur le bois, puis une maison."
         },
         {
           "age": 1,
-          "pop": 10,
+          "pop": 7,
           "vils": [
-            6,
             4,
+            0,
             0,
             0
           ],
-          "txt": "Première cabane de chasse au milieu des arbres, pas en bordure."
+          "txt": "Le suivant construit la 2e cabane. Un éclaireur par cabane (3 au total).",
+          "t": "≈ 0:20"
         },
         {
           "age": 1,
           "pop": 14,
           "vils": [
-            8,
-            4,
-            2,
+            14,
+            0,
+            0,
             0
           ],
-          "txt": "Sanglier avec l'éclaireur, or."
+          "txt": "4 villageois des moutons construisent la Porte dorée.",
+          "t": "≈ 2:45",
+          "cle": true
         },
         {
           "age": 1,
-          "pop": 16,
+          "pop": 15,
           "vils": [
-            8,
+            6,
             5,
-            3,
+            0,
             0
           ],
-          "txt": "Porte dorée, ou Kremlin selon la menace.",
-          "t": "≈ 4:00",
+          "txt": "5 au bois, le reste sur les moutons pour la prime en or. Une maison.",
+          "t": "≈ 3:20"
+        },
+        {
+          "age": 2,
+          "pop": 19,
+          "vils": [
+            14,
+            5,
+            0,
+            0
+          ],
+          "txt": "Vends 100 de nourriture : Éclaireurs professionnels et 2 éclaireurs de plus.",
+          "t": "≈ 4:20"
+        },
+        {
+          "age": 2,
+          "pop": 21,
+          "vils": [
+            10,
+            11,
+            0,
+            0
+          ],
+          "txt": "Camp de bûcherons, forteresse en bois.",
+          "t": "≈ 5:30"
+        },
+        {
+          "age": 2,
+          "pop": 22,
+          "vils": [
+            11,
+            11,
+            0,
+            0
+          ],
+          "txt": "Écurie, chevaliers en continu. Tickets : Brouette, Double hache, Techniques de survie.",
+          "t": "≈ 6:00",
           "cle": true
         },
         {
           "age": 2,
-          "pop": 20,
+          "pop": 23,
           "vils": [
-            9,
-            6,
-            4,
+            11,
+            12,
+            0,
             0
           ],
-          "txt": "Écurie, 2 à 4 chevaliers sur les villageois isolés."
+          "txt": "2 camps de tir, archers en continu.",
+          "t": "≈ 6:40"
         },
         {
           "age": 2,
-          "pop": 26,
+          "pop": 31,
           "vils": [
-            11,
-            7,
-            6,
+            16,
+            15,
+            0,
             0
           ],
-          "txt": "Replie-les dès que les lanciers arrivent."
+          "txt": "Horticulture, 2e écurie, forge (Flèches en acier, Sous-maille de fer).",
+          "t": "≈ 9:00"
         },
         {
-          "age": 3,
-          "pop": 34,
+          "age": 2,
+          "pop": 36,
           "vils": [
-            13,
-            9,
-            9,
-            1
+            21,
+            15,
+            0,
+            0
           ],
-          "txt": "Moines-guerriers et archers de cavalerie."
+          "txt": "Vers 11 min : 10 chevaliers et 25 archers. Pousse si tu peux gagner au Féodal, sinon monte.",
+          "t": "≈ 11:00"
         }
-      ]
+      ],
+      "source": {
+        "url": "https://aoe4guides.com/builds/oThd30ZpTFKaKIXsbqI8",
+        "auteur": "Valdemar1902",
+        "titre": "Rus Feudal Aggression (S10)"
+      }
     },
     {
       "id": "boom-chasse",
-      "nom": "Boom chasse et cabanes",
+      "nom": "2 forums Kremlin sur la chasse",
       "niveau": 2,
       "but": "eco",
-      "objectif": "Atteindre vite les paliers de prime et couvrir la carte de cabanes pour un or passif maximal.",
+      "objectif": "2-3 éclaireurs depuis les cabanes pour la prime, Kremlin sur les cerfs, 2e forum vers 6:00, puis Haute maison de commerce ou Abbaye de la Trinité.",
       "quand": "la carte est riche en animaux et en forêts.",
       "plan": [
         {
@@ -416,82 +463,130 @@
           "age": 1,
           "pop": 6,
           "vils": [
-            6,
-            0,
-            0,
-            0
-          ],
-          "txt": "Moutons."
-        },
-        {
-          "age": 1,
-          "pop": 10,
-          "vils": [
-            6,
             4,
             0,
+            0,
             0
           ],
-          "txt": "Cabane, 2e éclaireur pour ramener cerfs et moutons."
+          "txt": "Ralliement moutons. 2 cabanes de chasse et une maison ; 2-3 éclaireurs depuis les cabanes pour ramener la chasse."
         },
         {
           "age": 1,
-          "pop": 15,
+          "pop": 13,
           "vils": [
-            8,
-            5,
-            2,
+            11,
+            0,
+            0,
             0
           ],
-          "txt": "Palier de prime 100 avant l'Âge II."
+          "txt": "2 villageois construisent le Kremlin sur les cerfs.",
+          "t": "≈ 2:35",
+          "cle": true
+        },
+        {
+          "age": 1,
+          "pop": 14,
+          "vils": [
+            4,
+            8,
+            0,
+            0
+          ],
+          "txt": "4 restent à la nourriture, le reste au bois ; ralliement pierre (camp dès 50 bois).",
+          "t": "≈ 2:45"
         },
         {
           "age": 1,
           "pop": 16,
           "vils": [
-            8,
-            5,
-            3,
+            4,
+            0,
+            0,
+            10
+          ],
+          "txt": "Un arbre abattu : tous les bûcherons à la pierre.",
+          "t": "≈ 3:30"
+        },
+        {
+          "age": 2,
+          "pop": 20,
+          "vils": [
+            4,
+            16,
+            0,
             0
           ],
-          "txt": "Porte dorée.",
-          "t": "≈ 4:15",
+          "txt": "À 300 de pierre, tout le monde au bois, bâtisseurs compris.",
+          "t": "≈ 4:45"
+        },
+        {
+          "age": 2,
+          "pop": 23,
+          "vils": [
+            4,
+            10,
+            0,
+            0
+          ],
+          "txt": "À 400 bois : 9 bûcherons construisent le 2e forum près du Kremlin.",
+          "t": "≈ 5:40",
           "cle": true
         },
         {
           "age": 2,
-          "pop": 22,
+          "pop": 25,
           "vils": [
-            10,
-            7,
-            5,
+            17,
+            8,
+            0,
             0
           ],
-          "txt": "Cabanes dans les zones boisées, forteresses en bois près des bûcherons."
+          "txt": "2e forum fini, ralliement cerfs. Techniques de survie. Caserne ou camp de tir si harcelé, palissades fortifiées.",
+          "t": "≈ 6:25"
         },
         {
           "age": 2,
           "pop": 30,
           "vils": [
-            13,
-            9,
-            7,
+            17,
+            8,
+            5,
             0
           ],
-          "txt": "2e forum si la carte est calme."
+          "txt": "Les deux forums à l'or jusqu'à 9. Brouette, Horticulture, Double hache.",
+          "t": "≈ 7:25"
+        },
+        {
+          "age": 2,
+          "pop": 39,
+          "vils": [
+            12,
+            8,
+            9,
+            0
+          ],
+          "txt": "Haute maison de commerce, ou Abbaye de la Trinité pour archers montés, moines-guerriers et hommes d'armes.",
+          "t": "≈ 9:25",
+          "cle": true
         },
         {
           "age": 3,
-          "pop": 40,
+          "pop": 45,
           "vils": [
-            15,
-            11,
-            10,
-            2
+            22,
+            14,
+            9,
+            0
           ],
-          "txt": "Haute maison de commerce, puis chevaliers, moines-guerriers et siège."
+          "txt": "Bâtisseurs aux cerfs. Forteresses en bois sur la chasse, les baies et l'or. Fermes vers 16 min.",
+          "t": "≈ 10:20"
         }
-      ]
+      ],
+      "source": {
+        "url": "https://aoe4guides.com/builds/1tfWsW7TmU88pmBMndSo",
+        "auteur": "Munchy",
+        "titre": "Standard Rus 2TC"
+      }
     },
     {
       "id": "armee-benie",

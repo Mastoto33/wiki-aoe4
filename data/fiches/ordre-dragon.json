@@ -270,7 +270,7 @@
       "nom": "Montée rapide à l'Âge III",
       "niveau": 1,
       "but": "chateau",
-      "objectif": "Atteindre vite les prélats, les reliques et le Palais du Burgrave.",
+      "objectif": "Chapelle d'Aix-la-Chapelle à 2:55, cavaliers dorés, Cathédrale de Regnitz vers 7:00 puis prélats sur les reliques.",
       "quand": "l'adversaire n'attaque pas fort au Féodal : c'est le plan le plus naturel de la civ.",
       "plan": [
         {
@@ -296,78 +296,109 @@
       "etapes": [
         {
           "age": 1,
-          "pop": 6,
+          "pop": 5,
           "vils": [
-            6,
+            5,
             0,
             0,
             0
           ],
-          "txt": "Villageois dorés sur les moutons, forum en continu (plus chers, mais ils récoltent plus vite)."
+          "txt": "5 villageois dorés sur les moutons."
         },
         {
           "age": 1,
-          "pop": 10,
+          "pop": 6,
           "vils": [
             5,
-            2,
-            3,
+            0,
+            1,
             0
           ],
-          "txt": "Or tôt."
+          "txt": "2 à l'or. Cerfs trouvés : 4-5 villageois dessus et Techniques de survie.",
+          "t": "≈ 0:25"
+        },
+        {
+          "age": 1,
+          "pop": 8,
+          "vils": [
+            6,
+            0,
+            2,
+            0
+          ],
+          "txt": "Nourriture jusqu'à 8.",
+          "t": "≈ 1:10"
         },
         {
           "age": 1,
           "pop": 12,
           "vils": [
-            6,
-            3,
-            3,
+            8,
+            2,
+            2,
             0
           ],
-          "txt": "Chapelle d'Aix-la-Chapelle.",
-          "t": "≈ 4:00",
+          "txt": "3 villageois construisent la Chapelle d'Aix-la-Chapelle près du bois.",
+          "t": "≈ 2:55",
           "cle": true
+        },
+        {
+          "age": 1,
+          "pop": 12,
+          "vils": [
+            4,
+            6,
+            2,
+            0
+          ],
+          "txt": "Ralliement nourriture.",
+          "t": "≈ 4:15"
         },
         {
           "age": 2,
           "pop": 16,
           "vils": [
+            8,
             6,
-            4,
-            5,
-            1
+            2,
+            0
           ],
-          "txt": "2-3 lanciers dorés pour tenir."
+          "txt": "Écurie et un cavalier doré. Ensuite 2 nourriture pour 1 or.",
+          "t": "≈ 4:25"
         },
         {
           "age": 2,
           "pop": 22,
           "vils": [
+            14,
+            0,
             8,
-            5,
-            7,
-            2
+            0
           ],
-          "txt": "Passage à l'Âge III.",
-          "t": "≈ 9:00",
+          "txt": "Cathédrale de Regnitz avec 6 villageois de la nourriture.",
+          "t": "≈ 6:55",
           "cle": true
         },
         {
           "age": 3,
-          "pop": 28,
+          "pop": 26,
           "vils": [
-            9,
+            12,
             6,
-            9,
-            2
+            8,
+            0
           ],
-          "txt": "Prélats sur les reliques, reliques dans avant-postes et tours, infanterie dorée."
+          "txt": "Prélats en masse pour les reliques et le soin, chevaliers et archers dorés, fermes autour de la chapelle."
         }
       ],
       "conseils": [
         "Chaque villageois perdu coûte cher : garde-les à l'abri."
-      ]
+      ],
+      "source": {
+        "url": "https://aoe4guides.com/builds/Osr0kBDqupiejJsGQcFy",
+        "auteur": "Valdemar1902",
+        "titre": "Fast Castle (2026)"
+      }
     },
     {
       "id": "hommes-armes-dores",
@@ -390,9 +421,9 @@
       "etapes": [
         {
           "age": 1,
-          "pop": 6,
+          "pop": 5,
           "vils": [
-            6,
+            5,
             0,
             0,
             0
@@ -449,10 +480,10 @@
     },
     {
       "id": "elite-complete",
-      "nom": "L'élite complète",
+      "nom": "Burgrave rapide (Vortix)",
       "niveau": 3,
-      "but": "tardif",
-      "objectif": "Une armée dorée complète et améliorée en fin de partie.",
+      "but": "chateau",
+      "objectif": "Chapelle d'Aix-la-Chapelle, Âge III vers 6:20 avec le Palais du Burgrave, lanciers et arbalétriers dorés.",
       "quand": "la partie s'installe et que tes reliques financent l'armée.",
       "plan": [
         {
@@ -471,39 +502,108 @@
       "detail": true,
       "etapes": [
         {
+          "age": 1,
+          "pop": 5,
+          "vils": [
+            5,
+            0,
+            0,
+            0
+          ],
+          "txt": "5 sur les moutons, puis sur les cerfs dès qu'ils sont trouvés."
+        },
+        {
+          "age": 1,
+          "pop": 6,
+          "vils": [
+            5,
+            0,
+            1,
+            0
+          ],
+          "txt": "3 à l'or avec camp de mineurs et maison. Techniques de survie après le moulin.",
+          "t": "≈ 0:25"
+        },
+        {
+          "age": 1,
+          "pop": 9,
+          "vils": [
+            6,
+            0,
+            3,
+            0
+          ],
+          "txt": "Ralliement moutons.",
+          "t": "≈ 1:30"
+        },
+        {
+          "age": 1,
+          "pop": 11,
+          "vils": [
+            5,
+            0,
+            3,
+            0
+          ],
+          "txt": "Chapelle d'Aix-la-Chapelle avec 3 cueilleurs. Avant-poste sur l'or. Bois jusqu'à 3.",
+          "t": "≈ 2:40",
+          "cle": true
+        },
+        {
           "age": 2,
-          "pop": 22,
+          "pop": 15,
           "vils": [
             8,
-            5,
-            7,
-            2
+            3,
+            4,
+            0
           ],
-          "txt": "Ouverture éco, reliques."
+          "txt": "Âge II : camp de bûcherons, maisons. Ralliement nourriture.",
+          "t": "≈ 4:15"
+        },
+        {
+          "age": 2,
+          "pop": 21,
+          "vils": [
+            5,
+            3,
+            5,
+            0
+          ],
+          "txt": "Palais du Burgrave avec 8 cueilleurs.",
+          "t": "≈ 6:20",
+          "cle": true
+        },
+        {
+          "age": 3,
+          "pop": 24,
+          "vils": [
+            12,
+            4,
+            8,
+            0
+          ],
+          "txt": "Monastère, 2 prélats. Lanciers dorés et leur amélioration de vétéran.",
+          "t": "≈ 7:20"
         },
         {
           "age": 3,
           "pop": 28,
           "vils": [
-            9,
-            6,
-            9,
-            2
-          ],
-          "txt": "Lansquenets et arbalétriers dorés, Guerriers inspirés, Zornhau."
-        },
-        {
-          "age": 4,
-          "pop": 36,
-          "vils": [
-            10,
-            7,
             12,
-            3
+            8,
+            8,
+            0
           ],
-          "txt": "Chevaliers dorés avec Destriers, escopettiers dorés, Palais de Souabe."
+          "txt": "Brouette, camp de tir, reliques dans l'avant-poste. Arbalétriers et lanciers dorés, puis hommes d'armes.",
+          "t": "≈ 9:00"
         }
-      ]
+      ],
+      "source": {
+        "url": "https://aoe4guides.com/builds/PjXOpx0TZPfmxV9zY546",
+        "auteur": "murtuk, d'après Vortix",
+        "titre": "Vortix's Fast Burgrave"
+      }
     }
   ]
 }

@@ -259,7 +259,7 @@
       "id": "chevaliers-feodal",
       "nom": "Chevaliers royaux au Féodal",
       "niveau": 1,
-      "objectif": "Passer vite à l'Âge II avec l'École de cavalerie et harceler l'éco adverse avec des chevaliers royaux en continu.",
+      "objectif": "École de cavalerie à 14 villageois, harcèlement en chevaliers royaux, puis Hall de guilde vers 13 min.",
       "detail": true,
       "etapes": [
         {
@@ -271,99 +271,154 @@
             0,
             0
           ],
-          "txt": "6 villageois sur les moutons. Éclaireur : ramène des moutons sous le forum. Forum : villageois en continu (ne s'arrête jamais)."
+          "txt": "6 sur les moutons. L'éclaireur ramène 2 moutons, puis cherche les villageois adverses exposés."
         },
         {
           "age": 1,
           "pop": 8,
           "vils": [
-            6,
-            2,
+            7,
+            0,
             0,
             0
           ],
-          "txt": "Villageois 7 : une maison, puis camp de bûcherons. Villageois 7-8 au bois."
+          "txt": "8e villageois : maison, camp de mineurs, puis or.",
+          "t": "≈ 0:35"
         },
         {
           "age": 1,
-          "pop": 11,
+          "pop": 10,
+          "vils": [
+            7,
+            0,
+            3,
+            0
+          ],
+          "txt": "9e et 10e à l'or (3 au total).",
+          "t": "≈ 1:05"
+        },
+        {
+          "age": 1,
+          "pop": 14,
+          "vils": [
+            11,
+            0,
+            3,
+            0
+          ],
+          "txt": "11 à 14 sur les moutons.",
+          "t": "≈ 2:10"
+        },
+        {
+          "age": 1,
+          "pop": 14,
           "vils": [
             6,
-            2,
+            0,
             3,
             0
           ],
-          "txt": "Villageois 9-11 : camp de mineurs sur l'or le plus proche."
-        },
-        {
-          "age": 1,
-          "pop": 13,
-          "vils": [
-            8,
-            2,
-            3,
-            0
-          ],
-          "txt": "Villageois 12-13 : moulin sur les baies (ou encore moutons s'il en reste). Une 2e maison avant d'être bloqué."
-        },
-        {
-          "age": 1,
-          "t": "≈ 3:00",
-          "pop": 13,
-          "vils": [
-            8,
-            2,
-            3,
-            0
-          ],
-          "txt": "Dès 400 N + 200 O : 2 bûcherons construisent l'École de cavalerie près du forum.",
+          "txt": "5 bergers construisent l'École de cavalerie (400 N, 200 O).",
+          "t": "≈ 2:15",
           "cle": true
         },
         {
           "age": 1,
-          "pop": 16,
+          "pop": 18,
           "vils": [
-            9,
+            10,
+            0,
             3,
-            4,
             0
           ],
-          "txt": "Pendant le passage : nouveaux villageois au bois et à l'or. Recherche Sylviculture/Scie si le bois manque."
+          "txt": "15 à 18 sur les moutons. L'éclaireur repère l'or adverse.",
+          "t": "≈ 3:35"
         },
         {
           "age": 2,
-          "t": "≈ 4:00",
-          "pop": 17,
+          "pop": 18,
           "vils": [
-            9,
-            4,
-            4,
-            0
-          ],
-          "txt": "Âge II : chevalier royal en continu depuis l'École. Forge construite tôt (mêlée gratuite à chaque âge)."
-        },
-        {
-          "age": 2,
-          "pop": 22,
-          "vils": [
-            11,
+            10,
+            0,
             5,
-            6,
             0
           ],
-          "txt": "Équilibre l'or : ≈ 6 sur l'or pour tenir la production de chevaliers. Maisons en avance."
+          "txt": "Âge II : chevaliers royaux en continu, direction l'or adverse.",
+          "t": "≈ 3:40",
+          "cle": true
         },
         {
           "age": 2,
-          "t": "≈ 6:00",
-          "pop": 26,
+          "pop": 20,
           "vils": [
-            13,
-            6,
-            7,
+            12,
+            3,
+            5,
             0
           ],
-          "txt": "4-5 chevaliers : va sur l'éco adverse (or, bois isolé). Charge, recule, recharge. Ensuite : 2e forum ou fermes selon les dégâts faits."
+          "txt": "Les bâtisseurs au bois. 8 bergers posent un moulin sur les cerfs.",
+          "t": "≈ 4:25"
+        },
+        {
+          "age": 2,
+          "pop": 20,
+          "vils": [
+            12,
+            3,
+            5,
+            0
+          ],
+          "txt": "Technos éco : Techniques de survie, Pioche spécialisée, Brouette, Double hache.",
+          "t": "≈ 4:30"
+        },
+        {
+          "age": 2,
+          "pop": 27,
+          "vils": [
+            12,
+            7,
+            8,
+            0
+          ],
+          "txt": "Écurie puis camp de tir : chevaliers et archers en continu.",
+          "t": "≈ 6:40"
+        },
+        {
+          "age": 2,
+          "pop": 39,
+          "vils": [
+            16,
+            7,
+            16,
+            0
+          ],
+          "txt": "Villageois or, or, nourriture… Une maison tous les 10.",
+          "t": "≈ 10:30"
+        },
+        {
+          "age": 2,
+          "pop": 42,
+          "vils": [
+            18,
+            4,
+            8,
+            0
+          ],
+          "txt": "12 mineurs construisent le Hall de guilde (Institut royal si ton armée de chevaliers est déjà grosse). Forge.",
+          "t": "≈ 13:10",
+          "cle": true
+        },
+        {
+          "age": 3,
+          "pop": 45,
+          "vils": [
+            26,
+            6,
+            13,
+            0
+          ],
+          "txt": "Âge III : améliore chevaliers et archers, technos de forge.",
+          "t": "≈ 13:50"
         }
       ],
       "conseils": [
@@ -372,13 +427,18 @@
         "Timings indicatifs pour un débutant/intermédiaire : l'important est de ne jamais couper le forum."
       ],
       "but": "agressif",
-      "quand": "tu veux ta valeur sûre : ça marche contre presque tout le monde, surtout les civs lentes à démarrer (Chinois, Delhi, Abbassides)."
+      "quand": "tu veux ta valeur sûre : ça marche contre presque tout le monde, surtout les civs lentes à démarrer (Chinois, Delhi, Abbassides).",
+      "source": {
+        "url": "https://aoe4guides.com/builds/vxATWKUMaqURCTW5ERJW",
+        "auteur": "MicroMindGG, d'après Swaggy Professor",
+        "titre": "French Knight Rush (Feudal Royal Knights)"
+      }
     },
     {
       "id": "deux-forums",
       "nom": "Deux forums derrière la pression",
       "niveau": 2,
-      "objectif": "Quelques chevaliers pour occuper l'adversaire pendant qu'un 2e forum fait grossir l'économie.",
+      "objectif": "2e forum vers 5:45 grâce aux villageois plus rapides, puis chevaliers royaux pour harceler pendant le boom.",
       "plan": [
         {
           "age": 2,
@@ -408,101 +468,148 @@
             0,
             0
           ],
-          "txt": "6 villageois sur les moutons, forum en continu."
+          "txt": "6 sur les moutons, 1 de plus en ralliement."
         },
         {
           "age": 1,
-          "pop": 9,
+          "pop": 8,
           "vils": [
-            6,
-            3,
+            7,
+            0,
             0,
             0
           ],
-          "txt": "Bois."
+          "txt": "Le suivant : maison et camp de mineurs. Ralliement or jusqu'à 4.",
+          "t": "≈ 0:35"
+        },
+        {
+          "age": 1,
+          "pop": 11,
+          "vils": [
+            7,
+            0,
+            4,
+            0
+          ],
+          "txt": "Ralliement moutons jusqu'au passage.",
+          "t": "≈ 1:30"
         },
         {
           "age": 1,
           "pop": 13,
           "vils": [
-            8,
-            3,
-            2,
+            9,
+            0,
+            0,
             0
           ],
-          "txt": "Baies, or."
+          "txt": "À 200 d'or, les mineurs posent un camp de bûcherons et passent au bois.",
+          "t": "≈ 2:05"
         },
         {
           "age": 1,
-          "pop": 15,
+          "pop": 14,
           "vils": [
-            8,
             4,
-            3,
+            4,
+            0,
             0
           ],
-          "txt": "École de cavalerie.",
-          "t": "≈ 3:15",
+          "txt": "2 bergers construisent l'École de cavalerie (en avant, place pour un donjon) ; 4 autres vont à la pierre.",
+          "t": "≈ 2:30",
           "cle": true
         },
         {
-          "age": 2,
-          "pop": 18,
+          "age": 1,
+          "pop": 17,
           "vils": [
-            9,
-            5,
             4,
-            0
-          ],
-          "txt": "3-4 chevaliers royaux en harcèlement."
-        },
-        {
-          "age": 2,
-          "pop": 20,
-          "vils": [
-            9,
             7,
-            4,
-            0
+            0,
+            4
           ],
-          "txt": "2e forum dès 400 bois et 300 pierre (récoltés tôt ou en partie avec les technos)."
+          "txt": "Ralliement pierre jusqu'à 7.",
+          "t": "≈ 3:15"
+        },
+        {
+          "age": 1,
+          "pop": 21,
+          "vils": [
+            5,
+            7,
+            0,
+            7
+          ],
+          "txt": "Pendant le passage : 400 bois et 300 pierre, les 7 tailleurs et 1 bûcheron partent poser le 2e forum.",
+          "t": "≈ 4:30"
         },
         {
           "age": 2,
-          "pop": 28,
+          "pop": 23,
           "vils": [
-            13,
+            10,
+            5,
+            0,
+            0
+          ],
+          "txt": "Âge II. Écurie à côté de l'école.",
+          "t": "≈ 5:25"
+        },
+        {
+          "age": 2,
+          "pop": 24,
+          "vils": [
+            11,
+            5,
             8,
-            6,
             0
           ],
-          "txt": "Technos éco (-35 %) dès qu'elles sont dispo, fermes."
-        },
-        {
-          "age": 2,
-          "pop": 34,
-          "vils": [
-            15,
-            9,
-            9,
-            1
-          ],
-          "txt": "Hall de guilde ou Chambre de commerce.",
-          "t": "≈ 10:00",
+          "txt": "2e forum fini : les 8 bâtisseurs à l'or. Au moins 10 sur la nourriture.",
+          "t": "≈ 5:45",
           "cle": true
         },
         {
-          "age": 3,
-          "pop": 42,
+          "age": 2,
+          "pop": 29,
           "vils": [
-            17,
-            11,
-            12,
-            2
+            16,
+            5,
+            8,
+            0
           ],
-          "txt": "Donjon avancé avec écurie et camp de tir dans son influence, arbalétriers contre les blindés."
+          "txt": "Chevaliers royaux en continu, forge, maisons.",
+          "t": "≈ 6:20"
+        },
+        {
+          "age": 2,
+          "pop": 37,
+          "vils": [
+            24,
+            5,
+            8,
+            0
+          ],
+          "txt": "Moulin sur les cerfs quand les moutons s'épuisent. Harcèlement en chevaliers, Sous-maille de fer.",
+          "t": "≈ 7:30"
+        },
+        {
+          "age": 2,
+          "pop": 41,
+          "vils": [
+            28,
+            5,
+            8,
+            0
+          ],
+          "txt": "Ralliement or, Pioche spécialisée et Brouette, prépare l'Âge III.",
+          "t": "≈ 8:05"
         }
-      ]
+      ],
+      "source": {
+        "url": "https://aoe4guides.com/builds/CPwvVGI3cmJaLs1PPtTR",
+        "auteur": "Moeshken, d'après Beastyqt",
+        "titre": "French 2TC Boom (Masterclass III, juillet 2026)"
+      }
     },
     {
       "id": "commerce",

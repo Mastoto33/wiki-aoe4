@@ -504,10 +504,10 @@
     },
     {
       "id": "chameaux-siege",
-      "nom": "Chameaux et siège",
+      "nom": "Château rapide (Renforts)",
       "niveau": 3,
-      "but": "tardif",
-      "objectif": "Atteindre les derniers paliers de l'Âge d'or.",
+      "but": "chateau",
+      "objectif": "Aile militaire Renforts pour les pillards du désert, puis Âge III vers 6:20 avec l'aile Croissance, derviches sur les reliques et archers-lanciers à chameau.",
       "quand": "la partie s'allonge et que ta base est compacte.",
       "plan": [
         {
@@ -526,63 +526,147 @@
       "detail": true,
       "etapes": [
         {
-          "age": 2,
-          "pop": 28,
+          "age": 1,
+          "pop": 6,
           "vils": [
-            13,
-            8,
             6,
-            1
+            0,
+            0,
+            0
           ],
-          "txt": "Ouverture éco (Aile Économie), 20 bâtiments dans la zone."
+          "txt": "6 sur les baies, 2 posent le moulin."
         },
         {
-          "age": 2,
-          "pop": 32,
+          "age": 1,
+          "pop": 7,
           "vils": [
-            14,
-            9,
-            8,
-            1
+            7,
+            0,
+            0,
+            0
           ],
-          "txt": "Aile vers l'Âge III.",
-          "t": "≈ 9:00",
+          "txt": "Le suivant construit une maison entre le moulin et le forum.",
+          "t": "≈ 0:20"
+        },
+        {
+          "age": 1,
+          "pop": 11,
+          "vils": [
+            7,
+            0,
+            4,
+            0
+          ],
+          "txt": "4 à l'or : camp de mineurs et Maison de la sagesse près de l'or.",
+          "t": "≈ 0:40"
+        },
+        {
+          "age": 1,
+          "pop": 12,
+          "vils": [
+            8,
+            0,
+            4,
+            0
+          ],
+          "txt": "Âge II avec l'aile Renforts (pillards du désert pour raider ou contrer la cavalerie).",
+          "t": "≈ 2:15",
           "cle": true
         },
         {
-          "age": 3,
-          "pop": 38,
+          "age": 1,
+          "pop": 13,
           "vils": [
-            15,
-            10,
-            11,
-            2
+            4,
+            5,
+            4,
+            0
           ],
-          "txt": "Mamelouks du sultan (+25 % de dégâts après une élimination), manjaniqs."
+          "txt": "5 villageois prennent 150 bois, puis 50 de pierre.",
+          "t": "≈ 2:20"
         },
         {
-          "age": 3,
-          "pop": 44,
+          "age": 1,
+          "pop": 15,
           "vils": [
-            16,
-            11,
-            13,
-            3
-          ],
-          "txt": "Chameaux en ligne, infanterie devant."
-        },
-        {
-          "age": 4,
-          "pop": 55,
-          "vils": [
-            18,
-            14,
-            16,
+            6,
+            0,
+            4,
             5
           ],
-          "txt": "50 puis 75 bâtiments, tours du Sultan, Soutien de l'infanterie (+3 d'armure aux chameaux proches)."
+          "txt": "Avant-poste sur l'or, amélioré dès 50 de pierre. Maison.",
+          "t": "≈ 3:00"
+        },
+        {
+          "age": 2,
+          "pop": 18,
+          "vils": [
+            13,
+            0,
+            5,
+            0
+          ],
+          "txt": "Ralliement nourriture jusqu'à l'Âge III.",
+          "t": "≈ 4:15"
+        },
+        {
+          "age": 2,
+          "pop": 25,
+          "vils": [
+            8,
+            12,
+            5,
+            0
+          ],
+          "txt": "Âge III avec l'aile Croissance. Ralliement or jusqu'à 12.",
+          "t": "≈ 6:20",
+          "cle": true
+        },
+        {
+          "age": 2,
+          "pop": 29,
+          "vils": [
+            8,
+            12,
+            9,
+            0
+          ],
+          "txt": "Double hache, Brouette, écurie.",
+          "t": "≈ 8:00"
+        },
+        {
+          "age": 3,
+          "pop": 31,
+          "vils": [
+            8,
+            12,
+            11,
+            0
+          ],
+          "txt": "Mosquée, 3 derviches sur les reliques, Horticulture.",
+          "t": "≈ 8:25"
+        },
+        {
+          "age": 3,
+          "pop": 45,
+          "vils": [
+            17,
+            16,
+            12,
+            0
+          ],
+          "txt": "2e écurie, forge, 3 camps de tir (5 bûcherons par camp). Archers et lanciers à chameau en continu.",
+          "t": "≈ 11:00"
         }
-      ]
+      ],
+      "conseils": [
+        "Marche contre toutes les civs sauf Delhi et Anglais à haut niveau."
+      ],
+      "source": {
+        "url": "https://aoe4guides.com/builds/zhLqmRvLHXcdL4pegLmW",
+        "auteur": "Valdemar1902",
+        "titre": "Fast Castle Ayyubids Guide"
+      }
     }
   ]
 }

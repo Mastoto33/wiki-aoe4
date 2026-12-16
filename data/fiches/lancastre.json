@@ -274,10 +274,10 @@
   "bo": [
     {
       "id": "manoirs",
-      "nom": "Manoirs et montée économique",
+      "nom": "2 forums et manoir (Swaggy)",
       "niveau": 1,
       "but": "eco",
-      "objectif": "Poser les manoirs vite pour libérer des villageois.",
+      "objectif": "Château de Lancastre sur l'or et le bois, un manoir sur l'or et les moutons, puis 2e forum sur la pierre et Âge III vers 8:30.",
       "quand": "la carte est fermée ou l'adversaire joue lentement : c'est le plan de base de la civ.",
       "plan": [
         {
@@ -311,84 +311,113 @@
             0,
             0
           ],
-          "txt": "Moutons (récolte +20 %)."
+          "txt": "6 sur les moutons les plus proches, l'éclaireur en ramène."
         },
         {
           "age": 1,
-          "pop": 10,
+          "pop": 9,
           "vils": [
             6,
+            0,
+            3,
+            0
+          ],
+          "txt": "3 suivants à l'or : camp de mineurs et maison."
+        },
+        {
+          "age": 1,
+          "pop": 14,
+          "vils": [
+            11,
+            0,
+            3,
+            0
+          ],
+          "txt": "Ralliement moutons. À 400 N et 200 O, passage."
+        },
+        {
+          "age": 1,
+          "pop": 14,
+          "vils": [
+            3,
             4,
             0,
-            0
+            4
           ],
-          "txt": "Bois."
-        },
-        {
-          "age": 1,
-          "pop": 15,
-          "vils": [
-            8,
-            4,
-            3,
-            0
-          ],
-          "txt": "Or pour le passage."
-        },
-        {
-          "age": 1,
-          "pop": 16,
-          "vils": [
-            8,
-            5,
-            3,
-            0
-          ],
-          "txt": "Château de Lancastre.",
-          "t": "≈ 4:00",
+          "txt": "Les 3 mineurs construisent le Château de Lancastre (couvre l'or et le bois). 4 bergers à la pierre, 3 restent, le reste pose le camp de bûcherons.",
           "cle": true
         },
         {
           "age": 2,
-          "pop": 20,
+          "pop": 18,
           "vils": [
-            9,
-            6,
             3,
-            2
+            8,
+            0,
+            4
           ],
-          "txt": "Manoirs un par un avec bois et pierre."
+          "txt": "Les bâtisseurs construisent un manoir sur l'or et les moutons.",
+          "cle": true
         },
         {
           "age": 2,
-          "pop": 26,
+          "pop": 21,
           "vils": [
-            11,
-            7,
-            4,
-            3
+            3,
+            14,
+            0,
+            4
           ],
-          "txt": "Yeomen et lanciers pour tenir."
+          "txt": "Bois jusqu'à 8 près du manoir, pierre jusqu'à 800."
+        },
+        {
+          "age": 2,
+          "pop": 24,
+          "vils": [
+            3,
+            4,
+            8,
+            0
+          ],
+          "txt": "9 villageois construisent le 2e forum, puis 8 vont à l'or. Ralliement moutons.",
+          "cle": true
+        },
+        {
+          "age": 2,
+          "pop": 28,
+          "vils": [
+            14,
+            6,
+            8,
+            0
+          ],
+          "txt": "Âge III avec la Tour blanche, ou reste au Féodal : 2e manoir, caserne et camp de tir."
         },
         {
           "age": 3,
-          "pop": 36,
+          "pop": 30,
           "vils": [
-            14,
-            9,
+            16,
+            6,
             8,
-            3
+            0
           ],
-          "txt": "King's College, 2e forum (4 moutons de plus), technos de manoirs."
+          "txt": "Âge III avec 2 forums et un manoir. Écurie et caserne.",
+          "t": "≈ 8:30"
         }
-      ]
+      ],
+      "source": {
+        "url": "https://aoe4guides.com/builds/rXGNCeikXFWoOQtpWThQ",
+        "auteur": "JampiX, d'après Swaggy Professor",
+        "titre": "Lancaster 2 TC boom"
+      }
     },
     {
       "id": "pression-yeomen",
-      "nom": "Pression de yeomen à l'Âge II",
+      "nom": "Timing 1 manoir et seigneurs",
       "niveau": 2,
       "but": "agressif",
-      "objectif": "Harceler avec des archers rapides pendant que les manoirs tournent.",
+      "objectif": "Abbaye des rois à 1:55, un manoir sur le bois, seigneurs de Lancastre et hobelars, plongée vers 8:00.",
       "quand": "l'adversaire joue de l'infanterie légère ou tarde à se défendre.",
       "plan": [
         {
@@ -411,66 +440,136 @@
             0,
             0
           ],
-          "txt": "Moutons."
+          "txt": "6 sur les moutons."
+        },
+        {
+          "age": 1,
+          "pop": 7,
+          "vils": [
+            6,
+            0,
+            1,
+            0
+          ],
+          "txt": "3 à l'or avec un camp de mineurs.",
+          "t": "≈ 0:20"
+        },
+        {
+          "age": 1,
+          "pop": 10,
+          "vils": [
+            7,
+            0,
+            3,
+            0
+          ],
+          "txt": "Ralliement nourriture jusqu'au passage.",
+          "t": "≈ 1:20"
+        },
+        {
+          "age": 1,
+          "pop": 11,
+          "vils": [
+            8,
+            0,
+            0,
+            0
+          ],
+          "txt": "Les 3 mineurs construisent l'Abbaye des rois.",
+          "t": "≈ 1:55",
+          "cle": true
+        },
+        {
+          "age": 1,
+          "pop": 12,
+          "vils": [
+            4,
+            2,
+            0,
+            3
+          ],
+          "txt": "3 à la pierre, ralliement bois sur les arbres isolés.",
+          "t": "≈ 2:00"
         },
         {
           "age": 1,
           "pop": 15,
           "vils": [
-            8,
             4,
+            8,
+            0,
+            0
+          ],
+          "txt": "À 100 de pierre au total, les tailleurs quittent la pierre.",
+          "t": "≈ 3:20"
+        },
+        {
+          "age": 2,
+          "pop": 15,
+          "vils": [
+            4,
+            8,
             3,
             0
           ],
-          "txt": "Bois, or."
+          "txt": "Manoir sur le bois avec 2 villageois.",
+          "t": "≈ 3:55",
+          "cle": true
         },
         {
-          "age": 1,
+          "age": 2,
           "pop": 16,
           "vils": [
+            5,
             8,
-            4,
-            4,
+            3,
             0
           ],
-          "txt": "Abbaye des rois : seigneur de Lancastre gratuit.",
-          "t": "≈ 3:45",
-          "cle": true
+          "txt": "Écurie, seigneurs de Lancastre jusqu'à 4.",
+          "t": "≈ 4:20"
         },
         {
           "age": 2,
           "pop": 20,
           "vils": [
-            9,
-            5,
-            5,
-            0
-          ],
-          "txt": "Yeomen et lanciers."
-        },
-        {
-          "age": 2,
-          "pop": 26,
-          "vils": [
             11,
             6,
-            7,
+            3,
             0
           ],
-          "txt": "Rassembler les nobles (5 demi-lanciers), hobelars sur les tireurs adverses."
+          "txt": "2e écurie ou autre production. Forge avant 8 min.",
+          "t": "≈ 5:00"
         },
         {
           "age": 2,
-          "pop": 30,
+          "pop": 29,
           "vils": [
-            12,
-            7,
+            15,
             8,
-            1
+            6,
+            0
           ],
-          "txt": "Manoirs à l'arrière."
+          "txt": "Sous-maille de fer, puis plongée avec hobelars, seigneurs, lanciers et archers.",
+          "t": "≈ 8:00",
+          "cle": true
+        },
+        {
+          "age": 2,
+          "pop": 32,
+          "vils": [
+            15,
+            9,
+            8,
+            0
+          ],
+          "txt": "Après les dégâts, soin à l'Abbaye des rois, puis 2e plongée vers l'Âge III."
         }
-      ]
+      ],
+      "source": {
+        "url": "https://aoe4guides.com/builds/Eo8W4KQJxYpLph1M1Ygx",
+        "auteur": "Valdemar1902",
+        "titre": "1 Manor Lords Timing (2026)"
+      }
     },
     {
       "id": "donjons-gardes",

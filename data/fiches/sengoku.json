@@ -436,10 +436,10 @@
     },
     {
       "id": "oda",
-      "nom": "Oda : tireurs et poudre",
+      "nom": "3 yatai puis pression yumi (Oda)",
       "niveau": 2,
       "but": "eco",
-      "objectif": "Ashigaru à yumi tôt, puis tanegashima et ozutsu.",
+      "objectif": "Ouverture 3 yatai avec l'or acheté au matsuri, domaine Oda à l'Âge II, puis 2-3 camps de tir d'ashigaru à yumi.",
       "quand": "tu ne sais pas encore quoi jouer : c'est le clan le plus polyvalent.",
       "plan": [
         {
@@ -461,78 +461,148 @@
           "age": 1,
           "pop": 6,
           "vils": [
-            6,
             0,
-            0,
+            2,
+            4,
             0
           ],
-          "txt": "Moutons."
+          "txt": "2 au bois, 4 à l'or (1 répare le matsuri sur l'or)."
+        },
+        {
+          "age": 1,
+          "pop": 7,
+          "vils": [
+            1,
+            2,
+            4,
+            0
+          ],
+          "txt": "À 130 d'or, achète du bois au matsuri : 1er yatai vers le sanglier.",
+          "t": "≈ 0:40"
+        },
+        {
+          "age": 1,
+          "pop": 9,
+          "vils": [
+            2,
+            2,
+            4,
+            0
+          ],
+          "txt": "Une maison de ferme sur les baies.",
+          "t": "≈ 1:00"
+        },
+        {
+          "age": 1,
+          "pop": 10,
+          "vils": [
+            4,
+            2,
+            4,
+            0
+          ],
+          "txt": "2e yatai vers les cerfs.",
+          "t": "≈ 1:35"
         },
         {
           "age": 1,
           "pop": 15,
           "vils": [
-            8,
             5,
             2,
+            4,
             0
           ],
-          "txt": "Bois, or, camp de tir."
+          "txt": "4 bergers construisent le Bourg de Kōka (ou le Ryokan). 3e yatai.",
+          "t": "≈ 3:20",
+          "cle": true
         },
         {
           "age": 1,
-          "pop": 16,
+          "pop": 17,
           "vils": [
-            8,
-            5,
-            3,
+            2,
+            6,
+            4,
             0
           ],
-          "txt": "Passage à l'Âge II.",
-          "t": "≈ 4:00",
+          "txt": "5 bergers au bois avec un camp. Ralliement bois jusqu'à 16. Towara.",
+          "t": "≈ 3:50"
+        },
+        {
+          "age": 2,
+          "pop": 20,
+          "vils": [
+            5,
+            10,
+            4,
+            0
+          ],
+          "txt": "Âge II : domaine Oda tout de suite, Double hache.",
+          "t": "≈ 4:55",
           "cle": true
         },
         {
           "age": 2,
           "pop": 22,
           "vils": [
-            10,
-            7,
+            6,
+            11,
             4,
             0
           ],
-          "txt": "Domaine Oda, Higoyumi."
+          "txt": "Caserne contre la cavalerie, sinon camp de tir. Daimyo pour raider, 2 camps de tir.",
+          "t": "≈ 5:30"
         },
         {
           "age": 2,
-          "pop": 30,
+          "pop": 24,
           "vils": [
-            12,
-            8,
-            6,
+            4,
+            13,
+            4,
             0
           ],
-          "txt": "Ashigaru à yumi en nombre, lanciers devant."
+          "txt": "Ashigaru à yumi en continu.",
+          "t": "≈ 6:10"
         },
         {
-          "age": 3,
-          "pop": 38,
+          "age": 2,
+          "pop": 26,
           "vils": [
-            14,
-            9,
-            9,
-            1
+            6,
+            16,
+            3,
+            0
           ],
-          "txt": "Ashigaru à tanegashima avec Tate tanegashima, ozutsu précoce."
+          "txt": "Forge : Higoyumi puis Flèches en acier.",
+          "t": "≈ 7:00"
+        },
+        {
+          "age": 2,
+          "pop": 31,
+          "vils": [
+            8,
+            16,
+            4,
+            0
+          ],
+          "txt": "3e camp de tir, domaine Takeda à 125 de pierre, Sous-maille de fer.",
+          "t": "≈ 8:30"
         }
-      ]
+      ],
+      "source": {
+        "url": "https://aoe4guides.com/builds/TP8Oqm5WWuqttETy57Ve",
+        "auteur": "skiv, d'après VortiX",
+        "titre": "3 Yatai Opener into Feudal Aggression"
+      }
     },
     {
       "id": "takeda",
-      "nom": "Takeda : cavalerie et contrôle de carte",
+      "nom": "Daimyo rapide Takeda",
       "niveau": 3,
       "but": "agressif",
-      "objectif": "Protéger tes yatai et raider l'adversaire.",
+      "objectif": "Matsuri sur le bois, 3 yatai sur la chasse, Bourg de Kōka vers 3:50, puis 2 écuries et domaine Takeda pour raider.",
       "quand": "l'adversaire est mobile ou joue de la cavalerie précoce.",
       "plan": [
         {
@@ -555,71 +625,140 @@
           "age": 1,
           "pop": 6,
           "vils": [
-            6,
             0,
+            6,
             0,
             0
           ],
-          "txt": "Moutons."
+          "txt": "6 au bois avec un matsuri comme dépôt."
+        },
+        {
+          "age": 1,
+          "pop": 7,
+          "vils": [
+            1,
+            6,
+            0,
+            0
+          ],
+          "txt": "1 construit une maison de ferme sur les baies (Towara tout de suite).",
+          "t": "≈ 0:20"
+        },
+        {
+          "age": 1,
+          "pop": 8,
+          "vils": [
+            2,
+            6,
+            0,
+            0
+          ],
+          "txt": "3 de plus aux baies.",
+          "t": "≈ 0:40"
+        },
+        {
+          "age": 1,
+          "pop": 9,
+          "vils": [
+            3,
+            6,
+            0,
+            0
+          ],
+          "txt": "1er yatai, vers le sanglier.",
+          "t": "≈ 1:10"
+        },
+        {
+          "age": 1,
+          "pop": 11,
+          "vils": [
+            5,
+            6,
+            0,
+            0
+          ],
+          "txt": "Ralliement moutons. 2e yatai vers les cerfs.",
+          "t": "≈ 1:55"
+        },
+        {
+          "age": 1,
+          "pop": 12,
+          "vils": [
+            6,
+            6,
+            0,
+            0
+          ],
+          "txt": "3e yatai dans la base, entre moutons et baies.",
+          "t": "≈ 2:20"
         },
         {
           "age": 1,
           "pop": 14,
           "vils": [
             8,
-            3,
-            3,
+            0,
+            6,
             0
           ],
-          "txt": "Écurie tôt."
+          "txt": "À 100 bois, les 6 bûcherons passent à l'or.",
+          "t": "≈ 2:50"
         },
         {
           "age": 1,
-          "pop": 16,
+          "pop": 12,
           "vils": [
-            8,
             4,
-            4,
+            2,
+            6,
             0
           ],
-          "txt": "Passage à l'Âge II.",
-          "t": "≈ 3:45",
+          "txt": "Passage avec le Bourg de Kōka (5 bergers).",
+          "t": "≈ 3:50",
           "cle": true
         },
         {
-          "age": 2,
-          "pop": 20,
+          "age": 1,
+          "pop": 21,
           "vils": [
-            9,
-            5,
-            5,
+            4,
+            6,
+            6,
             0
           ],
-          "txt": "Domaine Takeda, Dressage des chevaux."
+          "txt": "Ralliement bois. Achète 2 fois 100 bois avec le surplus d'or.",
+          "t": "≈ 5:10"
+        },
+        {
+          "age": 2,
+          "pop": 22,
+          "vils": [
+            7,
+            7,
+            6,
+            0
+          ],
+          "txt": "2 écuries, domaine Takeda, Dressage des chevaux.",
+          "t": "≈ 5:20",
+          "cle": true
         },
         {
           "age": 2,
           "pop": 26,
           "vils": [
-            10,
-            6,
+            9,
+            8,
             7,
             0
           ],
-          "txt": "Cavalerie à yari sur les villageois et les tireurs, Ryokan pour soigner entre deux raids."
-        },
-        {
-          "age": 3,
-          "pop": 34,
-          "vils": [
-            12,
-            7,
-            10,
-            1
-          ],
-          "txt": "Samouraïs montés avec Ōdachi, daimyo en tête."
+          "txt": "Daimyo, ashigaru à yumi si besoin. Raids constants, puis Âge III et lanciers."
         }
-      ]
+      ],
+      "source": {
+        "url": "https://aoe4guides.com/builds/1RhBij4kaJESj1anpCIC",
+        "auteur": "Valdemar1902",
+        "titre": "Sengoku Fast Daimyo (2026)"
+      }
     }
   ]
 }
