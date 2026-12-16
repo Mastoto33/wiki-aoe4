@@ -56,6 +56,7 @@ function pickCiv(e) {
   return (e.ic && (mine.map(s => e.ic.find(x => x[0] === s)).find(Boolean) || e.ic[0])) || null;
 }
 function hitUrl(e) {
+  if (e.k === 'bo' && e.c?.[0] && e.sc?.startsWith('bo-')) return buildUrl(e.c[0], e.sc.slice(3));
   if (e.u) return e.u;
   const p = pickCiv(e); const T = { unite: 'unites', batiment: 'batiments', techno: 'technos' }[e.k];
   return eUrl(T, p[2], p[0]);
@@ -88,7 +89,7 @@ async function runQuery(raw) {
   const words = q.split(/[\s'’-]+/).filter(Boolean);
   return all.map(e => [searchScore(e, q, words), e]).filter(x => x[0] > 0).sort((a, b) => b[0] - a[0]).map(x => x[1]);
 }
-const hitRow = (e, on) => `<a href="${esc(hitUrl(e))}"${e.sc ? ` data-scroll="${esc(e.sc)}"` : ''} class="hit ${on ? 'on' : ''}">${hitIcon(e)}<span class="ht"><b>${esc(e.n)}</b><small>${esc((e.s || '').slice(0, 110))}</small></span><em class="hk">${KIND[e.k]}</em></a>`;
+const hitRow = (e, on) => `<a href="${esc(hitUrl(e))}"${e.sc && e.k !== 'bo' ? ` data-scroll="${esc(e.sc)}"` : ''} class="hit ${on ? 'on' : ''}">${hitIcon(e)}<span class="ht"><b>${esc(e.n)}</b><small>${esc((e.s || '').slice(0, 110))}</small></span><em class="hk">${KIND[e.k]}</em></a>`;
 function setupSearch() {
   $$('[data-search]').forEach(box => {
     const input = $('input', box);
@@ -116,7 +117,7 @@ function setupSearch() {
       else if (e.key === 'ArrowUp') { idx = Math.max(idx - 1, 0); draw(); e.preventDefault(); }
       else if (e.key === 'Enter' && input.value.trim()) {
         const h = hits[idx];
-        if (h) { if (h.sc) sessionStorage.setItem('codex.scroll', h.sc); location.hash = hitUrl(h); }
+        if (h) { if (h.sc && h.k !== 'bo') sessionStorage.setItem('codex.scroll', h.sc); location.hash = hitUrl(h); }
         else location.hash = '#/recherche/' + encodeURIComponent(input.value.trim());
         input.value = ''; close(); input.blur();
       }

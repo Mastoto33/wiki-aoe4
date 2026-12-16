@@ -202,13 +202,14 @@ function viewCivLight(c, db) {
 
 const lvl = n => `<span class="pill">${['', 'Débutant', 'Intermédiaire', 'Avancé'][n]}</span>`;
 function boCard(c, b) {
-  return `<a class="card bocard" href="#/bo/${c.slug}" data-scroll="bo-${b.id}">
+  return `<a class="card bocard" href="${buildUrl(c.slug, b.id)}">
     <div style="display:flex;gap:6px;align-items:center;flex-wrap:wrap">${butTag(b)}${lvl(b.niveau)}${b.detail ? '<span class="pill acc">Pas à pas</span>' : ''}${boFresh(b)}</div>
     <h3>${esc(b.nom)}</h3><p>${esc(b.objectif)}</p>
     ${b.quand ? `<p class="quand"><b>À jouer si</b> ${esc(b.quand)}</p>` : ''}</a>`;
 }
-function boDetail(c, b, head = true) {
+function boDetail(c, b, head = true, direct = false) {
   let html = !head ? '' : `<div class="sec-title" id="bo-${b.id}"><h2>${esc(b.nom)}</h2>${butTag(b)}</div><p class="muted" style="margin:-4px 0 6px">${esc(b.objectif)}</p>${b.quand ? `<p class="quand" style="margin:0 0 12px"><b>À jouer si</b> ${esc(b.quand)}</p>` : ''}`;
+  html += `<div class="bo-mode-links">${!direct ? `<a class="btn sm" href="${buildUrl(c.slug, b.id)}">${icon('bo')}Ouvrir ce build</a>` : ''}${canTrainBuild(b) ? `<a class="btn primary" href="${buildUrl(c.slug, b.id, true)}">${icon('play')}Mode entraînement</a>` : ''}</div>`;
   /* ce que le dernier patch change pour ce build (data : notesPatch) */
   if (b.notesPatch?.notes?.length) html += `<div class="callout bopatch"><b>Ce qui change au patch ${esc(b.notesPatch.patch)}</b><ul>${b.notesPatch.notes.map(x => `<li>${esc(x)}</li>`).join('')}</ul></div>`;
   if (b.detail) {
@@ -228,7 +229,7 @@ function boDetail(c, b, head = true) {
 }
 
 const BUTD = { agressif: "Frapper l'éco adverse dès l'Âge II", eco: "Grossir plus vite que l'adversaire", chateau: "Sauter le Féodal et arriver fort à l'Âge III", defense: 'Encaisser la pression, puis contre-attaquer', tardif: "Tenir jusqu'à l'Âge IV et gagner sur la durée" };
-async function viewBO(x, y) {
+async function viewBO(x, y, id, mode) {
   const withF = D.civs.filter(c => c.fiche);
   await Promise.all(withF.map(c => fiche(c.slug)));
   const mine = store.get('maCiv');
@@ -249,16 +250,23 @@ async function viewBO(x, y) {
   }
   await dbCiv(civ.slug);
   const f = D.fiches[civ.slug];
-  const list = f.bo.filter(b => !but || b.but === but);
+  const selected = y === 'build' ? f.bo.find(b => b.id === id) : null;
+  if (y === 'build' && !selected) return `<h1>Build introuvable</h1><p>Ce build n'existe pas dans la fiche de ${esc(civ.nom)}.</p><a class="btn" href="#/bo/${civ.slug}">Tous ses builds</a>`;
+  if (selected && mode === 'entrainement') {
+    if (canTrainBuild(selected)) return viewBuildTraining(civ, selected);
+    return `<h1>Mode entraînement indisponible</h1><p>Ce build ne contient pas d'étapes détaillées.</p><a class="btn" href="${buildUrl(civ.slug, selected.id)}">Voir le build</a>`;
+  }
+  const list = selected ? [selected] : f.bo.filter(b => !but || b.but === but);
   const has = new Set(f.bo.map(b => b.but));
   const others = withF.filter(c => c.slug !== civ.slug);
   return `<div class="dbhead" style="background-image:url(${cover(civ.slug)})"><div class="dbh-in">${badge(civ, 'lg')}<div><div class="k">Build orders</div><h1>${esc(civ.nom)}</h1><span>${f.bo.length} builds · ${esc(civ.retenir || civ.style)}</span></div>
     <a class="btn sm" href="#/civ/${civ.slug}">Fiche complète →</a></div></div>
   <div class="buts mini">${Object.entries(BUTS).filter(([k]) => has.has(k)).map(([k, [l, i]]) => `<a class="butc but-${k} ${but === k ? 'on' : ''}" href="#/bo/${civ.slug}${but === k ? '' : '/' + k}">${icon(i)}<b>${l}</b><span>${f.bo.filter(b => b.but === k).length} build${f.bo.filter(b => b.but === k).length > 1 ? 's' : ''}</span></a>`).join('')}</div>
+  ${selected ? `<a class="btn sm bo-all-link" href="#/bo/${civ.slug}">${icon('back')}Tous les builds de cette civ</a>` : ''}
   <div class="bolist">${list.map((b, i) => `<details class="boacc" ${i === 0 ? 'open' : ''} id="bo-${b.id}"><summary>
       <div class="bs-l">${butTag(b)}${lvl(b.niveau)}${b.detail ? '<span class="pill acc">Pas à pas</span>' : ''}${boFresh(b)}</div>
       <h3>${esc(b.nom)}</h3><p>${esc(b.objectif)}</p>${b.quand ? `<p class="quand"><b>À jouer si</b> ${esc(b.quand)}</p>` : ''}<span class="chev">${icon('down')}</span></summary>
-      <div class="boin">${boDetail(civ, b, false)}</div></details>`).join('')}</div>
+      <div class="boin">${boDetail(civ, b, false, !!selected)}</div></details>`).join('')}</div>
   <div class="sec-title"><h2>Autre civ</h2></div>
   <div class="dbcivs">${others.map(c => `<a href="#/bo/${c.slug}"><img src="img/flags/${c.slug}.png" alt="" loading="lazy">${esc(nomCourt(c))}</a>`).join('')}</div>
   <div class="callout" style="margin-top:22px">Les étapes sont tirées de ton wiki et des ouvertures standard. Les timings sont indicatifs (débutant, intermédiaire) : l'important, c'est de ne jamais couper la production de villageois.</div>`;
@@ -311,7 +319,7 @@ function viewMatchups(me, them) {
     <div class="muboth">
       ${tf ? `<div class="card"><h3>${icon('target')}Leurs failles à exploiter</h3><ul class="mul ok">${li(tf.faiblesses.slice(0, 3))}</ul></div>` : ''}
       ${tf ? `<div class="card"><h3>${icon('helmet')}Leurs unités clés</h3><ul class="mul">${tf.unites.slice(0, 4).map(u => `<li class="uli">${ficheIcon(them, u, 'unites')}<div><b>${esc(u.nom)}</b><span>${esc(u.role)}</span></div></li>`).join('')}</ul></div>` : ''}
-      ${bo ? `<a class="card mubo" href="#/bo/${me}" data-scroll="bo-${bo.id}"><h3>${icon('bo')}Ton build conseillé</h3><b>${esc(bo.nom)}</b><p>${esc(bo.objectif)}</p><span class="btn sm">Voir le build →</span></a>` : (me ? '' : `<div class="card"><h3>${icon('bo')}Ton build conseillé</h3><p class="muted">Choisis ta civ en haut pour un build adapté à ce matchup.</p></div>`)}
+      ${bo ? `<a class="card mubo" href="${buildUrl(me, bo.id)}"><h3>${icon('bo')}Ton build conseillé</h3><b>${esc(bo.nom)}</b><p>${esc(bo.objectif)}</p><span class="btn sm">Voir le build →</span></a>` : (me ? '' : `<div class="card"><h3>${icon('bo')}Ton build conseillé</h3><p class="muted">Choisis ta civ en haut pour un build adapté à ce matchup.</p></div>`)}
     </div>
     ${me ? `<div class="mutools"><a class="card" href="#/contres/${me}/${them}">${icon('vs')}<div><b>Tableau des contres</b><span>Quelle unité contre chacune des leurs</span></div></a><a class="card" href="#/comparer/civs/${me}/${them}">${icon('scale')}<div><b>Comparer les deux civs</b><span>Forces, uniques, taux de victoire</span></div></a></div>` : ''}
     <div class="muother"><a class="gcard" href="#/civ/${them}"><div class="gc" style="background-image:url(${cover(them)})">${badge(t, 'gf')}</div><div class="gb"><b>Fiche ${esc(nomCourt(t))}</b><p>${esc(t.style)}</p></div></a></div>`;

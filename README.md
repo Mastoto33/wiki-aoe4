@@ -5,7 +5,7 @@ Le compagnon de partie tiré du **Wiki AoE4** : une web app installable pour avo
 ## Ce que fait l'app
 
 - **Civilisations** : les 25 civs (14 principales, 11 variantes), filtrables par origine, difficulté officielle et extension. Chaque civ a une fiche complète : forces et faiblesses, unités clés, mécaniques uniques, landmarks, stratégie par âge, matchups, pro tips, histoire avec frise des âges.
-- **Build orders** : 3 ou 4 builds *pas à pas* par civ (étapes, population, villageois par ressource, icônes des unités), filtrables par objectif. Une partie est recalée sur les builds les mieux notés d'aoe4guides, source affichée.
+- **Build orders** : 3 ou 4 builds *pas à pas* par civ (étapes, population, villageois par ressource, icônes des unités), filtrables par objectif. Chaque build possède une adresse partageable (`#/bo/<civ>/build/<id>`) et un mode entraînement avec une étape à la fois, le chronomètre indépendant et les raccourcis clavier ←/→. Une partie est recalée sur les builds les mieux notés d'aoe4guides, source affichée.
 - **Préparer un matchup** (3 onglets) : plan de jeu « je joue X contre Y » (verdict, plan adverse, menace, quoi jouer, build conseillé) ; contres d'unités, qui bat qui à un âge donné, calculé depuis les stats officielles (modèle simplifié : sans forge, technos ni micro) ; les deux civs côte à côte.
 - **Comparateur d'unités** : deux unités côte à côte, duel à ressources égales.
 - **Base de données** : unités, bâtiments et technologies des 25 civs avec noms officiels FR, coûts, PV, armures, armes et bonus par âge, producteurs.
@@ -26,7 +26,7 @@ index.html            squelette (barre latérale, barre d'onglets mobile, icône
 styles.css            styles, thème clair et sombre
 js/*.js               scripts sans dépendance, chargés dans l'ordre par index.html :
                       core (utilitaires, données) · contenu (Markdown, mécaniques) · db · icones
-                      nav (menu, recherche) · vues · profil · combat · meta · savoir · piliers · encyclo · app (routeur)
+                      nav (menu, recherche) · vues · profil · combat · meta · savoir · piliers · encyclo · entrainement · app (routeur)
 data/civs.json        liste des civs (métadonnées, période, difficulté, extension, identifiant AoE4 World a4w)
 data/quiz.json        quiz « quelle civ pour toi » : questions, traits, profil de chaque civ
 data/fiches/*.json    fiches complètes (une par civ)
@@ -48,6 +48,7 @@ sw.js                 hors ligne
 
 ```
 node tools/build_index.mjs    # après toute modification des fiches, de la base ou du glossaire
+node tools/check-training.mjs # liens et mode entraînement : tous les builds (sans navigateur)
 node tools/check.mjs          # cohérence des données (fichiers, noms d'unités et de landmarks, périodes, index à jour)
 python3 -m http.server 8000   # dans un autre terminal
 node tools/smoke.mjs          # toutes les routes, PC et mobile : zéro erreur JavaScript attendue

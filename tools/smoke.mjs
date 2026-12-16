@@ -18,6 +18,7 @@ const ROUTES = [
   'savoir', 'savoir/glossaire', 'savoir/chronologie', 'savoir/landmarks', 'savoir/tughluq', 'profil', 'quiz', 'page-inconnue',
   'apprendre', 'encyclopedie', 'outils', 'plus', 'comparer/civs/japonais/francais', 'contres/_/_',
   'e/unites/samurai/japonais', 'e/unites/spearman', 'e/batiments/floating-gate/japonais', 'e/technos/daimyo-manor/japonais', 'e/unites/inconnu',
+  'bo/francais/build/deux-forums', 'bo/francais/build/deux-forums/entrainement', 'bo/francais/build/inconnu',
   'recherche', 'recherche/lancier', 'recherche/notre%20dame', 'recherche/zzzz', 'db/francais/unites/spearman',
   ...civs.flatMap(s => [`civ/${s}`, `bo/${s}`]),
   ...['bo', 'landmarks', 'matchups', 'unites', 'batiments', 'technos', 'histoire'].map(t => `civ/japonais/${t}`),
@@ -57,6 +58,24 @@ for (const [name, opts] of VIEWPORTS) {
     if (errs.length || h !== to) fails.push(`${name} Retour depuis #/${from} : arrivé sur ${h} (attendu ${to}) ${errs.join(' ; ')}`);
     await p2.close();
   }
+  // Le lien du build exact survit au rechargement ; le mode entraînement conserve les données.
+  await page.goto(BASE + '#/bo/francais/build/deux-forums');
+  await page.waitForSelector('#bo-deux-forums[open]');
+  await page.reload();
+  await page.waitForSelector('#bo-deux-forums[open]');
+  await page.locator('#bo-deux-forums a[href$="/entrainement"]').click();
+  await page.waitForSelector('[data-bo-train]');
+  await page.locator('[data-bo-action="next"]').click();
+  if (!(await page.locator('[data-bo-count]').innerText()).startsWith('Étape 2 ')) fails.push(name + ' entraînement : étape suivante');
+  await page.locator('[data-bo-action="prev"]').click();
+  if (!(await page.locator('[data-bo-count]').innerText()).startsWith('Étape 1 ')) fails.push(name + ' entraînement : étape précédente');
+  await page.locator('[data-bo-action="timer"]').click();
+  await page.waitForTimeout(1200);
+  if (await page.locator('[data-bo-clock]').innerText() === '00:00') fails.push(name + ' entraînement : chronomètre');
+  await page.locator('[data-bo-action="reset"]').click();
+  if (await page.locator('[data-bo-clock]').innerText() !== '00:00') fails.push(name + ' entraînement : réinitialisation');
+  await page.locator('.bo-train-modes a').click();
+  await page.waitForSelector('#bo-deux-forums[open]');
   await ctx.close();
 }
 await browser.close();

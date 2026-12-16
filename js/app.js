@@ -7,7 +7,11 @@ addEventListener('hashchange', () => navN++);
 function parentOf() {
   const [r = '', a, b] = location.hash.replace(/^#\/?/, '').split('/');
   if (r === 'civ') return '#/civs';
-  if (r === 'bo' && a) return b && D.bySlug[a] ? '#/bo/' + a : '#/bo';
+  if (r === 'bo' && a) {
+    const [, , , id, mode] = location.hash.replace(/^#\/?/, '').split('/');
+    if (b === 'build' && id && mode === 'entrainement') return '#/bo/' + a + '/build/' + id;
+    return b && D.bySlug[a] ? '#/bo/' + a : '#/bo';
+  }
   if (r === 'db') return a ? '#/db' : '#/encyclopedie';
   if (r === 'e') return '#/encyclopedie';
   if (r === 'savoir') return a === 'landmarks' || a === 'chronologie' ? '#/encyclopedie' : '#/apprendre';
@@ -26,6 +30,7 @@ const backBtn = `<button class="back" data-back>${icon('back')}Retour</button>`;
 async function route() {
   const parts = location.hash.replace(/^#\/?/, '').split('/').map(decodeURIComponent);
   const [r = '', a, b] = parts;
+  clearBuildTraining();
   closeModal();
   renderNav(r, a);
   const view = $('#view');
@@ -34,7 +39,7 @@ async function route() {
     if (r === '') html = viewHome();
     else if (r === 'civs') html = viewCivs();
     else if (r === 'civ') html = await viewCiv(a, b);
-    else if (r === 'bo') html = await viewBO(a, b);
+    else if (r === 'bo') html = await viewBO(a, b, parts[3], parts[4]);
     else if (r === 'matchups') { const me = a === '_' ? '' : (a || store.get('maCiv')); if (me) await fiche(me); if (b && D.bySlug[b]?.fiche) await fiche(b); if (b && D.bySlug[b]) await dbCiv(b); html = viewMatchups(a, b); }
     else if (r === 'guide') html = await viewGuide();
     else if (r === 'contres') html = await viewContres(a, b, parts[3]);
@@ -58,6 +63,7 @@ async function route() {
   if (r !== '') html = html.includes('<div class="cover">') ? html.replace('<div class="cover">', '<div class="cover">' + backBtn)
     : html.includes('<div class="dbhead"') ? html.replace(/(<div class="dbhead"[^>]*>)/, '$1' + backBtn) : html.includes('<div class="hhero"') ? html.replace(/(<div class="hhero"[^>]*>)/, '$1' + backBtn) : `<div class="backbar">${backBtn}</div>` + html;
   view.innerHTML = html;
+  mountBuildTraining();
   const c = r === 'civ' && D.bySlug[a];
   document.title = c ? `${c.nom} · Codex AoE IV` : 'Codex AoE IV';
   const pending = sessionStorage.getItem('codex.scroll');
