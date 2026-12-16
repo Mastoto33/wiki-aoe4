@@ -296,6 +296,12 @@
       "objectif": "Camp de guerre varègue tôt, Hippodrome impérial vers 2:20, cavaliers pour harceler, puis Tour de la Corne d'or avec les mineurs.",
       "quand": "l'adversaire démarre lentement ou joue des archers au Féodal.",
       "patch": null,
+      "notesPatch": {
+        "patch": "17.1",
+        "notes": [
+          "Soudage de motifs et Incrustation de lame coûtent plus d'argent : 200, 400, 800 (avant 175, 350, 700)."
+        ]
+      },
       "plan": [
         {
           "age": 1,
@@ -391,6 +397,12 @@
       "objectif": "Cerfs dès le départ, Hippodrome impérial vers 2:45, cavaliers et forteresse varègue, puis Âge III vers 9-10 min.",
       "quand": "la carte est ouverte et que l'éco adverse est exposée.",
       "patch": null,
+      "notesPatch": {
+        "patch": "17.1",
+        "notes": [
+          "Soudage de motifs et Incrustation de lame coûtent plus d'argent : 200, 400, 800 (avant 175, 350, 700)."
+        ]
+      },
       "plan": [
         {
           "age": 2,

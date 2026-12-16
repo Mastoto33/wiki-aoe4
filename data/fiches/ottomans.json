@@ -301,6 +301,12 @@
       "objectif": "École militaire à 0:30, Minarets jumeaux pour monter, sipahis depuis l'écurie et 2e école vers 5:20.",
       "quand": "tu veux garder l'initiative sans sacrifier l'économie.",
       "patch": null,
+      "notesPatch": {
+        "patch": "17.1",
+        "notes": [
+          "École militaire plus rapide (72 ressources par minute au lieu de 65,5) ; mehter moins cher (100 nourriture, 60 or) et plus résistant (180 PV)."
+        ]
+      },
       "plan": [
         {
           "age": 1,
@@ -458,6 +464,12 @@
       "objectif": "École militaire de lanciers tôt, Réseau commercial Sultanhani, sipahis, puis marchands et Palais impérial d'Istanbul.",
       "quand": "la carte est calme.",
       "patch": null,
+      "notesPatch": {
+        "patch": "17.1",
+        "notes": [
+          "École militaire plus rapide (72 ressources par minute au lieu de 65,5) ; mehter moins cher (100 nourriture, 60 or) et plus résistant (180 PV)."
+        ]
+      },
       "plan": [
         {
           "age": 2,
@@ -600,6 +612,12 @@
       "objectif": "Tenir le début, puis écraser avec le siège gratuit et la grande bombarde.",
       "quand": "la partie s'annonce longue.",
       "patch": null,
+      "notesPatch": {
+        "patch": "17.1",
+        "notes": [
+          "École militaire plus rapide (72 ressources par minute au lieu de 65,5) ; mehter moins cher (100 nourriture, 60 or) et plus résistant (180 PV)."
+        ]
+      },
       "plan": [
         {
           "age": 2,

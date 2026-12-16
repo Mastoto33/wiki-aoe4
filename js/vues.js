@@ -209,6 +209,8 @@ function boCard(c, b) {
 }
 function boDetail(c, b, head = true) {
   let html = !head ? '' : `<div class="sec-title" id="bo-${b.id}"><h2>${esc(b.nom)}</h2>${butTag(b)}</div><p class="muted" style="margin:-4px 0 6px">${esc(b.objectif)}</p>${b.quand ? `<p class="quand" style="margin:0 0 12px"><b>À jouer si</b> ${esc(b.quand)}</p>` : ''}`;
+  /* ce que le dernier patch change pour ce build (data : notesPatch) */
+  if (b.notesPatch?.notes?.length) html += `<div class="callout bopatch"><b>Ce qui change au patch ${esc(b.notesPatch.patch)}</b><ul>${b.notesPatch.notes.map(x => `<li>${esc(x)}</li>`).join('')}</ul></div>`;
   if (b.detail) {
     html += legend + '<div class="steps">';
     let age = 0;

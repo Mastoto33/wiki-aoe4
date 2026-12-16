@@ -295,6 +295,12 @@
       "objectif": "Mine à ciel ouvert entourée de maisons dès le début, Carrière de Mansa, puis boom au bétail avec donsos et lanceurs de javelot.",
       "quand": "la carte est calme.",
       "patch": null,
+      "notesPatch": {
+        "patch": "17.1",
+        "notes": [
+          "Poison des Maliens : dure 8 s (avant 6), mêmes dégâts ; mine à ciel ouvert : 1 750 PV (avant 1 600)."
+        ]
+      },
       "plan": [
         {
           "age": 1,
@@ -454,6 +460,12 @@
       "objectif": "Harceler l'économie adverse avec des guerrières furtives financées par l'or.",
       "quand": "l'adversaire disperse ses villageois.",
       "patch": null,
+      "notesPatch": {
+        "patch": "17.1",
+        "notes": [
+          "Poison des Maliens : dure 8 s (avant 6), mêmes dégâts ; mine à ciel ouvert : 1 750 PV (avant 1 600)."
+        ]
+      },
       "plan": [
         {
           "age": 2,

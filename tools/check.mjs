@@ -63,6 +63,7 @@ for (const c of civs) {
     if (!('patch' in b)) errs.push(`${p} ${b.id} : champ patch manquant (null si pas encore vérifié)`);
     else if (b.patch !== null && !/^\d+\.\d+$/.test(b.patch)) errs.push(`${p} ${b.id} : patch « ${b.patch} » invalide (format 17.1)`);
     else if (b.patch === null) boStats.nonVerif++;
+    if (b.notesPatch && (!/^\d+\.\d+$/.test(b.notesPatch.patch || '') || !b.notesPatch.notes?.length)) errs.push(`${p} ${b.id} : notesPatch invalide (patch + notes)`);
     if (b.source && !/^\d{4}-\d{2}-\d{2}$/.test(b.source.maj || '')) errs.push(`${p} ${b.id} : source sans date de mise à jour (maj)`);
     if (b.source?.maj && (new Date(meta.patch.date) - new Date(b.source.maj)) / 864e5 > 365) boStats.vieux++;
     if (b.detail && b.etapes.length <= 5) warns.push(`${p} ${b.id} : seulement ${b.etapes.length} étapes, plutôt un plan de jeu qu'un build`);

@@ -581,6 +581,12 @@
       "objectif": "Tenir, tout rechercher gratuitement, puis écraser avec les éléphants.",
       "quand": "la partie s'annonce longue.",
       "patch": null,
+      "notesPatch": {
+        "patch": "17.1",
+        "notes": [
+          "L'infanterie construit les murs 50 % plus lentement que les villageois ; la Pierre du défenseur réduit le coût de 35 % (avant 25 %)."
+        ]
+      },
       "plan": [
         {
           "age": 3,

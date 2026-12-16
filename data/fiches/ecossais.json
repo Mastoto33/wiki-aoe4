@@ -304,7 +304,16 @@
       ],
       "but": "eco",
       "quand": "l'adversaire est agressif : tu encaisses derrière les maisons-tours et tu grossis en sécurité.",
-      "patch": null,
+      "patch": "17.1",
+      "notesPatch": {
+        "patch": "17.1",
+        "notes": [
+          "Bétail : 70 nourriture et 25 or (avant 75 et 25) ; récolte du bétail +33 % autour des fermtouns et pâtures (avant +20 %).",
+          "Maison-tour : 3 têtes de bétail en garnison (avant 2) ; barmkin : 3 (avant 4).",
+          "Kirkman : 50 nourriture et 100 or (avant 150 or).",
+          "Vivier : 45 or par minute (avant 40)."
+        ]
+      },
       "detail": true,
       "etapes": [
         {
@@ -456,6 +465,12 @@
       "but": "defense",
       "quand": "la carte est boisée et l'adversaire raide à cheval : chaque forêt devient un piège.",
       "patch": null,
+      "notesPatch": {
+        "patch": "17.1",
+        "notes": [
+          "Rassemblement de border reivers : 10 unités (avant 12), armure à distance 3 à l'Âge III."
+        ]
+      },
       "detail": true,
       "etapes": [
         {
@@ -569,7 +584,16 @@
       ],
       "but": "agressif",
       "quand": "tu veux frapper avant que l'adversaire ait fini son boom.",
-      "patch": null,
+      "patch": "17.1",
+      "notesPatch": {
+        "patch": "17.1",
+        "notes": [
+          "Bétail : 70 nourriture et 25 or (avant 75 et 25) ; récolte du bétail +33 % autour des fermtouns et pâtures (avant +20 %).",
+          "Maison-tour : 3 têtes de bétail en garnison (avant 2) ; barmkin : 3 (avant 4).",
+          "Kirkman : 50 nourriture et 100 or (avant 150 or).",
+          "Vivier : 45 or par minute (avant 40)."
+        ]
+      },
       "detail": true,
       "etapes": [
         {

@@ -297,7 +297,16 @@
       "but": "agressif",
       "objectif": "Harceler dès l'Âge I avec 2 Bondi, monter avec le Baugr Fort, puis raids Hirdman et Berserks soutenus par les Völur.",
       "quand": "l'adversaire démarre lentement (Chinois, Delhi, Abbassides, Maliens).",
-      "patch": null,
+      "patch": "17.1",
+      "notesPatch": {
+        "patch": "17.1",
+        "notes": [
+          "Bondi : 85 nourriture et 15 bois (avant 75 et 25).",
+          "Fermes autour des maisons longues : +45 % de récolte (avant +50 %).",
+          "Hirdman de l'Âge II : armure de mêlée 3 (avant 4) ; le Baugr Fort réduit aussi le temps de recherche des niveaux de Bondi.",
+          "Saga de la chasse de Jofurr : 3 000 de nourriture de chasse ou de pêche (avant 2 500)."
+        ]
+      },
       "plan": [
         {
           "age": 1,
@@ -350,7 +359,7 @@
             2,
             0
           ],
-          "txt": "6 villageois sur les cerfs avec un moulin : la saga économique demande 2 500 de nourriture de chasse ou de pêche."
+          "txt": "6 villageois sur les cerfs avec un moulin : la saga économique demande 3 000 de nourriture de chasse ou de pêche."
         },
         {
           "age": 1,
@@ -441,7 +450,15 @@
       "but": "eco",
       "objectif": "Monter avec la Grande halle Konungr, poser le 2e forum vers 5:00 et laisser les deux forums produire des villageois gratuits.",
       "quand": "l'adversaire ne presse pas tôt : c'est le plan le plus fort du moment.",
-      "patch": null,
+      "patch": "17.1",
+      "notesPatch": {
+        "patch": "17.1",
+        "notes": [
+          "Seulement 3 moutons au départ (avant 5) : ils s'épuisent vite, enchaîne tôt sur les baies ou les cerfs.",
+          "Bondi : 85 nourriture et 15 bois (avant 75 et 25).",
+          "Fermes autour des maisons longues : +45 % de récolte (avant +50 %)."
+        ]
+      },
       "plan": [
         {
           "age": 1,
@@ -474,7 +491,7 @@
             0,
             0
           ],
-          "txt": "6 sur les moutons, 3 suivants à l'or, un villageois répare une maison longue."
+          "txt": "6 sur les 3 moutons, 3 suivants à l'or, un villageois répare une maison longue. Moutons finis : baies ou cerfs."
         },
         {
           "age": 1,
@@ -582,6 +599,13 @@
       "objectif": "Enchaîner les sagas et produire des Berserks en continu.",
       "quand": "la carte a des reliques accessibles et la partie va durer.",
       "patch": null,
+      "notesPatch": {
+        "patch": "17.1",
+        "notes": [
+          "Fermes autour des maisons longues : +45 % de récolte (avant +50 %).",
+          "Saga du Dreki : +10 % de vitesse de production des berserks (avant +15 %) ; saga de la chasse de Jofurr : 3 000 nourriture (avant 2 500)."
+        ]
+      },
       "plan": [
         {
           "age": 2,
@@ -684,7 +708,15 @@
       "but": "chateau",
       "objectif": "Harceler avec 2 Bondi, poser un 2e forum vers 5:00, puis monter à l'Âge III avec le Château de Valdemar autour de 10:00.",
       "quand": "carte d'eau ou forte pression terrestre adverse.",
-      "patch": null,
+      "patch": "17.1",
+      "notesPatch": {
+        "patch": "17.1",
+        "notes": [
+          "Seulement 3 moutons au départ (avant 5) : ils s'épuisent vite, enchaîne tôt sur les baies ou les cerfs.",
+          "Bondi : 85 nourriture et 15 bois (avant 75 et 25).",
+          "Chevalier du Jutland : 15 or rendus à sa mort (avant 20)."
+        ]
+      },
       "plan": [
         {
           "age": 2,
@@ -716,7 +748,7 @@
             0,
             0
           ],
-          "txt": "5 sur les moutons, 1 construit une maison longue."
+          "txt": "5 sur les 3 moutons, 1 construit une maison longue. Moutons finis : baies ou cerfs."
         },
         {
           "age": 1,

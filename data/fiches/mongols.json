@@ -445,6 +445,12 @@
       "objectif": "Garder la pierre de l'Ovoo pour doubler la production à l'Âge II et prendre la carte.",
       "quand": "tu veux une armée qui grossit plus vite que celle d'en face.",
       "patch": null,
+      "notesPatch": {
+        "patch": "17.1",
+        "notes": [
+          "Lanciers des steppes : disponible dès l'Âge II, pour 100 nourriture et 250 or (avant 150 et 350)."
+        ]
+      },
       "plan": [
         {
           "age": 1,

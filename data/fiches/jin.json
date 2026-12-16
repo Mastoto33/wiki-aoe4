@@ -293,6 +293,12 @@
       "objectif": "3 villageois à cheval au départ, Âge II vers 3:10, pagodes de fer tout de suite puis tribus Mohe pour harceler.",
       "quand": "l'adversaire joue des archers ou une économie lente.",
       "patch": null,
+      "notesPatch": {
+        "patch": "17.1",
+        "notes": [
+          "Les prairies ne se construisent qu'à partir de l'Âge II et les landmarks n'en font plus apparaître : décale la prairie au passage d'âge."
+        ]
+      },
       "plan": [
         {
           "age": 1,
@@ -394,6 +400,14 @@
       "objectif": "Villageois à cheval sur l'or puis les cerfs, Grande pâture vers 2:45, pagodes de fer pour la pression, 20 villageois à cheval et Pavillon du Dragon vers 10:10.",
       "quand": "la carte a des comptoirs neutres et que l'adversaire ne presse pas tôt.",
       "patch": null,
+      "notesPatch": {
+        "patch": "17.1",
+        "notes": [
+          "Villageois à cheval : 70 nourriture et 50 or (avant 65 et 50).",
+          "Les prairies ne se construisent qu'à partir de l'Âge II et les landmarks n'en font plus apparaître : décale la prairie au passage d'âge.",
+          "Le Pavillon du Dragon ne donne plus d'émissaire gratuit : il faut le produire."
+        ]
+      },
       "plan": [
         {
           "age": 2,

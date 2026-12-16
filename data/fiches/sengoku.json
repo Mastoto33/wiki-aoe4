@@ -347,6 +347,13 @@
       "objectif": "Une ligne de samouraïs à kanabo soignée par les moines Ikko-ikki.",
       "quand": "l'adversaire joue de l'infanterie lourde ou des éléphants.",
       "patch": null,
+      "notesPatch": {
+        "patch": "17.1",
+        "notes": [
+          "Domaines du daimyo moins chers : 100 bois et 100 pierre le 1er, 200/200 le 2e, 400/400 le 3e (avant 125, 250, 500).",
+          "Ikko-ikki : 25 s de production (avant 35)."
+        ]
+      },
       "plan": [
         {
           "age": 1,
@@ -457,7 +464,14 @@
       "but": "eco",
       "objectif": "Ouverture 3 yatai avec l'or acheté au matsuri, domaine Oda à l'Âge II, puis 2-3 camps de tir d'ashigaru à yumi.",
       "quand": "tu ne sais pas encore quoi jouer : c'est le clan le plus polyvalent.",
-      "patch": null,
+      "patch": "17.1",
+      "notesPatch": {
+        "patch": "17.1",
+        "notes": [
+          "Domaines du daimyo moins chers : 100 bois et 100 pierre le 1er, 200/200 le 2e, 400/400 le 3e (avant 125, 250, 500).",
+          "Capacité d'éclaireur du shinobi : recharge de 90 s (avant 120)."
+        ]
+      },
       "plan": [
         {
           "age": 2,
@@ -604,7 +618,7 @@
             4,
             0
           ],
-          "txt": "3e camp de tir, domaine Takeda à 125 de pierre, Sous-maille de fer.",
+          "txt": "3e camp de tir, domaine Takeda (2e domaine : 200 bois et 200 pierre), Sous-maille de fer.",
           "t": "≈ 8:30"
         }
       ],
@@ -624,6 +638,12 @@
       "objectif": "Matsuri sur le bois, 3 yatai sur la chasse, Bourg de Kōka vers 3:50, puis 2 écuries et domaine Takeda pour raider.",
       "quand": "l'adversaire est mobile ou joue de la cavalerie précoce.",
       "patch": null,
+      "notesPatch": {
+        "patch": "17.1",
+        "notes": [
+          "Domaines du daimyo moins chers : 100 bois et 100 pierre le 1er, 200/200 le 2e, 400/400 le 3e (avant 125, 250, 500)."
+        ]
+      },
       "plan": [
         {
           "age": 2,

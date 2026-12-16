@@ -292,6 +292,13 @@
       "objectif": "Jardins de méditation pour monter, Tour du Jiangnan, 2e forum vers 5:30.",
       "quand": "la partie est calme au Féodal et que tu veux la meilleure économie.",
       "patch": null,
+      "notesPatch": {
+        "patch": "17.1",
+        "notes": [
+          "Jardins de méditation : bonus complet en 270 s (avant 330), +6 % par palier de 30 s (avant +5 %).",
+          "Tour du Jiangnan : 1re armée gratuite à 2 500 ressources récoltées (avant 2 400)."
+        ]
+      },
       "plan": [
         {
           "age": 1,
@@ -441,6 +448,12 @@
       "objectif": "Profiter d'une infanterie lourde rapide avant l'adversaire.",
       "quand": "l'adversaire est une civ patiente qui veut booster.",
       "patch": null,
+      "notesPatch": {
+        "patch": "17.1",
+        "notes": [
+          "Tour du Jiangnan : 1re armée gratuite à 2 500 ressources récoltées (avant 2 400)."
+        ]
+      },
       "plan": [
         {
           "age": 2,
@@ -519,6 +532,13 @@
       "objectif": "Jardins de méditation à 2:30, Monastère Shaolin vers 5:15 avec les mineurs, moines Shaolin et contrôle des reliques.",
       "quand": "la partie va à l'Âge IV et que tes impôts tournent.",
       "patch": null,
+      "notesPatch": {
+        "patch": "17.1",
+        "notes": [
+          "Jardins de méditation : bonus complet en 270 s (avant 330), +6 % par palier de 30 s (avant +5 %).",
+          "Grenadiers : 13 de dégâts (avant 12)."
+        ]
+      },
       "plan": [
         {
           "age": 3,

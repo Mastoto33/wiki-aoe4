@@ -296,6 +296,12 @@
       "objectif": "Lancer vite la dynastie Song puis un second forum pour une avance économique massive.",
       "quand": "l'adversaire ne montre pas d'agression précoce.",
       "patch": null,
+      "notesPatch": {
+        "patch": "17.1",
+        "notes": [
+          "Impôt sur les dépôts des villageois divisé par deux (+50 % au lieu de +100 %) ; la réduction liée aux fonctionnaires passe de 30 % à 15 %."
+        ]
+      },
       "plan": [
         {
           "age": 1,
@@ -543,6 +549,12 @@
       "objectif": "Académie impériale rapide, 4 fonctionnaires qui collectent l'impôt, puis production selon l'adversaire et éclaireurs pro pour les cerfs.",
       "quand": "l'adversaire joue des unités légères ou boome.",
       "patch": null,
+      "notesPatch": {
+        "patch": "17.1",
+        "notes": [
+          "Impôt sur les dépôts des villageois divisé par deux (+50 % au lieu de +100 %) ; la réduction liée aux fonctionnaires passe de 30 % à 15 %."
+        ]
+      },
       "plan": [
         {
           "age": 2,
