@@ -32,6 +32,7 @@ async function route() {
     else if (r === 'comparer') html = await viewComparer(a, b, parts[3], parts[4], parts[5]);
     else if (r === 'savoir') html = await viewSavoir(a);
     else if (r === 'db') html = await viewDB(a, b);
+    else if (r === 'recherche') html = await viewRecherche(a || '');
     else if (r === 'profil') html = viewProfil();
     else if (r === 'quiz') { if (a === 'nouveau') quizState = null; html = viewQuiz(); }
     else if (r === 'partie') { location.replace(`#/civ/${a}/bo`); return; }
@@ -49,6 +50,8 @@ async function route() {
   if (pending && document.getElementById(pending)) { sessionStorage.removeItem('codex.scroll'); const el = document.getElementById(pending); if (el.tagName === 'DETAILS') { document.querySelectorAll('details.boacc[open]').forEach(d => d !== el && d.removeAttribute('open')); el.open = true; } el.scrollIntoView({ behavior: 'smooth', block: 'start' }); }
   else window.scrollTo(0, 0);
   if (r === 'profil') loadPlayer();
+  /* #/db/<civ>/<type>/<id> : ouvre directement la fiche de l'objet (lien de la recherche) */
+  if (r === 'db' && parts[3] && D.db[a]?.[b]) dbModal(a, b, parts[3]);
 }
 
 /* ---------- événements ---------- */
@@ -96,6 +99,7 @@ function refreshDb() {
   $('[data-dblist]').innerHTML = dbList(c, ty, q.value, +($('[data-dbage].on')?.dataset.dbage || 0), !!$('[data-dbuq].on'));
 }
 document.addEventListener('submit', e => {
+  if (e.target.matches('[data-qsearch]')) { e.preventDefault(); location.hash = '#/recherche/' + encodeURIComponent(e.target.q.value.trim()); return; }
   if (!e.target.matches('[data-psearch]')) return;
   e.preventDefault(); runSearch(e.target.q.value.trim());
 });
@@ -126,7 +130,8 @@ function applyTheme() { document.documentElement.dataset.theme = curTheme(); }
 async function init() {
   applyTheme();
   try {
-    const [civs, mu, gd, meta] = await Promise.all([getJSON('data/civs.json'), getJSON('data/matchups.json'), getJSON('data/guides.json'), getJSON('data/meta.json').catch(() => null)]);
+    const [civs, mu, gd, meta, fo] = await Promise.all([getJSON('data/civs.json'), getJSON('data/matchups.json'), getJSON('data/guides.json'), getJSON('data/meta.json').catch(() => null), getJSON('data/savoir/focus.json')]);
+    FOCUS.push(...fo.map(f => [f.id, f.titre, f.resume, f.civs, f.icone]));
     D.civs = civs.civs; D.liens = civs.liens; D.dlcs = civs.dlcs; D.matchups = mu; D.guides = gd; D.meta = meta;
     D.civs.forEach(c => D.bySlug[c.slug] = c);
   } catch (e) {

@@ -16,6 +16,7 @@ const ROUTES = [
   '', 'civs', 'bo', 'bo/agressif', 'matchups', 'matchups/japonais/francais', 'matchups/_/sengoku',
   'contres', 'contres/francais/anglais/2', 'comparer', 'comparer/civs', 'db', 'guide',
   'savoir', 'savoir/glossaire', 'savoir/chronologie', 'savoir/landmarks', 'savoir/tughluq', 'profil', 'quiz', 'page-inconnue',
+  'recherche', 'recherche/lancier', 'recherche/notre%20dame', 'recherche/zzzz', 'db/francais/unites/spearman',
   ...civs.flatMap(s => [`civ/${s}`, `bo/${s}`]),
   ...['bo', 'landmarks', 'matchups', 'unites', 'batiments', 'technos', 'histoire'].map(t => `civ/japonais/${t}`),
 ];

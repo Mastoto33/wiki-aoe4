@@ -2,15 +2,8 @@
    Scripts classiques chargés dans l'ordre par index.html : ils partagent la portée globale. */
 'use strict';
 /* ---------- savoir : glossaire, focus, chronologie, landmarks ---------- */
-const FOCUS = [
-  ['maison-sagesse', 'La Maison de la sagesse', 'Ailes, Âge d\'or : monter d\'Âge en construisant', ['abbassides', 'ayyubides'], 'Maison de la sagesse'],
-  ['tughluq', 'Forts et gouverneurs des Tughluq', 'Un donjon qui gouverne, des éléphants qui transportent', ['tughluq'], 'Fort'],
-  ['tente-doree', 'La Tente dorée et les édits', 'Un seul landmark, des bonus par zone', ['horde-or'], 'Tente dorée'],
-  ['impot-chinois', 'Dynasties et impôt chinois', 'Deux landmarks, une dynastie, de l\'or partout', ['chinois', 'zhu-xi'], 'Fonctionnaire impérial'],
-  ['templiers', 'Commanderies et pèlerins', 'Un ordre qui choisit ses alliés', ['templiers'], 'Pèlerin'],
-  ['ottomans', 'Conseil impérial et écoles militaires', 'Points de vizir et armée gratuite', ['ottomans'], 'École militaire'],
-  ['vikings', 'Sagas et maisons longues', 'Quêtes, villageois automatiques, raids', ['vikings'], 'Maison longue'],
-];
+/* liste des focus : data/savoir/focus.json, chargée au démarrage (init) en tableaux [id, titre, résumé, civs, icône] */
+const FOCUS = [];
 const focusOf = slug => FOCUS.filter(f => f[3].includes(slug));
 const focusIco = f => { const civ = f[3][0]; return gameIcon(civ, f[4]) || `<span class="mi bat">${icon('scroll')}</span>`; };
 const EVTS = [[1066, 'Hastings'], [1206, 'Gengis Khan'], [1258, 'Sac de Bagdad'], [1347, 'Peste noire'], [1429, 'Orléans'], [1453, 'Constantinople']];

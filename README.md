@@ -12,7 +12,7 @@ Le compagnon de partie tiré du **Wiki AoE4** : une web app installable pour avo
 - **Bien jouer** et **Savoir** : réflexes macro, timings, erreurs fréquentes, triangle des unités ; glossaire, focus sur les mécaniques historiques, chronologie, index des landmarks.
 - **Accueil et méta** : patch en cours, taux de victoire en direct (API publique AoE4 World), stratégies du moment.
 - **Mon profil** : 1 à 3 civs préférées, compte AoE4 World lié (classement, analyse des dernières parties), quiz « quelle civ pour toi ».
-- Recherche des civs (touche `/` sur PC), thème clair ou sombre, installable. Hors ligne : les fiches, histoires et pages Savoir sont disponibles une fois l'app ouverte ; la base de données et les icônes seulement pour les civs déjà consultées.
+- **Recherche universelle** (touche `/` sur PC) : civs, unités, bâtiments, technologies, landmarks, build orders, glossaire et pages, avec une page de résultats complète (`#/recherche/<texte>`). Thème clair ou sombre, installable. Hors ligne : les fiches, histoires et pages Savoir sont disponibles une fois l'app ouverte ; la base de données et les icônes seulement pour les civs déjà consultées.
 
 Vue PC : barre latérale, fiche + colonne « en bref » à droite. Vue mobile : barre d'onglets en bas, thème et ressources dans l'en-tête et en pied de page.
 
@@ -27,12 +27,14 @@ js/*.js               scripts sans dépendance, chargés dans l'ordre par index.
 data/civs.json        liste des civs (métadonnées, période, difficulté, extension)
 data/fiches/*.json    fiches complètes (une par civ)
 data/histoire/*.md    histoire et focus historiques (Markdown simple, blocs :::frise et :::info)
-data/savoir/          glossaire et focus mécaniques
+data/savoir/          glossaire, focus mécaniques (focus.json + *.md)
+data/index.json       index de la recherche, généré par tools/build_index.mjs
 data/db/*.json        base de données du jeu, générée par tools/build_db.py depuis aoe4world/data
 img/db/*.webp         planches d'icônes (une par civ)
 data/matchups.json    fiche « Quoi jouer contre qui ? »
 data/guides.json      section « Bien jouer »
 data/meta.json        patch en cours, notes et stratégies du moment
+tools/build_index.mjs régénère data/index.json
 tools/check.mjs       vérifie les données (node tools/check.mjs)
 tools/smoke.mjs       tests de fumée : ouvre toutes les pages, PC et mobile (voir plus bas)
 sw.js                 hors ligne
@@ -41,7 +43,8 @@ sw.js                 hors ligne
 ## Vérifier avant de publier
 
 ```
-node tools/check.mjs          # cohérence des données (fichiers, noms d'unités et de landmarks, périodes)
+node tools/build_index.mjs    # après toute modification des fiches, de la base ou du glossaire
+node tools/check.mjs          # cohérence des données (fichiers, noms d'unités et de landmarks, périodes, index à jour)
 python3 -m http.server 8000   # dans un autre terminal
 node tools/smoke.mjs          # toutes les routes, PC et mobile : zéro erreur JavaScript attendue
 ```
@@ -53,7 +56,7 @@ node tools/smoke.mjs          # toutes les routes, PC et mobile : zéro erreur J
 1. Créer `data/fiches/<slug>.json` sur le modèle de `francais.json`.
 2. Mettre `"fiche": true` sur la civ dans `data/civs.json`.
 3. Ajouter le fichier à la liste `CORE` de `sw.js` et monter la version `V`.
-4. `node tools/check.mjs`.
+4. `node tools/build_index.mjs` puis `node tools/check.mjs`.
 
 ## Format d'un build order pas à pas
 
