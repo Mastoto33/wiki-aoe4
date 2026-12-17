@@ -438,33 +438,27 @@
     },
     {
       "id": "embuscade-highlands",
-      "nom": "Embuscade Highlands",
+      "nom": "Abbaye d'Iona, Tour de Skye et border reivers",
       "niveau": 3,
-      "objectif": "La Tour de Skye transforme la carte en terrain d'embuscade.",
+      "objectif": "Abbaye d'Iona pour monter, Tour de Skye dès 6:20, puis rassemblement de border reivers vers 8:00 pour tuer des villageois, chevaliers en continu.",
       "plan": [
         {
           "age": 2,
           "items": [
-            "Landmark : Abbaye d'Iona pour accélérer techs et production"
+            "Abbaye d'Iona : relique qui soigne autour d'elle"
           ]
         },
         {
           "age": 3,
           "items": [
-            "Landmark : Tour de Skye, forêts camouflantes sur les axes clés",
-            "Caterans et Gallowglass qui frappent depuis les forêts"
-          ]
-        },
-        {
-          "age": 4,
-          "items": [
-            "Belvédère des Trois Lochs, harcèlement depuis les zones camouflées"
+            "Tour de Skye : forêt dense qui cache tes troupes",
+            "Hall de rassemblement, border reivers puis chevaliers"
           ]
         }
       ],
-      "but": "defense",
-      "quand": "la carte est boisée et l'adversaire raide à cheval : chaque forêt devient un piège.",
-      "patch": null,
+      "but": "chateau",
+      "quand": "l'adversaire boome ou joue lent : les reivers arrivent avant qu'il ait de quoi les arrêter.",
+      "patch": "17.1",
       "notesPatch": {
         "patch": "17.1",
         "notes": [
@@ -477,84 +471,148 @@
           "age": 1,
           "pop": 6,
           "vils": [
-            6,
-            0,
-            0,
-            0
-          ],
-          "txt": "Moutons."
-        },
-        {
-          "age": 1,
-          "pop": 14,
-          "vils": [
-            8,
-            4,
-            2,
-            0
-          ],
-          "txt": "Bois, baies, or."
-        },
-        {
-          "age": 1,
-          "pop": 16,
-          "vils": [
-            8,
             5,
+            0,
+            1,
+            0
+          ],
+          "txt": "5 sur la nourriture, 1 bœuf des Highlands vers les baies. 1 construit une maison-tour et un camp de mineurs sur l'or, 2 suivants à l'or."
+        },
+        {
+          "age": 1,
+          "pop": 9,
+          "vils": [
+            2,
+            3,
             3,
             0
           ],
-          "txt": "Abbaye d'Iona (techs et production plus rapides).",
-          "t": "≈ 4:00",
+          "txt": "3 bergers vont au bois (75 bois pour le moulin). Ralliement nourriture jusqu'au passage. 5 bœufs de plus depuis la maison-tour, un par buisson, sans couper les villageois.",
+          "t": "≈ 1:00"
+        },
+        {
+          "age": 1,
+          "pop": 11,
+          "vils": [
+            8,
+            0,
+            3,
+            0
+          ],
+          "txt": "Les bûcherons repassent à la nourriture. Moulin sur les cerfs avec 8 bergers, Techniques de survie.",
+          "t": "≈ 1:50"
+        },
+        {
+          "age": 1,
+          "pop": 17,
+          "vils": [
+            8,
+            1,
+            6,
+            0
+          ],
+          "txt": "Âge II : Abbaye d'Iona avec 2 villageois de la nourriture, qui partent au bois ensuite. Les derniers bergers passent à l'or, ralliement or jusqu'à 8.",
+          "t": "≈ 3:55",
+          "cle": true
+        },
+        {
+          "age": 1,
+          "pop": 20,
+          "vils": [
+            9,
+            1,
+            8,
+            0
+          ],
+          "txt": "Ralliement nourriture, maisons au besoin.",
+          "t": "≈ 4:40"
+        },
+        {
+          "age": 2,
+          "pop": 25,
+          "vils": [
+            14,
+            3,
+            8,
+            0
+          ],
+          "txt": "Âge II atteint.",
+          "t": "≈ 6:20"
+        },
+        {
+          "age": 2,
+          "pop": 25,
+          "vils": [
+            14,
+            3,
+            0,
+            0
+          ],
+          "txt": "Âge III : Tour de Skye avec les 8 mineurs, qui retournent à l'or ensuite.",
+          "t": "≈ 6:20",
           "cle": true
         },
         {
           "age": 2,
-          "pop": 24,
+          "pop": 27,
           "vils": [
-            11,
-            7,
-            6,
+            16,
+            3,
+            0,
             0
           ],
-          "txt": "Défense légère, technologies économiques."
+          "txt": "Répare le Hall de rassemblement.",
+          "t": "≈ 7:15"
         },
         {
-          "age": 2,
+          "age": 3,
+          "pop": 28,
+          "vils": [
+            17,
+            3,
+            8,
+            0
+          ],
+          "txt": "Âge III atteint. Ralliement bois.",
+          "t": "≈ 7:35"
+        },
+        {
+          "age": 3,
           "pop": 30,
           "vils": [
+            9,
             13,
             8,
-            8,
-            1
+            0
           ],
-          "txt": "Tour de Skye : forêts camouflantes sur les axes clés.",
-          "t": "≈ 9:00",
+          "txt": "Rassemble 10 border reivers et va tuer des villageois. 10 cueilleurs passent au bois, Double doloire.",
+          "t": "≈ 8:00",
           "cle": true
         },
         {
           "age": 3,
-          "pop": 36,
+          "pop": 32,
           "vils": [
-            14,
-            10,
-            10,
-            1
+            11,
+            13,
+            8,
+            0
           ],
-          "txt": "Caterans et Gallowglass qui frappent depuis les forêts."
-        },
-        {
-          "age": 4,
-          "pop": 46,
-          "vils": [
-            16,
-            12,
-            14,
-            2
-          ],
-          "txt": "Belvédère des Trois Lochs, harcèlement depuis les zones camouflées."
+          "txt": "Écurie, chevaliers en continu, relique dans l'écurie pour produire plus vite.",
+          "t": "≈ 8:45"
         }
-      ]
+      ],
+      "conseils": [
+        "Les reivers servent à tuer des villageois, pas à combattre une armée : frappe les zones de récolte isolées et repars.",
+        "Pose une forge près de chez l'adversaire avec la relique dedans pour soigner tes troupes sur place."
+      ],
+      "source": {
+        "url": "https://aoe4guides.com/builds/ZDOq0hgMof9iDHZItWg5",
+        "auteur": "murtuk, d'après Swaggy Professor",
+        "titre": "Swaggy's Disgusting Border Reiver Build",
+        "saison": "Saison 13",
+        "maj": "2026-10-29"
+      }
     },
     {
       "id": "hall-intensif",

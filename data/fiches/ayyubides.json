@@ -514,12 +514,12 @@
     },
     {
       "id": "chameaux-siege",
-      "nom": "Château rapide (Renforts)",
+      "nom": "Château rapide (Logistique puis Industrie)",
       "niveau": 3,
       "but": "chateau",
-      "objectif": "Aile militaire Renforts pour les pillards du désert, puis Âge III vers 6:20 avec l'aile Croissance, derviches sur les reliques et archers-lanciers à chameau.",
-      "quand": "la partie s'allonge et que ta base est compacte.",
-      "patch": null,
+      "objectif": "Maison de la sagesse vers 1:50, Âge II avec l'aile de la culture (Logistique), puis Âge III vers 6:00 avec l'aile économique (Industrie), derviches sur les reliques.",
+      "quand": "tu veux le plan le plus joué au haut niveau en ce moment ; passe Renforts à l'Âge III s'il part sur la cavalerie lourde.",
+      "patch": "17.1",
       "plan": [
         {
           "age": 3,
@@ -545,7 +545,7 @@
             0,
             0
           ],
-          "txt": "6 sur les baies, 2 posent le moulin."
+          "txt": "4 sur les baies, 2 construisent un moulin."
         },
         {
           "age": 1,
@@ -556,129 +556,116 @@
             0,
             0
           ],
-          "txt": "Le suivant construit une maison entre le moulin et le forum.",
-          "t": "≈ 0:20"
+          "txt": "Le 1er villageois construit une maison près du moulin, puis va aux baies.",
+          "t": "≈ 0:32"
         },
         {
           "age": 1,
-          "pop": 11,
+          "pop": 8,
           "vils": [
             7,
             0,
-            4,
+            1,
             0
           ],
-          "txt": "4 à l'or : camp de mineurs et Maison de la sagesse près de l'or.",
-          "t": "≈ 0:40"
+          "txt": "Ralliement or jusqu'à 3, le premier pose un camp de mineurs.",
+          "t": "≈ 0:48"
         },
         {
           "age": 1,
-          "pop": 12,
+          "pop": 10,
           "vils": [
-            8,
+            7,
             0,
-            4,
+            3,
             0
           ],
-          "txt": "Âge II avec l'aile Renforts (pillards du désert pour raider ou contrer la cavalerie).",
-          "t": "≈ 2:15",
+          "txt": "Les 2 suivants construisent la Maison de la sagesse, puis vont au bois.",
+          "t": "≈ 1:52"
+        },
+        {
+          "age": 1,
+          "pop": 13,
+          "vils": [
+            7,
+            3,
+            3,
+            0
+          ],
+          "txt": "Âge II avec l'aile de la culture (Logistique) dès que 3 sont au bois. Ralliement or.",
+          "t": "≈ 2:39",
           "cle": true
         },
         {
           "age": 1,
           "pop": 13,
           "vils": [
-            4,
-            5,
+            9,
+            0,
             4,
             0
           ],
-          "txt": "5 villageois prennent 150 bois, puis 50 de pierre.",
-          "t": "≈ 2:20"
+          "txt": "À 50 de bois, une maison, puis les bûcherons vont aux moutons.",
+          "t": "≈ 3:02"
         },
         {
           "age": 1,
-          "pop": 15,
+          "pop": 14,
           "vils": [
-            6,
-            0,
-            4,
-            5
-          ],
-          "txt": "Avant-poste sur l'or, amélioré dès 50 de pierre. Maison.",
-          "t": "≈ 3:00"
-        },
-        {
-          "age": 2,
-          "pop": 18,
-          "vils": [
-            13,
+            9,
             0,
             5,
             0
           ],
-          "txt": "Ralliement nourriture jusqu'à l'Âge III.",
-          "t": "≈ 4:15"
+          "txt": "À 5 sur l'or, ralliement moutons.",
+          "t": "≈ 3:05"
         },
         {
           "age": 2,
-          "pop": 25,
+          "pop": 23,
+          "vils": [
+            18,
+            0,
+            5,
+            0
+          ],
+          "txt": "Ralliement nourriture. Contre une grosse cavalerie, garde les derviches sur l'or pour défendre."
+        },
+        {
+          "age": 2,
+          "pop": 24,
           "vils": [
             8,
-            12,
-            5,
+            10,
+            6,
             0
           ],
-          "txt": "Âge III avec l'aile Croissance. Ralliement or jusqu'à 12.",
-          "t": "≈ 6:20",
+          "txt": "Âge III, le plus souvent avec l'aile économique (Industrie), Renforts s'il joue cavalerie. Répartition : 8 nourriture, 10 bois, 6 or.",
+          "t": "≈ 6:02",
           "cle": true
         },
         {
-          "age": 2,
-          "pop": 29,
-          "vils": [
-            8,
-            12,
-            9,
-            0
-          ],
-          "txt": "Double hache, Brouette, écurie.",
-          "t": "≈ 8:00"
-        },
-        {
           "age": 3,
-          "pop": 31,
+          "pop": 30,
           "vils": [
+            10,
+            12,
             8,
-            12,
-            11,
             0
           ],
-          "txt": "Mosquée, 3 derviches sur les reliques, Horticulture.",
-          "t": "≈ 8:25"
-        },
-        {
-          "age": 3,
-          "pop": 45,
-          "vils": [
-            17,
-            16,
-            12,
-            0
-          ],
-          "txt": "2e écurie, forge, 3 camps de tir (5 bûcherons par camp). Archers et lanciers à chameau en continu.",
-          "t": "≈ 11:00"
+          "txt": "Derviches sur les reliques. Armée selon l'adversaire, en général écuries et camps de tir en nombre."
         }
       ],
       "conseils": [
-        "Marche contre toutes les civs sauf Delhi et Anglais à haut niveau."
+        "Ne prends pas l'aile Croissance : le build actuel s'en passe.",
+        "Si l'adversaire te chasse de l'or, passe au bois, marché à 100 bois et vends la pierre."
       ],
       "source": {
-        "url": "https://aoe4guides.com/builds/zhLqmRvLHXcdL4pegLmW",
-        "auteur": "Valdemar1902",
-        "titre": "Fast Castle Ayyubids Guide",
-        "saison": "Saison 7",
-        "maj": "2024-04-11"
+        "url": "https://aoe4guides.com/builds/t3iz4XENHhlmh9IkQK8P",
+        "auteur": "AdriaN, d'après VortiX",
+        "titre": "Ayyubids Meta Conqueror",
+        "saison": "Saison 14",
+        "maj": "2026-11-24"
       }
     }
   ]

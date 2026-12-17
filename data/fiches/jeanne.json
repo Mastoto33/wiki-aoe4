@@ -282,7 +282,7 @@
       "but": "agressif",
       "objectif": "Jeanne construit l'École de cavalerie, chevaliers royaux en continu, Jeanne niveau 3 au Féodal avec une armée.",
       "quand": "tu veux le plan le plus simple : il marche contre les civs lentes à démarrer.",
-      "patch": null,
+      "patch": "17.1",
       "plan": [
         {
           "age": 1,
@@ -311,68 +311,73 @@
           "age": 1,
           "pop": 6,
           "vils": [
-            6,
             0,
+            5,
             0,
             0
           ],
-          "txt": "5 villageois sur les moutons. Jeanne construit une maison puis va aux moutons."
+          "txt": "5 villageois coupent un arbre isolé (33 bois) puis vont aux moutons. Jeanne construit un moulin sur les baies."
         },
         {
           "age": 1,
-          "pop": 11,
+          "pop": 8,
           "vils": [
             7,
             0,
-            4,
+            0,
             0
           ],
-          "txt": "Le suivant : camp de mineurs, puis 3 de plus à l'or."
+          "txt": "2 de plus sur les moutons, Brouette.",
+          "t": "≈ 0:20"
         },
         {
           "age": 1,
-          "pop": 13,
+          "pop": 9,
           "vils": [
-            9,
+            7,
             0,
-            4,
+            1,
             0
           ],
-          "txt": "2 de plus sur les moutons."
+          "txt": "Ralliement or jusqu'à 6.",
+          "t": "≈ 0:40"
         },
         {
           "age": 1,
-          "pop": 13,
+          "pop": 14,
           "vils": [
-            8,
-            0,
+            7,
+            1,
+            6,
+            0
+          ],
+          "txt": "Ralliement sur l'arbre déjà coupé jusqu'à 5, puis maison et camp de bûcherons.",
+          "t": "≈ 2:40"
+        },
+        {
+          "age": 1,
+          "pop": 14,
+          "vils": [
+            7,
+            1,
             4,
             0
           ],
-          "txt": "Jeanne construit l'École de cavalerie. Un berger pose un moulin sur les baies.",
+          "txt": "Âge II : Jeanne et un mineur construisent l'École de cavalerie.",
+          "t": "≈ 2:50",
           "cle": true
-        },
-        {
-          "age": 1,
-          "pop": 18,
-          "vils": [
-            8,
-            4,
-            4,
-            0
-          ],
-          "txt": "Ralliement bois : maison et camp de bûcherons. Brouette dès que possible."
         },
         {
           "age": 1,
           "pop": 19,
           "vils": [
-            7,
+            8,
             5,
             4,
             0
           ],
-          "txt": "À 60-70 %, un berger aide Jeanne à finir l'école."
+          "txt": "Ralliement moutons jusqu'à 12.",
+          "t": "≈ 4:20"
         },
         {
           "age": 2,
@@ -432,11 +437,11 @@
         }
       ],
       "source": {
-        "url": "https://aoe4guides.com/builds/DScmlWgGVjboZFJshXSK",
-        "auteur": "RMSeba13, d'après Beastyqt",
-        "titre": "Jeanne d'Arc Fast Feudal Level 3 Hero",
-        "saison": "Saison 6",
-        "maj": "2025-09-03"
+        "url": "https://aoe4guides.com/builds/3nVGgFwNCmva9Sa66oJL",
+        "auteur": "BAD CAT IRL",
+        "titre": "Jeanne d'Arc - Wheel barrow",
+        "saison": "Saison 14",
+        "maj": "2026-11-24"
       }
     },
     {

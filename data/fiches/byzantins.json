@@ -289,11 +289,12 @@
       "but": "eco",
       "objectif": "3 citernes reliées par aqueduc, Grand vignoble vers 3:00, limitanei, puis archers longs mercenaires et Tour de la Corne d'or.",
       "quand": "la carte est calme et riche en baies.",
-      "patch": null,
+      "patch": "17.1",
       "notesPatch": {
         "patch": "17.1",
         "notes": [
-          "Les Byzantins démarrent avec 200 de bois (avant 150) : citerne ou maison un peu plus tôt."
+          "Les Byzantins démarrent avec 200 de bois (avant 150) : citerne ou maison un peu plus tôt.",
+          "Depuis le 17.0 : citerne niveau 5 à +24 % de récolte (avant 26 %), Tour de la Corne d'or 10 % plus lente à produire."
         ]
       },
       "plan": [

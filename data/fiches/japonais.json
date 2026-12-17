@@ -285,7 +285,7 @@
       "id": "fc-porte-flottante",
       "nom": "Château rapide Porte flottante",
       "niveau": 2,
-      "objectif": "Monter à l'Âge II avec l'entrepôt Kura, tenir avec un avant-poste fortifié, puis Porte flottante vers 6:30 et samouraïs montés.",
+      "objectif": "Towara, entrepôt Kura vers 2:45, avant-poste sur l'or, puis Porte flottante vers 6:40 et samouraïs montés depuis l'écurie.",
       "detail": true,
       "etapes": [
         {
@@ -297,127 +297,129 @@
             0,
             0
           ],
-          "txt": "5 sur les moutons, 1 construit une maison de ferme (prends Towara)."
+          "txt": "5 sur un mouton, 1 construit une maison de ferme sur les baies."
         },
         {
           "age": 1,
           "pop": 7,
           "vils": [
-            6,
+            7,
+            0,
+            0,
+            0
+          ],
+          "txt": "Le suivant rejoint les moutons, puis tous les bergers passent aux baies. Towara dès que possible.",
+          "t": "≈ 0:20"
+        },
+        {
+          "age": 1,
+          "pop": 8,
+          "vils": [
+            7,
             0,
             1,
             0
           ],
-          "txt": "3 suivants à l'or."
+          "txt": "Ralliement or jusqu'à 4.",
+          "t": "≈ 0:40"
         },
         {
           "age": 1,
-          "pop": 9,
-          "vils": [
-            6,
-            0,
-            3,
-            0
-          ],
-          "txt": "Quand Towara est fini, les bergers passent aux baies.",
-          "t": "≈ 1:00"
-        },
-        {
-          "age": 1,
-          "pop": 10,
+          "pop": 11,
           "vils": [
             7,
             0,
-            3,
+            4,
             0
           ],
-          "txt": "Nouveaux villageois à la nourriture.",
-          "t": "≈ 1:20"
-        },
-        {
-          "age": 1,
-          "pop": 12,
-          "vils": [
-            9,
-            0,
-            3,
-            0
-          ],
-          "txt": "Un villageois répare l'entrepôt Kura (passage à l'Âge II).",
-          "t": "≈ 2:20",
-          "cle": true
+          "txt": "Ralliement moutons.",
+          "t": "≈ 1:40"
         },
         {
           "age": 1,
           "pop": 14,
           "vils": [
-            6,
-            3,
+            7,
+            2,
             4,
             0
           ],
-          "txt": "3 au bois pour l'avant-poste.",
-          "t": "≈ 2:30"
+          "txt": "Âge II : un berger construit l'entrepôt Kura, les autres vont au bois jusqu'à 3.",
+          "t": "≈ 2:45",
+          "cle": true
         },
         {
           "age": 1,
-          "pop": 17,
+          "pop": 15,
           "vils": [
-            9,
+            8,
             3,
             4,
             0
           ],
-          "txt": "Avant-poste sur l'or, Meurtrières et Avant-poste fortifié.",
-          "t": "≈ 3:55"
+          "txt": "Ralliement moutons jusqu'à pouvoir lancer l'Âge III.",
+          "t": "≈ 3:20"
+        },
+        {
+          "age": 1,
+          "pop": 16,
+          "vils": [
+            8,
+            3,
+            4,
+            0
+          ],
+          "txt": "Avant-poste sur l'or, maison de ferme sur les baies.",
+          "t": "≈ 4:00"
         },
         {
           "age": 2,
-          "pop": 23,
+          "pop": 24,
           "vils": [
-            18,
-            0,
-            5,
+            17,
+            3,
+            4,
             0
           ],
-          "txt": "Âge II atteint. Nourriture à fond, 1 de plus à l'or.",
-          "t": "≈ 5:40"
+          "txt": "Âge II atteint : le bâtisseur du Kura va aux fermes. Les cueilleurs finissent les baies puis reviennent aux moutons.",
+          "t": "≈ 6:10"
         },
         {
           "age": 2,
-          "pop": 25,
+          "pop": 26,
           "vils": [
-            12,
-            0,
-            5,
+            11,
+            3,
+            4,
             0
           ],
-          "txt": "Porte flottante avec 8 villageois pris sur la nourriture.",
-          "t": "≈ 6:30",
+          "txt": "Âge III : Porte flottante avec 8 villageois pris sur la nourriture.",
+          "t": "≈ 6:40",
           "cle": true
         },
         {
           "age": 2,
-          "pop": 28,
+          "pop": 26,
           "vils": [
-            7,
-            5,
-            8,
+            11,
+            3,
+            4,
             0
           ],
-          "txt": "5 à 8 au bois : caserne si tu te fais all-in, écurie contre les chevaliers ou sans pression."
+          "txt": "Écurie à côté de la Porte flottante, puis Tatara.",
+          "t": "≈ 6:50"
         },
         {
           "age": 3,
-          "pop": 32,
+          "pop": 30,
           "vils": [
-            9,
+            12,
             6,
-            10,
+            8,
             0
           ],
-          "txt": "Écurie, samouraïs montés en continu, ramasse les reliques. Armée type : ashigaru à yumi et samouraïs montés.",
-          "t": "≈ 7:40"
+          "txt": "Samouraïs montés en continu, ramasse les reliques. Armée type : ashigaru à yumi et samouraïs montés.",
+          "t": "≈ 8:00"
         }
       ],
       "conseils": [
@@ -427,13 +429,13 @@
       ],
       "but": "chateau",
       "quand": "l'adversaire attaque au Féodal (Français, Anglais, Rus') : tu tiens avec peu d'unités, puis tu frappes plus fort à l'Âge III.",
-      "patch": null,
+      "patch": "17.1",
       "source": {
-        "url": "https://aoe4guides.com/builds/yeDbJIwrrgHzUdJJb7gi",
-        "auteur": "Valdemar1902",
-        "titre": "Fast Castle (2026)",
-        "saison": "Saison 12",
-        "maj": "2025-12-28"
+        "url": "https://aoe4guides.com/builds/8Ygw0ReVubASPtPGFles",
+        "auteur": "BAD CAT IRL",
+        "titre": "Japanese - Fast Castle",
+        "saison": "Saison 14",
+        "maj": "2026-11-26"
       }
     },
     {
