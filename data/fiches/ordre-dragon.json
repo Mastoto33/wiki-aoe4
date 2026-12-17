@@ -421,16 +421,16 @@
       "nom": "Hommes d'armes dorés à l'Âge II",
       "niveau": 2,
       "but": "agressif",
-      "objectif": "Gagner les premiers combats avec peu d'unités.",
+      "objectif": "Caserne avancée près de l'adversaire avant l'Âge II, Palais de Meinwerk vers 2:45, hommes d'armes dorés pour harceler dès 5 min.",
       "quand": "l'adversaire joue de l'infanterie légère ou des archers au Féodal.",
-      "patch": null,
+      "patch": "17.1",
       "plan": [
         {
           "age": 2,
           "items": [
-            "Palais de Meinwerk, hommes d'armes dorés primitifs et archers dorés",
-            "Améliorations de forge à moitié prix",
-            "Petite armée groupée, tours avancées pour contrôler la carte"
+            "Palais de Meinwerk, caserne avancée, hommes d'armes dorés en continu",
+            "Vise le point faible de la civ adverse (or contre Français, pierre ou bois contre Ottomans)",
+            "2e caserne ou Ingénierie de siège"
           ]
         }
       ],
@@ -445,55 +445,98 @@
             0,
             0
           ],
-          "txt": "Villageois dorés sur les moutons."
+          "txt": "Cerfs proches : 5 dessus, 1 pose un moulin et lance Techniques de survie. Sinon moutons."
+        },
+        {
+          "age": 1,
+          "pop": 8,
+          "vils": [
+            5,
+            0,
+            3,
+            0
+          ],
+          "txt": "3 suivants à l'or, un pose le camp de mineurs."
+        },
+        {
+          "age": 1,
+          "pop": 10,
+          "vils": [
+            5,
+            2,
+            3,
+            0
+          ],
+          "txt": "2 au bois."
         },
         {
           "age": 1,
           "pop": 11,
           "vils": [
             5,
-            3,
+            2,
             3,
             0
           ],
-          "txt": "Caserne dès que le bois le permet."
+          "txt": "Le 11e traverse la carte pour la caserne avancée, avec une maison ou un camp de bûcherons à côté.",
+          "cle": true
         },
         {
           "age": 1,
           "pop": 12,
           "vils": [
-            6,
+            5,
             3,
-            3,
+            1,
             0
           ],
-          "txt": "Palais de Meinwerk.",
-          "t": "≈ 4:00",
+          "txt": "Âge II avec le Palais de Meinwerk : 2 mineurs si tu es sur les cerfs, sinon 1 cueilleur et 1 mineur. Ralliement or jusqu'à 3.",
+          "t": "≈ 2:45",
           "cle": true
         },
         {
           "age": 2,
-          "pop": 16,
+          "pop": 15,
           "vils": [
-            6,
+            5,
             4,
             5,
             0
           ],
-          "txt": "Hommes d'armes dorés et archers dorés, améliorations de forge à moitié prix."
+          "txt": "La caserne est finie juste avant l'Âge II : Brouette et un homme d'armes doré.",
+          "t": "≈ 4:55"
         },
         {
           "age": 2,
-          "pop": 22,
+          "pop": 17,
           "vils": [
-            7,
+            8,
+            4,
             5,
-            7,
-            1
+            0
           ],
-          "txt": "Petite armée groupée, tours avancées pour contrôler la carte."
+          "txt": "Ralliement nourriture : villageois et hommes d'armes en continu.",
+          "t": "≈ 6:10"
+        },
+        {
+          "age": 2,
+          "pop": 21,
+          "vils": [
+            8,
+            8,
+            5,
+            0
+          ],
+          "txt": "Les 2 premiers hommes d'armes partent harceler. À 8 nourriture, 5 or, 4 bois : ralliement bois, puis 2e caserne ou Ingénierie de siège."
         }
-      ]
+      ],
+      "source": {
+        "url": "https://aoe4guides.com/builds/h0PFP06M3krB1KFvsByE",
+        "auteur": "psilocybee",
+        "titre": "Ootd feudal rush proxy barracks",
+        "saison": "Saison 14",
+        "maj": "2026-11-01"
+      }
     },
     {
       "id": "elite-complete",

@@ -298,29 +298,17 @@
   "bo": [
     {
       "id": "croissance",
-      "nom": "Croissance et économie",
+      "nom": "2 forums à 3:35 (Beasty)",
       "niveau": 1,
       "but": "eco",
-      "objectif": "Prendre de l'avance en villageois.",
+      "objectif": "Ouverture pierre, Âge II avec l'aile de la culture (Avancée), 2e forum lancé vers 3:35 avec les tailleurs et les bûcherons.",
       "quand": "l'adversaire n'attaque pas au Féodal : villageois gratuits, puis tu choisis.",
-      "patch": null,
+      "patch": "17.1",
       "plan": [
-        {
-          "age": 1,
-          "items": [
-            "Maison de la sagesse, moulin sur les baies (verger), maisons dans la zone pour l'Âge d'or"
-          ]
-        },
         {
           "age": 2,
           "items": [
-            "Aile Économie (Croissance), deuxième forum, premier palier d'Âge d'or"
-          ]
-        },
-        {
-          "age": 3,
-          "items": [
-            "Aile au choix selon l'adversaire"
+            "2e forum le plus tôt possible, puis caserne, camp de tir, écurie et forge, ou passage à l'Âge III"
           ]
         }
       ],
@@ -330,93 +318,90 @@
           "age": 1,
           "pop": 6,
           "vils": [
-            6,
+            5,
             0,
             0,
             0
           ],
-          "txt": "Moutons. 2 villageois posent la Maison de la sagesse au centre."
+          "txt": "5 sur les moutons. 1 construit la Maison de la sagesse, une maison et un camp de mineurs sur la pierre, puis y reste."
         },
         {
           "age": 1,
-          "pop": 10,
+          "pop": 8,
           "vils": [
-            6,
-            4,
-            0,
-            0
-          ],
-          "txt": "Bois, camp dans la zone de la Maison."
-        },
-        {
-          "age": 1,
-          "pop": 13,
-          "vils": [
-            9,
-            4,
-            0,
-            0
-          ],
-          "txt": "Moulin sur les baies (verger), maisons dans la zone."
-        },
-        {
-          "age": 1,
-          "pop": 15,
-          "vils": [
-            9,
-            4,
-            2,
-            0
-          ],
-          "txt": "Or pour le passage."
-        },
-        {
-          "age": 1,
-          "pop": 16,
-          "vils": [
-            9,
             5,
             2,
-            0
+            0,
+            1
           ],
-          "txt": "Aile Économie : Croissance (villageois offerts).",
-          "t": "≈ 3:45",
+          "txt": "Les 2 suivants au bois, chacun sur un arbre isolé différent."
+        },
+        {
+          "age": 1,
+          "pop": 11,
+          "vils": [
+            5,
+            2,
+            0,
+            4
+          ],
+          "txt": "Les 3 suivants à la pierre."
+        },
+        {
+          "age": 1,
+          "pop": 12,
+          "vils": [
+            4,
+            3,
+            0,
+            4
+          ],
+          "txt": "Âge II avec l'aile de la culture (Avancée). Un berger passe au bois après le villageois suivant, pour ne pas couper la production.",
           "cle": true
         },
         {
           "age": 2,
-          "pop": 22,
+          "pop": 15,
           "vils": [
-            11,
-            7,
             4,
-            0
+            7,
+            0,
+            4
           ],
-          "txt": "2e forum, premier palier d'Âge d'or (10 bâtiments)."
+          "txt": "Ralliement bois."
         },
         {
           "age": 2,
-          "pop": 30,
+          "pop": 16,
           "vils": [
-            14,
-            9,
-            7,
+            5,
+            2,
+            0,
             0
           ],
-          "txt": "Lanciers et archers pour tenir ; bâtiments supplémentaires dans la zone."
+          "txt": "À 900 de pierre, tout le monde dépose : les 4 tailleurs et 5 bûcherons construisent le 2e forum. Ralliement moutons.",
+          "t": "≈ 3:35",
+          "cle": true
         },
         {
-          "age": 3,
-          "pop": 38,
+          "age": 2,
+          "pop": 20,
           "vils": [
-            16,
-            11,
-            10,
-            1
+            9,
+            4,
+            2,
+            0
           ],
-          "txt": "Aile au choix selon l'adversaire."
+          "txt": "Caserne, camp de tir, écurie et forge selon l'adversaire, ou passage à l'Âge III."
         }
-      ]
+      ],
+      "source": {
+        "url": "https://aoe4guides.com/builds/6yNmNcHfYw6sInUCF320",
+        "auteur": "SideboardP, d'après Beastyqt",
+        "titre": "The fastest 3:35 2TC Build",
+        "saison": "Saison 13",
+        "maj": "2026-06-08"
+      }
     },
     {
       "id": "renforts",
