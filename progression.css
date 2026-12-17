@@ -1,0 +1,25 @@
+/* Ma progression : débrief facultatif, dans le style du Codex. */
+.progress-jump,.debrief-patterns,.game-links{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.progress-jump{margin:15px 0}
+.game-review{border:1px solid var(--line);border-radius:8px;min-width:0;padding:8px}
+.game-review .gm{border-top:0;border-right:0;border-bottom:0}
+.game-review .vs2{min-width:0}
+.game-review .vs2 b{overflow-wrap:anywhere;min-width:0}
+.game-links{padding:7px 10px 0;font-size:13px}
+.game-links a{color:var(--accent-tx)}
+.debrief{margin:8px 0 0;padding:0 10px 4px}
+.debrief summary{cursor:pointer;color:var(--accent-tx);font-weight:600;font-size:14px;padding:6px 0}
+.debrief form{padding:8px 0;display:grid;gap:12px}
+.debrief form p{margin:0}
+.debrief fieldset{margin:0;padding:10px;border:1px solid var(--line);border-radius:6px;min-width:0}
+.debrief legend{font-weight:600;padding:0 5px}
+.debrief-checks{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,230px),1fr));gap:7px}
+.debrief-checks label{display:flex;align-items:center;gap:7px;min-height:36px;font-size:14px;cursor:pointer}
+.debrief-checks input{width:18px;height:18px;flex-shrink:0;accent-color:var(--accent-tx)}
+.debrief-note{display:grid;gap:5px;font-size:14px}
+.debrief-note textarea{width:100%;max-width:100%;box-sizing:border-box;resize:vertical;font:inherit;color:inherit;background:var(--raise);border:1px solid var(--line);border-radius:6px;padding:9px}
+[data-debrief-status]:empty{display:none}
+[data-debrief-patterns]{margin-bottom:14px}
+[data-debrief-patterns] p{margin:5px 0}
+#parties,#bilan{scroll-margin-top:85px}
+.journal-note{white-space:pre-wrap;overflow-wrap:anywhere;margin:6px 0}

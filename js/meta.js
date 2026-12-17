@@ -22,8 +22,8 @@ async function liveMeta() {
 
 /* ---------- analyse des parties ---------- */
 function analyse(GS, p) {
-  const solo = GS.filter(x => x.solo && x.gm.duration >= 180);
-  if (solo.length < 5) return '';
+  const solo = GS.filter(x => x.solo && x.known && x.gm.duration >= 180);
+  if (solo.length < 5) return '<p class="muted fine">Au moins 5 résultats 1v1 de 3 minutes ou plus sont nécessaires pour afficher les tendances.</p>';
   const B = [[0, 15, 'Moins de 15 min'], [15, 25, '15 à 25 min'], [25, 35, '25 à 35 min'], [35, 999, 'Plus de 35 min']].map(([a, b, l]) => {
     const g = solo.filter(x => x.gm.duration / 60 >= a && x.gm.duration / 60 < b); return { l, n: g.length, w: g.filter(x => x.win).length };
   });
@@ -32,27 +32,22 @@ function analyse(GS, p) {
   const rated = solo.filter(x => x.me.rating && x.opp[0]?.rating);
   const up = rated.filter(x => x.opp[0].rating > x.me.rating + 25), dn = rated.filter(x => x.opp[0].rating < x.me.rating - 25);
   const wr = a => a.length ? a.filter(x => x.win).length / a.length * 100 : null;
-  const trend = GS.filter(x => x.gm.kind === 'rm_1v1' && x.me.rating).slice().reverse();
+  const trend = GS.filter(x => x.solo && x.known && x.gm.kind === 'rm_1v1' && Number.isFinite(x.me.rating)).slice().reverse();
   const losses = solo.filter(x => !x.win && x.me.result === 'loss');
   const shortL = losses.filter(x => x.gm.duration < 15 * 60).length, longL = losses.filter(x => x.gm.duration >= 30 * 60).length;
-  const main = favs()[0] || solo[0].mc?.slug;
-  const f = main && D.fiches[main];
-  const boOf = k => f?.bo.find(b => b.but === k);
   const adv = [];
-  if (losses.length >= 3 && shortL / losses.length >= 0.35) { const b = boOf('defense'); adv.push(['down', `<b>${shortL} de tes ${losses.length} défaites durent moins de 15 minutes.</b> Tu te fais surprendre tôt : éclaire dès la 1re minute, garde des lanciers ou des archers sous ton forum et pense palissade contre les civs agressives.`, b ? `#/bo/${main}` : '#/guide', b ? `Build défensif : ${b.nom}` : 'Revoir les fondamentaux']); }
-  if (losses.length >= 3 && longL / losses.length >= 0.35) { const b = boOf('tardif') || boOf('eco'); adv.push(['clock', `<b>${longL} défaites après 30 minutes.</b> Ta fin de partie coince : technos de forge et d'Âge IV, commerce ou reliques pour l'or, et siège lourd pour finir.`, b ? `#/bo/${main}` : '#/guide', b ? `Build : ${b.nom}` : 'Voir le guide']); }
-  const bestB = B.filter(x => x.n >= 3).sort((a, b) => b.w / b.n - a.w / a.n)[0];
-  if (bestB) adv.push(['up', `Tu gagnes surtout les parties de <b>${bestB.l.toLowerCase()}</b> (${pct(bestB.w / bestB.n * 100)}). Joue vers ce rythme : ${/Moins|15 à/.test(bestB.l) ? 'mets la pression tôt plutôt que de laisser traîner' : 'sécurise les premières minutes et emmène la partie vers le late'}.`]);
-  const badMap = mapL.filter(m => m.wr < 40).sort((a, b) => a.wr - b.wr)[0];
-  if (badMap) adv.push(['compass', `Sur <b>${esc(badMap.k)}</b>, tu ne gagnes que ${badMap.w} partie${badMap.w > 1 ? 's' : ''} sur ${badMap.n}. Prépare un plan spécifique (ou bannis-la si tu peux).`]);
-  if (up.length >= 3 && wr(up) >= 40) adv.push(['starf', `Contre des joueurs mieux classés, tu tiens ${pct(wr(up))} de victoires : ton niveau réel est sans doute au-dessus de ton classement actuel.`]);
-  if (dn.length >= 3 && wr(dn) < 55) adv.push(['target', `Contre des joueurs moins bien classés, seulement ${pct(wr(dn))} de victoires : souvent un manque de régularité (forum qui s'arrête, maisons en retard) plus qu'un problème de stratégie.`, '#/guide', 'Les règles de macro']);
+  if (losses.length >= 3 && shortL / losses.length >= 0.35) adv.push(['down', `<b>${shortL} de tes ${losses.length} défaites durent moins de 15 minutes.</b> En regardant les replays, vérifie les timings de ton ouverture, l’exploration et la défense. La durée seule ne révèle pas la cause.`, '#/apprendre/debutant', 'Revoir les fondamentaux']);
+  if (losses.length >= 3 && longL / losses.length >= 0.35) adv.push(['clock', `<b>${longL} défaites après 30 minutes.</b> Vérifie les transitions économiques, les technologies et la composition de ton armée dans les replays.`, '#/apprendre/intermediaire', 'Revoir les transitions']);
+  const bestB = B.filter(x => x.n >= 3).sort((a,b)=>b.w/b.n-a.w/a.n)[0];
+  if (bestB) adv.push(['up', `Ton taux de victoire observé le plus élevé est sur les parties de <b>${bestB.l.toLowerCase()}</b> (${bestB.w}/${bestB.n}, ${pct(bestB.w/bestB.n*100)}). Ce n’est pas une preuve que prolonger ou écourter une partie aide à gagner.`]);
+  const badMap = mapL.filter(m=>m.wr<40).sort((a,b)=>a.wr-b.wr)[0];
+  if (badMap) adv.push(['compass', `Sur <b>${esc(badMap.k)}</b>, tu as gagné ${badMap.w} partie${badMap.w !== 1 ? 's' : ''} sur ${badMap.n}. Compare tes replays sur cette carte avant de modifier ton plan de jeu.`]);
   const spark = trend.length >= 4 ? (() => { const ys = trend.map(x => x.me.rating), lo = Math.min(...ys), hi = Math.max(...ys), W = 300, H = 60, sx = W / (ys.length - 1);
     const pts = ys.map((y, i) => `${(i * sx).toFixed(1)},${(H - 6 - (y - lo) / ((hi - lo) || 1) * (H - 12)).toFixed(1)}`).join(' ');
     const dlt = ys[ys.length - 1] - ys[0];
     return `<div class="spark"><div><small>Ton classement 1v1 sur tes ${ys.length} dernières parties classées</small><b class="wv ${dlt > 0 ? 'up' : dlt < 0 ? 'dn' : ''}">${dlt > 0 ? '+' : ''}${dlt} pts</b><span class="muted">de ${ys[0]} à ${ys[ys.length - 1]}</span></div>
       <svg viewBox="0 0 ${W} ${H}" preserveAspectRatio="none" aria-hidden="true"><polyline points="${pts}" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"/></svg></div>`; })() : '';
-  const bar = x => { const w = x.n ? x.w / x.n * 100 : 0; return `<div class="ab"><span>${x.l}</span><span class="abar"><i class="${w >= 50 ? 'p' : 'n'}" style="width:${x.n ? Math.max(4, w) : 0}%"></i></span><b>${x.n ? pct(w) : '–'}</b><em>${x.n} partie${x.n > 1 ? 's' : ''}</em></div>`; };
+  const bar = x => { const w = x.n ? x.w / x.n * 100 : 0; return `<div class="ab"><span>${x.l}</span><span class="abar"><i class="${w >= 50 ? 'p' : 'n'}" style="width:${w}%"></i></span><b>${x.n ? pct(w) : '–'}</b><em>${x.n} partie${x.n > 1 ? 's' : ''}</em></div>`; };
   return `<h4 class="ph4">Analyse de tes parties <span class="muted">(${solo.length} parties en 1v1)</span></h4>
   <div class="anal">
     <div class="card"><h3>${icon('clock')}Victoires selon la durée</h3>${B.map(bar).join('')}</div>
@@ -61,5 +56,5 @@ function analyse(GS, p) {
   </div>
   ${spark}
   ${adv.length ? `<div class="advs">${adv.map(([i, t, l, lt]) => `<div class="adv">${icon(i)}<div><p>${t}</p>${l ? `<a href="${l}">${lt} →</a>` : ''}</div></div>`).join('')}</div>` : ''}
-  <p class="muted fine">Les temps de passage d'âge et le détail des builds ne sont pas fournis par l'API publique d'AoE4 World : l'analyse se base sur la durée, la carte, l'adversaire et le classement de chaque partie.</p>`;
+  <p class="muted fine">Ces tendances décrivent les résultats disponibles, pas leurs causes. Elles ne remplacent pas le visionnage du replay : les statistiques utilisées ici ne mesurent ni le temps d'inactivité du forum ni les timings des builds.</p>`;
 }

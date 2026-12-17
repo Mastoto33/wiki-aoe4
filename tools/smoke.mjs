@@ -48,7 +48,7 @@ for (const [name, opts] of VIEWPORTS) {
     if (wide) fails.push(`${name} #/${r} : débordement horizontal`);
   }
   /* bouton Retour sur une page ouverte directement (lien partagé, appli installée) */
-  for (const [from, to] of [['bo/japonais', '#/bo'], ['bo/japonais/eco', '#/bo/japonais'], ['civ/japonais/bo', '#/civs'], ['savoir/glossaire', '#/apprendre'], ['contres/francais/anglais/2', '#/outils'], ['db/francais', '#/db'], ['e/unites/spearman', '#/encyclopedie']]) {
+  for (const [from, to] of [['bo/japonais', '#/bo'], ['bo/japonais/eco', '#/bo/japonais'], ['civ/japonais/bo', '#/civs'], ['savoir/glossaire', '#/encyclopedie'], ['contres/francais/anglais/2', '#/outils'], ['db/francais', '#/db'], ['e/unites/spearman', '#/encyclopedie']]) {
     errs = [];
     const p2 = await ctx.newPage();
     p2.on('pageerror', e => errs.push(e.message));
@@ -98,6 +98,39 @@ for (const [name, opts] of VIEWPORTS) {
   await search.press('Enter');
   await page.waitForSelector('.search-categories');
   await page.locator('[data-goto="search-kind-unite"]').click();
+  // Profil : API simulée (aucune requête réelle), résultats connus, débrief et conservation.
+  const profile = {profile_id:12345,name:'Joueur test',modes:{rm_solo:{rating:1000,games_count:10,win_rate:40}}};
+  const allCivs = JSON.parse(fs.readFileSync(new URL('../data/civs.json', import.meta.url))).civs;
+  const ci = slug => allCivs.find(c=>c.slug===slug).a4w;
+  const player = (id,civ,result) => ({player:{profile_id:id,name:'Test '+id,civilization:ci(civ),result,rating:1000}});
+  const fixture = Array.from({length:8},(_,i)=>({game_id:900+i,kind:'rm_1v1',duration:600,map:'Dry Arabia',teams:[[player(12345,'japonais',i===4?'win':i===5?'unknown':'loss')],[player(23456,'francais','win')]]}));
+  fixture[6].teams[1].push(player(34567,'anglais','win'));
+  fixture[7].teams[0][0].player.civilization=ci('anglais');
+  await ctx.route('https://aoe4world.com/api/v0/players/12345**', async r => {
+    await r.fulfill({json:r.request().url().includes('/games?')?{games:fixture}:profile,headers:{'access-control-allow-origin':'*'}});
+  });
+  await page.evaluate(()=>localStorage.setItem('codex.joueur',JSON.stringify({id:12345})));
+  await page.goto(BASE+'#/profil');
+  await page.waitForSelector('[data-debrief="900"]', {state:'attached'});
+  if (!(await page.locator('#view h1').innerText()).includes('Ma progression')) fails.push(name+' titre progression');
+  if (await page.locator('[data-debrief="904"],[data-debrief="905"]').count()) fails.push(name+' débrief sur victoire ou inconnu');
+  if (await page.locator('.hardmu a[href="#/matchups/japonais/francais"]').count() !== 1) fails.push(name+' matchup réel absent');
+  await page.locator('details.debrief:has([data-debrief="900"]) summary').click();
+  const form=page.locator('[data-debrief="900"]');
+  await form.locator('[value="contres"]').check();
+  await form.locator('textarea').fill('Pique <test>');
+  await form.locator('button[type="submit"]').first().click();
+  await page.waitForSelector('[data-debrief-links] a[href="#/contres/japonais/francais"]');
+  if (!(await page.locator('[data-debrief-patterns]').innerText()).includes('1 débrief')) fails.push(name+' journal non actualisé');
+  if (await page.evaluate(()=>document.documentElement.scrollWidth>innerWidth+1)) fails.push(name+' débrief déborde');
+  await page.reload();
+  await page.waitForSelector('[data-debrief="900"]',{state:'attached'});
+  await page.locator('details.debrief:has([data-debrief="900"]) summary').click();
+  if (!(await form.locator('[value="contres"]').isChecked()) || await form.locator('textarea').inputValue()!=='Pique <test>') fails.push(name+' débrief non conservé');
+  await form.locator('button[name="clear"]').click();
+  if (await form.locator('[value="contres"]').isChecked() || await form.locator('textarea').inputValue()!=='') fails.push(name+' débrief non effacé');
+  if (await page.evaluate(()=>Object.keys(JSON.parse(localStorage.getItem('codex.debrief.12345')||'{}')).length)) fails.push(name+' débrief subsiste');
+  if (errs.length) fails.push(name+' erreurs progression : '+errs.join('; '));
   await ctx.close();
 }
 await browser.close();

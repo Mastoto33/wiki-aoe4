@@ -66,7 +66,7 @@ const PAGES = [
   ['Parcours débutant', 'Six leçons et leurs exercices : forum, villageois inactifs, maisons, un build, triangle, carte', '#/apprendre/debutant', 'debutant debuter apprendre lecons exercices'],
   ['Parcours intermédiaire', 'Timings, matchup, raids, 2e forum, contrôle de carte, erreurs', '#/apprendre/intermediaire', 'intermediaire progresser lecons exercices'],
   ['Encyclopédie', 'Unités, bâtiments, technologies, landmarks', '#/encyclopedie', 'wiki donnees'],
-  ['Outils', 'Préparer un matchup, comparateur d’unités, quiz', '#/outils', 'outil'],
+  ['Préparer une partie', 'Build orders, matchups, contres et comparateurs', '#/outils', 'outils strategie preparation'],
   ['Préparer un matchup', 'Plan de jeu, contres d’unités et comparaison des deux civs', '#/matchups', 'matchups contre adversaire vs'],
   ['Tableau des contres', 'Quelle unité contre laquelle, calculé depuis les stats', '#/contres', 'counter contrer'],
   ['Comparer deux civs', 'Forces, unités uniques et taux de victoire côte à côte', '#/comparer/civs', 'comparaison civilisations'],
@@ -77,7 +77,7 @@ const PAGES = [
   ['Glossaire', 'Les mots du jeu et des joueurs', '#/savoir/glossaire', 'vocabulaire lexique'],
   ['Chronologie', 'Les 25 civs sur une frise historique', '#/savoir/chronologie', 'histoire frise dates'],
   ['Index des landmarks', 'Tous les monuments par âge et par civ', '#/savoir/landmarks', 'monuments merveilles'],
-  ['Mon profil', 'Mes civs, mon compte AoE4 World, analyse de mes parties', '#/profil', 'compte classement elo'],
+  ['Ma progression', 'Mes civs, statistiques, débrief des défaites et journal', '#/profil', 'mon profil compte classement elo analyse parties defaites'],
   ['Quiz', 'Quelle civ est faite pour toi ?', '#/quiz/nouveau', 'quelle civ choisir'],
 ];
 for (const [n, s, u, a] of PAGES) out.push({ k: 'page', n, s, u, a });

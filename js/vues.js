@@ -69,10 +69,10 @@ function viewHome() {
       ${recent ? `<div class="home-recent"><span class="muted">Dernier build consulté</span><a href="${buildUrl(recent.civ,recent.id)}">${badge(D.bySlug[recent.civ],'sm')}<b>${esc(recent.name)}</b></a>${recent.training ? `<a class="btn sm" href="${buildUrl(recent.civ,recent.id,true)}">${icon('play')}S’entraîner à nouveau</a>` : ''}</div>` : ''}
     </div>
     <div class="quick hq">
-      ${tile('#/apprendre', 'guide', 'Apprendre', 'Builds, réflexes, glossaire, focus')}
+      ${tile('#/apprendre', 'guide', 'Apprendre', 'Parcours par niveau, exercices et réflexes')}
       ${tile('#/encyclopedie', 'db', 'Encyclopédie', 'Unités, bâtiments, technos, landmarks')}
-      ${tile('#/outils', 'target', 'Outils', 'Matchup, comparateur, quiz')}
-      ${tile('#/profil', 'user', 'Mon profil', 'Mes civs, mon compte, mes parties')}
+      ${tile('#/outils', 'target', 'Préparer une partie', 'Builds, matchups et comparateurs')}
+      ${tile('#/profil', 'user', 'Ma progression', 'Bilan de mes parties et débrief des défaites')}
     </div>
     </div>
     <div class="card minecard">
@@ -81,7 +81,7 @@ function viewHome() {
         <p class="muted" style="margin:0 0 12px;font-size:14px">${esc(c.retenir || c.style)}</p>
         <div style="display:flex;gap:8px;flex-wrap:wrap"><a class="btn sm" href="#/bo/${c.slug}">Ses build orders</a><a class="btn sm" href="#/matchups/${c.slug}">Ses matchups</a></div>
         ${favs().length > 1 ? `<div class="mcother"><span class="muted">Aussi :</span>${favs().slice(1).map(s => `<a href="#/civ/${s}">${badge(D.bySlug[s], 'sm')}${esc(nomCourt(D.bySlug[s]))}</a>`).join('')}</div>` : ''}
-        <div class="mclinks"><details class="chg"><summary>Changer de civ principale</summary>${flagPicker(c.slug)}</details><a href="#/profil">Mon profil →</a></div>`
+        <div class="mclinks"><details class="chg"><summary>Changer de civ principale</summary>${flagPicker(c.slug)}</details><a href="#/profil">Ma progression →</a></div>`
       : `<p style="margin:6px 0 10px;font-size:14px">Épingle ta civilisation pour retrouver ses builds et matchups ici.</p><details class="home-pick"><summary class="btn">Choisir ma civilisation</summary>${flagPicker('')}</details><a class="home-quiz" href="#/quiz">Je ne sais pas laquelle choisir →</a>`}
     </div>
   </div>
