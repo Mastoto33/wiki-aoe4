@@ -4,14 +4,14 @@
 /* ---------- navigation : 5 piliers + Moi ---------- */
 /* [clé, lien, icône, libellé] ; une section = [titre, page d'accueil du pilier, liens] */
 const NAV = [
-  [null, null, [['home', '', 'home', 'Accueil'], ['civs', 'civs', 'civs', 'Civilisations'], ['bo', 'bo', 'bo', 'Build orders']]],
-  ['Apprendre', 'apprendre', [['guide', 'guide', 'guide', 'Bien jouer'], ['focus', 'savoir', 'book', 'Focus mécaniques'], ['gloss', 'savoir/glossaire', 'scroll', 'Glossaire']]],
-  ['Encyclopédie', 'encyclopedie', [['db', 'db', 'db', 'Base de données'], ['lm', 'savoir/landmarks', 'castle', 'Landmarks'], ['chrono', 'savoir/chronologie', 'clock', 'Chronologie']]],
-  ['Outils', 'outils', [['mu', 'matchups', 'vs', 'Préparer un matchup'], ['counter', 'contres', 'target', 'Contres & compositions'], ['cmpu', 'comparer', 'scale', "Comparateur d'unités"], ['cmpc', 'comparer/civs', 'civs', 'Comparer les civilisations'], ['quiz', 'quiz', 'quiz', 'Quelle civ pour moi ?']]],
-  ['Moi', null, [['moi', 'profil', 'user', 'Mon profil']]],
+  [null, null, [['home', '', 'home', 'Accueil'], ['civs', 'civs', 'civs', 'Civilisations']]],
+  ['Préparer une partie', 'outils', [['bo', 'bo', 'bo', 'Build orders'], ['mu', 'matchups', 'vs', 'Préparer un matchup'], ['counter', 'contres', 'target', 'Contres & compositions'], ['cmpu', 'comparer', 'scale', "Comparateur d’unités"], ['cmpc', 'comparer/civs', 'civs', 'Comparer les civilisations']]],
+  ['Apprendre', 'apprendre', [['guide', 'guide', 'guide', 'Bien jouer'], ['focus', 'savoir', 'book', 'Focus mécaniques']]],
+  ['Encyclopédie', 'encyclopedie', [['db', 'db', 'db', 'Base de données'], ['lm', 'savoir/landmarks', 'castle', 'Landmarks'], ['chrono', 'savoir/chronologie', 'clock', 'Chronologie'], ['gloss', 'savoir/glossaire', 'scroll', 'Glossaire']]],
+  ['Ma progression', null, [['moi', 'profil', 'user', 'Mes parties & mon profil'], ['quiz', 'quiz', 'quiz', 'Quelle civ pour moi ?']]],
 ];
 /* barre d'onglets mobile : les 5 usages principaux, le reste dans « Plus » */
-const TABS = [['home', '', 'home', 'Accueil'], ['civs', 'civs', 'civs', 'Civs'], ['bo', 'bo', 'bo', 'Builds'], ['apprendre', 'apprendre', 'guide', 'Apprendre'], ['plus', 'plus', 'more', 'Plus']];
+const TABS = [['home', '', 'home', 'Accueil'], ['civs', 'civs', 'civs', 'Civs'], ['outils', 'outils', 'bo', 'Préparer'], ['apprendre', 'apprendre', 'guide', 'Apprendre'], ['plus', 'plus', 'more', 'Plus']];
 /* quelle entrée du menu correspond à la page affichée */
 function navKey(r, a) {
   if (r === '') return 'home';
@@ -22,9 +22,9 @@ function navKey(r, a) {
   if (r === 'comparer' && a === 'civs') return 'cmpc';
   if (r === 'comparer') return 'cmpu';
   if (r === 'profil') return 'moi';
-  return { bo: 'bo', guide: 'guide', db: 'db', e: 'db', quiz: 'quiz', apprendre: 'apprendre', encyclopedie: 'encyclopedie', outils: 'outils', plus: 'plus' }[r] || '';
+  return { bo: 'outils', mu: 'outils', counter: 'outils', cmpu: 'outils', cmpc: 'outils', outils: 'outils', guide: 'guide', db: 'db', e: 'db', quiz: 'quiz', apprendre: 'apprendre', encyclopedie: 'encyclopedie', outils: 'outils', plus: 'plus' }[r] || '';
 }
-const PILLAR = { home: 'home', civs: 'civs', bo: 'bo', guide: 'apprendre', focus: 'apprendre', gloss: 'apprendre', apprendre: 'apprendre' };
+const PILLAR = { home: 'home', civs: 'civs', bo: 'outils', mu: 'outils', counter: 'outils', cmpu: 'outils', cmpc: 'outils', outils: 'outils', guide: 'apprendre', focus: 'apprendre', apprendre: 'apprendre' };
 function renderNav(r, a) {
   const k = navKey(r, a);
   const link = ([key, href, ic, l]) => `<a href="#/${href}" class="${key === k ? 'on' : ''}"${key === k ? ' aria-current="page"' : ''}>${icon(ic)}<span>${l}</span></a>`;
@@ -49,7 +49,12 @@ const KIND_TITLE = { civ: 'Civilisations', page: 'Pages', unite: 'Unités', land
 const SPRITE_COLS = 16; // tools/build_db.py : 16 icônes par ligne
 let searchIndex = null;
 function loadIndex() {
-  return searchIndex ||= getJSON('data/index.json').then(d => d.e.map(e => ({ ...e, _n: searchNorm(e.n), _a: searchNorm(e.a || ''), _s: searchNorm(e.s || ''), _tokens: searchNorm(e.n + ' ' + (e.a || '')).split(' ') })))
+  return searchIndex ||= getJSON('data/index.json').then(d => d.e.map(e => {
+    // Compatibilité avec l’index statique déjà publié ; le générateur reprend les mêmes libellés.
+    if (e.k === 'page' && e.u === '#/profil') e = {...e,n:'Ma progression',s:'Mes civs, statistiques, débrief des défaites et journal',a:'mon profil compte classement elo analyse parties defaites'};
+    if (e.k === 'page' && e.u === '#/outils') e = {...e,n:'Préparer une partie',s:'Build orders, matchups, contres et comparateurs',a:'outils strategie preparation'};
+    return {...e,_n:searchNorm(e.n),_a:searchNorm(e.a || ''),_s:searchNorm(e.s || ''),_tokens:searchNorm(e.n + ' ' + (e.a || '')).split(' ')};
+  }))
     .catch(e => { searchIndex = null; throw e; });
 }
 /* la civ à utiliser pour un objet présent chez plusieurs civs : ma civ si elle l'a, sinon la première */

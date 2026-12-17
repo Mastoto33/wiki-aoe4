@@ -50,11 +50,13 @@ function viewEncyclopedie() {
 }
 
 function viewOutils() {
-  return pillarHead('anglais', 'Outils', 'Outils', 'Préparer un matchup, comparer deux unités, trouver la civ qui te correspond.') +
+  return pillarHead('anglais', 'Stratégie', 'Préparer une partie', 'Choisis ton ouverture, anticipe ton adversaire et prépare ta composition.') +
     `<div class="quick" style="margin-top:18px">
+      ${tile('#/bo', 'bo', 'Build orders', 'Choisir et entraîner une ouverture')}
       ${tile('#/matchups', 'vs', 'Préparer un matchup', 'Plan de jeu, contres d’unités et comparaison des deux civs')}
       ${tile('#/comparer', 'scale', 'Comparateur d’unités', 'Deux unités côte à côte, duel à ressources égales')}
-      ${tile('#/quiz/nouveau', 'quiz', 'Quelle civ pour moi ?', 'Huit questions sur ton style de jeu')}
+      ${tile('#/contres', 'target', 'Contres & compositions', 'Savoir quelles unités produire')}
+      ${tile('#/comparer/civs', 'civs', 'Comparer les civilisations', 'Forces, styles et statistiques')}
     </div>`;
 }
 

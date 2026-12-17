@@ -14,7 +14,7 @@ function parentOf() {
   }
   if (r === 'db') return a ? '#/db' : '#/encyclopedie';
   if (r === 'e') return '#/encyclopedie';
-  if (r === 'savoir') return a === 'landmarks' || a === 'chronologie' ? '#/encyclopedie' : '#/apprendre';
+  if (r === 'savoir') return a === 'landmarks' || a === 'chronologie' || a === 'glossaire' ? '#/encyclopedie' : '#/apprendre';
   if (r === 'guide' || (r === 'apprendre' && a)) return '#/apprendre';
   if (r === 'matchups' && a) return '#/matchups';
   if (r === 'matchups' || r === 'contres' || r === 'comparer') return '#/outils';
@@ -83,6 +83,8 @@ async function route() {
 
 /* ---------- événements ---------- */
 document.addEventListener('click', e => {
+  const del = e.target.closest('[data-delete-debrief]');
+  if (del) { deleteDebrief(del); return; }
   const lt = e.target.closest('[data-lesson-toggle]');
   if (lt) { const y = scrollY; toggleLesson(lt.dataset.lessonToggle); setTimeout(() => scrollTo(0, y), 0); return; }
   const off = e.target.closest('[data-offline-all]');
@@ -131,6 +133,7 @@ function refreshDb() {
 }
 document.addEventListener('submit', e => {
   if (e.target.matches('[data-qsearch]')) { e.preventDefault(); location.hash = '#/recherche/' + encodeURIComponent(e.target.q.value.trim()); return; }
+  if (e.target.matches('[data-debrief]')) { e.preventDefault(); saveDebrief(e.target, e.submitter?.name === 'clear'); return; }
   if (!e.target.matches('[data-psearch]')) return;
   e.preventDefault(); runSearch(e.target.q.value.trim());
 });

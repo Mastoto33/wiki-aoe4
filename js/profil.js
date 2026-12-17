@@ -18,7 +18,7 @@ function setFavs(f) {
 function toggleFav(slug) {
   const f = favs();
   if (f.includes(slug)) { setFavs(f.filter(s => s !== slug)); return true; }
-  if (f.length >= FAV_MAX) { toast(`${FAV_MAX} civs maximum : retires-en une d'abord (Mon profil).`); return false; }
+  if (f.length >= FAV_MAX) { toast(`${FAV_MAX} civs maximum : retires-en une d'abord (Ma progression).`); return false; }
   setFavs([...f, slug]); return true;
 }
 function toast(msg) {
@@ -65,46 +65,146 @@ async function runSearch(q) {
       : '<p class="muted">Aucun joueur trouvé. Essaie le pseudo exact affiché en jeu.</p>';
   } catch (e) { box.innerHTML = `<p class="muted">Impossible de joindre AoE4 World (${esc(e.message)}).</p>`; }
 }
+/* Les résultats inconnus, les équipes asymétriques et les parties sans joueur sont exclus des statistiques 1v1. */
+function normalizeGames(games, playerId) {
+  return games.map(gm => {
+    const teams = Array.isArray(gm.teams) ? gm.teams.map(t => Array.isArray(t) ? t.map(x => x.player || x) : []) : [];
+    const myTeam = teams.find(t => t.some(x => String(x.profile_id) === String(playerId)));
+    if (!myTeam) return null;
+    const me = myTeam.find(x => String(x.profile_id) === String(playerId));
+    const opp = teams.filter(t => t !== myTeam).flat();
+    return { gm, me, opp, mc: civA(me.civilization), oc: civA(opp[0]?.civilization),
+      win: me.result === 'win', known: ['win','loss'].includes(me.result),
+      solo: teams.length === 2 && myTeam.length === 1 && opp.length === 1 };
+  }).filter(Boolean);
+}
+function hardMatchups(games) {
+  const groups = {};
+  games.filter(x => x.solo && x.known && x.mc && x.oc).forEach(x => {
+    const key = x.mc.slug + '/' + x.oc.slug;
+    const g = groups[key] ||= { mc: x.mc, oc: x.oc, n: 0, w: 0 };
+    g.n++; if (x.win) g.w++;
+  });
+  return Object.values(groups).filter(x => x.n >= 3 && x.w / x.n < .5)
+    .sort((a,b) => a.w/a.n-b.w/b.n || b.n-a.n).slice(0,3);
+}
+const DEBRIEF_TAGS = [
+  ['macro','Économie / production de villageois','#/guide'],
+  ['build','Ouverture / timing du build','#/bo'],
+  ['scout','Exploration / manque d’information','#/apprendre/debutant'],
+  ['defense','Défense / raids adverses','#/guide'],
+  ['contres','Mauvaise composition d’armée','#/contres'],
+  ['fight','Combats / microgestion','#/apprendre/intermediaire'],
+  ['late','Transition / fin de partie','#/apprendre/intermediaire']
+];
+function debriefJournal(id) {
+  const j = store.get('debrief.' + id, {});
+  return j && typeof j === 'object' && !Array.isArray(j) ? j : {};
+}
+function debriefLink(key, mc, oc) {
+  if (key === 'build' && mc) return '#/bo/' + mc;
+  if (key === 'contres' && mc && oc) return '#/contres/' + mc + '/' + oc;
+  return DEBRIEF_TAGS.find(t => t[0] === key)?.[2] || '#/guide';
+}
+function debriefPatterns(id) {
+  const entries = Object.values(debriefJournal(id)).filter(x => x && Array.isArray(x.tags));
+  const counts = DEBRIEF_TAGS.map(([key,label]) => ({key,label,n:entries.filter(e => e.tags.includes(key)).length})).filter(x=>x.n).sort((a,b)=>b.n-a.n);
+  const logs = Object.entries(debriefJournal(id)).filter(([game,e])=>/^\d+$/.test(game) && e && Array.isArray(e.tags))
+    .sort((a,b)=>(b[1].at||0)-(a[1].at||0));
+  return `<p class="muted fine">${entries.length} débrief${entries.length !== 1 ? 's' : ''} enregistré${entries.length !== 1 ? 's' : ''} sur cet appareil.</p>${counts.length ? `<div class="debrief-patterns">${counts.slice(0,3).map(x=>`<a class="btn sm" href="${debriefLink(x.key)}">${esc(x.label)} · ${x.n}</a>`).join('')}</div>` : '<p class="muted">Identifie une ou deux erreurs dans tes défaites pour repérer les sujets à retravailler.</p>'}
+    ${logs.length ? `<details class="chg"><summary>Mon journal de débriefs (${logs.length})</summary><div class="games">${logs.map(([game,e])=>`<article class="game-review"><b>${esc(e.title || 'Partie ' + game)}</b><p class="muted fine">${e.at ? new Date(e.at).toLocaleDateString('fr-FR') : ''} · ${DEBRIEF_TAGS.filter(t=>e.tags.includes(t[0])).map(t=>esc(t[1])).join(' · ')}</p>${e.note ? `<p class="journal-note">${esc(e.note)}</p>` : ''}<div class="game-links"><a href="https://aoe4world.com/players/${Number(id)}/games/${game}" target="_blank" rel="noopener">Détails de la partie ↗</a><button type="button" class="btn sm" data-delete-debrief="${game}" data-player-id="${esc(id)}">Supprimer la note</button></div></article>`).join('')}</div></details>` : ''}`;
+}
+function debriefResources(tags, mc, oc) {
+  return tags.length ? `<div class="debrief-patterns">${DEBRIEF_TAGS.filter(t=>tags.includes(t[0])).map(([k,l])=>`<a class="btn sm" href="${debriefLink(k,mc,oc)}">${esc(l)} →</a>`).join('')}</div>` : '';
+}
+function debriefForm(x, id) {
+  const game = String(x.gm.game_id ?? '');
+  if (!/^\d+$/.test(game) || x.me.result !== 'loss') return '';
+  const old = debriefJournal(id)[game] || {}, tags = Array.isArray(old.tags) ? old.tags : [];
+  return `<details class="debrief"><summary>${old.at ? 'Débrief enregistré · modifier' : 'Débriefer cette défaite'}</summary>
+    <form data-debrief="${game}" data-player-id="${esc(id)}" data-game-title="${esc((x.mc ? nomCourt(x.mc) + " · " : "") + (x.gm.map || "Partie " + game))}" data-mc="${x.mc?.slug || ''}" data-oc="${x.solo ? x.oc?.slug || '' : ''}">
+      <p class="muted">Qu’est-ce qui a pesé dans la partie ? Coche uniquement ce que tu as remarqué en jouant ou en regardant le replay.</p>
+      <fieldset><legend>Points à travailler</legend><div class="debrief-checks">${DEBRIEF_TAGS.map(([k,l])=>`<label><input type="checkbox" name="tag" value="${k}" ${tags.includes(k) ? 'checked' : ''}> ${esc(l)}</label>`).join('')}</div></fieldset>
+      <label class="debrief-note">Ce que je veux retenir (facultatif)<textarea name="note" rows="3" maxlength="500" placeholder="Ex. J’ai découvert le rush trop tard…">${esc(old.note || '')}</textarea></label>
+      <div class="debrief-patterns"><button class="btn primary sm" type="submit">Enregistrer</button><button type="submit" class="btn sm" name="clear" value="1">Effacer le débrief</button></div>
+      <p data-debrief-status role="status" class="muted fine"></p><div data-debrief-links>${debriefResources(tags,x.mc?.slug,x.solo && x.oc?.slug)}</div>
+    </form></details>`;
+}
+function saveDebrief(form, clear = false) {
+  const { playerId, debrief, mc, oc } = form.dataset;
+  if (String(store.get('joueur')?.id) !== playerId) return;
+  const j = debriefJournal(playerId), data = new FormData(form);
+  const tags = clear ? [] : DEBRIEF_TAGS.map(t=>t[0]).filter(k=>data.getAll('tag').includes(k));
+  const note = clear ? '' : String(data.get('note') || '').trim().slice(0,500);
+  if (clear) { form.reset(); form.querySelectorAll('input[type=checkbox]').forEach(x=>x.checked=false); form.elements.note.value=''; }
+  if (!tags.length && !note) delete j[debrief]; else j[debrief] = {tags,note,at:Date.now(),title:form.dataset.gameTitle};
+  store.set('debrief.' + playerId,j);
+  const saved = debriefJournal(playerId)[debrief];
+  if ((tags.length || note) && (!saved || saved.note !== note || JSON.stringify(saved.tags) !== JSON.stringify(tags))) { form.querySelector('[data-debrief-status]').textContent = 'Impossible d’enregistrer sur cet appareil.'; return; }
+  if (!tags.length && !note && saved) { form.querySelector('[data-debrief-status]').textContent = 'Impossible de supprimer sur cet appareil.'; return; }
+  form.closest('details').querySelector('summary').textContent = saved ? 'Débrief enregistré · modifier' : 'Débriefer cette défaite';
+  form.querySelector('[data-debrief-status]').textContent = saved ? 'Enregistré sur cet appareil.' : (!tags.length && !note ? 'Débrief supprimé.' : 'Stockage indisponible.');
+  form.querySelector('[data-debrief-links]').innerHTML = debriefResources(tags,mc,oc);
+  const patterns = $('[data-debrief-patterns]');
+  if (patterns) patterns.innerHTML = debriefPatterns(playerId);
+}
+function deleteDebrief(button) {
+  const {playerId,deleteDebrief:game} = button.dataset;
+  if (String(store.get('joueur')?.id) !== playerId) return;
+  const form = $(`[data-debrief="${game}"]`);
+  if (form) { saveDebrief(form,true); return; }
+  const j = debriefJournal(playerId); delete j[game]; store.set('debrief.'+playerId,j);
+  if (debriefJournal(playerId)[game]) { toast('Impossible de supprimer sur cet appareil.'); return; }
+  const patterns = $('[data-debrief-patterns]'); if (patterns) patterns.innerHTML = debriefPatterns(playerId);
+}
 async function loadPlayer() {
   const box = $('[data-player]'); const pl = store.get('joueur'); if (!box || !pl) return;
   try {
-    const [p, g] = await Promise.all([a4w('/players/' + pl.id), a4w(`/players/${pl.id}/games?limit=50`).catch(() => ({ games: [] }))]);
+    const [p, g] = await Promise.all([a4w('/players/' + pl.id), a4w(`/players/${pl.id}/games?per_page=50`).catch(() => null)]);
+    if (!box.isConnected || String(store.get('joueur')?.id) !== String(pl.id)) return;
     store.set('joueur', { id: p.profile_id, name: p.name });
     const modes = MODES.map(([k, l]) => [k, l, p.modes?.[k]]).filter(x => x[2]?.games_count);
     const f = favs();
     /* stats calculées sur les dernières parties (toutes files confondues) */
-    const GS = (g.games || []).map(gm => {
-      const all = gm.teams.flat().map(x => x.player || x);
-      const me = all.find(x => x.profile_id === p.profile_id); if (!me) return null;
-      const myTeam = gm.teams.find(t => t.some(x => (x.player || x).profile_id === p.profile_id)) || [];
-      const opp = all.filter(x => !myTeam.some(y => (y.player || y).profile_id === x.profile_id));
-      return { gm, me, opp, mc: civA(me.civilization), oc: civA(opp[0]?.civilization), win: me.result === 'win', solo: gm.teams.length === 2 && myTeam.length === 1 };
-    }).filter(Boolean);
-    const agg = key => { const m = {}; GS.forEach(x => { const c = x[key]; if (!c || (key === 'oc' && !x.solo)) return; (m[c.slug] ||= { c, n: 0, w: 0 }).n++; if (x.win) m[c.slug].w++; }); return Object.values(m).map(x => ({ ...x, wr: x.w / x.n * 100 })); };
+    const GS = normalizeGames(g?.games || [], p.profile_id);
+    const agg = key => { const m = {}; GS.forEach(x => { const c = x[key]; if (!c || !x.known || (key === 'oc' && !x.solo)) return; (m[c.slug] ||= { c, n: 0, w: 0 }).n++; if (x.win) m[c.slug].w++; }); return Object.values(m).map(x => ({ ...x, wr: x.w / x.n * 100 })); };
     const cv = agg('mc').sort((a, b) => b.n - a.n).slice(0, 6);
     const maxG = Math.max(1, ...cv.map(x => x.n));
     const best = cv.filter(x => x.n >= 4).sort((a, b) => b.wr - a.wr)[0];
-    const hard = agg('oc').filter(x => x.n >= 3 && x.wr < 50).sort((a, b) => a.wr - b.wr || b.n - a.n).slice(0, 3);
-    const games = GS.slice(0, 6).map(({ gm, me, opp, mc, oc, win }) => {
-      const mu = mc && oc ? `#/matchups/${mc.slug}/${oc.slug}` : '';
-      return `<${mu ? `a href="${mu}"` : 'div'} class="gm ${win ? 'w' : me.result === 'loss' ? 'l' : ''}"><span class="res">${win ? 'Victoire' : me.result === 'loss' ? 'Défaite' : '–'}</span>
-        <span class="vs2">${mc ? badge(mc, 'sm') : ''}<small>vs</small>${oc ? badge(oc, 'sm') : ''}<b>${esc(opp.map(o => o.name).join(', ') || '?')}</b></span>
-        <span class="muted">${esc(gm.map || '')} · ${Math.round((gm.duration || 0) / 60)} min · ${gm.kind === 'rm_1v1' ? 'Classé' : gm.kind?.startsWith('qm') ? 'Rapide' : esc(gm.kind || '')}</span></${mu ? 'a' : 'div'}>`;
-    }).join('');
+    const hard = hardMatchups(GS);
+    const games = GS.slice(0, 15).map(x => {
+      const {gm, me, opp, mc, oc, win, solo} = x;
+      const mu = solo && mc && oc ? `#/matchups/${mc.slug}/${oc.slug}` : '';
+      const game = String(gm.game_id ?? '');
+      const external = /^\d+$/.test(game) ? `https://aoe4world.com/players/${Number(p.profile_id)}/games/${game}` : '';
+      return `<article class="game-review"><div class="gm ${win ? 'w' : me.result === 'loss' ? 'l' : ''}"><span class="res">${win ? 'Victoire' : me.result === 'loss' ? 'Défaite' : 'Inconnu'}</span>
+        <span class="vs2">${mc ? badge(mc, 'sm') : ''}<small>vs</small>${solo && oc ? badge(oc, 'sm') : ''}<b>${esc(opp.map(o => o.name).join(', ') || '?')}</b></span>
+        <span class="muted">${esc(gm.map || 'Carte inconnue')} · ${gm.duration ? Math.round(gm.duration / 60) + ' min' : 'Durée inconnue'} · ${gm.kind === 'rm_1v1' ? 'Classé 1v1' : gm.kind?.startsWith('qm') ? 'Rapide' : esc(gm.kind || '')}</span></div>
+        <div class="game-links">${mu ? `<a href="${mu}">Voir le matchup →</a>` : ''}${external ? `<a href="${external}" target="_blank" rel="noopener">Détails AoE4 World ↗</a>` : ''}</div>
+        ${debriefForm(x,p.profile_id)}</article>`;
+    });
     box.innerHTML = `<div class="phead">${p.avatars?.medium ? `<img src="${esc(p.avatars.medium)}" alt="">` : ''}<div><h3>${esc(p.name)}</h3>
       <span class="muted">${p.country ? esc(p.country.toUpperCase()) + ' · ' : ''}<a href="${esc(p.site_url || 'https://aoe4world.com/players/' + p.profile_id)}" target="_blank" rel="noopener">Profil AoE4 World ↗</a></span></div>
       <button class="btn sm" data-unlink>Changer de compte</button></div>
     <div class="pmodes">${modes.map(([k, l, m]) => `<div class="pm"><small>${l}</small><b>${m.rating ? m.rating + ' pts' : '–'}</b>${m.rank_level && m.rank_level !== 'unranked' ? `<span>${rankFr(m.rank_level)}${m.rank ? ' · ' + m.rank + 'e' : ''}</span>` : ''}
       <span class="muted">${m.games_count || 0} parties · ${pct(m.win_rate)} de victoires${m.streak ? ` · série ${m.streak > 0 ? '+' : ''}${m.streak}` : ''}</span></div>`).join('') || '<p class="muted">Aucune partie classée ou rapide cette saison.</p>'}</div>
-    ${cv.length ? `<h4 class="ph4">Tes civs les plus jouées <span class="muted">(sur tes ${GS.length} dernières parties)</span></h4>
+    ${!g ? '<p class="muted" role="status">Historique indisponible pour le moment. Recharge la page pour réessayer.</p>' : ''}
+    <div class="progress-jump"><button class="btn sm" data-goto="parties">Mes dernières parties</button><button class="btn sm" data-goto="bilan">Mes statistiques</button></div>
+    <section id="parties"><h4 class="ph4">Points à retravailler</h4><div data-debrief-patterns>${debriefPatterns(p.profile_id)}</div>
+    <h4 class="ph4">Dernières parties <span class="muted">(15 maximum)</span></h4>
+    <div class="games">${games.slice(0,6).join('') || '<p class="muted">Aucune partie récente disponible.</p>'}</div>
+    ${games.length > 6 ? `<details class="chg"><summary>Afficher les ${games.length-6} autres parties</summary><div class="games">${games.slice(6).join('')}</div></details>` : ''}</section>
+    <section id="bilan">
+    ${cv.length ? `<h4 class="ph4">Tes civs les plus jouées <span class="muted">(sur ${GS.filter(x=>x.known).length} résultats connus)</span></h4>
     <div class="pciv">${cv.map(x => { const c = x.c; const d = x.wr - 50;
       return `<div class="pc"><a href="#/civ/${c.slug}">${badge(c, 'sm')}<b>${esc(nomCourt(c))}</b></a><span class="pbar"><i style="width:${x.n / maxG * 100}%"></i><em>${x.n} partie${x.n > 1 ? 's' : ''}</em></span>
       <span class="wv ${d >= 2 ? 'up' : d <= -2 ? 'dn' : ''}">${pct(x.wr)}</span>${f.includes(c.slug) ? `<span class="pill">${icon('check')}Dans mes civs</span>` : `<button class="btn sm" data-fav="${c.slug}">${icon('star')}Ajouter</button>`}</div>`; }).join('')}</div>
-    ${best ? `<p class="tipline">${icon('bulb')}<span>Ta civ la plus efficace en ce moment : <b>${esc(nomCourt(best.c))}</b> (${pct(best.wr)} sur ${best.n} parties).</span></p>` : ''}` : ''}
-    ${hard.length ? `<h4 class="ph4">Tes matchups les plus durs <span class="muted">(1v1, au moins 3 parties)</span></h4><div class="hardmu">${hard.map(x => `<a class="card" href="#/matchups/${(cv[0]?.c.slug) || '_'}/${x.c.slug}">${badge(x.c, 'sm')}<div><b>Contre ${esc(nomCourt(x.c))}</b><span class="wv dn">${x.w} victoire${x.w > 1 ? 's' : ''} sur ${x.n}</span></div><em>Voir le matchup →</em></a>`).join('')}</div>` : ''}
+    ${best ? `<p class="tipline">${icon('bulb')}<span>Ton meilleur taux de victoire observé : <b>${esc(nomCourt(best.c))}</b> (${pct(best.wr)} sur ${best.n} parties).</span></p>` : ''}` : ''}
+    ${hard.length ? `<h4 class="ph4">Tes matchups les plus durs <span class="muted">(1v1, au moins 3 parties)</span></h4><div class="hardmu">${hard.map(x => `<a class="card" href="#/matchups/${x.mc.slug}/${x.oc.slug}">${badge(x.mc, 'sm')}${badge(x.oc, 'sm')}<div><b>${esc(nomCourt(x.mc))} vs ${esc(nomCourt(x.oc))}</b><span class="wv dn">${x.w} victoire${x.w > 1 ? 's' : ''} sur ${x.n}</span></div><em>Voir le matchup →</em></a>`).join('')}</div>` : ''}
     ${analyse(GS, p)}
-    ${games ? `<h4 class="ph4">Dernières parties <span class="muted">(clique pour ouvrir le matchup)</span></h4><div class="games">${games}</div>` : ''}`;
+    </section>`;
   } catch (e) {
+    if (!box.isConnected) return;
     box.innerHTML = `<p class="muted">Impossible de charger ton compte (${esc(e.message)}). <button class="btn sm" data-unlink>Changer de compte</button></p>`;
   }
 }
@@ -120,7 +220,10 @@ function viewProfil() {
       <div class="fc-a"><a class="btn sm" href="#/bo/${c.slug}">${icon('bo')}Build orders</a><a class="btn sm" href="#/matchups/${c.slug}">${icon('vs')}Matchups</a></div>
       <div class="fc-a sub">${i ? `<button class="lnk" data-fav-main="${c.slug}">${icon('star')}Mettre en principale</button>` : ''}<button class="lnk" data-fav="${c.slug}">${icon('x')}Retirer</button></div></div></div>`;
   };
-  return `<div class="profhead"><h1 style="font-size:34px">Mon profil</h1><p class="lead">Tes civs préférées, ton compte en jeu et le quiz pour savoir quelle civ est faite pour toi. Tout reste enregistré dans ce navigateur.</p></div>
+  return `<div class="profhead"><h1 style="font-size:34px">Ma progression</h1><p class="lead">Comprends tes résultats, retiens les erreurs de tes défaites et retrouve les ressources pour progresser à ton rythme. Tes notes et préférences restent dans ce navigateur.</p></div>
+  <div class="sec-title"><h2>${icon('user', 'h-ic')}Mes parties & statistiques</h2><a href="https://aoe4world.com" target="_blank" rel="noopener">AoE4 World ↗</a></div>
+  <div class="card pcard" data-player>${pl ? '<p class="muted">Chargement du compte…</p>' : `<p style="margin:0 0 10px">Retrouve tes parties à partir de ton pseudo public. Analyse tes défaites, note les erreurs que tu as repérées et accède aux guides utiles. Aucun mot de passe nécessaire.</p>${playerSearchBox()}`}</div>
+
   <div class="sec-title"><h2>Mes civs <span class="muted" style="font-size:14px;font-weight:500">${f.length}/${FAV_MAX}</span></h2><span class="muted hidem" style="font-size:13px">La principale sert par défaut dans les build orders et les matchups</span></div>
   <div class="favs">${f.map(slot).join('')}${f.length < FAV_MAX ? `<div class="favc add"><div>${icon('star')}<b>${f.length ? 'Ajoute une autre civ' : 'Choisis ta première civ'}</b><span>Clique sur un drapeau ci-dessous (${FAV_MAX} max).</span></div></div>` : ''}</div>
   <details class="chg" ${f.length ? '' : 'open'}><summary>${f.length < FAV_MAX ? 'Ajouter ou retirer une civ' : 'Modifier mes civs'}</summary>${favPicker()}</details>
@@ -128,9 +231,6 @@ function viewProfil() {
   <div class="sec-title"><h2>${icon('quiz', 'h-ic')}Quelle civ est faite pour toi ?</h2></div>
   <a class="card qzcta" href="#/quiz"><div><b>${qz ? 'Refaire le quiz' : 'Fais le quiz'}</b><span>8 questions sur ta façon de jouer, une minute chrono.</span>
     ${qz?.top ? `<span class="qzlast">Ton dernier résultat : ${qz.top.map(s => D.bySlug[s] ? badge(D.bySlug[s], 'sm') + esc(nomCourt(D.bySlug[s])) : '').join(' · ')}</span>` : ''}</div>${icon('play')}</a>
-
-  <div class="sec-title"><h2>${icon('user', 'h-ic')}Mon compte en jeu</h2><a href="https://aoe4world.com" target="_blank" rel="noopener">AoE4 World ↗</a></div>
-  <div class="card pcard" data-player>${pl ? '<p class="muted">Chargement du compte…</p>' : `<p style="margin:0 0 10px">Lie ton compte pour voir ton classement, tes civs les plus jouées et tes dernières parties, comme sur AoE4 World.</p>${playerSearchBox()}`}</div>
 
   <div class="sec-title"><h2>${icon('down', 'h-ic')}Hors ligne</h2></div>
   <div class="card offl" data-offline>${offlineCard()}</div>`;
