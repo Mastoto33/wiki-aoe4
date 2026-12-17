@@ -132,7 +132,8 @@ function debriefForm(x, id) {
 }
 function saveDebrief(form, clear = false) {
   const { playerId, debrief, mc, oc } = form.dataset;
-  if (String(store.get('joueur')?.id) !== playerId) return;
+  const status = form.querySelector('[data-debrief-status]');
+  if (!playerId || !debrief) { status.textContent = 'Partie introuvable : recharge la page puis réessaie.'; return; }
   const j = debriefJournal(playerId), data = new FormData(form);
   const tags = clear ? [] : DEBRIEF_TAGS.map(t=>t[0]).filter(k=>data.getAll('tag').includes(k));
   const note = clear ? '' : String(data.get('note') || '').trim().slice(0,500);
@@ -150,7 +151,7 @@ function saveDebrief(form, clear = false) {
 }
 function deleteDebrief(button) {
   const {playerId,deleteDebrief:game} = button.dataset;
-  if (String(store.get('joueur')?.id) !== playerId) return;
+  if (!playerId || !game) return;
   const form = $(`[data-debrief="${game}"]`);
   if (form) { saveDebrief(form,true); return; }
   const j = debriefJournal(playerId); delete j[game]; store.set('debrief.'+playerId,j);
@@ -229,7 +230,7 @@ function viewProfil() {
   <details class="chg" ${f.length ? '' : 'open'}><summary>${f.length < FAV_MAX ? 'Ajouter ou retirer une civ' : 'Modifier mes civs'}</summary>${favPicker()}</details>
 
   <div class="sec-title"><h2>${icon('quiz', 'h-ic')}Quelle civ est faite pour toi ?</h2></div>
-  <a class="card qzcta" href="#/quiz"><div><b>${qz ? 'Refaire le quiz' : 'Fais le quiz'}</b><span>8 questions sur ta façon de jouer, une minute chrono.</span>
+  <a class="card qzcta" href="#/quiz"><div><b>${qz ? 'Refaire le quiz' : 'Fais le quiz'}</b><span>9 questions décalées, jamais les mêmes, une minute chrono.</span>
     ${qz?.top ? `<span class="qzlast">Ton dernier résultat : ${qz.top.map(s => D.bySlug[s] ? badge(D.bySlug[s], 'sm') + esc(nomCourt(D.bySlug[s])) : '').join(' · ')}</span>` : ''}</div>${icon('play')}</a>
 
   <div class="sec-title"><h2>${icon('down', 'h-ic')}Hors ligne</h2></div>
@@ -272,12 +273,22 @@ async function offlineAll(btn) {
 
 /* ---------- quiz ---------- */
 /* questions, traits et profils des civs : data/quiz.json, chargé au démarrage */
-const QZ = [], CTR = {}, TRL = {};
+const QZ = [], CTR = {}, TRL = {}, ARCH = { noms: {}, adj: {} };
 const ctr = s => CTR[s] || {};
 let quizState = null;
-function quizScore(ans) {
+const shuffle = a => { const r = [...a]; for (let i = r.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [r[i], r[j]] = [r[j], r[i]]; } return r; };
+/* une question tirée au hasard par axe, plus une question bonus ; ordre des questions et des réponses mélangé */
+function newQuiz() {
+  const axes = {}; QZ.forEach((q, i) => (axes[q.axe || i] ||= []).push(i));
+  const picked = Object.values(axes).map(l => l[Math.floor(Math.random() * l.length)]);
+  const rest = QZ.map((_, i) => i).filter(i => !picked.includes(i));
+  if (rest.length) picked.push(rest[Math.floor(Math.random() * rest.length)]);
+  const qs = shuffle(picked);
+  return { qs, perm: qs.map(qi => shuffle(QZ[qi].r.map((_, i) => i))), ans: [] };
+}
+function quizScore(ans, qs = quizState?.qs || QZ.map((_, i) => i)) {
   const w = {}; let reg = null;
-  ans.forEach((ai, qi) => Object.entries(QZ[qi].r[ai][1]).forEach(([k, v]) => { if (k === 'reg') reg = v; else w[k] = (w[k] || 0) + v; }));
+  ans.forEach((ai, n) => Object.entries(QZ[qs[n]].r[ai][1]).forEach(([k, v]) => { if (k === 'reg') reg = v; else w[k] = (w[k] || 0) + v; }));
   const res = D.civs.filter(c => CTR[c.slug]).map(c => {
     const t = ctr(c.slug); let s = 0; const why = [];
     for (const k in TRL) { const v = (w[k] || 0) * (t[k] || 0); s += v; if ((w[k] || 0) > 0 && t[k] >= 2) why.push([v, k]); }
@@ -289,25 +300,40 @@ function quizScore(ans) {
   res.forEach(r => r.p = Math.round(55 + 43 * (r.s - lo) / Math.max(1, hi - lo)));
   return { res, w };
 }
+/* profil de joueur : les deux traits les plus marqués donnent un nom et un adjectif */
+function quizArchetype(w) {
+  const tops = Object.keys(TRL).filter(k => (w[k] || 0) > 0).sort((a, b) => w[b] - w[a]);
+  if (!tops.length) return null;
+  const nom = ARCH.noms[tops[0]], adj = tops[1] ? ARCH.adj[tops[1]] : '';
+  return { nom: adj ? `${nom} ${adj}` : nom, tops: tops.slice(0, 5) };
+}
 function viewQuiz() {
-  if (!quizState) quizState = { ans: [] };
-  const n = quizState.ans.length;
-  if (n < QZ.length) {
-    const Q = QZ[n];
-    return `<div class="quiz"><div class="qzprog"><i style="width:${n / QZ.length * 100}%"></i></div>
-      <small class="muted">Question ${n + 1} sur ${QZ.length}</small><h1 class="qzq">${esc(Q.q)}</h1>
-      <div class="qzr">${Q.r.map((r, i) => `<button class="qzb" data-qa="${i}"><span>${String.fromCharCode(65 + i)}</span>${esc(r[0])}</button>`).join('')}</div>
+  if (!quizState) quizState = newQuiz();
+  const { qs, perm, ans } = quizState, n = ans.length;
+  if (n < qs.length) {
+    const Q = QZ[qs[n]];
+    return `<div class="quiz"><div class="qzprog"><i style="width:${n / qs.length * 100}%"></i></div>
+      <small class="muted">Question ${n + 1} sur ${qs.length}</small><h1 class="qzq">${esc(Q.q)}</h1>
+      <div class="qzr">${perm[n].map((i, k) => `<button class="qzb" data-qa="${i}"><span>${String.fromCharCode(65 + k)}</span>${esc(Q.r[i][0])}</button>`).join('')}</div>
       ${n ? '<button class="lnk" data-qback>← Question précédente</button>' : ''}</div>`;
   }
-  const { res, w } = quizScore(quizState.ans);
+  const { res, w } = quizScore(quizState.ans, quizState.qs);
   const top = res.slice(0, 3);
   store.set('quiz', { top: top.map(r => r.c.slug), at: Date.now() });
-  const f = favs();
+  const f = favs(), arch = quizArchetype(w);
   const exp = r => r.why.length ? `Elle colle à ton goût pour ${r.why.join(' et ')}${(w.s || 0) >= 3 && r.c.diff === 1 ? ', et elle est simple à prendre en main' : ''}.` : (r.c.retenir || r.c.style);
+  /* la surprise : la civ la plus originale qui te va bien, hors podium ; l'écueil : celle qui te ressemble le moins */
+  const surprise = res.slice(3).find(r => ctr(r.c.slug).o >= 3) || res[3];
+  const ecueil = res[res.length - 1];
+  const maxW = Math.max(1, ...Object.keys(TRL).map(k => w[k] || 0));
   return `<div class="quiz res"><small class="muted">Résultat du quiz</small><h1 class="qzq">La civ faite pour toi</h1>
     <div class="qzwin" style="background-image:url(${cover(top[0].c.slug)})"><div>${badge(top[0].c, 'lg')}<div><span class="qzp">${top[0].p} % de compatibilité</span><h2>${esc(top[0].c.nom)}</h2><p>${esc(exp(top[0]))}</p></div></div></div>
     <div class="qzalt">${top.slice(1).map(r => `<a class="card" href="#/civ/${r.c.slug}">${badge(r.c, 'sm')}<div><b>${esc(nomCourt(r.c))}</b> <span class="qzp sm">${r.p} %</span><p>${esc(exp(r))}</p></div></a>`).join('')}</div>
+    ${arch ? `<div class="card qzarch"><small class="muted">Ton profil de joueur</small><h3>${esc(arch.nom)}</h3>
+      <div class="qztraits">${arch.tops.map(k => `<div><span>${esc(TRL[k])}</span><i><b style="width:${Math.round((w[k] || 0) / maxW * 100)}%"></b></i></div>`).join('')}</div></div>` : ''}
+    <div class="qzalt">${surprise ? `<a class="card" href="#/civ/${surprise.c.slug}">${badge(surprise.c, 'sm')}<div><b>La surprise : ${esc(nomCourt(surprise.c))}</b> <span class="qzp sm">${surprise.p} %</span><p>Hors podium, mais c'est la plus originale de celles qui te vont : ${esc(surprise.c.retenir || surprise.c.style)}</p></div></a>` : ''}
+      <a class="card" href="#/civ/${ecueil.c.slug}">${badge(ecueil.c, 'sm')}<div><b>À éviter pour l'instant : ${esc(nomCourt(ecueil.c))}</b><p>C'est la civ qui ressemble le moins à tes réponses : ${esc(ecueil.c.style.replace(/\.$/, ''))}.</p></div></a></div>
     <div class="qzact">${top.map(r => f.includes(r.c.slug) ? `<span class="pill">${icon('check')}${esc(nomCourt(r.c))} dans mes civs</span>` : `<button class="btn sm" data-fav="${r.c.slug}">${icon('star')}Ajouter ${esc(nomCourt(r.c))}</button>`).join('')}
       <a class="btn sm primary" href="#/bo/${top[0].c.slug}">${icon('bo')}Ses build orders</a><button class="btn sm" data-qreset>Refaire le quiz</button></div>
-    <p class="muted fine">Pour le fun : le quiz croise tes réponses avec le profil de chaque civ (style, difficulté officielle, région). La méta du moment n'entre pas en compte.</p></div>`;
+    <p class="muted fine">Les questions changent à chaque partie : refais-le pour confirmer. Le quiz croise tes réponses avec le profil de chaque civ (style, difficulté officielle, région). La méta du moment n'entre pas en compte.</p></div>`;
 }

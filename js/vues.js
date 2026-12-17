@@ -313,7 +313,7 @@ function viewMatchups(me, them) {
       <div class="vsmid">${v ? `<span class="verd ${v[0]}">${v[1]}</span><p>${v[2]}</p>` : '<span class="verd n">VS</span>'}</div>
       <div class="vsside r" style="background-image:url(${cover(them)})"><div><span>En face</span><b>${esc(nomCourt(t))}</b></div>${badge(t, 'lg')}</div>
     </div>
-    ${row ? `<div class="card mukey"><h3>${icon('target')}Le matchup en une phrase</h3><p>${esc(row.comment)}</p></div>` : ''}
+    ${row ? `<div class="card mukey"><h3>${icon('target')}Le matchup en une phrase</h3><p>${esc(row.comment)}</p>${muTips(me, them, false)}</div>` : ''}
     ${vs ? `<div class="sec-title"><h2>${hic('vs')}Ton plan contre ${esc(nomCourt(t))}</h2>${key !== them ? `<span class="muted" style="font-size:13px">conseils de base ${esc(nomCourt(D.bySlug[key]))}</span>` : ''}</div>
       <div class="muplan">
         <div class="card mp-them"><h3>${icon('info')}Ce qu'ils vont faire</h3><p>${esc(vs.plan)}</p><div class="danger"><b>${icon('clock')}La menace</b><p>${esc(vs.menace)}</p></div>${theirBo ? `<p class="muted" style="margin:10px 0 0;font-size:13.5px">Ouverture fréquente : <a href="#/bo/${them}">${esc(theirBo.nom)}</a></p>` : ''}</div>

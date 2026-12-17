@@ -121,6 +121,28 @@ async function viewComparer(a, b, c, d, e) {
     <p class="muted" style="font-size:13.5px;margin:8px 0 0">Coefficient d'efficacité : <b>×${fmtN(x)}</b> pour deux armées de 1 500 ressources (au-dessus de 1, ${esc(A.u.n)} gagne). Sans forge ni technos ni micro.</p></div>
   <p style="margin-top:14px"><a class="btn" href="#/contres/${ca}/${cb}/${Math.max(2, age)}">Tout le tableau des contres ${esc(nomCourt(D.bySlug[ca]))} contre ${esc(nomCourt(D.bySlug[cb]))} →</a></p>`;
 }
+/* « Le matchup en une phrase » : la phrase de ta fiche, puis des tips tirés des deux fiches, du plan de matchup et du modèle de combat */
+function muCounters(a, b, age = 3) {
+  const noHero = x => !(x.u.k || []).some(k => ['hero', 'leader', 'khan', 'daimyo'].includes(k)); /* héros à part : coût et limite à 1 faussent le calcul */
+  const mine = fighters(a, age, true).filter(noHero), theirs = fighters(b, age, true).filter(noHero);
+  if (!mine.length || !theirs.length) return [];
+  const key = theirs.filter(x => x.u.u); /* leurs unités uniques d'abord, sinon leurs unités de base les plus redoutables */
+  const pool = (key.length ? key : theirs.slice().sort((x, y) => mine.reduce((t, m) => t + duel(x, m), 0) - mine.reduce((t, m) => t + duel(y, m), 0)).reverse()).slice(0, 2);
+  return pool.map(T => { const best = mine.map(m => ({ m, r: duel(m, T) })).sort((x, y) => y.r - x.r)[0]; return best && best.r >= 1.1 ? { T, m: best.m, r: best.r } : null; }).filter(Boolean);
+}
+function muTips(a, b, full = true) {
+  const A = D.bySlug[a], B = D.bySlug[b], tips = [];
+  if (!A || !B) return '';
+  const back = muRow(b, a);
+  if (back) tips.push(['Vu d’en face', `La fiche ${nomCourt(B)} classe ce matchup « ${EVAL[back.eval][1].toLowerCase()} » pour eux et leur dit : ${back.comment}`]);
+  muCounters(a, b).forEach(x => tips.push(['Contre leur ' + x.T.u.n, `Ta meilleure réponse à l'Âge III est ${x.m.u.n} (coefficient ×${fmtN(x.r)} à ressources égales, sans technos).`]));
+  const M = D.matchups, key = M?.civs[b] ? b : B.base, vs = key && M.civs[key];
+  if (full && vs) { tips.push(['Ce qui marche', vs.jouer + '. ' + vs.quoi]); tips.push(['Le piège', vs.eviter + '.']); }
+  if (full && M?.variantes[b]) tips.push(['Spécial ' + nomCourt(B), M.variantes[b]]);
+  const tf = D.fiches[b];
+  if (tf?.faiblesses?.[0]) tips.push(['Leur faille', tf.faiblesses[0].t + (tf.faiblesses[0].d ? ' : ' + tf.faiblesses[0].d : '')]);
+  return tips.length ? `<ul class="mutips">${tips.map(([t, d]) => `<li><b>${esc(t)}</b><span>${esc(d)}</span></li>`).join('')}</ul>` : '';
+}
 function compareCivs(a, b) {
   a = D.bySlug[a] ? a : (store.get('maCiv') || 'francais'); b = D.bySlug[b] ? b : (a === 'anglais' ? 'francais' : 'anglais');
   const st = (D.meta?.stats || []).slice().sort((x, y) => y.wr - x.wr);
@@ -138,6 +160,6 @@ function compareCivs(a, b) {
   };
   const row = muRow(a, b);
   return `<div class="cmpcivs">${col(a)}<div class="cmpvs">VS</div>${col(b)}</div>
-    ${row ? `<div class="card mukey" style="margin-top:14px"><h3>${icon('target')}Le matchup en une phrase</h3><p><span class="ev ${EVAL[row.eval][0]}">${EVAL[row.eval][1]}</span> ${esc(row.comment)}</p></div>` : ''}
+    ${row ? `<div class="card mukey" style="margin-top:14px"><h3>${icon('target')}Le matchup en une phrase</h3><p><span class="ev ${EVAL[row.eval][0]}">${EVAL[row.eval][1]}</span> ${esc(row.comment)}</p>${muTips(a, b)}</div>` : ''}
     <p style="margin-top:14px;display:flex;gap:8px;flex-wrap:wrap"><a class="btn" href="#/matchups/${a}/${b}">Plan de matchup →</a><a class="btn" href="#/contres/${a}/${b}">Tableau des contres →</a></p>`;
 }

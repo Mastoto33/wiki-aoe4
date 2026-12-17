@@ -1,5 +1,5 @@
 {
-  "_doc": "Quiz « quelle civ pour toi ». Chaque réponse ajoute des points aux traits (w). Traits : voir « traits » ; s = veut une civ simple, x = aime la macro, reg = région préférée. Profils : note de 0 à 3 de chaque civ sur chaque trait.",
+  "_doc": "Quiz « quelle civ pour toi ». Chaque partie tire une question par axe (champ axe) plus une question bonus, dans un ordre et avec des réponses mélangés. Chaque réponse ajoute des points aux traits (w). s = veut une civ simple, x = aime la macro, reg = région préférée. Profils : note de 0 à 3 de chaque civ sur chaque trait.",
   "traits": {
     "a": "l'attaque tôt",
     "e": "l'économie",
@@ -10,32 +10,35 @@
     "l": "la fin de partie",
     "o": "les mécaniques originales",
     "r": "la religion",
-    "m": "le commerce"
+    "m": "le commerce",
+    "h": "le harcèlement et la mobilité"
   },
   "questions": [
     {
-      "q": "Les 5 premières minutes idéales ?",
+      "axe": "tempo",
+      "q": "Tu montes un meuble en kit. Tu…",
       "r": [
         {
-          "t": "Je cours chez lui et je casse tout",
+          "t": "Jettes la notice et visses à l'instinct",
           "w": {
             "a": 3
           }
         },
         {
-          "t": "Je fais tourner mon économie au max",
+          "t": "Tries toutes les vis par taille avant de commencer",
           "w": {
-            "e": 3
+            "e": 2,
+            "x": 1
           }
         },
         {
-          "t": "Je me mets à l'abri derrière des murs",
+          "t": "Renforces chaque angle : ce truc doit tenir vingt ans",
           "w": {
             "d": 3
           }
         },
         {
-          "t": "Je file vers l'Âge III",
+          "t": "Prévois déjà le deuxième meuble pour faire une collection",
           "w": {
             "l": 2,
             "e": 1
@@ -44,28 +47,93 @@
       ]
     },
     {
-      "q": "Ton unité de cœur ?",
+      "axe": "tempo",
+      "q": "Un dimanche de pluie, ton programme ?",
       "r": [
         {
-          "t": "Les chevaliers qui chargent",
+          "t": "Sortir quand même, la pluie c'est pour les faibles",
           "w": {
-            "c": 3
+            "a": 3
           }
         },
         {
-          "t": "L'infanterie lourde qui ne recule pas",
+          "t": "Ranger, optimiser, faire des listes",
+          "w": {
+            "e": 3
+          }
+        },
+        {
+          "t": "Plaid, thé, porte fermée à clé",
+          "w": {
+            "d": 3
+          }
+        },
+        {
+          "t": "Attaquer une série de huit saisons",
+          "w": {
+            "l": 3
+          }
+        }
+      ]
+    },
+    {
+      "axe": "tempo",
+      "q": "Au Monopoly, ta stratégie ?",
+      "r": [
+        {
+          "t": "Tout acheter très vite et ruiner les autres",
+          "w": {
+            "a": 2,
+            "m": 1
+          }
+        },
+        {
+          "t": "Les gares : des revenus réguliers",
+          "w": {
+            "e": 2,
+            "m": 1
+          }
+        },
+        {
+          "t": "La rue de la Paix, et attendre que ça tombe",
+          "w": {
+            "l": 3
+          }
+        },
+        {
+          "t": "Des échanges louches avec tout le monde",
+          "w": {
+            "m": 3,
+            "o": 1
+          }
+        }
+      ]
+    },
+    {
+      "axe": "unite",
+      "q": "Dans un film de casse, tu es…",
+      "r": [
+        {
+          "t": "Le pilote de la voiture de fuite",
+          "w": {
+            "c": 3,
+            "h": 1
+          }
+        },
+        {
+          "t": "Le gros bras qui enfonce la porte",
           "w": {
             "i": 3
           }
         },
         {
-          "t": "Les archers bien rangés",
+          "t": "Le tireur posté sur le toit d'en face",
           "w": {
             "t": 3
           }
         },
         {
-          "t": "Un éléphant, un chameau, un truc qu'on ne voit nulle part",
+          "t": "Le génie au plan absurde qui marche quand même",
           "w": {
             "o": 3
           }
@@ -73,22 +141,85 @@
       ]
     },
     {
-      "q": "La macro (villageois, maisons, technos), pour toi c'est…",
+      "axe": "unite",
+      "q": "Ton animal totem ?",
       "r": [
         {
-          "t": "Une corvée : je veux que ça tourne tout seul",
+          "t": "Le cheval, pour la vitesse",
+          "w": {
+            "c": 3
+          }
+        },
+        {
+          "t": "L'ours, pour l'encaisse",
+          "w": {
+            "i": 2,
+            "d": 1
+          }
+        },
+        {
+          "t": "Le faucon, il frappe de loin",
+          "w": {
+            "t": 3
+          }
+        },
+        {
+          "t": "L'éléphant, impossible à ignorer",
+          "w": {
+            "o": 2,
+            "l": 1
+          }
+        }
+      ]
+    },
+    {
+      "axe": "unite",
+      "q": "Ton arme dans un jeu de rôle ?",
+      "r": [
+        {
+          "t": "La lance, à cheval",
+          "w": {
+            "c": 3
+          }
+        },
+        {
+          "t": "L'épée et le bouclier",
+          "w": {
+            "i": 3
+          }
+        },
+        {
+          "t": "L'arc long",
+          "w": {
+            "t": 3
+          }
+        },
+        {
+          "t": "Un parchemin dont personne ne connaît l'effet",
+          "w": {
+            "o": 3
+          }
+        }
+      ]
+    },
+    {
+      "axe": "macro",
+      "q": "Ton bureau, là, maintenant ?",
+      "r": [
+        {
+          "t": "Rien dessus : je déteste gérer",
           "w": {
             "s": 3
           }
         },
         {
-          "t": "Ça va, si ce n'est pas trop chargé",
+          "t": "Un bazar organisé",
           "w": {
             "s": 1
           }
         },
         {
-          "t": "Le cœur du jeu, j'adore jongler",
+          "t": "Trois écrans, des post-it partout, et j'adore ça",
           "w": {
             "x": 3
           }
@@ -96,6 +227,113 @@
       ]
     },
     {
+      "axe": "macro",
+      "q": "Ton dîner de ce soir ?",
+      "r": [
+        {
+          "t": "Un plat unique dans une casserole",
+          "w": {
+            "s": 3
+          }
+        },
+        {
+          "t": "Une recette simple mais bien faite",
+          "w": {
+            "s": 1
+          }
+        },
+        {
+          "t": "Quatre préparations en même temps, minutées",
+          "w": {
+            "x": 3
+          }
+        }
+      ]
+    },
+    {
+      "axe": "macro",
+      "q": "On te confie une ferme pendant une semaine. Tu…",
+      "r": [
+        {
+          "t": "Nourris, arroses, point",
+          "w": {
+            "s": 3
+          }
+        },
+        {
+          "t": "Fais le minimum, plus un petit bonus",
+          "w": {
+            "s": 1
+          }
+        },
+        {
+          "t": "Optimises les rotations et lances une coopérative",
+          "w": {
+            "x": 3,
+            "e": 1
+          }
+        }
+      ]
+    },
+    {
+      "axe": "duree",
+      "q": "Ta partie d'échecs idéale ?",
+      "r": [
+        {
+          "t": "Mat en quatre coups",
+          "w": {
+            "a": 3
+          }
+        },
+        {
+          "t": "Gagner une pièce et la convertir proprement",
+          "w": {
+            "e": 1,
+            "d": 1
+          }
+        },
+        {
+          "t": "Une finale de quatre-vingts coups avec deux pions",
+          "w": {
+            "l": 3
+          }
+        },
+        {
+          "t": "Sacrifier la dame pour un coup spectaculaire",
+          "w": {
+            "o": 2,
+            "a": 1
+          }
+        }
+      ]
+    },
+    {
+      "axe": "duree",
+      "q": "En randonnée, ton rythme ?",
+      "r": [
+        {
+          "t": "Sprint jusqu'au sommet",
+          "w": {
+            "a": 3
+          }
+        },
+        {
+          "t": "Régulier, je gère mon souffle",
+          "w": {
+            "e": 2
+          }
+        },
+        {
+          "t": "Lent, mais j'arrive toujours, même de nuit",
+          "w": {
+            "l": 3,
+            "d": 1
+          }
+        }
+      ]
+    },
+    {
+      "axe": "duree",
       "q": "Ta partie parfaite dure…",
       "r": [
         {
@@ -121,7 +359,244 @@
       ]
     },
     {
-      "q": "Ça tourne mal, tu fais quoi ?",
+      "axe": "style",
+      "q": "Au restaurant, tu commandes…",
+      "r": [
+        {
+          "t": "Le plat signature, valeur sûre",
+          "w": {
+            "o": -2,
+            "s": 1
+          }
+        },
+        {
+          "t": "Le plat du jour",
+          "w": {}
+        },
+        {
+          "t": "Le truc imprononçable en bas de la carte",
+          "w": {
+            "o": 3
+          }
+        }
+      ]
+    },
+    {
+      "axe": "style",
+      "q": "Ton jeu de société préféré ?",
+      "r": [
+        {
+          "t": "Les échecs : des règles claires",
+          "w": {
+            "o": -2
+          }
+        },
+        {
+          "t": "Risk",
+          "w": {
+            "a": 2,
+            "c": 1
+          }
+        },
+        {
+          "t": "Catan",
+          "w": {
+            "e": 2,
+            "m": 1
+          }
+        },
+        {
+          "t": "Un jeu obscur avec deux cents cartes spéciales",
+          "w": {
+            "o": 3,
+            "x": 1
+          }
+        }
+      ]
+    },
+    {
+      "axe": "valeurs",
+      "q": "On te donne 1 000 €. Tu…",
+      "r": [
+        {
+          "t": "Les investis : ça doit rapporter",
+          "w": {
+            "m": 3
+          }
+        },
+        {
+          "t": "En donnes une partie, karma oblige",
+          "w": {
+            "r": 3
+          }
+        },
+        {
+          "t": "Les mets de côté, on ne sait jamais",
+          "w": {
+            "d": 2
+          }
+        },
+        {
+          "t": "Les dépenses ce soir",
+          "w": {
+            "a": 2
+          }
+        }
+      ]
+    },
+    {
+      "axe": "valeurs",
+      "q": "Ton super-pouvoir ?",
+      "r": [
+        {
+          "t": "Soigner d'un geste",
+          "w": {
+            "r": 3
+          }
+        },
+        {
+          "t": "Changer ce que je touche en or",
+          "w": {
+            "m": 3
+          }
+        },
+        {
+          "t": "Être partout à la fois",
+          "w": {
+            "h": 3,
+            "c": 1
+          }
+        },
+        {
+          "t": "Ne jamais tomber",
+          "w": {
+            "d": 3
+          }
+        }
+      ]
+    },
+    {
+      "axe": "valeurs",
+      "q": "Ton mot d'ordre ?",
+      "r": [
+        {
+          "t": "Pillage",
+          "w": {
+            "a": 2,
+            "h": 1
+          }
+        },
+        {
+          "t": "Or et commerce",
+          "w": {
+            "m": 3
+          }
+        },
+        {
+          "t": "Foi et reliques",
+          "w": {
+            "r": 3
+          }
+        },
+        {
+          "t": "Honneur et discipline",
+          "w": {
+            "i": 2,
+            "d": 1
+          }
+        }
+      ]
+    },
+    {
+      "axe": "region",
+      "q": "Tes prochaines vacances ?",
+      "r": [
+        {
+          "t": "Édimbourg ou Paris",
+          "w": {
+            "reg": "Europe"
+          }
+        },
+        {
+          "t": "Kyoto ou Pékin",
+          "w": {
+            "reg": "Asie"
+          }
+        },
+        {
+          "t": "Marrakech ou Istanbul",
+          "w": {
+            "reg": "MO"
+          }
+        },
+        {
+          "t": "Peu importe, j'ai un sac à dos",
+          "w": {}
+        }
+      ]
+    },
+    {
+      "axe": "region",
+      "q": "Ton plat réconfort ?",
+      "r": [
+        {
+          "t": "Une raclette ou un fish and chips",
+          "w": {
+            "reg": "Europe"
+          }
+        },
+        {
+          "t": "Des ramen ou des raviolis vapeur",
+          "w": {
+            "reg": "Asie"
+          }
+        },
+        {
+          "t": "Un couscous ou des mezzés",
+          "w": {
+            "reg": "MO"
+          }
+        },
+        {
+          "t": "Tout me va",
+          "w": {}
+        }
+      ]
+    },
+    {
+      "axe": "adversite",
+      "q": "Quelqu'un te double dans la file. Tu…",
+      "r": [
+        {
+          "t": "Le doubles en retour, deux fois",
+          "w": {
+            "a": 2,
+            "h": 1
+          }
+        },
+        {
+          "t": "Soupires et tiens ta place",
+          "w": {
+            "d": 3
+          }
+        },
+        {
+          "t": "Files à une autre caisse plus rapide",
+          "w": {
+            "h": 3
+          }
+        },
+        {
+          "t": "Lui fais un discours sur le civisme",
+          "w": {
+            "r": 2
+          }
+        }
+      ]
+    },
+    {
+      "axe": "adversite",
+      "q": "Ça tourne mal en partie, tu fais quoi ?",
       "r": [
         {
           "t": "Je contre-attaque chez lui",
@@ -152,82 +627,34 @@
       ]
     },
     {
-      "q": "Ton mot d'ordre ?",
+      "axe": "adversite",
+      "q": "À cache-cache, tu…",
       "r": [
         {
-          "t": "Pillage",
+          "t": "Cours sans arrêt, impossible à attraper",
           "w": {
-            "a": 2,
+            "h": 3,
+            "c": 1
+          }
+        },
+        {
+          "t": "Trouves LA cachette et ne bouges plus",
+          "w": {
+            "d": 3
+          }
+        },
+        {
+          "t": "Cherches les autres, même quand tu dois te cacher",
+          "w": {
+            "a": 3
+          }
+        },
+        {
+          "t": "Négocies un arrangement avec celui qui cherche",
+          "w": {
+            "m": 2,
             "o": 1
           }
-        },
-        {
-          "t": "Or et commerce",
-          "w": {
-            "m": 3
-          }
-        },
-        {
-          "t": "Foi et reliques",
-          "w": {
-            "r": 3
-          }
-        },
-        {
-          "t": "Honneur et discipline",
-          "w": {
-            "i": 2,
-            "d": 1
-          }
-        }
-      ]
-    },
-    {
-      "q": "Plutôt classique ou original ?",
-      "r": [
-        {
-          "t": "Classique : une civ solide, sans surprise",
-          "w": {
-            "o": -2,
-            "s": 1
-          }
-        },
-        {
-          "t": "Un peu des deux",
-          "w": {}
-        },
-        {
-          "t": "Original : des mécaniques qu'on ne voit nulle part",
-          "w": {
-            "o": 3
-          }
-        }
-      ]
-    },
-    {
-      "q": "Quelle région du monde te parle ?",
-      "r": [
-        {
-          "t": "L'Europe",
-          "w": {
-            "reg": "Europe"
-          }
-        },
-        {
-          "t": "L'Asie",
-          "w": {
-            "reg": "Asie"
-          }
-        },
-        {
-          "t": "L'Afrique et le Moyen-Orient",
-          "w": {
-            "reg": "MO"
-          }
-        },
-        {
-          "t": "Peu importe",
-          "w": {}
         }
       ]
     }
@@ -243,7 +670,8 @@
       "l": 1,
       "o": 0,
       "r": 0,
-      "m": 2
+      "m": 2,
+      "h": 2
     },
     "anglais": {
       "a": 1,
@@ -255,7 +683,8 @@
       "l": 1,
       "o": 0,
       "r": 0,
-      "m": 0
+      "m": 0,
+      "h": 1
     },
     "saint-empire": {
       "a": 1,
@@ -267,7 +696,8 @@
       "l": 2,
       "o": 1,
       "r": 3,
-      "m": 0
+      "m": 0,
+      "h": 0
     },
     "rus": {
       "a": 2,
@@ -279,7 +709,8 @@
       "l": 1,
       "o": 1,
       "r": 2,
-      "m": 1
+      "m": 1,
+      "h": 2
     },
     "byzantins": {
       "a": 1,
@@ -291,7 +722,8 @@
       "l": 2,
       "o": 3,
       "r": 1,
-      "m": 2
+      "m": 2,
+      "h": 2
     },
     "chinois": {
       "a": 0,
@@ -303,7 +735,8 @@
       "l": 3,
       "o": 2,
       "r": 0,
-      "m": 1
+      "m": 1,
+      "h": 1
     },
     "japonais": {
       "a": 1,
@@ -315,7 +748,8 @@
       "l": 2,
       "o": 1,
       "r": 1,
-      "m": 0
+      "m": 0,
+      "h": 1
     },
     "mongols": {
       "a": 3,
@@ -327,7 +761,8 @@
       "l": 1,
       "o": 3,
       "r": 0,
-      "m": 2
+      "m": 2,
+      "h": 3
     },
     "delhi": {
       "a": 1,
@@ -339,7 +774,8 @@
       "l": 3,
       "o": 2,
       "r": 3,
-      "m": 0
+      "m": 0,
+      "h": 0
     },
     "abbassides": {
       "a": 1,
@@ -351,7 +787,8 @@
       "l": 2,
       "o": 1,
       "r": 1,
-      "m": 1
+      "m": 1,
+      "h": 1
     },
     "ottomans": {
       "a": 2,
@@ -363,7 +800,8 @@
       "l": 3,
       "o": 1,
       "r": 0,
-      "m": 1
+      "m": 1,
+      "h": 1
     },
     "maliens": {
       "a": 2,
@@ -375,7 +813,8 @@
       "l": 1,
       "o": 3,
       "r": 0,
-      "m": 3
+      "m": 3,
+      "h": 2
     },
     "vikings": {
       "a": 3,
@@ -387,7 +826,8 @@
       "l": 0,
       "o": 2,
       "r": 0,
-      "m": 0
+      "m": 0,
+      "h": 2
     },
     "ecossais": {
       "a": 1,
@@ -399,7 +839,8 @@
       "l": 1,
       "o": 2,
       "r": 0,
-      "m": 0
+      "m": 0,
+      "h": 2
     },
     "sengoku": {
       "a": 1,
@@ -411,7 +852,8 @@
       "l": 2,
       "o": 2,
       "r": 1,
-      "m": 0
+      "m": 0,
+      "h": 2
     },
     "zhu-xi": {
       "a": 1,
@@ -423,7 +865,8 @@
       "l": 3,
       "o": 2,
       "r": 0,
-      "m": 1
+      "m": 1,
+      "h": 1
     },
     "jin": {
       "a": 2,
@@ -435,7 +878,8 @@
       "l": 2,
       "o": 3,
       "r": 0,
-      "m": 0
+      "m": 0,
+      "h": 3
     },
     "horde-or": {
       "a": 3,
@@ -447,7 +891,8 @@
       "l": 1,
       "o": 3,
       "r": 0,
-      "m": 0
+      "m": 0,
+      "h": 3
     },
     "tughluq": {
       "a": 2,
@@ -459,7 +904,8 @@
       "l": 2,
       "o": 3,
       "r": 0,
-      "m": 0
+      "m": 0,
+      "h": 1
     },
     "ayyubides": {
       "a": 1,
@@ -471,7 +917,8 @@
       "l": 2,
       "o": 2,
       "r": 0,
-      "m": 1
+      "m": 1,
+      "h": 2
     },
     "ordre-dragon": {
       "a": 1,
@@ -483,7 +930,8 @@
       "l": 3,
       "o": 2,
       "r": 1,
-      "m": 0
+      "m": 0,
+      "h": 0
     },
     "jeanne": {
       "a": 2,
@@ -495,7 +943,8 @@
       "l": 2,
       "o": 2,
       "r": 1,
-      "m": 1
+      "m": 1,
+      "h": 2
     },
     "templiers": {
       "a": 2,
@@ -507,7 +956,8 @@
       "l": 2,
       "o": 2,
       "r": 2,
-      "m": 1
+      "m": 1,
+      "h": 1
     },
     "macedonienne": {
       "a": 1,
@@ -519,7 +969,8 @@
       "l": 2,
       "o": 2,
       "r": 0,
-      "m": 2
+      "m": 2,
+      "h": 2
     },
     "lancastre": {
       "a": 1,
@@ -531,7 +982,36 @@
       "l": 2,
       "o": 1,
       "r": 0,
-      "m": 0
+      "m": 0,
+      "h": 1
+    }
+  },
+  "archetypes": {
+    "noms": {
+      "a": "Le Fonceur",
+      "e": "L'Économe",
+      "d": "Le Bâtisseur de remparts",
+      "c": "Le Cavalier",
+      "i": "Le Fantassin",
+      "t": "L'Archer",
+      "l": "Le Marathonien",
+      "o": "L'Excentrique",
+      "r": "Le Dévot",
+      "m": "Le Marchand",
+      "h": "Le Fantôme"
+    },
+    "adj": {
+      "a": "impatient",
+      "e": "calculateur",
+      "d": "prudent",
+      "c": "mobile",
+      "i": "tenace",
+      "t": "précis",
+      "l": "endurant",
+      "o": "imprévisible",
+      "r": "inspiré",
+      "m": "opportuniste",
+      "h": "insaisissable"
     }
   }
 }
