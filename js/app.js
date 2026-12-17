@@ -42,7 +42,7 @@ async function route() {
     else if (r === 'civs') html = viewCivs();
     else if (r === 'civ') html = await viewCiv(a, b);
     else if (r === 'bo') html = await viewBO(a, b, parts[3], parts[4]);
-    else if (r === 'matchups') { const me = a === '_' ? '' : (a || store.get('maCiv')); if (me) await fiche(me); if (b && D.bySlug[b]?.fiche) await fiche(b); if (b && D.bySlug[b]) await dbCiv(b); html = viewMatchups(a, b); }
+    else if (r === 'matchups') { const me = a === '_' ? '' : (a || store.get('maCiv')); if (me) await Promise.all([fiche(me), dbCiv(me)]); if (b && D.bySlug[b]?.fiche) await fiche(b); if (b && D.bySlug[b]) await dbCiv(b); html = viewMatchups(a, b); }
     else if (r === 'guide') html = await viewGuide();
     else if (r === 'contres') html = await viewContres(a, b, parts[3]);
     else if (r === 'comparer') html = await viewComparer(a, b, parts[3], parts[4], parts[5]);
@@ -168,7 +168,7 @@ async function init() {
     FOCUS.push(...fo.map(f => [f.id, f.titre, f.resume, f.civs, f.icone]));
     D.civs = civs.civs; D.liens = civs.liens; D.dlcs = civs.dlcs; D.matchups = mu; D.guides = gd; D.meta = meta;
     D.civs.forEach(c => { D.bySlug[c.slug] = c; if (c.a4w) A4W_CIV[c.a4w] = c.slug; });
-    QZ.push(...qz.questions.map(x => ({ q: x.q, r: x.r.map(r => [r.t, r.w]) }))); Object.assign(CTR, qz.profils); Object.assign(TRL, qz.traits);
+    QZ.push(...qz.questions.map(x => ({ q: x.q, axe: x.axe, r: x.r.map(r => [r.t, r.w]) }))); Object.assign(CTR, qz.profils); Object.assign(TRL, qz.traits); Object.assign(ARCH, qz.archetypes || {});
   } catch (e) {
     $('#view').innerHTML = `<h1>Oups</h1><p>Impossible de charger les données. Vérifie ta connexion et recharge.</p>`;
     console.error(e); return;

@@ -3,7 +3,7 @@
    - données et images (data/, img/) : le cache d'abord (instantané, et hors ligne), mise à jour en arrière-plan.
    Chaque publication monte V : l'ancien cache est supprimé, les données sont donc rechargées à neuf.
    Le bouton « Tout télécharger » (Mon profil) demande simplement chaque fichier : ce service worker les garde. */
-const V = 'codex-v23';
+const V = 'codex-v24';
 const CORE = ['./', 'index.html', 'styles.css', 'progression.css', 'js/core.js', 'js/contenu.js', 'js/db.js', 'js/icones.js', 'js/nav.js', 'js/vues.js', 'js/profil.js', 'js/combat.js', 'js/meta.js', 'js/savoir.js', 'js/piliers.js', 'js/encyclo.js', 'js/entrainement.js', 'js/app.js', 'site.webmanifest', 'favicon.svg', 'icon-192.png', 'apple-touch-icon.png',
   'data/civs.json', 'data/matchups.json', 'data/guides.json', 'data/meta.json',
   'img/flags/francais.png', 'img/flags/japonais.png', 'img/flags/ecossais.png',
@@ -24,7 +24,9 @@ const put = (r, res) => { if (res.ok && res.type === 'basic') { const cl = res.c
 const fromCache = r => caches.match(r, { ignoreSearch: true });
 /* réseau, abandonné au bout de 3 s si une copie existe en cache (réseau lent ou capricieux) */
 function networkFirst(r) {
-  const net = fetch(r).then(res => put(r, res));
+  /* no-cache : le navigateur revalide auprès du serveur au lieu de servir une copie HTTP périmée
+     (sinon un app.js ancien pouvait côtoyer un profil.js récent et casser des formulaires) */
+  const net = fetch(r.url, { cache: 'no-cache', credentials: 'same-origin' }).then(res => put(r, res));
   net.catch(() => {});
   const slow = new Promise(ok => setTimeout(ok, TIMEOUT)).then(() => fromCache(r)).then(m => m || net);
   return Promise.race([net, slow]).catch(() => fromCache(r).then(m => m || caches.match('index.html')));

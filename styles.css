@@ -721,6 +721,11 @@ details.chg[open] summary::before{content:"▾ "}
 .qzalt{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:12px 0}
 .qzalt .card{display:flex;gap:12px;align-items:flex-start;text-decoration:none}.qzalt p{margin:4px 0 0;font-size:13.5px;color:var(--muted)}
 .qzact{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.qzarch{margin:12px 0}.qzarch h3{margin:2px 0 10px;font-size:22px}
+.qztraits{display:grid;gap:7px}.qztraits div{display:grid;grid-template-columns:210px 1fr;gap:10px;align-items:center;font-size:14px}
+.qztraits span{display:block}.qztraits span::first-letter{text-transform:uppercase}
+.qztraits i{height:8px;border-radius:4px;background:var(--raise);overflow:hidden}.qztraits b{display:block;height:100%;background:var(--accent)}
+@media(max-width:600px){.qztraits div{grid-template-columns:1fr}}
 .pill svg{width:13px;height:13px}
 .hardmu{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}
 .hardmu .card{display:flex;align-items:center;gap:10px;text-decoration:none;flex-wrap:wrap;padding:10px 12px}.hardmu .card div{display:flex;flex-direction:column;flex:1}
@@ -967,3 +972,28 @@ h4.ok{color:var(--good-tx)} h4.ko{color:var(--bad-tx)}
   .bo-train-timer .bo-train-controls{margin:0}
   .bo-train-timer .bo-train-hint{grid-column:1/-1;margin:0}
 }
+/* focus : toutes les mécaniques uniques, civ par civ */
+.mecacivs{display:grid;gap:8px}
+.mecaciv{padding:0}.mecaciv>summary{display:flex;align-items:center;gap:10px;padding:12px 14px;cursor:pointer;list-style:none}
+.mecaciv>summary::-webkit-details-marker{display:none}.mecaciv>summary::after{content:"+";margin-left:auto;font-size:20px;color:var(--muted)}
+.mecaciv[open]>summary::after{content:"−"}.mecaciv>summary span{font-size:13px}
+.mecaciv>div{padding:0 14px 14px}.mecalinks{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0 0}
+@media(max-width:600px){.mecaciv>summary span{display:none}}
+/* index des landmarks : blocs repliables par âge ou par civ */
+.lmbar{display:flex;flex-wrap:wrap;gap:10px;align-items:center}.lmbar input{flex:1;min-width:220px}
+.seg{display:inline-flex;border:1px solid var(--line);border-radius:9px;overflow:hidden}
+.seg button{font:inherit;font-size:14px;padding:7px 14px;border:0;background:var(--card);color:var(--ink);cursor:pointer}
+.seg button.on{background:var(--accent);color:var(--accent-ink)}
+.lmwrap{display:grid;gap:10px;margin-top:12px}
+.lmgrp{padding:0}.lmgrp>summary{display:flex;align-items:center;gap:10px;padding:13px 16px;cursor:pointer;list-style:none;font-size:16px}
+.lmgrp>summary::-webkit-details-marker{display:none}.lmgrp>summary::after{content:"+";margin-left:auto;font-size:20px;color:var(--muted)}
+.lmgrp[open]>summary::after{content:"−"}.lmgrp>summary span{font-size:13px}
+.lmgrp>.lmidx,.lmgrp>.lmages,.lmgrp>.mecalinks{padding:0 14px 14px}.lmgrp>.mecalinks{margin:0}
+.lmgrp .lmidx .lmc{box-shadow:none}
+.lmages{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px}.lmages .ph4{margin:0 0 4px}
+@media (max-width:1100px){.lmages{grid-template-columns:1fr 1fr}}
+@media (max-width:600px){.lmages{grid-template-columns:1fr}}
+.lmwrap[hidden],.lmgrp[hidden]{display:none}
+.mutips{list-style:none;margin:12px 0 0;padding:12px 0 0;border-top:1px solid var(--line);display:grid;gap:8px}
+.mutips li{display:grid;grid-template-columns:150px 1fr;gap:10px;font-size:14.5px;line-height:1.5}.mutips b{color:var(--accent-tx)}
+@media (max-width:600px){.mutips li{grid-template-columns:1fr;gap:0}}
