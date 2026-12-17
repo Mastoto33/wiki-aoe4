@@ -292,11 +292,12 @@
       "but": "agressif",
       "objectif": "3 villageois à cheval au départ, Âge II vers 3:10, pagodes de fer tout de suite puis tribus Mohe pour harceler.",
       "quand": "l'adversaire joue des archers ou une économie lente.",
-      "patch": null,
+      "patch": "17.1",
       "notesPatch": {
         "patch": "17.1",
         "notes": [
-          "Les prairies ne se construisent qu'à partir de l'Âge II et les landmarks n'en font plus apparaître : décale la prairie au passage d'âge."
+          "Les prairies ne se construisent qu'à partir de l'Âge II et les landmarks n'en font plus apparaître : décale la prairie au passage d'âge.",
+          "Depuis le 17.0 : pagodes de fer plus fortes (17 dégâts et 210 PV au départ, avant 16 et 200)."
         ]
       },
       "plan": [

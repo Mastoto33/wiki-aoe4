@@ -324,7 +324,7 @@
       "but": "agressif",
       "objectif": "Commanderie dès l'Âge II, Passage sécurisé, lanciers et archers avec quelques chevaliers, puis frères templiers à l'Âge III.",
       "quand": "l'adversaire est lent ou joue beaucoup de tireurs au Féodal.",
-      "patch": null,
+      "patch": "17.1",
       "plan": [
         {
           "age": 1,

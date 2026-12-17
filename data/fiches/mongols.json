@@ -300,7 +300,7 @@
       "but": "agressif",
       "objectif": "Ovoo dès le départ, passage à 2:35 avec l'Arbre d'argent ou les Pierres à cerf, 2 kheshigs immédiats puis archers et commerce.",
       "quand": "l'adversaire part sur un boom ou une économie lente.",
-      "patch": null,
+      "patch": "17.1",
       "plan": [
         {
           "age": 1,
@@ -430,12 +430,15 @@
         }
       ],
       "source": {
-        "url": "https://aoe4guides.com/builds/rFzvQhcpWLGIfxkA740u",
-        "auteur": "Valdemar1902",
-        "titre": "4:30 Feudal Rush Mongol",
-        "saison": "Saison 5",
-        "maj": "2024-03-24"
-      }
+        "url": "https://aoe4guides.com/builds/ALGIbwqnF3QtIgPjYvmH",
+        "auteur": "Lorde Ly, d'après Valdemar1902",
+        "titre": "4:30 Feudal Rush Mongol, copie",
+        "saison": "Saison 15",
+        "maj": "2026-12-02"
+      },
+      "conseils": [
+        "Variante récente (décembre 2026) : 1 écurie et 2 camps de tir, cavaliers et mangudaï au lieu des kheshigs."
+      ]
     },
     {
       "id": "production-double",

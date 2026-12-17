@@ -450,7 +450,13 @@
       "but": "eco",
       "objectif": "2-3 éclaireurs depuis les cabanes pour la prime, Kremlin sur les cerfs, 2e forum vers 6:00, puis Haute maison de commerce ou Abbaye de la Trinité.",
       "quand": "la carte est riche en animaux et en forêts.",
-      "patch": null,
+      "patch": "17.1",
+      "notesPatch": {
+        "patch": "17.1",
+        "notes": [
+          "Depuis le 17.0, un forum se construit en 165 s (avant 150) : le 2e forum finit environ 15 s plus tard."
+        ]
+      },
       "plan": [
         {
           "age": 1,

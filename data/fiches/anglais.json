@@ -464,11 +464,12 @@
       "but": "eco",
       "objectif": "Abbaye des rois, 2e forum vers 6:00, puis Tour blanche vers 9:00 et monastère pour les reliques.",
       "quand": "la carte est fermée ou l'adversaire joue lui-même l'économie.",
-      "patch": null,
+      "patch": "17.1",
       "notesPatch": {
         "patch": "17.1",
         "notes": [
-          "Salle du conseil : -10 % sur toutes les unités qu'elle produit (avant -5 %) ; feu de camp : +15 % de vitesse de chasse (avant +10 %)."
+          "Salle du conseil : -10 % sur toutes les unités qu'elle produit (avant -5 %) ; feu de camp : +15 % de vitesse de chasse (avant +10 %).",
+          "Depuis le 17.0, un forum se construit en 165 s (avant 150) : le 2e forum finit environ 15 s plus tard."
         ]
       },
       "plan": [
@@ -602,11 +603,11 @@
         }
       ],
       "source": {
-        "url": "https://aoe4guides.com/builds/ZucKx4RGJveHStNgNuxG",
-        "auteur": "Valdemar1902",
-        "titre": "2TC White Tower (2026)",
+        "url": "https://aoe4guides.com/builds/opvB8fc82o1r8VYhTMTX",
+        "auteur": "boz256, d'après Valdemar1902",
+        "titre": "2TC White Tower (2026), remix",
         "saison": "Saison 12",
-        "maj": "2025-12-19"
+        "maj": "2026-12-05"
       }
     },
     {

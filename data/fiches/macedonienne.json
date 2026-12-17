@@ -295,11 +295,12 @@
       "but": "agressif",
       "objectif": "Camp de guerre varègue tôt, Hippodrome impérial vers 2:20, cavaliers pour harceler, puis Tour de la Corne d'or avec les mineurs.",
       "quand": "l'adversaire démarre lentement ou joue des archers au Féodal.",
-      "patch": null,
+      "patch": "17.1",
       "notesPatch": {
         "patch": "17.1",
         "notes": [
-          "Soudage de motifs et Incrustation de lame coûtent plus d'argent : 200, 400, 800 (avant 175, 350, 700)."
+          "Soudage de motifs et Incrustation de lame coûtent plus d'argent : 200, 400, 800 (avant 175, 350, 700).",
+          "Depuis le 17.0 : garde varègue de l'Âge II à 115 PV (avant 120), arbalétriers de la Tour de la Corne d'or en 135 s (avant 112)."
         ]
       },
       "plan": [

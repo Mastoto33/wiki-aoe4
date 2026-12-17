@@ -502,7 +502,7 @@
       "but": "chateau",
       "objectif": "Chapelle d'Aix-la-Chapelle, Âge III vers 6:20 avec le Palais du Burgrave, lanciers et arbalétriers dorés.",
       "quand": "la partie s'installe et que tes reliques financent l'armée.",
-      "patch": null,
+      "patch": "17.1",
       "plan": [
         {
           "age": 3,

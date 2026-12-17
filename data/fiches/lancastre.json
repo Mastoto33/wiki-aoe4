@@ -292,7 +292,13 @@
       "but": "eco",
       "objectif": "Château de Lancastre sur l'or et le bois, un manoir sur l'or et les moutons, puis 2e forum sur la pierre et Âge III vers 8:30.",
       "quand": "la carte est fermée ou l'adversaire joue lentement : c'est le plan de base de la civ.",
-      "patch": null,
+      "patch": "17.1",
+      "notesPatch": {
+        "patch": "17.1",
+        "notes": [
+          "Depuis le 17.0, un forum se construit en 165 s (avant 150) : le 2e forum finit environ 15 s plus tard."
+        ]
+      },
       "plan": [
         {
           "age": 1,
@@ -433,9 +439,9 @@
       "nom": "Timing 1 manoir et seigneurs",
       "niveau": 2,
       "but": "agressif",
-      "objectif": "Abbaye des rois à 1:55, un manoir sur le bois, seigneurs de Lancastre et hobelars, plongée vers 8:00.",
+      "objectif": "3 à l'or pour l'Abbaye des rois vers 2:00, manoir avec les bûcherons vers 3:30, seigneur de Lancastre, puis 2 bâtiments de production et hobelars, yeomen et lanciers en continu.",
       "quand": "l'adversaire joue de l'infanterie légère ou tarde à se défendre.",
-      "patch": null,
+      "patch": "17.1",
       "plan": [
         {
           "age": 2,
@@ -457,19 +463,7 @@
             0,
             0
           ],
-          "txt": "6 sur les moutons."
-        },
-        {
-          "age": 1,
-          "pop": 7,
-          "vils": [
-            6,
-            0,
-            1,
-            0
-          ],
-          "txt": "3 à l'or avec un camp de mineurs.",
-          "t": "≈ 0:20"
+          "txt": "6 sur les moutons, une maison à portée du forum. Ralliement or jusqu'à 3."
         },
         {
           "age": 1,
@@ -480,82 +474,71 @@
             3,
             0
           ],
-          "txt": "Ralliement nourriture jusqu'au passage.",
-          "t": "≈ 1:20"
+          "txt": "Ralliement moutons.",
+          "t": "≈ 1:00"
         },
         {
           "age": 1,
-          "pop": 11,
+          "pop": 13,
           "vils": [
-            8,
+            4,
+            1,
             0,
-            0,
-            0
+            2
           ],
-          "txt": "Les 3 mineurs construisent l'Abbaye des rois.",
-          "t": "≈ 1:55",
+          "txt": "À 200 d'or : les 3 mineurs et 2 bergers construisent l'Abbaye des rois, 1 berger va au bois. Ralliement pierre jusqu'à 2.",
+          "t": "≈ 2:00",
           "cle": true
         },
         {
           "age": 1,
-          "pop": 12,
-          "vils": [
-            4,
-            2,
-            0,
-            3
-          ],
-          "txt": "3 à la pierre, ralliement bois sur les arbres isolés.",
-          "t": "≈ 2:00"
-        },
-        {
-          "age": 1,
-          "pop": 15,
-          "vils": [
-            4,
-            8,
-            0,
-            0
-          ],
-          "txt": "À 100 de pierre au total, les tailleurs quittent la pierre.",
-          "t": "≈ 3:20"
-        },
-        {
-          "age": 2,
-          "pop": 15,
-          "vils": [
-            4,
-            8,
-            3,
-            0
-          ],
-          "txt": "Manoir sur le bois avec 2 villageois.",
-          "t": "≈ 3:55",
-          "cle": true
-        },
-        {
-          "age": 2,
           "pop": 16,
           "vils": [
+            3,
             5,
-            8,
+            0,
+            2
+          ],
+          "txt": "Ralliement bois sur les arbres isolés. 3 bâtisseurs de l'abbaye vont à l'or, 2 au bois.",
+          "t": "≈ 2:30"
+        },
+        {
+          "age": 2,
+          "pop": 19,
+          "vils": [
+            5,
+            0,
             3,
             0
           ],
-          "txt": "Écurie, seigneurs de Lancastre jusqu'à 4.",
-          "t": "≈ 4:20"
+          "txt": "À 100 de pierre : 8 villageois (6 bûcherons et 2 de l'abbaye) construisent le manoir, les tailleurs vont aux moutons. Ralliement moutons.",
+          "t": "≈ 3:30",
+          "cle": true
         },
         {
           "age": 2,
           "pop": 20,
           "vils": [
-            11,
             6,
+            8,
             3,
             0
           ],
-          "txt": "2e écurie ou autre production. Forge avant 8 min.",
-          "t": "≈ 5:00"
+          "txt": "Seigneur de Lancastre.",
+          "t": "≈ 3:50"
+        },
+        {
+          "age": 2,
+          "pop": 22,
+          "vils": [
+            8,
+            8,
+            3,
+            0
+          ],
+          "txt": "2 écuries, camps de tir ou casernes, puis forge. Hobelars, yeomen et lanciers en continu.",
+          "t": "≈ 4:45",
+          "cle": true
         },
         {
           "age": 2,
@@ -566,9 +549,8 @@
             6,
             0
           ],
-          "txt": "Sous-maille de fer, puis plongée avec hobelars, seigneurs, lanciers et archers.",
-          "t": "≈ 8:00",
-          "cle": true
+          "txt": "Sous-maille de fer, puis plongée avec hobelars, seigneurs, lanciers et yeomen.",
+          "t": "≈ 8:00"
         },
         {
           "age": 2,
@@ -583,11 +565,11 @@
         }
       ],
       "source": {
-        "url": "https://aoe4guides.com/builds/Eo8W4KQJxYpLph1M1Ygx",
-        "auteur": "Valdemar1902",
-        "titre": "1 Manor Lords Timing (2026)",
-        "saison": "Saison 12",
-        "maj": "2026-01-18"
+        "url": "https://aoe4guides.com/builds/NmPzlDan1yiWJmGz1Dys",
+        "auteur": "LMB",
+        "titre": "HOL 1 Manor Feudal Units Spam",
+        "saison": "Saison 13",
+        "maj": "2026-11-02"
       }
     },
     {
