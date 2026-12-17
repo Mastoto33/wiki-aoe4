@@ -293,9 +293,9 @@
       "nom": "Dynastie Song et deux forums",
       "niveau": 3,
       "but": "eco",
-      "objectif": "Lancer vite la dynastie Song puis un second forum pour une avance économique massive.",
+      "objectif": "Académie impériale puis Barbacane du soleil pour la dynastie Song, 2e forum vers 6:30 avec les tailleurs.",
       "quand": "l'adversaire ne montre pas d'agression précoce.",
-      "patch": null,
+      "patch": "17.1",
       "notesPatch": {
         "patch": "17.1",
         "notes": [
@@ -304,23 +304,16 @@
       },
       "plan": [
         {
-          "age": 1,
-          "items": [
-            "Économie standard, un officier impérial tôt pour collecter et superviser"
-          ]
-        },
-        {
           "age": 2,
           "items": [
-            "Premier landmark selon la menace, second dans la foulée pour la dynastie Song",
-            "Second forum, greniers autour des fermes",
-            "Lanciers et archers en défense"
+            "Académie impériale, officiers impériaux qui collectent et supervisent",
+            "Barbacane du soleil : dynastie Song, 2e forum"
           ]
         },
         {
           "age": 3,
           "items": [
-            "Horloge astronomique, nids d'abeilles"
+            "Éclaireurs pros et Âge III, ou rester au Féodal selon l'adversaire"
           ]
         }
       ],
@@ -335,124 +328,96 @@
             0,
             0
           ],
-          "txt": "Moutons. Forum : villageois en continu."
+          "txt": "6 construisent un moulin (près du bois) puis vont aux moutons. 2 suivants : maison, puis or. 5 suivants aux moutons."
         },
         {
           "age": 1,
-          "pop": 7,
+          "pop": 14,
           "vils": [
             6,
-            0,
-            0,
-            0
-          ],
-          "txt": "Officier impérial tôt : il supervise le forum ou un camp, et collecte les impôts."
-        },
-        {
-          "age": 1,
-          "pop": 11,
-          "vils": [
-            6,
-            4,
-            0,
-            0
-          ],
-          "txt": "Bois (construction 2x plus rapide chez toi)."
-        },
-        {
-          "age": 1,
-          "pop": 15,
-          "vils": [
-            8,
-            4,
             3,
+            2,
             0
           ],
-          "txt": "Moulin et baies, or."
-        },
-        {
-          "age": 1,
-          "pop": 16,
-          "vils": [
-            8,
-            4,
-            4,
-            0
-          ],
-          "txt": "Premier landmark : Académie impériale (carte calme) ou Barbacane (sous pression).",
-          "t": "≈ 3:45",
+          "txt": "5 bergers construisent l'Académie impériale. 3 suivants au bois.",
           "cle": true
         },
         {
           "age": 2,
           "pop": 20,
           "vils": [
-            10,
-            6,
-            4,
+            11,
+            7,
+            2,
             0
           ],
-          "txt": "Second landmark de l'Âge II dès que possible : dynastie Song (villageois +33 % plus vite)."
+          "txt": "Les bâtisseurs retournent aux moutons. Officier impérial au moulin, il collecte l'impôt ; un 2e supervise le camp de bûcherons. 4 de plus au bois."
         },
         {
           "age": 2,
-          "pop": 28,
+          "pop": 24,
           "vils": [
-            13,
             8,
-            6,
-            0
+            8,
+            0,
+            6
           ],
-          "txt": "2e forum, greniers autour des fermes, villages pour la population."
+          "txt": "2 mineurs construisent la Barbacane du soleil (dynastie Song) puis vont à la pierre, 6 bergers aussi. Ralliement bois.",
+          "t": "≈ 6:10",
+          "cle": true
         },
         {
           "age": 2,
-          "pop": 36,
-          "vils": [
-            16,
-            10,
-            9,
-            0
-          ],
-          "txt": "Lanciers et archers en défense."
-        },
-        {
-          "age": 3,
-          "pop": 44,
+          "pop": 26,
           "vils": [
             18,
-            12,
-            12,
-            1
+            8,
+            0,
+            0
           ],
-          "txt": "Horloge astronomique, nids d'abeilles."
+          "txt": "Les 8 tailleurs construisent le 2e forum puis vont aux moutons.",
+          "t": "≈ 6:30",
+          "cle": true
         }
       ],
       "conseils": [
         "Un officier inactif, c'est de l'or perdu : collecte ou supervision, toujours."
-      ]
+      ],
+      "source": {
+        "url": "https://aoe4guides.com/builds/04lsbXXkIwYtGuyiAtPV",
+        "auteur": "siberian_wolf",
+        "titre": "china 2TC",
+        "saison": "Saison 13",
+        "maj": "2026-07-17"
+      }
     },
     {
       "id": "chateau-siege",
-      "nom": "Âge III rapide et siège",
+      "nom": "Académie impériale, éclaireurs pros et Âge III",
       "niveau": 3,
       "but": "chateau",
-      "objectif": "Atteindre vite l'Âge III pour sortir un siège renforcé.",
+      "objectif": "Académie impériale vers 2:20, 2 officiers impériaux, écurie et éclaireurs pros pour voler la chasse, puis Palais impérial vers 9:30.",
       "quand": "la carte est fermée ou l'adversaire défensif.",
-      "patch": null,
+      "patch": "17.1",
+      "notesPatch": {
+        "patch": "17.1",
+        "notes": [
+          "Impôt sur les dépôts des villageois divisé par deux (+50 % au lieu de +100 %) ; la réduction liée aux fonctionnaires passe de 30 % à 15 %."
+        ]
+      },
       "plan": [
         {
           "age": 2,
           "items": [
-            "Barbacane du soleil en défense, peu d'armée, priorité nourriture et or"
+            "Académie impériale, officiers sur le camp de bûcherons et le moulin",
+            "Écurie, éclaireurs professionnels, 5 éclaireurs",
+            "Caserne et camp de tir si l'adversaire attaque"
           ]
         },
         {
           "age": 3,
           "items": [
-            "Horloge astronomique",
-            "Nids d'abeilles et espringales derrière gardes du palais et arbalétriers",
-            "Officier en supervision sur l'Horloge"
+            "Palais impérial, puis Horloge astronomique et siège"
           ]
         }
       ],
@@ -467,79 +432,137 @@
             0,
             0
           ],
-          "txt": "Moutons, officier impérial."
+          "txt": "Moulin près de la base, si possible près du bois. 2 à l'or : camp de mineurs et maison."
         },
         {
           "age": 1,
           "pop": 15,
           "vils": [
-            8,
-            4,
-            3,
+            13,
+            0,
+            2,
             0
           ],
-          "txt": "Bois, baies, or."
+          "txt": "Ralliement nourriture jusqu'à pouvoir payer l'Académie impériale."
+        },
+        {
+          "age": 1,
+          "pop": 15,
+          "vils": [
+            6,
+            2,
+            2,
+            0
+          ],
+          "txt": "Âge II : Académie impériale avec 3 villageois. 2 cueilleurs passent au bois.",
+          "t": "≈ 2:20",
+          "cle": true
         },
         {
           "age": 1,
           "pop": 16,
           "vils": [
-            8,
-            4,
-            4,
+            6,
+            6,
+            2,
             0
           ],
-          "txt": "Barbacane du soleil (défense).",
-          "t": "≈ 3:45",
-          "cle": true
+          "txt": "2 officiers impériaux. Les bâtisseurs de l'académie posent un camp de bûcherons. Un officier supervise le camp, l'autre le moulin.",
+          "t": "≈ 3:13"
         },
         {
           "age": 2,
-          "pop": 20,
+          "pop": 18,
           "vils": [
-            10,
-            4,
             6,
+            10,
+            2,
             0
           ],
-          "txt": "Peu d'armée, priorité nourriture et or pour l'Âge III."
+          "txt": "Village, n'importe quel villageois.",
+          "t": "≈ 3:49"
+        },
+        {
+          "age": 2,
+          "pop": 18,
+          "vils": [
+            8,
+            5,
+            2,
+            0
+          ],
+          "txt": "Écurie, 3 bûcherons à la nourriture. Un cavalier, puis des éclaireurs.",
+          "t": "≈ 4:16"
+        },
+        {
+          "age": 2,
+          "pop": 21,
+          "vils": [
+            10,
+            9,
+            2,
+            0
+          ],
+          "txt": "Éclaireurs professionnels, 5 éclaireurs au total. 3e officier.",
+          "t": "≈ 5:10"
         },
         {
           "age": 2,
           "pop": 24,
           "vils": [
             12,
-            4,
-            8,
+            9,
+            2,
             0
           ],
-          "txt": "Horloge astronomique (siège +50 % de santé).",
-          "t": "≈ 7:30",
-          "cle": true
+          "txt": "Camp de tir et caserne si l'adversaire attaque. Brouette, Horticulture.",
+          "t": "≈ 6:00"
         },
         {
-          "age": 3,
+          "age": 2,
+          "pop": 26,
+          "vils": [
+            12,
+            11,
+            3,
+            0
+          ],
+          "txt": "Décide : combattre au Féodal ou monter.",
+          "t": "≈ 7:00"
+        },
+        {
+          "age": 2,
           "pop": 28,
           "vils": [
-            13,
-            6,
-            9,
+            12,
+            5,
+            11,
             0
           ],
-          "txt": "Officier en supervision sur l'Horloge."
+          "txt": "Pousse l'or pour l'Âge III. Double hache et marché.",
+          "t": "≈ 7:30"
         },
         {
-          "age": 3,
-          "pop": 34,
+          "age": 2,
+          "pop": 30,
           "vils": [
-            14,
-            8,
-            11,
-            1
+            15,
+            4,
+            2,
+            0
           ],
-          "txt": "Nids d'abeilles et espringales derrière gardes du palais et arbalétriers."
+          "txt": "Palais impérial avec 8 villageois.",
+          "t": "≈ 9:30",
+          "cle": true
         }
-      ]
+      ],
+      "source": {
+        "url": "https://aoe4guides.com/builds/K0iw9xrCUopBESFVdMcY",
+        "auteur": "Don D",
+        "titre": "Standard (Castle version)",
+        "saison": "Saison 13",
+        "maj": "2026-07-18"
+      }
     },
     {
       "id": "chu-ko-nu",

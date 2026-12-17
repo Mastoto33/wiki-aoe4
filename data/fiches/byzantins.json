@@ -470,12 +470,12 @@
     },
     {
       "id": "cavalerie-hippodrome",
-      "nom": "Cataphractaires et Hippodrome",
+      "nom": "Âge III rapide, kheshigs et cataphractaires (Jeando)",
       "niveau": 2,
       "but": "agressif",
-      "objectif": "Pression cavalerie avec la capacité Triomphe.",
-      "quand": "l'adversaire joue lent ou à l'infanterie légère.",
-      "patch": null,
+      "objectif": "Hippodrome impérial vers 2:50, kheshigs mercenaires dès l'Âge II pour presser, Citerne de la Première colline vers 7:15, puis cataphractaires.",
+      "quand": "l'adversaire joue lent ou économique. À éviter contre une civ agressive au Féodal.",
+      "patch": "17.1",
       "notesPatch": {
         "patch": "17.1",
         "notes": [
@@ -486,20 +486,14 @@
         {
           "age": 2,
           "items": [
-            "Hippodrome impérial, quelques citernes en Conscriptio"
+            "Hippodrome impérial, maison des mercenaires, 2 vagues de kheshigs (contrat de l'Est)"
           ]
         },
         {
           "age": 3,
           "items": [
-            "Cataphractaires, Triomphe avant chaque gros engagement",
-            "Mercenaires de cavalerie en complément selon le contrat"
-          ]
-        },
-        {
-          "age": 4,
-          "items": [
-            "École palatine pour doubler une partie de la production"
+            "Citerne de la Première colline, Contrat de vétéran",
+            "Kheshigs et cataphractaires, Triomphe avant chaque gros engagement"
           ]
         }
       ],
@@ -514,88 +508,139 @@
             0,
             0
           ],
-          "txt": "Moutons."
+          "txt": "5 construisent un moulin près des baies, 1 construit une maison puis cueille."
         },
         {
           "age": 1,
-          "pop": 12,
+          "pop": 8,
           "vils": [
-            8,
-            2,
+            6,
+            0,
             2,
             0
           ],
-          "txt": "Bois, citerne, or."
+          "txt": "2 à l'or, le premier pose un camp de mineurs. Avec les 100 de pierre, un cueilleur pose une citerne.",
+          "t": "≈ 0:20"
         },
         {
           "age": 1,
-          "pop": 15,
+          "pop": 10,
           "vils": [
             8,
-            4,
-            3,
+            0,
+            2,
             0
           ],
-          "txt": "Hippodrome impérial.",
-          "t": "≈ 3:45",
+          "txt": "2 de plus aux baies, puis ralliement moutons jusqu'au passage.",
+          "t": "≈ 1:00"
+        },
+        {
+          "age": 1,
+          "pop": 14,
+          "vils": [
+            10,
+            0,
+            2,
+            0
+          ],
+          "txt": "Âge II : 2 cueilleurs construisent l'Hippodrome impérial. 2 de plus à l'or, puis moutons. 5 bergers au bois.",
+          "t": "≈ 2:50",
           "cle": true
         },
         {
-          "age": 2,
-          "pop": 18,
+          "age": 1,
+          "pop": 17,
           "vils": [
-            9,
+            6,
             5,
             4,
             0
           ],
-          "txt": "2-3 citernes en Conscriptio autour de l'écurie."
+          "txt": "À 100 de bois, un mineur pose un avant-poste près de l'or.",
+          "t": "≈ 3:50"
+        },
+        {
+          "age": 1,
+          "pop": 19,
+          "vils": [
+            8,
+            5,
+            4,
+            0
+          ],
+          "txt": "À 150 de bois, maison des mercenaires.",
+          "t": "≈ 4:55"
         },
         {
           "age": 2,
-          "pop": 24,
-          "vils": [
-            11,
-            6,
-            7,
-            0
-          ],
-          "txt": "Cavalerie en continu, or en priorité."
-        },
-        {
-          "age": 3,
-          "pop": 32,
+          "pop": 20,
           "vils": [
             13,
-            8,
-            10,
-            1
+            2,
+            5,
+            0
           ],
-          "txt": "Cataphractaires ; Triomphe avant chaque gros combat."
+          "txt": "Âge II atteint. Ralliement moutons, 2 vagues de kheshigs (contrat de l'Est) pour presser.",
+          "t": "≈ 5:25",
+          "cle": true
+        },
+        {
+          "age": 2,
+          "pop": 26,
+          "vils": [
+            12,
+            1,
+            5,
+            0
+          ],
+          "txt": "Âge III : 8 bergers construisent la Citerne de la Première colline hors de la base, sur un bon groupe de ressources, reliée à une citerne.",
+          "t": "≈ 7:15",
+          "cle": true
+        },
+        {
+          "age": 2,
+          "pop": 29,
+          "vils": [
+            6,
+            5,
+            10,
+            0
+          ],
+          "txt": "5 bergers à l'or, d'autres au bois. Ralliement bois.",
+          "t": "≈ 8:15"
         },
         {
           "age": 3,
-          "pop": 38,
+          "pop": 31,
           "vils": [
-            14,
+            15,
+            6,
             10,
-            12,
-            1
+            0
           ],
-          "txt": "Mercenaires de cavalerie en complément."
+          "txt": "Âge III atteint : Contrat de vétéran, kheshigs et cataphractaires en continu.",
+          "t": "≈ 8:35"
         },
         {
-          "age": 4,
-          "pop": 46,
+          "age": 3,
+          "pop": 35,
           "vils": [
-            16,
-            12,
             15,
-            2
+            5,
+            15,
+            0
           ],
-          "txt": "École palatine pour doubler une partie de la production."
+          "txt": "À 10 au bois, 5 passent à l'or.",
+          "t": "≈ 9:55"
         }
-      ]
+      ],
+      "source": {
+        "url": "https://aoe4guides.com/builds/1qhJag8YWrHfoYlgCerO",
+        "auteur": "Xodus, d'après Jeando",
+        "titre": "Fast Age 3 Build Order",
+        "saison": "Saison 14",
+        "maj": "2026-11-13"
+      }
     },
     {
       "id": "feu-gregeois",

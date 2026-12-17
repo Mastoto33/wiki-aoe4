@@ -589,12 +589,12 @@
     },
     {
       "id": "armee-elephants",
-      "nom": "Fin de partie : l'armée d'éléphants",
+      "nom": "Fort sur l'or, éléphants de combat jusqu'à l'Âge IV",
       "niveau": 3,
       "but": "tardif",
-      "objectif": "Une armée d'éléphants complète et soignée.",
+      "objectif": "Dôme de la foi à 2:10, Fort de Tughlaqabad sur l'or entouré de maisons, raids d'éléphants de combat, puis arbalétriers et éléphants de guerre jusqu'au Palais du sultan.",
       "quand": "la partie s'allonge et que ton économie tient la nourriture et l'or.",
-      "patch": null,
+      "patch": "17.1",
       "notesPatch": {
         "patch": "17.1",
         "notes": [
@@ -604,55 +604,163 @@
       },
       "plan": [
         {
+          "age": 2,
+          "items": [
+            "Dôme de la foi, Fort de Tughlaqabad sur l'or, maisons autour",
+            "Éléphants de combat pour raider, camp de tir contre les lanciers"
+          ]
+        },
+        {
           "age": 3,
           "items": [
-            "Éléphants de guerre et à baliste",
-            "Gardiens d'éléphants (régénération), Cornacs (+10 % de vitesse), Dommages collatéraux (+30 % de dégâts bonus)"
+            "Cornacs, Gardiens d'éléphants, imams sur les reliques",
+            "Arbalétriers en masse et 1-2 éléphants de guerre, murs"
           ]
         },
         {
           "age": 4,
           "items": [
-            "Bêtes blindées (+20 % de vie, +4 d'armure à distance), éléphants soigneurs élite"
+            "Palais du sultan, tout en élite, Flèches incendiaires"
           ]
         }
       ],
       "detail": true,
       "etapes": [
         {
-          "age": 2,
-          "pop": 26,
+          "age": 1,
+          "pop": 6,
           "vils": [
-            11,
             6,
-            7,
-            1
+            0,
+            0,
+            0
           ],
-          "txt": "Ouverture éléphants ou forts."
+          "txt": "6 sur les baies, 2 éléphants de trait : l'un cherche les moutons près de l'or, l'autre éclaire loin."
+        },
+        {
+          "age": 1,
+          "pop": 10,
+          "vils": [
+            7,
+            0,
+            3,
+            0
+          ],
+          "txt": "Le suivant aux baies. Les 3 suivants à l'or, le premier pose une maison à portée du forum."
+        },
+        {
+          "age": 1,
+          "pop": 13,
+          "vils": [
+            10,
+            0,
+            3,
+            0
+          ],
+          "txt": "3 suivants aux moutons. Âge II avec le Dôme de la foi, construit par 3 villageois.",
+          "t": "≈ 2:10",
+          "cle": true
+        },
+        {
+          "age": 1,
+          "pop": 13,
+          "vils": [
+            3,
+            0,
+            0,
+            7
+          ],
+          "txt": "4 cueilleurs et 3 bergers à la pierre avec l'éléphant de trait. Ralliement bois."
+        },
+        {
+          "age": 2,
+          "pop": 16,
+          "vils": [
+            3,
+            3,
+            0,
+            7
+          ],
+          "txt": "Les bâtisseurs du Dôme : une maison, puis le Fort de Tughlaqabad sur l'or.",
+          "cle": true
+        },
+        {
+          "age": 2,
+          "pop": 19,
+          "vils": [
+            10,
+            3,
+            4,
+            0
+          ],
+          "txt": "À 300 de pierre, les 7 tailleurs retournent aux baies, 4 à l'or. Maisons en carré autour du fort."
+        },
+        {
+          "age": 2,
+          "pop": 22,
+          "vils": [
+            12,
+            5,
+            5,
+            0
+          ],
+          "txt": "Écurie : raids d'éléphants de combat. Camp de tir contre les lanciers.",
+          "cle": true
+        },
+        {
+          "age": 2,
+          "pop": 33,
+          "vils": [
+            5,
+            0,
+            12,
+            0
+          ],
+          "txt": "Forge, éléphant soigneur, imam pour les reliques. Le bois passe à l'or et à la nourriture ; 11 cueilleurs lancent l'Âge III.",
+          "t": "≈ 11:00",
+          "cle": true
         },
         {
           "age": 3,
-          "pop": 36,
+          "pop": 30,
           "vils": [
             13,
-            8,
-            11,
-            2
+            5,
+            12,
+            0
           ],
-          "txt": "Éléphants de guerre et à baliste, Gardiens d'éléphants, Cornacs, Dommages collatéraux."
+          "txt": "Cornacs et Gardiens d'éléphants, reliques avec l'imam, raids d'éléphants de combat."
+        },
+        {
+          "age": 3,
+          "pop": 32,
+          "vils": [
+            13,
+            7,
+            12,
+            0
+          ],
+          "txt": "Arbalétriers en masse et 1-2 éléphants de guerre, murs autour de la base. Âge IV avec le Palais du sultan."
         },
         {
           "age": 4,
-          "pop": 48,
+          "pop": 34,
           "vils": [
             15,
-            10,
-            15,
-            3
+            7,
+            12,
+            0
           ],
-          "txt": "Bêtes blindées (+20 % de vie, +4 d'armure à distance), éléphants soigneurs élite."
+          "txt": "Tout en élite, technos éco et de forge, madrasa pour les Flèches incendiaires."
         }
-      ]
+      ],
+      "source": {
+        "url": "https://aoe4guides.com/builds/B3WvtWxctd2skek8SWce",
+        "auteur": "JampiX",
+        "titre": "Tughlaq fort boom into raider elephants",
+        "saison": "Saison 13",
+        "maj": "2026-08-27"
+      }
     }
   ]
 }
