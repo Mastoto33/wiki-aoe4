@@ -1,0 +1,162 @@
+{
+ "essentiel": "Une petite île tenue par **un ordre religieux international**. Son grand moment dure quatre mois, en 1565, et l’Europe entière en parle.",
+ "avant": "Une île pauvre, dépendante de la Sicile, avec sa propre langue, proche de l’arabe.",
+ "pendant": "Deux siècles et demi sous les chevaliers, entre hôpital, forteresse et piraterie légale.",
+ "apres": "Les Britanniques gardent Malte de 1800 à 1964. L’Ordre, lui, existe toujours, à Rome.",
+ "dates": [
+  {
+   "d": "1522",
+   "t": "Perte de Rhodes",
+   "x": "Soliman laisse sortir les chevaliers.",
+   "suite": "L’Ordre erre pendant huit ans."
+  },
+  {
+   "d": "1530",
+   "t": "Installation à Malte",
+   "x": "Un don de Charles Quint.",
+   "suite": "Une base au milieu de la Méditerranée."
+  },
+  {
+   "d": "1551",
+   "t": "Raid sur Gozo",
+   "x": "Presque toute la population est réduite en esclavage.",
+   "suite": "On renforce les murs."
+  },
+  {
+   "d": "1565",
+   "t": "Grand Siège",
+   "x": "De mai à septembre.",
+   "suite": "L’Europe chrétienne respire."
+  },
+  {
+   "d": "1566",
+   "t": "Première pierre de La Valette",
+   "x": "Une ville faite pour la guerre.",
+   "suite": "Elle porte le nom du grand maître."
+  },
+  {
+   "d": "1571",
+   "t": "Lépante",
+   "x": "Les galères de l’Ordre y sont.",
+   "suite": "Elles y subissent de lourdes pertes."
+  },
+  {
+   "d": "1607",
+   "t": "Le Caravage à Malte",
+   "x": "Il peint pour la cathédrale.",
+   "suite": "Il s’enfuit l’année suivante."
+  },
+  {
+   "d": "1798",
+   "t": "Bonaparte prend l’île",
+   "x": "En quelques jours.",
+   "suite": "Fin du règne des chevaliers."
+  }
+ ],
+ "cles": [
+  {
+   "q": "Le siège a-t-il sauvé l’Europe ?",
+   "r": "On l’a beaucoup dit. Les Ottomans auraient eu une très bonne base, mais ils avaient déjà du mal à tenir si loin de chez eux. L’effet sur le moral, lui, est certain."
+  },
+  {
+   "q": "Qui étaient les chevaliers ?",
+   "r": "Des fils de familles nobles de toute l’Europe, groupés par « langues » : Provence, Auvergne, France, Italie, Aragon, Castille, Allemagne, Angleterre."
+  },
+  {
+   "q": "Pourquoi se sont-ils rendus si vite en 1798 ?",
+   "r": "L’Ordre était ruiné par la Révolution, qui avait saisi ses biens en France. Beaucoup de chevaliers étaient français et ne voulaient pas se battre contre des Français."
+  }
+ ],
+ "personnages": [
+  {
+   "n": "Jean de Valette",
+   "d": "vers 1495-1568",
+   "r": "Le grand maître du siège."
+  },
+  {
+   "n": "Dragut",
+   "d": "mort en 1565",
+   "r": "Le corsaire ottoman, tué devant Saint-Elme."
+  },
+  {
+   "n": "Le Caravage",
+   "d": "1571-1610",
+   "r": "Le peintre en fuite."
+  },
+  {
+   "n": "Ferdinand von Hompesch",
+   "d": "1744-1805",
+   "r": "Le dernier grand maître à régner sur Malte."
+  }
+ ],
+ "lieux": [
+  {
+   "n": "La Valette",
+   "lon": 14.51,
+   "lat": 35.9,
+   "r": "La ville née du siège"
+  },
+  {
+   "n": "Mdina",
+   "lon": 14.4,
+   "lat": 35.89,
+   "r": "La vieille capitale"
+  },
+  {
+   "n": "Birgu",
+   "lon": 14.52,
+   "lat": 35.89,
+   "r": "Le quartier général de 1565"
+  },
+  {
+   "n": "Marsaxlokk",
+   "lon": 14.54,
+   "lat": 35.84,
+   "r": "Là où la flotte ottomane mouille"
+  },
+  {
+   "n": "Gozo",
+   "lon": 14.24,
+   "lat": 36.04,
+   "r": "L’île vidée en 1551"
+  }
+ ],
+ "ailleurs": [
+  {
+   "d": "1566",
+   "x": "Soliman meurt l’année suivant l’échec.",
+   "civ": "ottomans"
+  },
+  {
+   "d": "1530",
+   "x": "Charles Quint donne l’île au nom de la Sicile.",
+   "civ": "espagnols"
+  },
+  {
+   "d": "1798",
+   "x": "Bonaparte continue vers l’Égypte.",
+   "civ": "francais"
+  },
+  {
+   "d": "1800",
+   "x": "Les Britanniques prennent La Valette.",
+   "civ": "britanniques"
+  }
+ ],
+ "reste": "La Valette au patrimoine mondial, le maltais, seule langue sémitique officielle de l’Union européenne, et l’Ordre de Malte, qui gère encore des hôpitaux.",
+ "retenir": "Une **forteresse au milieu de la mer**. On y soigne et on s’y bat avec la même énergie, et les habitants en paient souvent le prix.",
+ "carte": {
+  "l": 480,
+  "h": 336,
+  "terre": "M252.3 172.8L253.5 174.7L253.8 177.1L253.4 178.6L252.3 178.0L251.1 179.3L250.7 181.3L249.4 180.8L246.4 180.3L242.7 179.2L239.3 177.3L237.9 175.0L236.6 174.2L236.3 170.7L236.0 167.3L235.5 165.8L234.7 164.8L235.7 163.9L236.7 163.3L237.8 163.0L239.0 162.9L238.3 163.7L236.8 164.8L243.0 165.5L244.3 166.0L246.9 168.3L249.2 169.1L249.6 170.8L249.6 171.8L250.0 171.8ZM121.1 174.5L122.2 175.1L122.4 176.1L120.8 176.4L120.0 175.4L120.6 174.6ZM102.6 209.3L102.5 211.0L101.1 211.1L97.4 209.5L95.9 209.0L97.4 208.2L101.9 208.8L102.7 209.1ZM229.6 155.0L231.6 155.7L234.2 157.3L235.7 158.9L234.7 159.6L233.4 159.7L231.3 160.6L229.9 160.9L228.5 160.8L226.9 160.4L225.3 159.7L224.1 158.9L224.3 157.9L224.0 156.8L224.9 155.7ZM54.2 82.0L57.2 84.8L58.2 86.4L58.4 88.5L56.6 91.1L53.9 90.7L51.2 88.8L49.4 86.5L48.4 84.3L48.2 82.7L49.1 82.0L50.1 81.4L50.9 81.5L51.7 82.4L52.7 82.8L53.7 83.0ZM303.6 0.0L302.9 1.4L302.7 3.4L301.8 6.2L301.3 8.2L300.1 11.7L296.4 16.1L294.9 18.8L294.5 20.4L294.4 22.1L294.6 31.6L294.9 33.2L295.5 34.6L296.0 35.3L301.4 38.3L304.3 38.9L305.8 39.9L307.0 41.5L307.7 43.8L306.4 42.6L305.2 44.1L304.5 45.1L304.6 43.4L303.4 42.7L302.4 43.2L302.9 44.4L301.7 46.3L302.5 49.3L304.2 51.3L305.5 50.4L306.7 51.0L305.2 51.9L305.4 53.3L306.6 54.9L308.0 55.7L309.9 55.8L311.0 56.5L311.3 57.9L310.9 60.2L309.8 59.6L309.3 60.4L309.5 61.6L311.7 62.0L313.0 63.6L313.2 65.1L311.8 65.0L311.0 64.7L308.2 66.2L308.1 67.3L308.2 68.8L306.4 68.9L305.0 69.6L303.9 70.4L302.7 70.8L301.0 71.6L299.7 73.5L295.8 83.5L295.7 84.6L294.7 85.5L295.1 87.4L296.5 90.5L297.9 96.2L297.8 97.4L296.3 98.9L294.7 99.4L293.1 99.0L291.7 97.8L290.6 96.2L289.0 95.1L288.0 94.8L286.9 95.4L286.0 96.1L284.1 95.2L281.1 93.1L278.3 92.1L275.5 92.5L270.4 95.1L269.8 94.1L268.8 94.4L267.5 93.2L262.9 92.5L261.9 90.8L260.9 89.9L256.3 88.1L254.9 87.2L253.7 87.5L247.6 86.1L246.7 85.0L240.4 71.5L238.4 68.8L231.4 62.0L225.9 58.5L219.5 55.5L216.6 54.9L207.8 55.7L205.7 56.8L201.5 56.6L196.7 52.8L193.7 51.7L190.4 51.0L187.6 49.8L185.1 48.1L178.5 41.6L176.2 40.0L173.5 39.2L169.9 38.5L167.1 37.6L164.7 36.1L160.9 33.0L157.6 31.1L156.2 29.7L154.4 28.9L153.6 28.4L151.6 24.8L149.5 23.4L148.6 22.3L147.1 21.5L145.9 19.8L136.0 18.2L134.8 18.7L133.3 18.5L132.8 17.6L132.3 15.6L130.0 12.7L127.5 11.7L121.2 10.9L114.9 11.1L108.5 12.2L105.5 12.0L103.7 10.3L100.5 5.0L99.1 3.6L98.0 3.1L94.9 3.0L93.6 2.4L92.2 0.7L91.8 0.0Z",
+  "lacs": "",
+  "fleuves": "",
+  "points": [
+   { "x": 268, "y": 166.6, "vx": 249.3, "vy": 171.8, "nom": [ 12, 4, "start" ] },
+   { "x": 227.9, "y": 176.1, "vx": 240.8, "vy": 172.8, "nom": [ -12, 4, "end" ] },
+   { "x": 247, "y": 167.4, "vx": 250.1, "vy": 172.8 },
+   { "x": 249, "y": 188.5, "vx": 251.7, "vy": 177.6, "nom": [ 12, 4, "start" ] },
+   { "x": 228.4, "y": 154.9, "vx": 228.3, "vy": 158.4, "nom": [ -12, 4, "end" ] }
+  ]
+ }
+}

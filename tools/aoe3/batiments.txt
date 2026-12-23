@@ -1,0 +1,85 @@
+Town Center|Forum|Forme les colons, fait changer d’âge et reçoit les envois de la métropole.
+Trading Post|Comptoir commercial|Sur une route : ressources ou expérience. Sur un village allié : guerriers et technologies.
+Wall|Mur|Ferme un passage.
+Dock|Port|Forme les navires.
+Port|Port africain|Forme les pirogues et améliore la pêche.
+Market|Marché|Améliore la récolte et échange les ressources.
+Tribal Marketplace|Marché tribal|Remplace la mine : on y gagne l’or par le commerce des fourrures.
+Livestock Market|Marché aux bestiaux|On y vend le bétail contre du bois ou de l’or.
+Estate|Domaine|Donne de l’or sans fin aux colons qui y travaillent.
+Mill|Moulin|Donne de la nourriture sans fin.
+Farm|Ferme|Donne de la nourriture sans fin.
+Field|Champ|Un petit champ pour trois ouvriers, près d’un grenier.
+Granary|Grenier|Améliore la chasse et les champs autour de lui.
+Rice Paddy|Rizière|Donne au choix nourriture ou or, sans fin.
+Folwark|Folwark|Le grand domaine polonais : nourriture, bétail et population au même endroit.
+Hacienda|Hacienda|Produit nourriture ou or, abrite le bétail et forme des unités.
+Cherry Orchard|Verger de cerisiers|La nourriture du début de partie des Japonais.
+Livestock Pen|Enclos|Forme et engraisse le bétail.
+Sacred Field|Champ sacré|Les vaches y produisent de l’expérience.
+Artillery Foundry|Fonderie|Forme les canons et les grenadiers.
+Arsenal|Arsenal|Améliore les dégâts et la résistance de tes troupes.
+Fort|Fort|Grosse défense qui forme des troupes. Il vient souvent de la métropole.
+Outpost|Avant-poste|Tour de défense de base.
+Watch Tower|Tour de guet|Tour africaine, qui lève aussi des hors-la-loi.
+Blockhouse|Blockhaus|Tour et caserne dans le même bâtiment.
+Barracks|Caserne|Forme l’infanterie.
+Stable|Écurie|Forme la cavalerie.
+Corral|Corral|Forme la cavalerie des nations d’Amérique.
+War Hut|Hutte de guerre|Caserne et tour de défense à la fois.
+War Camp|Camp de guerre|La caserne africaine.
+War Academy|Académie militaire|Forme les armées à bannière, par groupes.
+Caravanserai|Caravansérail|Forme les dromadaires.
+Castle|Château|Défense asiatique qui forme l’artillerie.
+Dojo|Dojo|Forme gratuitement une unité choisie, en continu.
+Nobles’ Hut|Hutte des nobles|Forme les chevaliers aztèques et se défend seule.
+Kallanka|Kallanka|Grande halle inca : forme l’élite et protège les troupes.
+Stronghold|Forteresse inca|Pukara de pierre : forte défense, dans laquelle l’armée peut s’abriter.
+Commandery|Commanderie|Forteresse maltaise qui forme les unités des langues de l’Ordre.
+Fixed Gun|Canon fixe|Énorme canon de défense, qui ne bouge pas.
+Depot|Dépôt|Entrepôt maltais : une réserve de poudre qui renforce ce qui l’entoure.
+Hospital|Hôpital|Soigne et améliore l’infanterie maltaise.
+Tavern|Taverne|Loue mercenaires et hors-la-loi.
+Capitol|Capitole|Les grandes technologies de fin de partie.
+State Capitol|Capitole d’État|Technologies propres aux États que tu as rejoints.
+Church|Église|Forme les prêtres. Technologies religieuses et cartes royales.
+Round Church|Église ronde|L’église danoise, avec ses réformes.
+Cathedral|Cathédrale|L’église mexicaine : grandes technologies, construites avec les padres.
+Basilica|Basilique|L’église italienne : prêtres et unités du pape.
+Monastery|Monastère|Améliore les moines héros et les alliés natifs.
+Mountain Monastery|Monastère de montagne|Bâti sur une mine : or et influence, sans l’épuiser vite.
+University|Université|Produit de l’influence, surtout près d’un forum, d’un palais ou d’un comptoir.
+Palace|Palais|Forme l’élite et les mercenaires contre de l’influence.
+Field Hospital|Hôpital de campagne|Soigne tout ce qui l’entoure.
+Consulate|Consulat|Une alliance étrangère, payée en exportations : bonus, troupes et technologies.
+Community Plaza|Place communautaire|Tes villageois y dansent : expérience, production plus rapide, or, guerriers.
+Bank|Banque|Produit de l’or toute seule, sans ouvrier.
+Lombard|Mont-de-piété|Tu y places une ressource, il t’en rend deux autres petit à petit.
+Customs House|Douane|Taxe les envois de tous les joueurs et garde tes caisses.
+Sejm|Diète|Le parlement polonais : ressources selon le nombre de colons.
+House|Maison|Loge la population.
+Manor House|Manoir|Maison britannique : un colon gratuit à chaque construction.
+Watch House|Maison du guet|Maison danoise armée.
+Longhouse|Maison longue|Loge plus de monde qu’une maison.
+Teepee|Tipi|Donne de la vie aux troupes proches.
+Kancha House|Maison kancha|Maison inca qui produit de la nourriture.
+Village|Village|Grande maison chinoise, qui abrite aussi le bétail.
+Shrine|Sanctuaire|Maison japonaise : le gibier posé à côté rapporte sans être tué.
+Hut|Hutte|La maison africaine.
+Torp|Torp|Maison suédoise qui récolte ce qui se trouve autour d’elle.
+Agra Fort|Fort d’Agra|Merveille : forteresse qui forme des troupes.
+Charminar Gate|Charminar|Merveille : forme les cavaliers et les éléphants mansabdars.
+Karni Mata|Karni Mata|Merveille : accélère la récolte autour d’elle.
+Taj Mahal|Taj Mahal|Merveille : peut imposer un cessez-le-feu.
+Tower of Victory|Tour de la Victoire|Merveille : renforce toute l’armée pendant un moment.
+Confucian Academy|Académie confucéenne|Merveille : fabrique gratuitement des corbeaux volants.
+Porcelain Tower|Tour de porcelaine|Merveille : produit la ressource de ton choix.
+Summer Palace|Palais d’Été|Merveille : forme gratuitement des armées à bannière.
+Temple of Heaven|Temple du Ciel|Merveille : soigne d’un coup toute ton armée.
+White Pagoda|Pagode blanche|Merveille : renforce les moines et l’économie.
+Golden Pavilion|Pavillon d’or|Merveille : améliore l’armée au choix, dégâts, vie ou vitesse.
+Great Buddha|Grand Bouddha|Merveille : montre l’ennemi un moment.
+The Shogunate|Le Shogunat|Merveille : troupes moins chères, et accès aux daimyos.
+Torii Gates|Portes torii|Merveille : plus d’expérience pour ce que tu construis et tues.
+Toshogu Shrine|Sanctuaire Tōshō-gū|Merveille : les sanctuaires rapportent plus.
+Factory|Manufacture|Produit une ressource sans ouvrier, ou des canons lourds. Elle vient de la métropole, deux au plus.

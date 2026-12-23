@@ -15,6 +15,7 @@ const civs = JSON.parse(fs.readFileSync(new URL('../data/civs.json', import.meta
 const AOM = JSON.parse(fs.readFileSync(new URL('../data/aom/base.json', import.meta.url)));
 const AO1 = JSON.parse(fs.readFileSync(new URL('../data/aoe1/base.json', import.meta.url)));
 const AO2 = JSON.parse(fs.readFileSync(new URL('../data/aoe2/base.json', import.meta.url)));
+const AO3 = JSON.parse(fs.readFileSync(new URL('../data/aoe3/base.json', import.meta.url)));
 const ROUTES = [
   '', 'civs', 'bo', 'bo/agressif', 'matchups', 'matchups/japonais/francais', 'matchups/_/sengoku',
   'contres', 'contres/francais/anglais/2', 'comparer', 'comparer/civs', 'db', 'guide',
@@ -37,6 +38,11 @@ const ROUTES = [
   'aoe1/bases', 'aoe1/versions', 'aoe1/histoire', 'aoe1/db', 'aoe1/apprendre', 'aoe1/outils', 'aoe1/encyclopedie', 'aoe1/plus', 'aoe1/sources', 'aoe1/recherche/hoplite', 'aoe1/page-inconnue', 'aoe1/constructor',
   'aoe1/e/hoplite', 'aoe1/e/temple', 'aoe1/e/logistics', 'aoe1/e/inconnu', ...['unites', 'batiments', 'technos'].map(t => `aoe1/db/${t}`),
   ...Object.keys(AO1.civs).flatMap(c => [`aoe1/civ/${c}`, `aoe1/civ/${c}/histoire`]), ...['unites', 'batiments', 'technos', 'bo'].map(t => `aoe1/civ/grecs/${t}`),
+  /* AoE III */
+  'aoe3', 'aoe3/civs', 'aoe3/civs/asie', 'aoe3/civs/cav', 'aoe3/bo', 'aoe3/bo/ff', 'aoe3/bo/francais', 'aoe3/bo/polonais', 'aoe3/bo/fr-standard', 'aoe3/contres', 'aoe3/contres/4/nombre', 'aoe3/contres/3/depense/francais', 'aoe3/contres/2/depense/francais/ottomans', 'aoe3/comparer', 'aoe3/comparer/hussar/skirmisher', 'aoe3/comparer/falconet/standard-army', 'aoe3/comparer/civs', 'aoe3/comparer/civs/chinois/lakotas',
+  'aoe3/meta', 'aoe3/bases', 'aoe3/metropole', 'aoe3/histoire', 'aoe3/apprendre', 'aoe3/outils', 'aoe3/encyclopedie', 'aoe3/plus', 'aoe3/sources', 'aoe3/recherche/mousquetaire', 'aoe3/page-inconnue', 'aoe3/constructor',
+  'aoe3/e/musketeer', 'aoe3/e/barracks', 'aoe3/e/gang-saw', 'aoe3/e/standard-army', 'aoe3/e/falconet', 'aoe3/e/bow-rider', 'aoe3/e/inconnu', ...['unites', 'batiments', 'technos'].map(t => `aoe3/db/${t}`),
+  ...Object.keys(AO3.civs).flatMap(c => [`aoe3/civ/${c}`, `aoe3/civ/${c}/histoire`, `aoe3/civ/${c}/metropole`]), ...['unites', 'batiments', 'technos', 'bo'].map(t => `aoe3/civ/francais/${t}`), 'aoe3/civ/polonais/bo',
   /* AoE II */
   'aoe2', 'aoe2/civs', 'aoe2/civs/arc', 'aoe2/bo', 'aoe2/bo/rush', 'aoe2/bo/francs', 'aoe2/bo/wei', 'aoe2/bo/eclaireurs-22', 'aoe2/contres', 'aoe2/contres/3', 'aoe2/contres/4/nombre', 'aoe2/contres/4/depense/toutes', 'aoe2/comparer', 'aoe2/comparer/knight/pikeman', 'aoe2/comparer/civs', 'aoe2/comparer/civs/francs/mayas',
   'aoe2/meta', 'aoe2/bases', 'aoe2/histoire', 'aoe2/db', 'aoe2/apprendre', 'aoe2/outils', 'aoe2/encyclopedie', 'aoe2/plus', 'aoe2/sources', 'aoe2/recherche/chevalier', 'aoe2/page-inconnue', 'aoe2/constructor',
@@ -117,6 +123,16 @@ for (const [name, opts] of VIEWPORTS) {
     await p3.goto(BASE + '#/aoe2/civ/francs'); await p3.locator('[data-aoe2-pin="francs"]').click();
     await p3.goto(BASE + '#/aoe2'); await p3.waitForSelector('.mchead[href="#/aoe2/civ/francs"]');
     if (await p3.evaluate(() => localStorage.getItem('codex.maCiv') || (localStorage.getItem('codex.aoe1.civs') || '').includes('francs'))) fails.push(name + ' AoE II : civ épinglée mal rangée');
+    await p3.goto(BASE + '#/jeux'); await p3.locator('[data-jeu-carte="aoe3"]').click();
+    await p3.waitForSelector('#view h1:has-text("Codex AoE III")');
+    const s4 = p3.locator('[data-search] input:visible');
+    await s4.fill('mousquetere'); await p3.waitForSelector('.results .hit');
+    if (!(await p3.locator('.results .hit').first().innerText()).includes('Mousquetaire')) fails.push(name + ' AoE III : recherche avec faute');
+    await s4.press('Escape');
+    await p3.goto(BASE + '#/aoe3/civ/japonais'); await p3.locator('[data-aoe3-pin="japonais"]').click();
+    await p3.goto(BASE + '#/aoe3'); await p3.waitForSelector('.mchead[href="#/aoe3/civ/japonais"]');
+    await p3.goto(BASE + '#/aoe3/contres'); await p3.locator('[data-aoe3ct="a"]').selectOption('francais'); await p3.waitForURL(/contres\/3\/depense\/francais\/toutes/);
+    if (await p3.evaluate(() => localStorage.getItem('codex.maCiv') || (localStorage.getItem('codex.aoe2.civs') || '').includes('japonais'))) fails.push(name + ' AoE III : civ épinglée mal rangée');
     if (errs.length) fails.push(name + ' hub : ' + errs.join(' ; '));
     await p3.close();
   }

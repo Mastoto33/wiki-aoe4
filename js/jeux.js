@@ -1,5 +1,5 @@
 /* Hub Age of Empires — Choix du jeu : registre des jeux, écran d'arrivée, bouton « Changer de jeu ».
-   L'adresse nue ouvre le choix du jeu ; #/… reste le Codex AoE IV (tous ses anciens liens), #/aom/… est Mythology, #/aoe1/… est AoE I, #/aoe2/… est AoE II.
+   L'adresse nue ouvre le choix du jeu ; #/… reste le Codex AoE IV (tous ses anciens liens), #/aom/… est Mythology, #/aoe1/… est AoE I, #/aoe2/… est AoE II, #/aoe3/… est AoE III.
    Pour ajouter un jeu : une entrée dans JEUX, avec son menu, son routeur et son index de recherche.
    Scripts classiques chargés dans l'ordre par index.html : ils partagent la portée globale. */
 'use strict';
@@ -40,7 +40,7 @@ const JEUX = {
   },
   aoe2: {
     nom: 'Age of Empires II', court: 'AoE II', blason: 'II', titre: 'Codex AoE II', sous: 'Compagnon de partie', mini: 'Codex', home: '#/aoe2', pre: 'aoe2/',
-    fond: 'img/aoe2/art-hub.webp', resume: 'Le Moyen Âge au complet : fiches de civ, build orders sourcés, matchups, contres et histoire. Definitive Edition.', chiffres: () => '56 civilisations', neuf: true,
+    fond: 'img/aoe2/art-hub.webp', resume: 'Le Moyen Âge au complet : fiches de civ, build orders sourcés, matchups, contres et histoire. Definitive Edition.', chiffres: () => '56 civilisations',
     cherche: 'Rechercher une civ, une unité, une techno, un build…',
     nav: () => AO2_NAV, tabs: () => AO2_TABS, key: ao2NavKey, pillar: AO2_PILLAR, liens: () => AO2_LIENS,
     index: () => ao2Index(), parent: p => ao2Parent(p), vue: p => ao2Route(p), titreDe: p => ao2Titre(p), mine: () => ao2Mine(),
@@ -48,10 +48,17 @@ const JEUX = {
     aide: 'Cherche dans les 56 civs, leur histoire, les unités, bâtiments, technologies et build orders.',
     legal: LEGAL('Age of Empires II: Definitive Edition'),
   },
+  aoe3: {
+    nom: 'Age of Empires III', court: 'AoE III', blason: 'III', titre: 'Codex AoE III', sous: 'Compagnon de partie', mini: 'Codex', home: '#/aoe3', pre: 'aoe3/',
+    fond: 'img/aoe3/art-hub.webp', resume: 'De la Renaissance aux empires coloniaux : métropoles, cartes et envois, contres, build orders sourcés et histoire. Definitive Edition.', chiffres: () => '24 civilisations', neuf: true,
+    cherche: 'Rechercher une civ, une unité, une carte, un build…',
+    nav: () => AO3_NAV, tabs: () => AO3_TABS, key: ao3NavKey, pillar: AO3_PILLAR, liens: () => AO3_LIENS,
+    index: () => ao3Index(), parent: p => ao3Parent(p), vue: p => ao3Route(p), titreDe: p => ao3Titre(p), mine: () => ao3Mine(),
+    quoi: 'Une civ, une unité, un bâtiment, une carte de métropole…',
+    aide: 'Cherche dans les 24 civs, leur histoire, les unités, bâtiments, technologies, cartes et build orders.',
+    legal: LEGAL('Age of Empires III: Definitive Edition'),
+  },
 };
-const JEUX_BIENTOT = [
-  { nom: 'Age of Empires III', blason: 'III', note: 'Definitive Edition' },
-];
 
 /* jeu affiché, d'après l'adresse */
 const hashParts = () => location.hash.replace(/^#\/?/, '').split('/').map(p => { try { return decodeURIComponent(p); } catch { return p; } });
@@ -89,7 +96,5 @@ function viewHub() {
     <div class="jeu-t"><h2>${J.nom}</h2><p>${J.resume}</p><span class="muted">${J.chiffres()}</span><span class="btn primary">Entrer</span></div></a>`; };
   return `<div class="hub"><header class="hubh"><h1>À quoi tu joues ?</h1><p class="lead">Choisis ton jeu. Tu pourras en changer à tout moment depuis le menu.</p></header>
     <div class="jeux">${ordre.map(carte).join('')}</div>
-    <div class="sec-title"><h2>Prochains jeux</h2><span class="muted" style="font-size:13px">pas encore de contenu</span></div>
-    <div class="jeux-b">${JEUX_BIENTOT.map(j => `<div class="jeu-off">${shield(j.blason, 'jeu-s')}<div><b>${j.nom}</b><span>${j.note} · à venir</span></div></div>`).join('')}</div>
     <footer class="hubf"><a href="#" data-theme-toggle>${curTheme() === 'dark' ? icon('sun', 'h-ic') + 'Thème clair' : icon('moon', 'h-ic') + 'Thème sombre'}</a><p class="legal">Age of Empires et Age of Mythology © Microsoft Corporation. Site de fan qui utilise des éléments des jeux selon les Game Content Usage Rules de Microsoft ; non affilié à Microsoft.</p></footer></div>`;
 }

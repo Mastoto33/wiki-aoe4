@@ -20,10 +20,6 @@
 .jeu-t p{margin:0;font-size:15px}
 .jeu-t .muted{font-size:13.5px}
 .jeu-t .btn{align-self:flex-start;margin-top:auto}
-.jeux-b{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
-.jeu-off{display:flex;gap:12px;align-items:center;padding:14px 16px;border:1px dashed var(--line);border-radius:10px;color:var(--muted)}
-.jeu-off b{display:block;font-size:15px}.jeu-off span{font-size:13px}
-.jeu-s{width:38px;height:38px;flex:none;opacity:.5}
 .hubf{margin-top:34px;font-size:14px}.hubf a{color:var(--muted);text-decoration:none}.hubf .legal{margin:12px 0 0}
 /* Mythology */
 .flag.gd{width:44px;height:44px;border-radius:8px;object-fit:cover}
@@ -61,7 +57,7 @@ a.dbi,a.mc{text-decoration:none;color:var(--ink)}a.mc:hover{background:var(--pan
   .layout > div{min-width:0}.meca{grid-template-columns:minmax(0,1fr)}
   .step .when{padding-right:0}
   .hub{padding-top:6px}.hubh h1{font-size:30px}
-  .jeux,.jeux-b{grid-template-columns:1fr}.jeu-c{height:170px}
+  .jeux{grid-template-columns:1fr}.jeu-c{height:170px}
   .topbar .brand b{display:none}
   .flag.gd.lg{width:68px;height:68px}
   .cover + .civhead:has(.flag.gd) > div:first-of-type{margin-top:42px;flex:1}
@@ -121,3 +117,17 @@ a.dbi,a.mc{text-decoration:none;color:var(--ink)}a.mc:hover{background:var(--pan
 .uq2{display:flex;flex-direction:column;gap:8px;text-decoration:none;color:var(--ink)}.uq2 p{margin:0;font-size:14px}.uq2 .mchead b{display:block}
 .dot.e{background:var(--mid-soft);color:var(--mid-tx)}.dot.m{background:var(--bad-soft);color:var(--bad-tx)}
 .uq2 .mchead{display:flex;gap:12px;align-items:center}
+/* AoE III : pictogrammes maison, cartes de métropole */
+:root[data-jeu="aoe2"] .tbme,:root[data-jeu="aoe3"] .tbme{display:none}
+.ico.i3{display:inline-flex;align-items:center;justify-content:center;background:#5b574d;color:#fff}
+.ctmx[class] th .ico.i3{display:inline-flex}
+:root[data-jeu="aoe3"] .step.plan1{grid-template-columns:96px 1fr auto}
+@media (max-width:900px){:root[data-jeu="aoe3"] .step.plan1{grid-template-columns:1fr}}
+.ico.i3 svg{width:64%;height:64%;fill:none;stroke:currentColor;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
+.ico.i3-infl,.ico.i3-inf{background:#3f6a96}.ico.i3-tir{background:#3d7a5c}.ico.i3-cavh,.ico.i3-cav{background:#9a4a35}.ico.i3-cavl,.ico.i3-ele{background:#a86a24}.ico.i3-choc{background:#8a3f63}
+.ico.i3-art{background:#4a4a55}.ico.i3-nav{background:#2d6f80}.ico.i3-eco,.ico.i3-bet{background:#6d7434}.ico.i3-heros{background:#8c6d1f}.ico.i3-soin{background:#6a5594}.ico.i3-arm{background:#35588a}.ico.i3-b{background:#7a5a43}.ico.i3-t{background:#50607a}
+.ca3{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:12px}
+.ca3 .card{display:flex;flex-direction:column;align-items:flex-start;gap:6px;padding:14px 16px}.ca3 h3,.ca3 p{margin:0}.ca3 p{font-size:14px}
+.pa3{border-bottom:1px solid var(--line);padding:10px 0}.pa3 .tw{margin-top:10px}
+.en3{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}.en3 span{border:1px solid var(--line);border-radius:8px;padding:5px 10px;font-size:14px;background:var(--card)}
+.mu3{display:inline-block;margin:2px 4px 2px 0;padding:1px 7px;border-radius:5px;font-size:13px;white-space:nowrap}.mu3.p{background:var(--good-soft);color:var(--good-tx)}.mu3.m{background:var(--bad-soft);color:var(--bad-tx)}

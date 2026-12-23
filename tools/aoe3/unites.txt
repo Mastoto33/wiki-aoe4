@@ -1,0 +1,230 @@
+# nom anglais (fichiers du jeu) | nom français (traduction maison) | description
+Settler|Colon|Récolte toutes les ressources et construit. La base de ton économie.
+Villager|Villageois|Récolte toutes les ressources et construit. L’équivalent du colon hors d’Europe.
+Hindu Villager|Villageois hindou|Se paie en bois et ne touche pas au bétail. Presque chaque envoi de la métropole en amène un.
+Coureur des Bois|Coureur des bois|Le colon français : plus cher, mais il récolte plus vite, encaisse et se bat.
+Settler Wagon|Chariot de colons|Vaut deux colons et résiste mieux. Il n’arrive que par la métropole ou certaines options.
+Architect|Architecte|Construit gratuitement, un bâtiment à la fois, pendant que tes colons récoltent.
+Envoy|Émissaire|Éclaireur désarmé avec une très grande vision.
+Explorer|Explorateur|Ton héros : il ramasse les trésors, pose les comptoirs et se relève après être tombé.
+War Chief|Chef de guerre|Héros des nations d’Amérique : trésors, comptoirs, et une aura pour ton armée.
+Ras|Ras|Héros éthiopien : trésors, exploration et combat, avec une vie qui grandit avec son escorte.
+Emir|Émir|Héros haoussa : trésors, exploration et combat.
+Shaolin Master|Maître shaolin|Héros chinois au corps à corps, accompagné de disciples.
+Disciple|Disciple|Suit le maître shaolin et l’aide à prendre les trésors.
+Brahmin|Brahmane|Héros indien monté sur un éléphant. Tu en as deux, et ils soignent.
+Hetman|Hetman|Second héros des Polonais, à cheval. C’est lui qui bâtit la Diète.
+Padre|Padre|Second héros des Mexicains : il soigne et combat.
+Chasqui|Chasqui|Messager inca : il éclaire la carte et pose des tambos solides.
+Eagle Scout|Éclaireur aigle|Éclaireur aztèque rapide, bon pour repérer les trésors.
+Peruvian Dog|Chien péruvien|Petit éclaireur de combat qui accompagne le chef de guerre inca.
+War Dog|Chien de guerre|Chien espagnol, rapide, utile pour les trésors et la chasse aux colons.
+Warrior Priest|Prêtre guerrier|Danse sur la place communautaire mieux qu’un villageois, et soigne.
+Priest|Prêtre|Soigne les troupes et convertit les gardiens de trésor.
+Missionary|Missionnaire|Prêtre monté : il soigne et renforce les unités proches.
+Imam|Imam|Soigne les troupes ottomanes.
+Abun|Abun|Prêtre éthiopien : il soigne et gagne de l’influence près des monastères.
+Griot|Griot|Musicien monté : il renforce la troupe qu’il accompagne.
+Surgeon|Chirurgien|Soigne les troupes et installe l’hôpital de campagne.
+Spy|Espion|Voit les unités camouflées et tue vite les mercenaires et les héros.
+Muhbir|Muhbir|L’espion ottoman : redoutable contre les mercenaires et les héros.
+Petard|Pétardier|Se fait exploser contre un bâtiment. Il disparaît avec sa charge.
+Sheep|Mouton|S’engraisse avec le temps, puis se mange.
+Cow|Vache|Plus chère que le mouton, elle donne plus de nourriture.
+Goat|Chèvre|S’engraisse dans un village ou un enclos.
+Llama|Lama|Bétail inca, qui peut aussi porter bonheur à la place communautaire.
+Sacred Cow|Vache sacrée|Ne se mange pas : au champ sacré, elle produit de l’expérience.
+Zebu Cattle|Zébu|Bétail éthiopien : il s’engraisse, puis se vend au marché aux bestiaux.
+Sanga Cattle|Sanga|Bétail haoussa : chaque envoi en amène un. Il se vend au marché aux bestiaux.
+Crossbowman|Arbalétrier|Tir peu coûteux et sans or, bon contre l’infanterie lourde.
+Pikeman|Piquier|Sans or : il arrête la cavalerie et rase vite les bâtiments.
+Musketeer|Mousquetaire|L’infanterie à tout faire : il tire, puis sa baïonnette arrête la cavalerie.
+Halberdier|Hallebardier|Infanterie de mêlée solide, meilleure que le piquier mais plus lente.
+Skirmisher|Tirailleur|Tire de loin et use l’infanterie lourde. La cavalerie le tue.
+Grenadier|Grenadier|Ses grenades touchent plusieurs cibles et font très mal aux bâtiments.
+Hussar|Hussard|Cavalerie de mêlée rapide, faite pour raider et tuer les tireurs et les canons.
+Dragoon|Dragon|Cavalerie à distance : le contre de la cavalerie lourde.
+Cavalry Archer|Archer à cheval|Cavalerie à distance solide, qui use la cavalerie lourde.
+Lancer|Lancier|Cavalerie lourde qui écrase l’infanterie.
+Falconet|Fauconneau|Canon de campagne : il fait fondre les masses d’infanterie.
+Culverin|Couleuvrine|Canon contre les canons, et contre les navires.
+Mortar|Mortier|Tire très loin, uniquement contre les bâtiments et les navires.
+Horse Artillery|Artillerie à cheval|Canon léger et rapide, bon contre l’infanterie et les autres canons.
+Heavy Cannon|Canon lourd|La grosse pièce de la manufacture : infanterie et bâtiments n’y résistent pas.
+Rocket|Fusée|Remplace le canon lourd : moins précise, mais elle arrose large.
+Great Bombard|Grande bombarde|Énorme canon lent, dévastateur contre les masses et les bâtiments.
+Revolutionary|Révolutionnaire|Milicien obtenu en masse après une révolution.
+Longbowman|Archer à arc long|L’arbalétrier britannique : la plus longue portée des tireurs de l’âge du commerce.
+Ranger|Ranger|Tireur britannique léger, disponible dès l’âge du commerce.
+Cuirassier|Cuirassier|Cavalerie très lourde, qui frappe plusieurs ennemis à la fois.
+Doppelsoldner|Doppelsöldner|Grande épée à deux mains : dégâts de zone, terrible au contact.
+Uhlan|Uhlan|Cavalerie qui frappe fort et meurt vite. La métropole en ajoute à chaque envoi.
+War Wagon|Chariot de guerre|Cavalerie à distance lourde, faite pour abattre la cavalerie.
+Landwehr|Landwehr|Tireur allemand sans or, qui remplace l’arbalétrier.
+Prinz Chevauleger|Chevau-léger du Prince|Cavalerie à distance que la carte bavaroise met à la place du chariot de guerre.
+Winged Hussar|Hussard ailé|Cavalerie de choc polonaise : sa charge à la lance est la plus brutale du jeu.
+Ruyter|Ruyter|Cavalerie à distance fragile et peu chère : un seul point de population.
+Cassador|Caçador|Tirailleur portugais, plus précis et un peu plus fragile.
+Organ Gun|Orgue|Tire des rafales de balles : très bon contre l’infanterie.
+Ordinance Rifleman|Ordenança|Tireur portugais peu coûteux.
+Rodelero|Rodelero|Épéiste espagnol à bouclier, rapide, qui tient bien face à la cavalerie.
+Strelet|Strelets|Tireur russe très bon marché, formé par paquets.
+Rekrut|Recrue|Mousquetaire russe, plus faible mais formé en groupe.
+Poruchik|Poroutchik|Hallebardier russe, plus fort quand il combat en nombre.
+Cossack|Cosaque|Cavalerie légère qui ne prend qu’un point de population.
+Oprichnik|Opritchnik|Cavalier de raid : terrible contre les colons et les bâtiments.
+Keshik|Keshik|Archer mongol monté, faible mais peu cher, contre la cavalerie lourde.
+Schiavone|Schiavone|Fantassin balkanique au sabre, payé en expérience.
+Janissary|Janissaire|Mousquetaire ottoman : plus de vie, moins de dégâts au tir.
+Azap|Azap|Archer léger ottoman, contre l’infanterie lourde.
+Deli|Deli|Cavalerie légère ottomane, plus agressive que le hussard.
+Humbaraci|Humbaraci|Grenadier ottoman, disponible tôt.
+Abus Gunner|Tireur d’abus|Porte un petit obusier : énorme contre l’infanterie, nul contre la cavalerie.
+Nizam Fusilier|Fusilier du Nizam|Infanterie moderne ottomane de l’âge industriel.
+Carolean|Caroléen|Mousquetaire suédois : moins de portée, mais il charge à l’épée après le tir.
+Leather Cannon|Canon de cuir|Petit canon suédois payé en nourriture, dès l’âge du commerce.
+Hakkapelit|Hakkapélite|Cavalerie finlandaise : elle tire au pistolet puis charge.
+Pavisier|Pavoisier|Arbalétrier italien : son grand bouclier l’abrite quand il tire à l’arrêt.
+Bersagliere|Bersaglier|Tirailleur d’élite italien de l’âge industriel.
+Fire Thrower|Lanceur de feu|Jette du feu grégeois : redoutable contre l’infanterie et les bâtiments.
+Hospitaller|Hospitalier|Chevalier à pied, très solide, bon contre la cavalerie.
+Sentinel|Sentinelle|Mousquetaire maltais, meilleur à couvert et près des murs.
+Life Guard|Garde du corps|Hussard britannique de la commanderie.
+Garrochista|Garrochista|Lancier espagnol, fort contre l’infanterie.
+Gendarme|Gendarme|Cuirassier français, dégâts de zone.
+Legion Dragoon|Dragon de la Légion|Dragon portugais, contre la cavalerie lourde.
+Militiaman|Milicien|Défenseur de base, sans or.
+Espingol|Espingol|Canon à plusieurs coups danois : il décime l’infanterie de près.
+Piechur|Piechur|Tirailleur polonais, bon contre l’infanterie lourde dès l’âge du commerce.
+Retainer|Écuyer lituanien|Cavalerie légère peu chère, un seul point de population, contre la cavalerie lourde.
+Minuteman|Minuteman|Milicien américain levé d’urgence au forum.
+State Militia|Milice d’État|Tireur américain sans or.
+Regular|Régulier|Le mousquetaire américain, formé rapidement.
+Sharpshooter|Tireur d’élite|Tirailleur américain : très longue portée, peu de vie.
+Quaker Gun|Canon quaker|Faux canon en bois : il attire les tirs et les couleuvrines ennemies.
+Gatling Gun|Mitrailleuse Gatling|Arrose l’infanterie sans s’arrêter.
+Carbine Cavalry|Cavalerie à carabine|Le dragon américain, rapide et peu cher.
+Magyar Hussar|Hussard magyar|Hussard lourd venu avec la légion de Kováts.
+Soldado|Soldado|Fantassin lourd mexicain : deux points de population, presque le double de vie.
+Salteador|Salteador|Tireur mexicain embusqué, bon contre l’infanterie lourde.
+Chinaco|Chinaco|Lancier mexicain à cheval, cavalerie de raid.
+Insurgente|Insurgé|Fantassin payé uniquement en nourriture : faible seul, utile en masse.
+Spanish Musketeer|Mousquetaire espagnol|Mousquetaire que la carte des Criollos débloque.
+Coyote Runner|Coureur coyote|Infanterie de choc : elle joue le rôle de la cavalerie chez les Aztèques.
+Otontin Slinger|Frondeur otontin|Tireur aztèque sans or, contre l’infanterie lourde.
+Puma Spearman|Lancier puma|Infanterie aztèque qui rase vite les bâtiments et tient face à la cavalerie.
+Arrow Knight|Chevalier-flèche|Archer d’élite à très longue portée, contre les canons et les bâtiments.
+Eagle Runner Knight|Chevalier-aigle|Lanceur rapide, le contre de la cavalerie chez les Aztèques.
+Jaguar Prowl Knight|Chevalier-jaguar|Guerrier de mêlée camouflé, très fort contre l’infanterie.
+Skull Knight|Chevalier au crâne|Guerrier d’élite aztèque, obtenu en changeant d’âge ou à la grande danse.
+Aenna|Aenna|Archer haudenosaunee sans bois, contre l’infanterie lourde.
+Tomahawk|Guerrier au tomahawk|L’infanterie polyvalente des Haudenosaunee, bonne contre la cavalerie.
+Kanya Horseman|Cavalier kanya|Cavalerie de mêlée haudenosaunee.
+Forest Prowler|Rôdeur des forêts|Tirailleur haudenosaunee, camouflé.
+Musket Rider|Cavalier au mousquet|Cavalerie à distance, contre la cavalerie lourde.
+Mantlet|Mantelet|Abri mobile en bois : il arrête les balles et démolit les bâtiments.
+Ram|Bélier|Engin porté à bras contre les bâtiments.
+Light Cannon|Canon léger|Canon capturé, plus rapide que le fauconneau.
+Axe Rider|Cavalier à la hache|Cavalerie de mêlée lakota.
+Bow Rider|Cavalier archer|Cavalerie à distance lakota, contre la cavalerie lourde.
+Rifle Rider|Cavalier au fusil|Tire de près et très fort, contre la cavalerie lourde.
+Tashunke Prowler|Rôdeur tashunke|Cavalier camouflé, spécialiste du raid.
+Cetan Bowman|Archer cetan|Archer lakota, contre l’infanterie lourde.
+Club Warrior|Guerrier à la massue|Infanterie de mêlée lakota, contre la cavalerie et les bâtiments.
+Wakina Rifleman|Fusilier wakina|Tireur lakota à longue portée.
+Tokala Soldier|Soldat tokala|Cavalier d’élite lakota, obtenu en changeant d’âge ou à la grande danse.
+Plumed Spearman|Lancier emplumé|Infanterie inca solide, contre la cavalerie.
+Jungle Bowman|Archer de la jungle|Archer inca dont les flèches empoisonnent.
+Chimu Runner|Coureur chimú|Infanterie de choc inca, à la place de la cavalerie.
+Bolas Warrior|Guerrier aux bolas|Lance des bolas qui ralentissent : le contre de la cavalerie.
+Huaraca|Huaraca|Frondeur de siège inca, contre les canons et les bâtiments.
+Maceman|Porteur de masse|Fantassin de mêlée inca, dégâts de zone.
+Standard Army|Armée standard|Trois Chu Ko Nu et deux cavaliers des steppes d’un coup.
+Old Han Army|Vieille armée Han|Trois piquiers qiang et trois Chu Ko Nu : sans or.
+Ming Army|Armée Ming|Piquiers et keshiks, contre la cavalerie.
+Mongolian Army|Armée mongole|Cavalerie seulement : keshiks et cavaliers des steppes.
+Territorial Army|Armée territoriale|Arquebusiers et épéistes au changdao.
+Black Flag Army|Armée du Drapeau noir|Arquebusiers et fléaux de fer.
+Forbidden Army|Armée interdite|Cavalerie lourde : marteaux météores et fléaux de fer.
+Imperial Army|Armée impériale|Épéistes au changdao et marteaux météores.
+Flamethrower|Lance-flammes|Brûle l’infanterie de près, dès l’âge du commerce.
+Hand Mortar|Mortier à main|Petit mortier porté, contre les bâtiments et les canons.
+Flying Crow|Corbeau volant|Batterie de fusées chinoise, l’artillerie lourde.
+Ashigaru Musketeer|Mousquetaire ashigaru|Le mousquetaire japonais, plus cher et meilleur.
+Yumi Archer|Archer yumi|Archer japonais à longue portée, contre l’infanterie lourde.
+Samurai|Samouraï|Mêlée puissante, dégâts de zone, excellente contre les bâtiments.
+Naginata Rider|Cavalier au naginata|La cavalerie de mêlée japonaise.
+Yabusame Archer|Archer yabusame|Cavalerie à distance, forte aussi contre les canons.
+Shinobi|Shinobi|Agent à cheval, camouflé, contre mercenaires et héros.
+Yamabushi|Yamabushi|Moine guerrier des montagnes, infanterie de mêlée sans or.
+Sohei Archer|Archer sohei|Le héros japonais. Tu en as deux, et ils bâtissent les sanctuaires.
+Daimyo Kiyomasa|Daimyo Kiyomasa|Général à cheval : il renforce l’armée et reçoit les envois sur le terrain.
+Daimyo Mototada|Daimyo Mototada|Général à cheval : il renforce l’armée et forme des troupes sur place.
+Daimyo Masamune|Daimyo Masamune|Général à cheval obtenu avec le Shogunat.
+Shogun Tokugawa|Shogun Tokugawa|Le chef suprême : aura très forte, un seul exemplaire.
+Flaming Arrow|Flèche enflammée|Lance-fusées japonais, contre l’infanterie.
+Morutaru|Morutaru|Mortier japonais, contre les bâtiments.
+Sepoy|Cipaye|Le mousquetaire indien, plus cher et plus solide.
+Rajput|Rajput|Infanterie de mêlée sans or, contre la cavalerie et les bâtiments.
+Sowar|Sowar|Cavalerie de mêlée à dromadaire.
+Zamburak|Zamburak|Canon sur dromadaire : la cavalerie à distance indienne, un seul point de population.
+Urumi Swordsman|Épéiste à l’urumi|Fouet d’acier : dégâts de zone au contact.
+Howdah|Howdah|Archer sur éléphant : très solide, contre la cavalerie.
+Mahout Lancer|Lancier mahout|Éléphant de mêlée, énorme réserve de vie.
+Siege Elephant|Éléphant de siège|Porte un canon contre bâtiments et artillerie.
+Gascenya|Gascenya|Fusilier éthiopien peu cher, contre l’infanterie lourde.
+Shotel Warrior|Guerrier au shotel|Infanterie de choc à l’épée courbe, contre les tireurs.
+Javelin Rider|Cavalier au javelot|Cavalerie à distance légère, contre la cavalerie lourde.
+Oromo Warrior|Guerrier oromo|Cavalier au bouclier, qui tire puis charge.
+Neftenya|Neftenya|Fusilier d’élite éthiopien, très solide face à l’infanterie.
+Sebastopol Mortar|Mortier Sébastopol|Énorme mortier éthiopien de fin de partie.
+Desert Archer|Archer du désert|Hors-la-loi à distance, loué contre de l’or.
+Desert Raider|Pillard du désert|Hors-la-loi à cheval, loué contre de l’or.
+Desert Warrior|Guerrier du désert|Hors-la-loi de mêlée, loué contre de l’or.
+Levied Bowman|Archer levé|Renfort d’urgence, payé en influence.
+Levied Gunner|Fusilier levé|Renfort d’urgence, payé en influence.
+Levied Spearman|Lancier levé|Renfort d’urgence, payé en influence.
+Fulani Archer|Archer peul|Archer haoussa, contre l’infanterie lourde.
+Maigadi|Maigadi|Garde d’élite payé uniquement en influence.
+Raider|Pillard|Cavalerie légère haoussa, un seul point de population.
+Lifidi Knight|Chevalier lifidi|Cavalerie lourde à l’armure matelassée.
+Corsair Marksman|Tireur corsaire|Tireur barbaresque, disponible tôt.
+Fishing Boat|Bateau de pêche|Récolte le poisson et les baleines.
+Fishing Canoe|Pirogue de pêche|Le bateau de pêche africain.
+Whaling Ship|Baleinier|Navire de pêche armé, spécialiste de la baleine.
+Caravel|Caravelle|Petit navire de guerre, bon pour protéger la pêche.
+Galleon|Galion|Navire de transport qui forme des troupes au large.
+Frigate|Frégate|Le grand navire de guerre polyvalent.
+Monitor|Monitor|Navire-mortier : il bombarde la côte de très loin.
+Privateer|Corsaire|Petit navire de guerre peu coûteux.
+Ironclad|Cuirassé|Navire blindé de fin de partie.
+Canoe|Canoë|Petite embarcation de combat des nations d’Amérique.
+War Canoe|Canoë de guerre|Grande embarcation de combat.
+Tlaloc Canoe|Canoë de Tlaloc|Le grand navire de guerre aztèque.
+Chincha Raft|Radeau chincha|Radeau de guerre inca.
+Battle Canoe|Pirogue de guerre|Navire de guerre africain.
+Cannon Boat|Pirogue à canon|Pirogue armée d’un canon contre la côte.
+Gunboat|Canonnière|Petit navire danois, fort contre les gros bâtiments de guerre.
+Sloop|Sloop|Navire léger, rapide.
+Steamer|Vapeur|Navire à vapeur de transport et de combat.
+Fluyt|Flûte|Grand navire hollandais, à la place du galion.
+Galleass|Galéasse|Galère lourde italienne.
+Galley|Galère|Galère ottomane, à la place du galion.
+Order Galley|Galère de l’Ordre|La galère maltaise.
+Fire Ship|Brûlot|Navire qui explose contre l’ennemi.
+Fire Junk|Jonque incendiaire|Le brûlot chinois.
+War Junk|Jonque de guerre|Petit navire de guerre chinois.
+Fuchuan|Fuchuan|Grand navire de guerre chinois.
+Atakebune|Atakebune|Navire-forteresse japonais, qui forme des troupes.
+Fune|Fune|Petit navire de guerre japonais.
+Tekkousen|Tekkōsen|Navire japonais cuirassé.
+Wokou Junk|Jonque wokou|Navire pirate.
+Chu Ko Nu|Chu Ko Nu|Arbalétrier à répétition chinois, contre l’infanterie lourde.
+Qiang Pikeman|Piquier qiang|Piquier chinois, contre la cavalerie.
+Steppe Rider|Cavalier des steppes|Cavalerie légère chinoise, bonne contre les bâtiments.
+Arquebusier|Arquebusier|Tirailleur chinois à la poudre, contre l’infanterie lourde.
+Changdao Swordsman|Épéiste au changdao|Long sabre à deux mains, contre la cavalerie.
+Meteor Hammer|Marteau météore|Cavalier au marteau, dégâts de zone.
+Iron Flail|Fléau de fer|Cavalerie lourde chinoise, qui charge l’infanterie.
+Sipahi|Sipahi|Cavalerie lourde ottomane, seulement par la métropole ou un politicien.
+Gurkha|Gurkha|Tirailleur indien, contre l’infanterie lourde.

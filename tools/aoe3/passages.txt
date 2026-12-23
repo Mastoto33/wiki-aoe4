@@ -1,0 +1,77 @@
+# choix de changement d'âge : nom anglais|nom français (traduction maison)|effet quand les fichiers ne donnent pas un simple envoi
+The Governor|Le Gouverneur|
+The Quartermaster|L’Intendant|
+The Naturalist|Le Naturaliste|
+The Philosopher Prince|Le Prince philosophe|
+The Inventor|L’Inventeur|Un ballon pour explorer la carte
+The Logistician|Le Logisticien|
+The Bishop|L’Évêque|
+The Exiled Prince|Le Prince exilé|Rien de plus, mais le changement d’âge est deux fois plus rapide
+The Admiral of the Ocean Sea|L’Amiral de la mer océane|
+The Adventurer|L’Aventurier|
+The Marksman|Le Tireur|
+The Scout|L’Éclaireur|
+The Sergeant at Arms|Le Sergent d’armes|
+The Gentleman Pirate|Le Gentilhomme pirate|
+The Mohawk Statesman|L’Homme d’État mohawk|
+The Mercenary Contractor|Le Recruteur|De nouveaux mercenaires à la taverne, ou des mercenaires plus forts selon l’âge
+The Engineer|L’Ingénieur|
+The King's Musketeer|Le Mousquetaire du roi|
+The Cavalry Marshal|Le Maréchal de cavalerie|
+The Tycoon|Le Magnat|
+The Viceroy|Le Vice-roi|
+The Pope|Le Pape|
+The Papal Guard|La Garde papale|Les améliorations impériales des arbalétriers et des piquiers
+The War Minister|Le Ministre de la Guerre|
+The Knight|Le Chevalier|Héros et chefs beaucoup plus solides et plus forts
+The General|Le Général|
+El Presidente|El Presidente|
+The Royalist|Le Royaliste|
+The Black Duke|Le Duc noir|
+The Scottish Marshal|Le Maréchal écossais|Une nouvelle attaque pour le grand maître
+The Medici|Les Médicis|
+The Grand Vizier|Le Grand vizir|
+The Imam|L’Imam|
+The Ethiopian Queen|La Reine d’Éthiopie|
+The Chief|Le Chef|Chef de guerre plus fort, avec une attaque de zone
+The Elder|L’Ancien|Bâtiments militaires plus solides
+The Messenger|Le Messager|Changement d’âge plus rapide
+The Warrior|Le Guerrier|
+The Wise Woman|La Sage|Récolte plus rapide
+Confucian Academy|Académie confucéenne|
+Porcelain Tower|Tour de porcelaine|
+Summer Palace|Palais d’Été|
+Temple of Heaven|Temple du Ciel|
+White Pagoda|Pagode blanche|
+Agra Fort|Fort d’Agra|
+Charminar Gate|Charminar|
+Karni Mata|Karni Mata|
+Taj Mahal|Taj Mahal|
+Tower of Victory|Tour de la Victoire|
+Golden Pavilion|Pavillon d’or|
+Great Buddha|Grand Bouddha|
+The Shogunate|Le Shogunat|Troupes moins chères
+Torii Gates|Portes torii|
+Toshogu Shrine|Sanctuaire Tōshō-gū|Des exportations, et des sanctuaires plus productifs
+Habesha|Alliance habesha|
+Jesuits|Alliance jésuite|
+Portuguese|Alliance portugaise|
+Somalis|Alliance somalie|
+Sudanese|Alliance soudanaise|
+Indians|Alliance indienne|
+Oromo|Alliance oromo|Les unités oromos
+Arabs|Alliance arabe|
+Akan|Alliance akan|
+Berbers|Alliance berbère|
+Hausa|Alliance haoussa|
+Moroccans|Alliance marocaine|
+Songhai|Alliance songhaï|
+Fulani|Alliance peule|Les unités peules
+Yoruba|Alliance yoruba|
+British|Alliance britannique|
+Pennsylvania|Pennsylvanie|
+Virginia|Virginie|
+California|Californie|
+Florida|Floride|
+South Carolina|Caroline du Sud|
+Estado de México|État de Mexico|

@@ -1,0 +1,65 @@
+# nom anglais|nom français (traduction maison)|âge|effet
+Hunting Dogs|Chiens de chasse|1|Chasse 10 % plus rapide. La première amélioration à prendre.
+Steel Traps|Pièges en acier|2|Chasse 20 % plus rapide.
+Placer Mines|Mines alluviales|1|Récolte d’or 10 % plus rapide dans les mines.
+Amalgamation|Amalgamation|2|Récolte d’or 20 % plus rapide dans les mines.
+Gang Saw|Scie multiple|1|Coupe de bois 10 % plus rapide.
+Log Flume|Canal à grumes|2|Coupe de bois 20 % plus rapide.
+Circular Saw|Scie circulaire|3|Coupe de bois 30 % plus rapide.
+Deforestation|Déforestation|5|Coupe de bois 50 % plus rapide.
+Blunderbuss|Tromblon|1|Les colons tirent plus loin et plus fort.
+Great Coat|Manteau chaud|1|Colons : 35 % de vie en plus.
+Seed Drill|Semoir|2|Moulins et fermes 15 % plus rapides.
+Artificial Fertilizer|Engrais artificiel|3|Moulins et fermes 30 % plus rapides.
+Selective Breeding|Élevage sélectif|2|Le bétail s’engraisse 25 % plus vite.
+Bookkeeping|Comptabilité|2|Domaines 10 % plus rapides.
+Homesteading|Concessions agricoles|3|Domaines 20 % plus rapides.
+Refineries|Raffineries|4|Domaines 30 % plus rapides.
+Large Scale Agriculture|Agriculture à grande échelle|5|Moulins et fermes 50 % plus rapides.
+Excessive Taxation|Impôts excessifs|5|Or des mines et des domaines 50 % plus rapide.
+Gill Nets|Filets maillants|2|Pêche 15 % plus rapide.
+Long Lines|Palangres|3|Pêche 30 % plus rapide.
+Armor Plating|Blindage|4|Navires de guerre : 50 % de vie en plus.
+Carronade|Caronade|3|Navires de guerre : 25 % de dégâts en plus.
+Percussion Lock|Platine à percussion|3|Les bordées des navires font 50 % de dégâts en plus.
+Ship’s Howitzers|Obusiers de marine|4|Monitors : 25 % de vie et de dégâts en plus.
+Stagecoach|Diligence|2|Le convoi de la route commerciale rapporte plus et va plus vite. Au choix : une ressource plutôt que l’expérience.
+Iron Horse|Chemin de fer|4|Le train remplace la diligence : encore plus de revenus.
+Cavalry Cuirass|Cuirasse de cavalerie|3|Cavalerie lourde : 10 % de vie en plus.
+Infantry Breastplate|Plastron d’infanterie|3|Infanterie de mêlée et archers : 10 % de vie en plus.
+Socket Bayonet|Baïonnette à douille|3|Mousquetaires : 20 % de dégâts en plus au contact.
+Counter Infantry Rifling|Canons rayés|3|Tirailleurs : bien meilleurs contre l’infanterie lourde.
+Ranged Cavalry Caracole|Caracole|3|Cavalerie à distance : 10 % de dégâts et deux de portée en plus.
+Gunner’s Quadrant|Quadrant d’artilleur|3|L’artillerie voit plus loin.
+Heated Shot|Boulets rouges|3|Artillerie et bâtiments font 50 % de dégâts en plus aux navires.
+Flint Lock|Platine à silex|4|Troupes à poudre : 10 % de vie en plus.
+Paper Cartridge|Cartouche en papier|4|Troupes à poudre : 15 % de dégâts en plus.
+Military Drummers|Tambours militaires|4|Infanterie 10 % plus rapide.
+Professional Gunners|Artilleurs professionnels|4|Artillerie : 10 % de vie en plus.
+Trunion|Tourillons|4|Artillerie 15 % plus rapide.
+Pillage|Pillage|4|Cavalerie de mêlée : 25 % de dégâts en plus aux bâtiments.
+Incendiary Grenades|Grenades incendiaires|4|Grenadiers : zone plus large, et plus de dégâts aux bâtiments.
+Town Watch|Guet|2|Toutes tes unités voient plus loin.
+Gas Lighting|Éclairage au gaz|3|Tes bâtiments voient plus loin.
+Mission Fervor|Ferveur missionnaire|2|Prêtres et guérisseurs : meilleurs soins, plus de vie, formation plus rapide.
+Standing Army|Armée permanente|3|Infanterie formée 25 % plus vite.
+Mass Cavalry|Cavalerie de masse|3|Cavalerie formée 35 % plus vite.
+Mercantilism|Mercantilisme|4|2 000 points d’expérience d’un coup : un ou plusieurs envois.
+Frontier Outpost|Avant-poste de frontière|3|Avant-postes : 50 % de dégâts en plus.
+Fortified Outpost|Avant-poste fortifié|4|Avant-postes : plus de vie, et un canon.
+Bastion|Bastion|3|Murs sept fois plus solides.
+Star Fort|Fort en étoile|4|Forts : 50 % de vie en plus.
+Revetment|Revêtement|4|Forts : portée et dégâts en plus.
+Field Guns|Canons de campagne|4|Fauconneaux : 25 % de vie et de dégâts en plus.
+Culverins Royale|Couleuvrines royales|4|Couleuvrines : 25 % de vie et de dégâts en plus.
+Howitzers|Obusiers|4|Mortiers : 25 % de vie et de dégâts en plus.
+Heavy Horse Guns|Artillerie montée lourde|4|Artillerie à cheval : 25 % de vie et de dégâts en plus.
+Cannery|Conserverie|4|La manufacture produit 30 % de nourriture en plus.
+Water Power|Énergie hydraulique|4|La manufacture produit 30 % de bois en plus.
+Steam Power|Machine à vapeur|4|La manufacture produit 30 % d’or en plus.
+Mass Production|Production de masse|4|Canons de la manufacture 25 % plus rapides.
+Imperial Cannon|Canon impérial|5|Canons lourds : 50 % de vie et de dégâts en plus.
+Folk Heroes|Héros populaires|3|Hors-la-loi : 20 % de vie et de dégâts, formation deux fois plus rapide.
+Spies|Espions|5|Montre ce que voit l’ennemi.
+Immigrants|Immigrants|5|Augmente encore la population maximale.
+Blockade|Blocus|5|Empêche l’ennemi de recevoir ses envois.

@@ -1,0 +1,706 @@
+{
+ "maj": "2026-12-23",
+ "sources": {
+  "kan": {
+   "auteur": "Kanoo14, qui reprend des plans de Diarouga, Lord Raphael, Haitch et Samwise12",
+   "site": "forum officiel Age of Empires"
+  },
+  "jp": {
+   "auteur": "anon18935754 et OriginalKnot717",
+   "site": "forum officiel Age of Empires"
+  },
+  "hc": {
+   "auteur": "",
+   "site": "AoE3 Homecity, via Dori’s AoE3 Companion"
+  }
+ },
+ "cats": [
+  [
+   "equi",
+   "Équilibré",
+   "Une armée au Commerce, et la suite selon l’adversaire"
+  ],
+  [
+   "rush",
+   "Pression",
+   "Attaquer ou harceler avant les Forteresses"
+  ],
+  [
+   "ff",
+   "Montée rapide",
+   "Traverser le Commerce au plus vite"
+  ],
+  [
+   "eco",
+   "Économie",
+   "Grossir d’abord, frapper plus fort ensuite"
+  ]
+ ],
+ "bo": [
+  {
+   "id": "fr-standard",
+   "nom": "Standard comptoir et marché",
+   "cat": "equi",
+   "but": "L’ouverture française à apprendre en premier : un comptoir, un marché, puis une armée au Commerce et le choix de la suite.",
+   "civs": [
+    "francais"
+   ],
+   "src": "kan",
+   "url": "https://forums.ageofempires.com/t/france-guide/196257",
+   "date": "2022-02-13",
+   "niv": "Débutant",
+   "e": [
+    {
+     "a": 1,
+     "q": "Départ",
+     "t": "Un [Comptoir|trading-post] sur la route, puis un [Marché|market] avec les améliorations de nourriture et d’or.",
+     "cle": 1
+    },
+    {
+     "a": 1,
+     "q": "Répartition",
+     "t": "Avant de passer : environ 7 [coureurs|coureur-des-bois] à la nourriture, 7 à l’or, les autres au bois. Garde 125 de bois pour la deuxième amélioration de chasse."
+    },
+    {
+     "a": 2,
+     "q": "Envoi",
+     "t": "4 coureurs des bois, et lance [Pièges en acier|steel-traps].",
+     "cle": 1
+    },
+    {
+     "a": 2,
+     "q": "400 de bois",
+     "t": "Un bâtiment militaire ([Écurie|stable] ou [Caserne|barracks]) et deux maisons."
+    },
+    {
+     "a": 2,
+     "q": "Première troupe",
+     "t": "5 [Hussards|hussar] ou 10 [Mousquetaires|musketeer]."
+    },
+    {
+     "a": 2,
+     "q": "Envoi",
+     "t": "700 de bois : maisons et deuxième bâtiment militaire."
+    },
+    {
+     "a": 2,
+     "q": "Suite",
+     "t": "700 d’or si tu veux passer à l’âge des Forteresses."
+    }
+   ],
+   "contre": "Un adversaire qui prend tes comptoirs tôt : tout le plan compte sur leur revenu."
+  },
+  {
+   "id": "fr-boom",
+   "nom": "Boom aux comptoirs",
+   "cat": "eco",
+   "but": "Miser sur la route commerciale : plusieurs comptoirs et la diligence, avec peu d’armée au début.",
+   "civs": [
+    "francais"
+   ],
+   "src": "kan",
+   "url": "https://forums.ageofempires.com/t/france-guide/196257",
+   "date": "2022-02-13",
+   "niv": "Intermédiaire",
+   "e": [
+    {
+     "a": 1,
+     "q": "Départ",
+     "t": "Même début que le plan standard : [Comptoir|trading-post], [Marché|market], améliorations de récolte."
+    },
+    {
+     "a": 2,
+     "q": "Envoi",
+     "t": "700 de bois, et [Pièges en acier|steel-traps].",
+     "cle": 1
+    },
+    {
+     "a": 2,
+     "q": "400 de bois",
+     "t": "Un deuxième comptoir, puis la [Diligence|stagecoach]."
+    },
+    {
+     "a": 2,
+     "q": "700 de bois",
+     "t": "D’autres comptoirs, une [Caserne|barracks], une [Écurie|stable] et des maisons."
+    },
+    {
+     "a": 2,
+     "q": "Envois",
+     "t": "4 coureurs des bois, puis 700 d’or."
+    },
+    {
+     "a": 3,
+     "q": "Passage",
+     "t": "Seulement si tes comptoirs sont en sécurité.",
+     "cle": 1
+    }
+   ],
+   "contre": "Une attaque précoce qui rase les comptoirs un par un."
+  },
+  {
+   "id": "fr-ff",
+   "nom": "Forteresses rapides",
+   "cat": "ff",
+   "but": "Sauter presque tout l’âge du Commerce pour sortir tirailleurs et dragons avant l’autre.",
+   "civs": [
+    "francais"
+   ],
+   "src": "kan",
+   "url": "https://forums.ageofempires.com/t/france-guide/196257",
+   "date": "2022-02-13",
+   "niv": "Intermédiaire",
+   "e": [
+    {
+     "a": 1,
+     "q": "Départ",
+     "t": "[Comptoir|trading-post] et [Marché|market]. Passe d’âge avec 15 [coureurs|coureur-des-bois] et le politicien qui donne 400 de bois.",
+     "cle": 1
+    },
+    {
+     "a": 1,
+     "q": "Pendant le passage",
+     "t": "Amélioration d’or. Garde 25 de bois, et partage les coureurs entre nourriture et or."
+    },
+    {
+     "a": 2,
+     "q": "400 de bois",
+     "t": "Un comptoir et une maison. Lance [Pièges en acier|steel-traps]."
+    },
+    {
+     "a": 2,
+     "q": "Envois",
+     "t": "4 coureurs des bois, puis 700 de bois."
+    },
+    {
+     "a": 3,
+     "q": "Passage",
+     "t": "Avec le Prince exilé, deux fois plus rapide que les autres.",
+     "cle": 1
+    },
+    {
+     "a": 3,
+     "q": "Armée",
+     "t": "[Tirailleurs|skirmisher] et [Dragons|dragoon]."
+    }
+   ],
+   "contre": "Toute attaque au Commerce : tu n’as presque rien pour te défendre.",
+   "att": "Un joueur du même fil prévient que ce plan « tout nu » a été affaibli depuis un changement des caisses de nourriture."
+  },
+  {
+   "id": "fr-arbaletes",
+   "nom": "Attaque aux arbalètes",
+   "cat": "rush",
+   "but": "Une grosse attaque avancée de mousquetaires et d’arbalétriers, puis les Forteresses.",
+   "civs": [
+    "francais"
+   ],
+   "src": "kan",
+   "url": "https://forums.ageofempires.com/t/france-guide/196257",
+   "date": "2022-02-13",
+   "niv": "Confirmé",
+   "e": [
+    {
+     "a": 1,
+     "q": "Pendant le passage",
+     "t": "Presque tous les [coureurs|coureur-des-bois] au bois, deux vers ta future base avancée. [Marché|market], [Chiens de chasse|hunting-dogs] et mines améliorées. Vise 125 de bois et 125 d’or en arrivant."
+    },
+    {
+     "a": 2,
+     "q": "Envois",
+     "t": "4 coureurs des bois, puis 700 de bois.",
+     "cle": 1
+    },
+    {
+     "a": 2,
+     "q": "À l’avant",
+     "t": "Une [Caserne|barracks] avancée et deux maisons. [Mousquetaires|musketeer] sans arrêt, une quinzaine quand le bois arrive."
+    },
+    {
+     "a": 2,
+     "q": "Ensuite",
+     "t": "5 [Arbalétriers|crossbowman], une deuxième caserne avancée, trois maisons, 5 mousquetaires de plus."
+    },
+    {
+     "a": 2,
+     "q": "Attaque",
+     "t": "Envoie 8 arbalétriers, forme encore 10 mousquetaires et attaque.",
+     "cle": 1
+    },
+    {
+     "a": 2,
+     "q": "Après",
+     "t": "Envoie 700 d’or, réunis 1 200 de nourriture et passe avec le Prince exilé."
+    },
+    {
+     "a": 3,
+     "q": "Relance",
+     "t": "2 [Fauconneaux|falconet], mousquetaires vétérans, 5 [Dragons|dragoon], puis 1 000 de bois."
+    }
+   ],
+   "rep": [
+    "Commerce vers 4 min 15.",
+    "30 mousquetaires et 13 arbalétriers chez l’adversaire avant 8 min.",
+    "Forteresses vers 9 min 30."
+   ],
+   "contre": "De la cavalerie lourde sur tes arbalétriers, ou une défense aux tours avec miliciens."
+  },
+  {
+   "id": "uk-standard",
+   "nom": "Manoirs et pression",
+   "cat": "equi",
+   "but": "Le jeu britannique classique : des manoirs qui donnent des colons, puis mousquetaires et archers à arc long.",
+   "civs": [
+    "britanniques"
+   ],
+   "src": "hc",
+   "url": "https://aoe3-companion-app-next.vercel.app/de/strategies/decks/standard---aggressive-play-49",
+   "date": "2024",
+   "niv": "Débutant",
+   "e": [
+    {
+     "a": 1,
+     "q": "Départ",
+     "t": "Ramasse les caisses, forme des [Colons|settler] sans arrêt. Deux [Manoirs|manor-house], ou un manoir et un [Marché|market] si tu as assez d’or.",
+     "cle": 1
+    },
+    {
+     "a": 1,
+     "q": "Ensuite",
+     "t": "Encore deux manoirs : chacun donne un colon."
+    },
+    {
+     "a": 1,
+     "q": "Envoi",
+     "t": "3 colons."
+    },
+    {
+     "a": 1,
+     "q": "Passage",
+     "t": "Avec le Gouverneur.",
+     "cle": 1
+    },
+    {
+     "a": 1,
+     "q": "Pendant le passage",
+     "t": "Ramène 100 de nourriture, construis le marché et prends la [Scie multiple|gang-saw]."
+    },
+    {
+     "a": 2,
+     "q": "Armée",
+     "t": "Bâtiments militaires, puis [Mousquetaires|musketeer], [Archers à arc long|longbowman] et [Hussards|hussar] selon l’adversaire."
+    }
+   ],
+   "auteur": "Revnak"
+  },
+  {
+   "id": "ot-ff",
+   "nom": "Forteresses rapides aux janissaires",
+   "cat": "ff",
+   "but": "Passer deux âges d’affilée, tenir avec cinq janissaires, puis attaquer avec sipahis ou canons.",
+   "civs": [
+    "ottomans"
+   ],
+   "src": "hc",
+   "url": "https://aoe3-companion-app-next.vercel.app/de/strategies/decks/classic-ottoman-fast-fortress-ff-983",
+   "date": "2025",
+   "niv": "Intermédiaire",
+   "e": [
+    {
+     "a": 1,
+     "q": "Départ",
+     "t": "[Comptoir|trading-post], mosquée et maison. Tout le monde à la nourriture, deux au bois.",
+     "cle": 1
+    },
+    {
+     "a": 1,
+     "q": "Envoi",
+     "t": "3 colons."
+    },
+    {
+     "a": 1,
+     "q": "Passage",
+     "t": "Avec l’Intendant (400 de bois). Pendant le passage, 4 à 5 colons à l’or."
+    },
+    {
+     "a": 2,
+     "q": "Envoi",
+     "t": "700 d’or dès l’arrivée. Deux colons posent une [Caserne|barracks] et deux maisons, trois ou quatre ramassent les caisses.",
+     "cle": 1
+    },
+    {
+     "a": 2,
+     "q": "Passage",
+     "t": "Aussi vite que possible. Pendant ce temps : cinq à l’or, des [Janissaires|janissary] en file, et l’envoi de 700 de bois pour cinq maisons. Garde 200 de bois et 200 d’or.",
+     "cle": 1
+    },
+    {
+     "a": 3,
+     "q": "Armée",
+     "t": "Améliore les janissaires, envoie des [Sipahis|sipahi] ou 2 [Fauconneaux|falconet], et attaque."
+    },
+    {
+     "a": 3,
+     "q": "Suite",
+     "t": "Au choix : fort, École de l’Enderun, 1 000 de bois, 8 janissaires, 6 [Tireurs d’abus|abus-gunner]."
+    }
+   ],
+   "contre": "Une attaque pendant le deuxième passage. Réponse du guide : 5 janissaires ou 3 [delis|deli], et l’appel des miliciens.",
+   "auteur": "LachyJ"
+  },
+  {
+   "id": "nl-banques",
+   "nom": "Boom des banques",
+   "cat": "eco",
+   "but": "Jusqu’à cinq banques le plus tôt possible, puis tirailleurs et ruyters.",
+   "civs": [
+    "neerlandais"
+   ],
+   "src": "hc",
+   "url": "https://aoe3-companion-app-next.vercel.app/es/strategies/decks/dutch-standard-deck-546",
+   "date": "2024",
+   "niv": "Intermédiaire",
+   "e": [
+    {
+     "a": 1,
+     "q": "Départ",
+     "t": "Une maison. Trois colons à l’or, tous les autres à la chasse."
+    },
+    {
+     "a": 1,
+     "q": "Envoi",
+     "t": "3 colons. Passe d’âge avec le politicien qui donne du bois.",
+     "cle": 1
+    },
+    {
+     "a": 1,
+     "q": "Pendant le passage",
+     "t": "[Marché|market] et [Chiens de chasse|hunting-dogs]."
+    },
+    {
+     "a": 2,
+     "q": "Défense",
+     "t": "Une [Caserne|barracks] et des [Tirailleurs|skirmisher]. Trois [Hussards|hussar] en envoi si besoin."
+    },
+    {
+     "a": 2,
+     "q": "Banques",
+     "t": "Monte jusqu’à cinq [Banques|bank], payées par les envois de bois.",
+     "cle": 1
+    },
+    {
+     "a": 3,
+     "q": "Armée",
+     "t": "Tirailleurs et [Ruyters|ruyter], puis [Hallebardiers|halberdier] et artillerie, ou des mercenaires."
+    }
+   ],
+   "contre": "Un rush. Dans ce cas, retarde les banques, forme des [Piquiers|pikeman] et ajoute un [Avant-poste|outpost].",
+   "auteur": "Borin"
+  },
+  {
+   "id": "mt-semi",
+   "nom": "Hospitaliers puis garde papale",
+   "cat": "ff",
+   "but": "Une industrie rapide : une petite cavalerie au Commerce, puis hôpitaux, arbalétriers et canons.",
+   "civs": [
+    "maltais"
+   ],
+   "src": "hc",
+   "url": "https://aoe3-companion-app-next.vercel.app/de/strategies/decks/malta-semi-fi-571",
+   "date": "2024",
+   "niv": "Confirmé",
+   "e": [
+    {
+     "a": 1,
+     "q": "Départ",
+     "t": "[Marché|market], maison, [Chiens de chasse|hunting-dogs]. Passe à 15 colons avec l’Intendant.",
+     "cle": 1
+    },
+    {
+     "a": 1,
+     "q": "Pendant le passage",
+     "t": "200 de nourriture, [Scie multiple|gang-saw], 450 de bois."
+    },
+    {
+     "a": 1,
+     "q": "Envois de la partie",
+     "t": "Dans l’ordre du guide : 3 colons, Langue germanique, Constructions Wignacourt, 700 d’or, 1 000 d’or, Politiciens avancés, 4 fauconneaux."
+    },
+    {
+     "a": 2,
+     "q": "Armée",
+     "t": "Une [Commanderie|commandery], puis 10 [Hussards|hussar]."
+    },
+    {
+     "a": 3,
+     "q": "Forteresses",
+     "t": "Garde papale, 10 [Dragons|dragoon], un [Hôpital|hospital] et les améliorations d’[Arbalétriers|crossbowman].",
+     "cle": 1
+    },
+    {
+     "a": 4,
+     "q": "Industriel",
+     "t": "Deuxième hôpital, arbalétriers et [Fauconneaux|falconet]."
+    }
+   ],
+   "contre": "Un rush. Le guide répond avec 8 à 10 hussards et la carte Langue anglaise.",
+   "auteur": "Feferon232"
+  },
+  {
+   "id": "cn-standard",
+   "nom": "Armée standard et Palais d’été",
+   "cat": "equi",
+   "but": "Deux villages, le Palais d’été, puis des armées complètes qui sortent d’un coup.",
+   "civs": [
+    "chinois"
+   ],
+   "src": "hc",
+   "url": "https://aoe3-companion-app-next.vercel.app/de/strategies/decks/standard-army-age-2-play-914",
+   "date": "2025",
+   "niv": "Intermédiaire",
+   "e": [
+    {
+     "a": 1,
+     "q": "Départ",
+     "t": "Ouverture à deux [Villages|village] : 180 de bois pour le second. Premier envoi : Réfugiés du Nord.",
+     "cle": 1
+    },
+    {
+     "a": 1,
+     "q": "Passage",
+     "t": "À 16 villageois, le [Palais d’été|summer-palace] avec quatre bâtisseurs.",
+     "cle": 1
+    },
+    {
+     "a": 1,
+     "q": "Pendant le passage",
+     "t": "Cinq à la nourriture, 200 de bois pour l’[Académie de guerre|war-academy], puis à l’or."
+    },
+    {
+     "a": 2,
+     "q": "Armée",
+     "t": "Envoie 700 de bois. Deux [Armées standard|standard-army], et le palais réglé sur armée standard ou Ming."
+    },
+    {
+     "a": 2,
+     "q": "Ensuite",
+     "t": "Comptoir ou monastère, village, [Marché|market]."
+    },
+    {
+     "a": 2,
+     "q": "Passage",
+     "t": "Envoie 700 d’or pour changer d’âge."
+    }
+   ],
+   "contre": "Une ouverture à la cavalerie lourde.",
+   "auteur": "jerome"
+  },
+  {
+   "id": "cn-oldhan",
+   "nom": "Défense à la vieille armée Han",
+   "cat": "rush",
+   "but": "Tenir au Commerce avec de vieilles armées Han, puis reprendre l’avantage par la pression.",
+   "civs": [
+    "chinois"
+   ],
+   "src": "hc",
+   "url": "https://aoe3-companion-app-next.vercel.app/es/strategies/decks/old-han-age-2-defense-874",
+   "date": "2025",
+   "niv": "Intermédiaire",
+   "e": [
+    {
+     "a": 1,
+     "q": "Départ",
+     "t": "Les caisses de nourriture d’abord, quatre villageois à la chasse. Un [Village|village] près de la mine et du bois, puis un deuxième."
+    },
+    {
+     "a": 1,
+     "q": "Envoi",
+     "t": "Réfugiés du Nord."
+    },
+    {
+     "a": 1,
+     "q": "Passage",
+     "t": "À 15 villageois avec le [Palais d’été|summer-palace] et quatre bâtisseurs. Mets 380 de bois de côté.",
+     "cle": 1
+    },
+    {
+     "a": 2,
+     "q": "Armée",
+     "t": "Envoie 700 de bois. [Vieilles armées Han|old-han-army] au palais et à l’[Académie de guerre|war-academy].",
+     "cle": 1
+    },
+    {
+     "a": 2,
+     "q": "Ensuite",
+     "t": "600 de bois, un village, un [Marché|market], et maintiens la pression."
+    },
+    {
+     "a": 2,
+     "q": "Quatrième envoi",
+     "t": "Selon l’adversaire : [Piquiers qiang|qiang-pikeman] contre la cavalerie lourde, [Cavaliers des steppes|steppe-rider] contre les tireurs, [Chu Ko Nu|chu-ko-nu] contre les grenadiers, 700 d’or s’il se terre."
+    }
+   ],
+   "auteur": "jerome"
+  },
+  {
+   "id": "ru-revolte",
+   "nom": "Industriel rapide et révolution",
+   "cat": "ff",
+   "but": "Monter très vite à l’Industriel, sortir deux canons lourds, puis se révolter.",
+   "civs": [
+    "russes"
+   ],
+   "src": "hc",
+   "url": "https://aoe3-companion-app-next.vercel.app/de/strategies/decks/fi-into-revolt-623",
+   "date": "2025",
+   "niv": "Confirmé",
+   "e": [
+    {
+     "a": 1,
+     "q": "Départ",
+     "t": "Ouverture à 17 de population sur 20, maison, l’envoi de 7 moutons avec un chariot, [Comptoir|trading-post]."
+    },
+    {
+     "a": 1,
+     "q": "Passage",
+     "t": "Avec l’Intendant. Pendant ce temps : [Marché|market], maison, [Chiens de chasse|hunting-dogs].",
+     "cle": 1
+    },
+    {
+     "a": 2,
+     "q": "Envois",
+     "t": "700 de bois et 700 d’or. [Blockhaus|blockhouse], église, comptoir."
+    },
+    {
+     "a": 2,
+     "q": "Passage",
+     "t": "1 200 de nourriture et 300 d’or, plus la caisse d’or, avec le Prince exilé.",
+     "cle": 1
+    },
+    {
+     "a": 3,
+     "q": "Envois",
+     "t": "1 000 d’or, 1 000 de bois, puis 1 000 de nourriture avec 1 000 d’or."
+    },
+    {
+     "a": 4,
+     "q": "Attaque",
+     "t": "2 [Canons lourds|heavy-cannon], puis la révolution vers la Roumanie.",
+     "cle": 1
+    }
+   ],
+   "contre": "Une attaque au Commerce ou aux Forteresses : tu as peu de troupes jusqu’aux canons.",
+   "auteur": "jerome"
+  },
+  {
+   "id": "in-natifs",
+   "nom": "Ouverture aux alliés natifs",
+   "cat": "rush",
+   "but": "Harceler tôt avec des guerriers natifs de l’ambassade, puis passer aux Forteresses.",
+   "civs": [
+    "incas"
+   ],
+   "src": "hc",
+   "url": "https://aoe3-companion-app-next.vercel.app/de/strategies/decks/early-native-opener-871",
+   "date": "2025",
+   "niv": "Confirmé",
+   "e": [
+    {
+     "a": 1,
+     "q": "Départ",
+     "t": "Un [Comptoir|trading-post], puis une [Maison kancha|kancha-house]. Premier envoi : 3 villageois."
+    },
+    {
+     "a": 1,
+     "q": "Passage",
+     "t": "À 15 villageois avec le chef, qui donne deux travois de construction.",
+     "cle": 1
+    },
+    {
+     "a": 1,
+     "q": "Pendant le passage",
+     "t": "50 d’or, puis presque tout le monde au bois. [Marché|market] et [Chiens de chasse|hunting-dogs]. Deuxième envoi : Alliés américains."
+    },
+    {
+     "a": 1,
+     "q": "Alliance",
+     "t": "Zapotèques (360 de bois) ou Caraïbes (210 de bois) à l’ambassade, puis tous à la nourriture.",
+     "cle": 1
+    },
+    {
+     "a": 2,
+     "q": "Envoi",
+     "t": "600 de bois, ramassé par quatre villageois. Des guerriers natifs par groupes complets."
+    },
+    {
+     "a": 2,
+     "q": "Harcèlement",
+     "t": "Vise les villageois sans trop t’engager : ces troupes sont aussi ta seule défense.",
+     "cle": 1
+    },
+    {
+     "a": 2,
+     "q": "Suite",
+     "t": "Quatrième envoi : 5 villageois, à l’or. Plus tard 700 d’or pour changer d’âge."
+    },
+    {
+     "a": 3,
+     "q": "Au choix",
+     "t": "Continue le siège, ou replie-toi derrière la [Forteresse inca|stronghold] et développe-toi."
+    }
+   ],
+   "att": "Il faut une carte avec une route commerciale et des emplacements de comptoir sûrs.",
+   "auteur": "jerome"
+  },
+  {
+   "id": "jp-sanctuaires",
+   "nom": "Toshogu puis Pavillon d’or",
+   "cat": "eco",
+   "but": "Des sanctuaires partout, et les merveilles dans l’ordre conseillé pour encaisser le début.",
+   "civs": [
+    "japonais"
+   ],
+   "src": "jp",
+   "url": "https://forums.ageofempires.com/t/aoe-3-any-good-japanese-build-orders-tips-for-a-beginner/207953",
+   "date": "2022-07-06",
+   "niv": "Débutant",
+   "e": [
+    {
+     "a": 1,
+     "q": "Départ",
+     "t": "Envoi : Kami céleste. Des [Sanctuaires|shrine] près du gibier, jusqu’à la limite de population.",
+     "cle": 1
+    },
+    {
+     "a": 1,
+     "q": "Option",
+     "t": "Un [Consulat|consulate] avec les Portugais, que deux joueurs du fil conseillent."
+    },
+    {
+     "a": 1,
+     "q": "Merveille",
+     "t": "[Sanctuaire Tōshō-gū|toshogu-shrine] pour passer au Commerce.",
+     "cle": 1
+    },
+    {
+     "a": 2,
+     "q": "Merveille",
+     "t": "[Pavillon d’or|golden-pavilion] : les archers yumi reçus aident à tenir pendant le passage.",
+     "cle": 1
+    },
+    {
+     "a": 2,
+     "q": "Envois",
+     "t": "4 villageois, 600 de bois, 600 d’or, puis 5 [Ashigarus|ashigaru-musketeer] ou 5 [Yumis|yumi-archer] si on t’attaque."
+    },
+    {
+     "a": 3,
+     "q": "Merveille",
+     "t": "[Shogunat|the-shogunate], puis 1 000 de bois et 1 000 d’or."
+    }
+   ],
+   "att": "Le fil donne un ordre et des envois, sans nombre de villageois ni minutage."
+  }
+ ]
+}
