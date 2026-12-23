@@ -1,0 +1,180 @@
+{
+ "essentiel": "Des **cités marchandes** riches et rivales, réunies au XIXe siècle par des savants musulmans dans un vaste califat, puis conquises par les Britanniques en quelques mois.",
+ "avant": "Des villages agricoles qui deviennent des villes fortifiées, au bord du désert.",
+ "pendant": "Trois siècles de rivalités entre cités, puis un siècle sous le califat de Sokoto.",
+ "apres": "Le nord du Nigeria colonial, puis l’indépendance en 1960. Le sultan de Sokoto existe encore.",
+ "dates": [
+  {
+   "d": "1463",
+   "t": "Muhammad Rumfa règne à Kano",
+   "x": "Date approximative.",
+   "suite": "La ville prend sa forme : palais, marché, mosquée."
+  },
+  {
+   "d": "1513",
+   "t": "Le Songhaï attaque les cités",
+   "x": "Selon Léon l’Africain.",
+   "suite": "Elles paient tribut quelque temps."
+  },
+  {
+   "d": "1576",
+   "t": "Amina de Zaria",
+   "x": "Une date parmi d’autres.",
+   "suite": "La reine guerrière de la tradition."
+  },
+  {
+   "d": "1804",
+   "t": "Début du djihad",
+   "x": "Usman dan Fodio quitte Gobir.",
+   "suite": "Les paysans et les Peuls le suivent."
+  },
+  {
+   "d": "1808",
+   "t": "Chute de Gobir",
+   "x": "La capitale Alkalawa est prise.",
+   "suite": "Les vieux royaumes sont finis."
+  },
+  {
+   "d": "1809",
+   "t": "Sokoto fondée",
+   "x": "Un camp devient une capitale.",
+   "suite": "Le centre du califat."
+  },
+  {
+   "d": "1817",
+   "t": "Mort d’Usman",
+   "x": "Son fils Mohammed Bello lui succède.",
+   "suite": "L’État s’organise."
+  },
+  {
+   "d": "1824",
+   "t": "L’explorateur Clapperton à Sokoto",
+   "x": "Bello l’interroge sur l’Europe.",
+   "suite": "Premier contact direct."
+  },
+  {
+   "d": "1903",
+   "t": "Chute de Sokoto",
+   "x": "Les Britanniques entrent.",
+   "suite": "Fin de l’indépendance."
+  }
+ ],
+ "cles": [
+  {
+   "q": "Haoussas ou Peuls ?",
+   "r": "Les Haoussas sont majoritaires et cultivent, commercent, tissent. Les Peuls sont éleveurs ou lettrés. Après 1804, l’élite est souvent peule, mais elle parle haoussa. On dit souvent Haoussa-Peul aujourd’hui."
+  },
+  {
+   "q": "La reine Amina a-t-elle existé ?",
+   "r": "Probablement, mais les textes sont tardifs et se contredisent sur les dates. Certains la placent au XVe siècle."
+  },
+  {
+   "q": "Pourquoi le califat est-il tombé si vite ?",
+   "r": "Chaque émirat se défendait seul. Et une cavalerie, même nombreuse, ne pouvait rien contre des mitrailleuses."
+  }
+ ],
+ "personnages": [
+  {
+   "n": "Amina de Zaria",
+   "d": "XVIe siècle",
+   "r": "La reine guerrière."
+  },
+  {
+   "n": "Usman dan Fodio",
+   "d": "1754-1817",
+   "r": "Le savant fondateur du califat."
+  },
+  {
+   "n": "Mohammed Bello",
+   "d": "1781-1837",
+   "r": "Le fils organisateur, auteur de nombreux livres."
+  },
+  {
+   "n": "Nana Asma’u",
+   "d": "1793-1864",
+   "r": "La poétesse et enseignante."
+  },
+  {
+   "n": "Attahiru Ier",
+   "d": "mort en 1903",
+   "r": "Le dernier calife indépendant."
+  }
+ ],
+ "lieux": [
+  {
+   "n": "Sokoto",
+   "lon": 5.24,
+   "lat": 13.06,
+   "r": "La capitale du califat"
+  },
+  {
+   "n": "Kano",
+   "lon": 8.52,
+   "lat": 12,
+   "r": "La grande ville marchande"
+  },
+  {
+   "n": "Katsina",
+   "lon": 7.6,
+   "lat": 12.99,
+   "r": "La ville des lettrés"
+  },
+  {
+   "n": "Zaria",
+   "lon": 7.7,
+   "lat": 11.07,
+   "r": "La cité d’Amina"
+  },
+  {
+   "n": "Daura",
+   "lon": 8.32,
+   "lat": 13.03,
+   "r": "Le puits de la légende"
+  },
+  {
+   "n": "Agadez",
+   "lon": 7.99,
+   "lat": 16.97,
+   "r": "La porte du Sahara"
+  }
+ ],
+ "ailleurs": [
+  {
+   "d": "1551",
+   "x": "Les Ottomans prennent Tripoli, au bout de la route des caravanes.",
+   "civ": "ottomans"
+  },
+  {
+   "d": "1807",
+   "x": "Londres interdit la traite, puis s’intéresse à l’intérieur de l’Afrique.",
+   "civ": "britanniques"
+  },
+  {
+   "d": "1804",
+   "x": "Haïti devient indépendante la même année.",
+   "civ": "francais"
+  },
+  {
+   "d": "1896",
+   "x": "L’Éthiopie, elle, bat son envahisseur.",
+   "civ": "ethiopiens"
+  }
+ ],
+ "reste": "Le haoussa, l’une des langues les plus parlées d’Afrique, les murs et les fosses à indigo de Kano, le Durbar, grande parade de cavaliers, et une vraie tradition de cinéma, Kannywood.",
+ "retenir": "**Le commerce et le savoir** avant l’armée. Les cités ne s’unissent que derrière un professeur, et leur monde tient encore debout sous d’autres formes.",
+ "carte": {
+  "l": 480,
+  "h": 384,
+  "terre": "M480.0 0.0L480.0 384.0L0.0 384.0L0.0 0.0Z",
+  "lacs": "M138.1 366.9L137.8 367.9L134.1 375.0L134.1 379.0L134.9 384.0L131.4 384.0L131.2 383.0L129.3 381.2L128.3 381.0L128.0 379.7L129.3 378.3L130.0 377.3L129.8 376.1L128.1 375.5L128.8 373.4L127.9 369.8L124.8 366.4L124.8 365.1L126.6 364.4L127.2 363.4L127.6 362.4L128.1 354.4L129.1 353.6L132.6 355.5L134.4 354.9L136.7 355.3L137.9 356.4L136.4 359.6L137.3 364.8L138.1 366.9L138.1 366.9Z",
+  "fleuves": "M130.9 373.0L131.2 364.1L136.8 355.2M4.7 209.7L13.6 214.1L19.2 218.0L21.5 221.6L24.4 224.4L27.8 226.5L29.9 232.4L30.6 242.0L32.7 249.5L36.2 255.0L37.6 258.6L37.0 260.5L37.3 262.3L38.5 263.4L41.1 262.3L42.5 263.3L45.5 263.3L47.6 266.3L49.1 268.0L51.3 268.6L52.6 269.6L66.8 283.0L72.3 289.1L73.7 292.2L76.6 294.4L80.7 295.8L84.5 298.8L87.5 303.2L92.1 306.9L99.4 309.3L107.3 313.4L112.5 317.8L117.5 324.0L123.3 328.4L130.1 331.0L135.1 334.4L138.2 338.6L139.0 344.3L136.7 355.3",
+  "points": [
+   { "x": 163.9, "y": 237.9, "nom": [ 12, 4, "start" ] },
+   { "x": 316.2, "y": 288.7, "nom": [ 12, 4, "start" ] },
+   { "x": 273.5, "y": 241.3, "nom": [ -12, 4, "end" ] },
+   { "x": 278.1, "y": 333.2, "nom": [ 12, 4, "start" ] },
+   { "x": 306.9, "y": 239.4, "nom": [ 12, 4, "start" ] },
+   { "x": 291.6, "y": 50.9, "nom": [ 12, 4, "start" ] }
+  ]
+ }
+}

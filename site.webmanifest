@@ -1,7 +1,7 @@
 {
   "name": "Hub Age of Empires",
   "short_name": "Hub AoE",
-  "description": "Compagnon pour Age of Empires IV, Age of Mythology: Retold et Age of Empires I : civilisations, dieux, build orders et encyclopédie.",
+  "description": "Compagnon pour Age of Empires IV, Age of Mythology: Retold, Age of Empires I, II et III : civilisations, dieux, build orders et encyclopédie.",
   "lang": "fr",
   "start_url": "./",
   "scope": "./",

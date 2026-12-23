@@ -1,0 +1,180 @@
+{
+ "essentiel": "Un vieil empire chrétien dans ses **montagnes**, qui se brise et se refait plusieurs fois. À Adoua, il inflige à l’Europe coloniale sa plus grande défaite en Afrique.",
+ "avant": "Un royaume célèbre en Europe sous le nom de royaume du prêtre Jean, sans que personne ne sache bien où il est.",
+ "pendant": "L’éclat de Gondar, un siècle de désordre, puis trois empereurs qui réunissent le pays.",
+ "apres": "L’Italie revient en 1935, occupe le pays cinq ans. Haïlé Sélassié règne ensuite jusqu’en 1974.",
+ "dates": [
+  {
+   "d": "1543",
+   "t": "Mort d’Ahmed Gragne",
+   "x": "Les Portugais aident à le battre.",
+   "suite": "L’empire survit, très affaibli."
+  },
+  {
+   "d": "1632",
+   "t": "Fasilides empereur",
+   "x": "Les jésuites sont chassés.",
+   "suite": "Le pays se méfie des Européens."
+  },
+  {
+   "d": "1636",
+   "t": "Fondation de Gondar",
+   "x": "Date approximative.",
+   "suite": "Une capitale fixe, enfin."
+  },
+  {
+   "d": "1769",
+   "t": "Le temps des princes",
+   "x": "L’empereur est tué par un ras.",
+   "suite": "Presque un siècle de divisions."
+  },
+  {
+   "d": "1855",
+   "t": "Téwodros II couronné",
+   "x": "Un homme parti de rien.",
+   "suite": "L’unité revient."
+  },
+  {
+   "d": "1868",
+   "t": "Magdala",
+   "x": "Les Britanniques prennent la forteresse, puis repartent.",
+   "suite": "Le trésor part à Londres."
+  },
+  {
+   "d": "1886",
+   "t": "Addis-Abeba",
+   "x": "Fondée par Menelik et Taytu.",
+   "suite": "La nouvelle capitale."
+  },
+  {
+   "d": "1889",
+   "t": "Traité de Wuchale",
+   "x": "Deux versions, deux sens.",
+   "suite": "La guerre devient certaine."
+  },
+  {
+   "d": "1896",
+   "t": "Adoua",
+   "x": "L’armée italienne est écrasée.",
+   "suite": "L’indépendance est reconnue."
+  }
+ ],
+ "cles": [
+  {
+   "q": "Pourquoi l’Éthiopie n’a-t-elle pas été colonisée ?",
+   "r": "Des montagnes faciles à défendre, un État ancien, des dizaines de milliers de fusils modernes, et des souverains habiles qui jouaient les Européens les uns contre les autres."
+  },
+  {
+   "q": "Tout le monde y a-t-il gagné ?",
+   "r": "Non. Menelik a aussi conquis de vastes régions au sud, où des peuples comme les Oromos ont perdu leurs terres et parfois leur liberté."
+  },
+  {
+   "q": "Que sont devenus les trésors de Magdala ?",
+   "r": "Beaucoup sont au British Museum et à la British Library. L’Éthiopie les réclame. Quelques objets sont revenus."
+  }
+ ],
+ "personnages": [
+  {
+   "n": "Fasilides",
+   "d": "1603-1667",
+   "r": "Le fondateur de Gondar."
+  },
+  {
+   "n": "Mentewab",
+   "d": "vers 1706-1773",
+   "r": "L’impératrice qui gouverne pour son fils."
+  },
+  {
+   "n": "Téwodros II",
+   "d": "vers 1818-1868",
+   "r": "L’unificateur au destin tragique."
+  },
+  {
+   "n": "Menelik II",
+   "d": "1844-1913",
+   "r": "Le vainqueur d’Adoua."
+  },
+  {
+   "n": "Taytu Betul",
+   "d": "vers 1851-1918",
+   "r": "L’impératrice, présente à la bataille."
+  }
+ ],
+ "lieux": [
+  {
+   "n": "Gondar",
+   "lon": 37.47,
+   "lat": 12.6,
+   "r": "La ville des châteaux"
+  },
+  {
+   "n": "Lalibela",
+   "lon": 39.04,
+   "lat": 12.03,
+   "r": "Les églises creusées dans la roche"
+  },
+  {
+   "n": "Aksoum",
+   "lon": 38.72,
+   "lat": 14.13,
+   "r": "L’ancienne capitale, ville sainte"
+  },
+  {
+   "n": "Magdala",
+   "lon": 39.29,
+   "lat": 11.2,
+   "r": "La forteresse de Téwodros"
+  },
+  {
+   "n": "Adoua",
+   "lon": 38.9,
+   "lat": 14.17,
+   "r": "La victoire de 1896"
+  },
+  {
+   "n": "Addis-Abeba",
+   "lon": 38.75,
+   "lat": 9.02,
+   "r": "La capitale depuis Menelik"
+  }
+ ],
+ "ailleurs": [
+  {
+   "d": "1541",
+   "x": "Le fils de Vasco de Gama débarque avec 400 hommes.",
+   "civ": "portugais"
+  },
+  {
+   "d": "1868",
+   "x": "L’expédition britannique amène des éléphants d’Inde.",
+   "civ": "britanniques"
+  },
+  {
+   "d": "1870",
+   "x": "L’Italie vient d’achever son unité. Elle cherche des colonies.",
+   "civ": "italiens"
+  },
+  {
+   "d": "1903",
+   "x": "Sokoto tombe : l’autre grand État africain du jeu disparaît.",
+   "civ": "haoussas"
+  }
+ ],
+ "reste": "Un calendrier à treize mois, l’Église orthodoxe éthiopienne, le café, et les couleurs vert, jaune et rouge, reprises par de nombreux drapeaux africains.",
+ "retenir": "**L’indépendance, coûte que coûte.** Un pays qui se divise souvent, mais qui se rassemble quand un étranger entre.",
+ "carte": {
+  "l": 480,
+  "h": 384,
+  "terre": "M0.0 384.0L0.0 0.0L311.7 0.0L312.9 0.6L314.2 1.3L315.7 1.2L316.9 1.0L317.5 0.1L332.4 0.0L332.2 1.2L333.1 1.5L334.5 2.1L334.8 3.1L335.4 4.1L335.0 5.3L335.6 6.3L336.8 6.9L340.8 8.3L341.6 8.7L342.4 10.1L344.4 8.9L345.7 8.4L346.5 7.3L347.2 6.0L347.9 5.1L348.1 6.8L349.4 7.0L349.6 5.9L350.7 5.1L352.0 5.5L351.9 6.4L352.9 6.8L353.8 7.4L354.7 6.6L354.6 5.4L354.5 4.4L355.1 5.2L356.8 5.9L356.9 6.8L357.1 7.8L358.1 7.8L359.6 7.9L360.3 8.6L360.5 10.8L362.3 11.9L362.0 11.0L363.9 10.8L364.5 11.5L363.4 11.5L365.6 14.5L366.4 15.3L366.3 16.8L365.9 18.0L366.3 19.4L367.7 20.3L368.2 22.0L369.3 21.4L370.4 21.6L370.4 20.6L371.6 21.1L374.5 21.0L376.1 21.8L377.7 23.0L379.2 23.4L382.9 23.6L389.1 25.0L390.4 26.1L391.2 28.1L391.9 29.0L394.3 30.7L395.9 31.8L397.2 33.3L398.0 35.2L398.3 37.2L398.8 38.1L399.6 38.6L400.5 39.0L401.2 39.9L402.2 41.1L402.9 43.3L404.0 44.7L406.5 46.8L407.9 48.4L408.3 49.2L408.7 50.2L409.1 52.0L409.8 53.2L410.5 53.8L412.3 54.9L413.3 55.7L414.1 56.7L416.0 60.3L416.6 62.6L417.0 63.4L420.5 64.4L422.9 63.8L424.0 64.0L425.0 65.8L425.9 66.7L427.1 67.1L428.9 66.8L430.2 67.1L432.1 68.3L433.4 69.0L433.7 70.0L433.8 71.2L436.3 73.7L436.9 74.5L438.1 76.1L438.6 77.0L439.4 77.9L439.8 79.1L440.7 79.8L441.9 79.3L443.3 80.3L443.8 81.1L444.1 82.4L445.6 83.8L446.0 84.6L446.7 84.1L445.7 82.9L445.1 82.1L446.0 81.8L446.2 80.3L445.5 79.7L444.6 79.2L443.4 79.1L444.3 78.4L446.2 79.9L448.2 82.5L449.9 83.5L450.3 84.8L450.2 87.1L450.8 88.9L451.3 89.7L452.4 90.7L452.8 92.0L453.7 98.4L454.4 99.7L454.7 102.4L456.4 103.8L457.6 104.1L460.0 104.3L461.1 104.1L462.0 102.9L462.4 102.1L463.3 102.6L463.5 103.6L464.5 104.3L465.0 105.6L467.7 107.9L469.6 111.0L471.4 111.6L472.3 112.0L473.0 112.6L474.0 114.0L474.6 117.1L475.4 119.1L475.6 120.1L475.8 121.6L476.0 122.5L477.1 123.3L478.5 122.7L480.0 123.8L480.0 182.7L477.6 183.6L476.2 184.5L474.9 185.8L471.2 192.7L470.3 193.5L468.6 193.9L466.8 193.7L465.4 193.8L464.2 192.8L462.7 192.7L462.1 193.5L463.0 194.6L463.0 195.9L463.4 197.0L465.1 197.7L466.2 198.7L467.6 198.8L468.4 198.0L469.5 198.0L470.5 198.3L471.3 197.4L470.4 196.7L470.6 195.4L471.7 194.7L474.1 193.7L477.8 193.3L478.9 193.0L479.9 192.1L480.0 384.0ZM473.0 74.3L475.3 72.6L476.4 72.2L476.9 73.8L475.3 75.5L474.9 76.7L471.4 78.6L471.7 76.6ZM475.3 56.6L477.2 58.1L477.5 59.5L476.7 61.5L476.7 63.2L476.8 64.2L474.9 64.5L475.6 63.0L474.5 62.5L473.2 61.8L472.1 60.8L471.6 59.4L472.1 58.6L473.1 57.6L474.4 56.8ZM345.6 4.5L344.7 5.2L343.7 6.2L342.7 6.5L341.5 6.6L342.5 3.7L342.7 2.6L343.6 2.2L344.7 2.5L345.3 3.3ZM444.6 1.3L444.8 2.9L444.0 3.5L443.1 2.2L443.3 1.3L444.0 0.8Z",
+  "lacs": "M181.2 181.1L179.5 179.7L177.2 179.5L175.0 179.9L173.7 178.9L172.0 177.7L171.0 178.6L170.1 179.1L169.0 178.9L168.0 177.9L167.2 176.4L166.0 174.9L166.2 171.3L166.3 168.2L166.8 165.0L167.4 160.8L168.5 158.3L169.7 156.5L171.0 155.2L172.7 155.0L174.7 155.6L176.3 157.2L177.7 157.2L180.3 157.5L183.8 154.9L186.1 154.0L188.1 153.9L190.6 153.2L192.5 154.1L194.3 155.6L195.7 157.6L196.3 160.8L197.7 163.4L197.3 165.2L197.2 167.1L196.8 168.8L196.0 170.6L195.4 173.0L193.4 174.7L192.8 176.6L192.5 178.9L189.5 183.3L186.7 190.0L185.3 189.8L184.3 190.0L183.1 189.1L182.0 188.0L183.2 185.7L182.5 184.0L181.4 182.3L181.2 181.1L181.2 181.1ZM458.4 187.5L458.1 189.5L456.8 190.1L455.8 189.3L455.7 187.8L455.8 186.6L456.5 185.6L457.8 186.4L458.4 187.5L458.4 187.5Z",
+  "fleuves": "M172.0 177.7L174.0 175.6L176.4 175.0L180.1 175.1L183.1 178.9L186.7 190.0M108.1 8.9L106.8 12.8L106.6 26.2M25.2 181.7L26.7 189.6L32.1 196.3L46.5 208.4M175.5 222.7L167.1 214.1L164.9 208.9L166.7 201.8L168.6 192.8L171.1 188.6L174.9 186.3L175.6 183.2L172.0 177.7M186.7 189.9L187.0 193.3L190.1 195.3L196.0 197.0L202.4 201.5L209.5 208.9L220.6 214.4L235.8 218.3L244.4 222.6L246.5 227.4L247.2 237.1L246.6 251.8L245.3 262.2L243.1 268.5L239.8 272.0L235.1 272.7L225.5 276.8L210.9 284.3L201.3 285.8L196.7 281.3L192.2 278.3L187.8 276.8L184.9 276.6L183.5 277.7L181.8 275.3L180.0 273.7L177.3 272.6L176.0 270.4L176.3 267.1L174.4 264.8L168.4 262.8L148.6 259.7L141.2 257.3L139.8 254.6L138.1 253.7L136.3 254.6L133.4 258.9L129.4 266.7L123.3 270.9L115.1 271.6L109.9 273.4L107.5 276.3L104.1 277.5L99.7 277.0L97.5 277.8L97.2 279.6L92.2 278.5L78.3 271.7L77.4 270.9M109.5 2.9L109.9 5.4L108.1 8.9M77.4 270.9L76.9 269.2L74.2 256.9L71.5 251.1L66.4 248.0L68.2 226.0L67.1 217.0L63.7 213.5L58.1 211.0L46.5 208.4M25.2 181.7L22.2 167.2L21.8 159.2L23.1 152.9L20.9 147.7L15.4 143.6L13.2 140.5L14.2 138.4L14.2 134.9L13.0 129.8L11.0 125.7L8.3 122.5L4.8 120.4L3.8 117.3L2.7 107.1L1.0 100.8M167.6 326.0L167.5 331.4L169.5 334.4L173.4 336.9L175.8 339.4L176.8 343.1L174.3 348.5L173.9 351.2L174.8 353.0L187.9 369.1L193.7 374.8L196.7 376.6L198.1 382.9M209.7 67.0L203.5 65.1L199.7 61.8L194.6 53.7L184.9 39.7L179.7 35.3L175.8 35.7L173.0 37.9L171.2 41.8L169.3 44.3L167.2 45.2L162.7 44.8L155.8 42.9L148.7 43.3L141.3 46.0L135.1 46.5L130.1 44.7L124.0 44.8L116.7 46.9L110.9 46.0L106.5 42.3L104.9 36.8L106.6 26.2",
+  "points": [
+   { "x": 191.1, "y": 136.9, "nom": [ 12, 4, "start" ] },
+   { "x": 275.5, "y": 168.2, "nom": [ 12, 4, "start" ] },
+   { "x": 252.9, "y": 54.2, "vx": 258.3, "vy": 53, "nom": [ -12, 4, "end" ] },
+   { "x": 288.9, "y": 213.7, "nom": [ 12, 4, "start" ] },
+   { "x": 273.4, "y": 49.6, "vx": 267.9, "vy": 50.8, "nom": [ 12, 4, "start" ] },
+   { "x": 259.9, "y": 333.2, "nom": [ 12, 4, "start" ] }
+  ]
+ }
+}

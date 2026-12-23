@@ -1,0 +1,162 @@
+{
+ "essentiel": "Un empire **jeune et fragile**, bâti en moins d’un siècle depuis une ville magnifique posée sur un lac. Ses ennemis voisins comptent autant que les Espagnols dans sa chute.",
+ "avant": "Un petit peuple venu du nord, méprisé, qui se loue comme mercenaire.",
+ "pendant": "Quatre-vingt-dix ans de conquêtes et de tribut, entre deux océans.",
+ "apres": "Mexico est bâtie sur les ruines. En un siècle, la population native s’effondre, surtout à cause des épidémies.",
+ "dates": [
+  {
+   "d": "1325",
+   "t": "Fondation de Tenochtitlan",
+   "x": "Une date de tradition.",
+   "suite": "Une ville sur l’eau."
+  },
+  {
+   "d": "1428",
+   "t": "Triple Alliance",
+   "x": "Trois cités renversent Azcapotzalco.",
+   "suite": "L’empire commence."
+  },
+  {
+   "d": "1440",
+   "t": "Moctezuma Ier",
+   "x": "Il étend le tribut jusqu’au golfe.",
+   "suite": "Le cacao et les plumes arrivent."
+  },
+  {
+   "d": "1487",
+   "t": "Agrandissement du Templo Mayor",
+   "x": "Une fête immense, avec de nombreux sacrifices.",
+   "suite": "L’apogée religieux."
+  },
+  {
+   "d": "1502",
+   "t": "Moctezuma II",
+   "x": "Un souverain respecté et dévot.",
+   "suite": "Il hérite de peuples lassés."
+  },
+  {
+   "d": "1519",
+   "t": "Arrivée de Cortés",
+   "x": "Il entre dans la ville le 8 novembre.",
+   "suite": "L’empereur devient otage."
+  },
+  {
+   "d": "1520",
+   "t": "La Triste Nuit",
+   "x": "Les Espagnols fuient, puis vient la variole.",
+   "suite": "La ville est affaiblie."
+  },
+  {
+   "d": "1521",
+   "t": "Chute de Tenochtitlan",
+   "x": "Après onze semaines de siège.",
+   "suite": "Fin de l’empire."
+  }
+ ],
+ "cles": [
+  {
+   "q": "Moctezuma a-t-il pris Cortés pour un dieu ?",
+   "r": "Presque sûrement pas. L’histoire apparaît des années après, dans des textes écrits sous contrôle espagnol. Il a surtout voulu comprendre à qui il avait affaire."
+  },
+  {
+   "q": "Pourquoi les autres peuples ont-ils aidé Cortés ?",
+   "r": "Le tribut était lourd, et Tlaxcala était en guerre depuis des décennies. Ils pensaient se servir des Espagnols, pas l’inverse."
+  },
+  {
+   "q": "Aztèques ou Mexicas ?",
+   "r": "Eux se disaient **Mexicas**. « Aztèque », venu d’Aztlan, leur lieu d’origine légendaire, s’est imposé au XIXe siècle."
+  }
+ ],
+ "personnages": [
+  {
+   "n": "Itzcoatl",
+   "d": "mort en 1440",
+   "r": "Le fondateur de la Triple Alliance."
+  },
+  {
+   "n": "Nezahualcoyotl",
+   "d": "1402-1472",
+   "r": "Le roi poète de Texcoco."
+  },
+  {
+   "n": "Moctezuma II",
+   "d": "vers 1466-1520",
+   "r": "L’empereur face à Cortés."
+  },
+  {
+   "n": "Cuauhtémoc",
+   "d": "mort en 1525",
+   "r": "Le dernier empereur, héros national au Mexique."
+  }
+ ],
+ "lieux": [
+  {
+   "n": "Tenochtitlan",
+   "lon": -99.13,
+   "lat": 19.43,
+   "r": "La capitale, sous Mexico"
+  },
+  {
+   "n": "Texcoco",
+   "lon": -98.88,
+   "lat": 19.51,
+   "r": "La ville des lettrés"
+  },
+  {
+   "n": "Tlaxcala",
+   "lon": -98.24,
+   "lat": 19.32,
+   "r": "Les ennemis devenus alliés de Cortés"
+  },
+  {
+   "n": "Cholula",
+   "lon": -98.31,
+   "lat": 19.06,
+   "r": "Le massacre d’octobre 1519"
+  },
+  {
+   "n": "Veracruz",
+   "lon": -96.13,
+   "lat": 19.18,
+   "r": "Le débarquement"
+  }
+ ],
+ "ailleurs": [
+  {
+   "d": "1438",
+   "x": "Au Pérou, Pachacutec lance l’expansion inca.",
+   "civ": "incas"
+  },
+  {
+   "d": "1453",
+   "x": "Constantinople tombe.",
+   "civ": "ottomans"
+  },
+  {
+   "d": "1521",
+   "x": "Cortés gouverne au nom de Charles Quint.",
+   "civ": "espagnols"
+  },
+  {
+   "d": "1810",
+   "x": "Le Mexique indépendant reprendra leur aigle sur son drapeau.",
+   "civ": "mexicains"
+  }
+ ],
+ "reste": "L’aigle et le cactus du drapeau mexicain, les chinampas de Xochimilco, le nahuatl, et le Templo Mayor en plein centre de Mexico.",
+ "retenir": "Un empire **du tribut, pas de l’administration**. Il a beaucoup de sujets et peu d’amis : Cortés l’a compris avant tout le monde.",
+ "carte": {
+  "l": 480,
+  "h": 336,
+  "terre": "M480.0 336.0L0.0 336.0L0.0 0.0L267.5 0.0L272.8 10.3L279.2 21.6L280.1 24.8L281.0 26.5L280.0 27.2L279.1 28.4L283.4 37.2L294.0 50.0L297.1 52.7L300.7 54.7L302.5 56.2L303.8 60.0L305.2 61.7L307.6 64.0L313.9 71.5L319.4 76.2L321.2 78.1L322.3 80.9L323.2 81.8L324.2 82.7L325.7 83.4L326.4 84.2L329.6 89.7L335.6 96.8L341.5 106.1L346.4 112.0L347.8 114.9L351.0 124.1L352.0 132.6L355.1 143.8L356.1 145.5L359.1 149.1L359.6 150.9L358.6 153.2L358.8 154.6L360.1 157.7L360.7 161.4L361.4 163.4L362.5 165.2L364.6 166.4L372.1 172.9L373.4 173.7L375.7 172.7L376.6 174.0L376.9 176.3L377.5 178.1L378.4 179.4L379.7 184.3L380.7 186.1L382.1 187.8L384.0 189.1L386.1 189.5L388.5 189.5L389.8 189.8L390.4 190.9L391.7 197.7L393.0 201.2L394.6 204.2L396.4 206.7L399.7 209.8L401.8 211.4L403.6 212.0L405.1 212.2L407.1 212.8L409.0 213.6L410.1 214.6L410.1 217.8L407.8 216.6L403.6 213.3L398.6 211.8L395.4 208.6L393.3 208.0L391.4 209.1L393.5 210.9L396.7 212.4L398.4 212.9L399.2 214.7L401.2 216.5L405.2 219.2L403.6 219.8L401.2 218.8L399.8 218.5L398.8 219.1L399.2 220.5L400.2 221.9L401.1 222.5L402.6 222.5L403.6 222.2L405.7 221.2L406.3 220.0L407.3 219.9L417.7 222.8L419.7 223.1L421.4 224.1L423.4 226.0L425.3 227.1L426.8 225.8L423.2 223.4L417.2 221.3L412.3 218.7L411.9 214.6L418.1 219.3L425.4 222.1L433.4 223.5L445.3 223.8L453.4 223.2L459.4 223.3L461.1 223.7L462.6 224.5L465.8 227.3L473.7 232.6L474.8 234.0L475.3 236.0L476.1 237.2L478.1 238.0L480.0 238.3Z",
+  "lacs": "",
+  "fleuves": "",
+  "points": [
+   { "x": 104.1, "y": 154.1, "nom": [ -12, 4, "end" ] },
+   { "x": 126.7, "y": 146.4, "nom": [ 12, 4, "start" ] },
+   { "x": 184.7, "y": 164.7, "nom": [ 12, 4, "start" ] },
+   { "x": 178.4, "y": 189.6, "nom": [ 12, 4, "start" ] },
+   { "x": 376, "y": 178.1, "nom": [ 12, 4, "start" ] }
+  ]
+ }
+}

@@ -1,0 +1,2149 @@
+{
+ "britanniques": {
+  "src": "british",
+  "en": "British",
+  "nom": "Britanniques",
+  "de": "des Britanniques",
+  "focus": "Économie et infanterie",
+  "vue": [
+   -2.5,
+   53.5,
+   7.0
+  ],
+  "cap": [
+   "Londres",
+   -0.12,
+   51.5
+  ],
+  "per": [
+   1588,
+   1901
+  ],
+  "periode": "D’Élisabeth Ire à Victoria, 1588 à 1901",
+  "phrase": "Chaque manoir que tu construis te donne un colon : ton économie explose, à condition de survivre pendant qu’elle grandit.",
+  "bonus": [
+   "Le [Manoir|manor-house] remplace la maison et amène un colon gratuit",
+   "La garde royale couvre le mousquetaire et le hussard",
+   "La [Fusée|rocket] remplace le canon lourd"
+  ],
+  "forces": [
+   "L’économie la plus rapide d’Europe quand on enchaîne les manoirs.",
+   "L’[Archer à arc long|longbowman] tire de très loin dès l’âge du commerce, à côté de bons [Mousquetaires|musketeer].",
+   "Une armée simple et complète : tireurs, mousquetaires, [Hussards|hussar], puis canons et fusées."
+  ],
+  "faibles": [
+   "Les manoirs coûtent cher en bois : au début, tu as une grosse économie et peu de soldats.",
+   "Pas de [Tirailleur|skirmisher] ni de [Hallebardier|halberdier] classique.",
+   "Un ennemi qui brûle tes manoirs au bon moment casse tout le plan."
+  ],
+  "plan": [
+   "Manoirs en continu, puis [Mousquetaires|musketeer] et [Archers à arc long|longbowman] derrière un [Avant-poste|outpost]. Tiens, et ton économie passe devant.",
+   "[Fauconneaux|falconet] et [Hussards|hussar] pour finir le travail, ou [Dragons|dragoon] si l’ennemi est très monté.",
+   "[Manufacture|factory] par la métropole, puis [Fusées|rocket] et garde royale : Redcoats et Life Guards."
+  ],
+  "uniq": [
+   "manor-house",
+   "longbowman",
+   "ranger",
+   "rocket"
+  ],
+  "cartes": [
+   [
+    "Virginia Company",
+    "Compagnie de Virginie",
+    "Manoirs moins chers en bois, avec plus d’expérience à la construction. L’envoi d’ouverture classique."
+   ],
+   [
+    "Florence Nightingale",
+    "Florence Nightingale",
+    "Les manoirs soignent les troupes proches et peuvent former des chirurgiens."
+   ],
+   [
+    "Siege Archery",
+    "Archerie de siège",
+    "Les archers à arc long peuvent enfin abîmer les bâtiments de loin."
+   ],
+   [
+    "TEAM Grenadier Guards",
+    "Équipe : gardes grenadiers",
+    "Plus de vie pour les mousquetaires et les grenadiers de toute l’équipe."
+   ],
+   [
+    "Coldstream Guards",
+    "Coldstream Guards",
+    "Mousquetaires et grenadiers gagnent 15 % de vie et de dégâts."
+   ],
+   [
+    "Rangers",
+    "Rangers",
+    "Change la fin de la ligne des archers à arc long en rangers."
+   ],
+   [
+    "Rule, Britannia",
+    "Rule, Britannia",
+    "Un cuirassé de bataille arrive au port."
+   ]
+  ]
+ },
+ "francais": {
+  "src": "french",
+  "en": "French",
+  "nom": "Français",
+  "de": "des Français",
+  "focus": "Cavalerie et alliés natifs",
+  "vue": [
+   2.5,
+   47.0,
+   7.0
+  ],
+  "cap": [
+   "Versailles",
+   2.12,
+   48.8
+  ],
+  "per": [
+   1534,
+   1815
+  ],
+  "periode": "De Jacques Cartier à Waterloo, 1534 à 1815",
+  "phrase": "Des colons qui savent se battre, la cavalerie la plus lourde d’Europe et de bons alliés natifs : une civ solide partout.",
+  "bonus": [
+   "Le [Coureur des bois|coureur-des-bois] remplace le colon : il récolte plus vite, encaisse, et tu en as moins",
+   "Tu commences avec un éclaireur natif",
+   "La garde royale couvre le tirailleur et le cuirassier"
+  ],
+  "forces": [
+   "Le [Cuirassier|cuirassier] frappe plusieurs ennemis à la fois : il traverse une armée de tireurs.",
+   "Le [Coureur des bois|coureur-des-bois] résiste aux raids mieux que n’importe quel colon.",
+   "Un arsenal complet : [Tirailleurs|skirmisher], [Dragons|dragoon], [Mousquetaires|musketeer], canons."
+  ],
+  "faibles": [
+   "Économie limitée à 80 coureurs des bois, et chacun coûte 120 de nourriture.",
+   "Le début est moyen : rien ne rapporte tout seul.",
+   "Les cuirassiers coûtent trois points de population et beaucoup d’or."
+  ],
+  "plan": [
+   "[Arbalétriers|crossbowman] et [Piquiers|pikeman] ou [Hussards|hussar] pour tenir, comptoirs si la carte a des natifs.",
+   "Le cœur de la civ : [Tirailleurs|skirmisher] devant, [Cuirassiers|cuirassier] qui chargent, deux [Fauconneaux|falconet].",
+   "Gendarmes et Voltigeurs, artillerie améliorée par le système Gribeauval."
+  ],
+  "uniq": [
+   "coureur-des-bois",
+   "cuirassier"
+  ],
+  "cartes": [
+   [
+    "Northwest Passage",
+    "Passage du Nord-Ouest",
+    "Coureurs des bois plus rapides, et bien meilleurs contre les gardiens de trésor."
+   ],
+   [
+    "Ancien Régime",
+    "Ancien Régime",
+    "Donne accès à une ambassade et aux troupes de la maison de Bourbon."
+   ],
+   [
+    "Royal Fencing School",
+    "École royale d’escrime",
+    "Infanterie formée 40 % plus vite, et trois mousquetaires royaux."
+   ],
+   [
+    "TEAM House of Bonaparte",
+    "Équipe : maison Bonaparte",
+    "Tirailleurs dès l’âge du commerce, pour toute l’équipe."
+   ],
+   [
+    "Wilderness Warfare",
+    "Guerre des bois",
+    "Plus de vie pour les coureurs des bois et les guerriers natifs."
+   ],
+   [
+    "Gribeauval System",
+    "Système Gribeauval",
+    "L’artillerie de campagne gagne 20 à 25 % de dégâts."
+   ],
+   [
+    "Vauban Fortress",
+    "Forteresse Vauban",
+    "Un fort de plus, avec son chariot."
+   ]
+  ]
+ },
+ "neerlandais": {
+  "src": "dutch",
+  "en": "Dutch",
+  "nom": "Néerlandais",
+  "de": "des Néerlandais",
+  "focus": "Banques et tirailleurs",
+  "vue": [
+   5.0,
+   52.0,
+   4.0
+  ],
+  "cap": [
+   "Amsterdam",
+   4.9,
+   52.37
+  ],
+  "per": [
+   1568,
+   1713
+  ],
+  "periode": "De la révolte à la paix d’Utrecht, 1568 à 1713",
+  "phrase": "Tes banques fabriquent de l’or sans ouvrier : peu de colons, mais une armée chère que tu peux toujours payer.",
+  "bonus": [
+   "La [Banque|bank] produit de l’or toute seule",
+   "Les colons, des marchands, se paient en or, récoltent l’or plus vite et sont limités en nombre",
+   "Tu commences avec un [Émissaire|envoy]",
+   "La garde royale couvre le hallebardier et le ruyter"
+  ],
+  "forces": [
+   "Une économie que les raids touchent peu : la moitié vient des banques.",
+   "Le [Ruyter|ruyter] ne prend qu’un point de population : on en aligne énormément.",
+   "[Tirailleurs|skirmisher] et [Ruyters|ruyter] couvrent presque tous les cas."
+  ],
+  "faibles": [
+   "Pas de grosse cavalerie de mêlée, seulement le [Hussard|hussar].",
+   "Fragile pendant qu’elle construit ses banques.",
+   "Tout coûte de l’or : si une banque tombe, ça se sent."
+  ],
+  "plan": [
+   "Première [Banque|bank] tôt, puis deux ou trois. [Piquiers|pikeman] ou [Mousquetaires|musketeer] au forum pour tenir.",
+   "[Tirailleurs|skirmisher] devant, [Ruyters|ruyter] derrière, [Fauconneaux|falconet] dès que possible.",
+   "Toutes les banques, Stadswacht et Carabiniers, puis canons lourds."
+  ],
+  "uniq": [
+   "bank",
+   "envoy",
+   "ruyter",
+   "fluyt"
+  ],
+  "cartes": [
+   [
+    "Bank of Amsterdam",
+    "Banque d’Amsterdam",
+    "Une banque de plus, et cinq colons en plus dans ta limite."
+   ],
+   [
+    "Bank of Rotterdam",
+    "Banque de Rotterdam",
+    "Même effet : une banque et cinq colons de plus."
+   ],
+   [
+    "Dutch East India Company",
+    "Compagnie des Indes orientales",
+    "Banques bien plus solides et moins chères."
+   ],
+   [
+    "Schutterij",
+    "Schutterij",
+    "La milice bourgeoise : tes colons ont plus de vie et tirent mieux."
+   ],
+   [
+    "Infantry Combat",
+    "Combat d’infanterie",
+    "Hallebardiers, piquiers et tirailleurs gagnent en vie et en dégâts."
+   ],
+   [
+    "Tulip Speculation",
+    "Spéculation sur les tulipes",
+    "Les banques produisent 25 % plus vite."
+   ],
+   [
+    "TEAM Coehorn Mortars",
+    "Équipe : mortiers Coehorn",
+    "Les mortiers de toute l’équipe font 20 % de dégâts en plus."
+   ]
+  ]
+ },
+ "allemands": {
+  "src": "germans",
+  "en": "Germans",
+  "nom": "Allemands",
+  "de": "des Allemands",
+  "focus": "Cavalerie et mercenaires",
+  "vue": [
+   11.0,
+   50.5,
+   6.0
+  ],
+  "cap": [
+   "Francfort",
+   8.68,
+   50.11
+  ],
+  "per": [
+   1493,
+   1871
+  ],
+  "periode": "Du Saint-Empire à l’Empire allemand, 1493 à 1871",
+  "phrase": "Chaque envoi de la métropole amène des uhlans en plus : tu as toujours de la cavalerie pour raider ou te défendre.",
+  "bonus": [
+   "Presque chaque envoi amène des [Uhlans|uhlan] gratuits, de plus en plus nombreux",
+   "Tu commences avec trois [Chariots de colons|settler-wagon], qui valent deux colons chacun",
+   "La garde royale couvre le tirailleur et le uhlan"
+  ],
+  "forces": [
+   "Raids permanents grâce aux [Uhlans|uhlan] offerts.",
+   "Le [Doppelsöldner|doppelsoldner] détruit ce qu’il touche, bâtiments compris.",
+   "Le [Chariot de guerre|war-wagon] règle le problème de la cavalerie ennemie."
+  ],
+  "faibles": [
+   "Pas de [Mousquetaire|musketeer].",
+   "Les uhlans frappent fort mais meurent vite : bien les jouer demande de l’attention.",
+   "Début lent : envoyer des cartes demande de l’expérience, et les chariots coûtent cher à remplacer."
+  ],
+  "plan": [
+   "[Landwehrs|landwehr] et [Piquiers|pikeman] pour tenir, uhlans offerts pour harceler les colons ennemis.",
+   "[Tirailleurs|skirmisher] et [Chariots de guerre|war-wagon], avec quelques [Doppelsöldners|doppelsoldner] contre l’infanterie.",
+   "Uhlans prussiens, fusils à aiguille et mercenaires : la métropole en est pleine."
+  ],
+  "uniq": [
+   "settler-wagon",
+   "uhlan",
+   "doppelsoldner",
+   "war-wagon",
+   "landwehr"
+  ],
+  "cartes": [
+   [
+    "TEAM Settler Wagons",
+    "Équipe : chariots de colons",
+    "Deux chariots de colons, soit quatre colons d’un coup."
+   ],
+   [
+    "Palatine Settlements",
+    "Colonies palatines",
+    "Les maisons logent bien plus de monde."
+   ],
+   [
+    "Germantown Farmers",
+    "Fermiers de Germantown",
+    "Les moulins peuvent former des chariots de colons."
+   ],
+   [
+    "Nuremberg Gunsmiths",
+    "Armuriers de Nuremberg",
+    "Un arsenal dès l’âge du commerce."
+   ],
+   [
+    "Solingen Steel",
+    "Acier de Solingen",
+    "Doppelsöldners plus lents, mais avec 50 % de vie et de dégâts en plus."
+   ],
+   [
+    "Lipizzaner Cavalry",
+    "Cavalerie lipizzane",
+    "Uhlans : 20 % de vie et de dégâts en plus."
+   ],
+   [
+    "Mercenary Camps",
+    "Camps de mercenaires",
+    "Davantage de tavernes pour louer des mercenaires."
+   ]
+  ]
+ },
+ "espagnols": {
+  "src": "spanish",
+  "en": "Spanish",
+  "nom": "Espagnols",
+  "de": "des Espagnols",
+  "focus": "Envois rapides",
+  "vue": [
+   -4.0,
+   40.0,
+   6.0
+  ],
+  "cap": [
+   "Madrid",
+   -3.7,
+   40.42
+  ],
+  "per": [
+   1492,
+   1714
+  ],
+  "periode": "De Grenade à Utrecht, 1492 à 1714",
+  "phrase": "La métropole t’envoie des renforts plus vite que les autres : tu frappes fort, juste au bon moment.",
+  "bonus": [
+   "Les envois de la métropole demandent moins d’expérience",
+   "Tu commences avec un [Chien de guerre|war-dog]",
+   "La garde royale couvre le piquier, le rodelero et le lancier"
+  ],
+  "forces": [
+   "La meilleure civ pour une attaque chronométrée à l’âge des forteresses.",
+   "Le [Lancier|lancer] balaie l’infanterie.",
+   "Le [Missionnaire|missionary] renforce l’armée qu’il accompagne."
+  ],
+  "faibles": [
+   "Économie banale : si l’attaque échoue, tu es derrière.",
+   "Les [Rodeleros|rodelero] souffrent face aux tireurs.",
+   "Beaucoup de cartes tentantes : sans plan, tu disperses tes envois."
+  ],
+  "plan": [
+   "Peu d’unités, un avant-poste, et vite l’âge suivant ; ou [Piquiers|pikeman] et [Arbalétriers|crossbowman] si on t’attaque.",
+   "Enchaîne les envois : [Fauconneaux|falconet], [Rodeleros|rodelero], [Lanciers|lancer], avec des [Tirailleurs|skirmisher] derrière.",
+   "Tercios, Espadachins et lanciers de la garde, ou une révolution bien préparée."
+  ],
+  "uniq": [
+   "war-dog",
+   "rodelero",
+   "missionary",
+   "lancer"
+  ],
+  "cartes": [
+   [
+    "Spanish Gold",
+    "Or espagnol",
+    "Chaque envoi suivant amène aussi de l’or."
+   ],
+   [
+    "Unction",
+    "Onction",
+    "Les missionnaires donnent un bonus de dégâts aux unités proches."
+   ],
+   [
+    "TEAM Hidalgos",
+    "Équipe : hidalgos",
+    "Piquiers et arbalétriers formés 40 % plus vite."
+   ],
+   [
+    "Archaic Infantry Combat",
+    "Combat d’infanterie ancienne",
+    "Plus de vie et de dégâts pour la mêlée et les archers."
+   ],
+   [
+    "Caballeros",
+    "Caballeros",
+    "Les lanciers font encore plus mal à l’infanterie."
+   ],
+   [
+    "Viceroyalty of New Spain",
+    "Vice-royauté de Nouvelle-Espagne",
+    "Deux haciendas, qui peuvent former des colons."
+   ],
+   [
+    "Armada",
+    "Armada",
+    "Navires de guerre plus solides, avec plus de vue."
+   ]
+  ]
+ },
+ "portugais": {
+  "src": "portuguese",
+  "en": "Portuguese",
+  "nom": "Portugais",
+  "de": "des Portugais",
+  "focus": "Forums et dragons",
+  "vue": [
+   -8.0,
+   39.5,
+   5.0
+  ],
+  "cap": [
+   "Lisbonne",
+   -9.14,
+   38.72
+  ],
+  "per": [
+   1415,
+   1822
+  ],
+  "periode": "De Ceuta à l’indépendance du Brésil, 1415 à 1822",
+  "phrase": "Un forum gratuit à chaque âge : ton économie rattrape tout le monde en milieu de partie, si tu arrives jusque-là.",
+  "bonus": [
+   "Un [Forum|town-center] gratuit à chaque changement d’âge, livré en chariot",
+   "Tu commences avec sept colons au lieu de six",
+   "Longue-vue de l’explorateur : tu vois une partie de la carte à distance",
+   "La garde royale couvre l’arbalétrier, le piquier, le mousquetaire et le dragon"
+  ],
+  "forces": [
+   "Deux ou trois forums qui forment des colons : une économie énorme.",
+   "Les meilleurs [Dragons|dragoon] du jeu, avec les bonnes cartes.",
+   "Le [Caçador|cassador] et l’[Orgue|organ-gun] font fondre l’infanterie."
+  ],
+  "faibles": [
+   "Très peu de choses avant que les forums tournent : le début est dangereux.",
+   "Pas de cavalerie de mêlée au-delà du [Hussard|hussar].",
+   "Plusieurs forums, c’est aussi plusieurs endroits à défendre."
+  ],
+  "plan": [
+   "Deux forums, mousquetaires ou [Ordenanças|ordinance-rifleman] à l’abri, et tu tiens.",
+   "[Caçadors|cassador] et [Dragons|dragoon], avec deux [Orgues|organ-gun] : la composition de base.",
+   "Dragons Legionarios, artillerie, et une économie à trois forums ou plus."
+  ],
+  "uniq": [
+   "cassador",
+   "organ-gun",
+   "ordinance-rifleman"
+  ],
+  "cartes": [
+   [
+    "TEAM House of Aviz",
+    "Équipe : maison d’Aviz",
+    "Dragons et cavalerie à distance dès l’âge du commerce, pour toute l’équipe."
+   ],
+   [
+    "Donatarios",
+    "Donatarios",
+    "Deux forums de plus dans ta limite."
+   ],
+   [
+    "Dragoon Combat",
+    "Combat de dragons",
+    "Dragons : 20 % de vie et de dégâts en plus."
+   ],
+   [
+    "Gunpowder Infantry Combat",
+    "Combat d’infanterie à poudre",
+    "Mousquetaires et caçadors gagnent en vie et en dégâts."
+   ],
+   [
+    "Estremoz Field Guns",
+    "Canons d’Estremoz",
+    "Des fauconneaux, déjà améliorés."
+   ],
+   [
+    "Navigator",
+    "Navigateur",
+    "Explorateur plus solide, et longue-vue plus large."
+   ],
+   [
+    "Order of Aviz",
+    "Ordre d’Aviz",
+    "Les dragons tirent nettement plus loin."
+   ]
+  ]
+ },
+ "russes": {
+  "src": "russians",
+  "en": "Russians",
+  "nom": "Russes",
+  "de": "des Russes",
+  "focus": "Masse d’infanterie",
+  "vue": [
+   40.0,
+   56.0,
+   11.0
+  ],
+  "cap": [
+   "Moscou",
+   37.62,
+   55.75
+  ],
+  "per": [
+   1547,
+   1917
+  ],
+  "periode": "D’Ivan le Terrible à la révolution, 1547 à 1917",
+  "phrase": "Des soldats faibles mais formés par paquets et presque donnés : tu gagnes par le nombre.",
+  "bonus": [
+   "Colons et infanterie sont formés par groupes, moins cher et plus vite",
+   "L’infanterie est plus faible que la normale",
+   "La population maximale monte à 210",
+   "Le [Blockhaus|blockhouse] réunit caserne et tour"
+  ],
+  "forces": [
+   "Pression très tôt avec un [Blockhaus|blockhouse] avancé et des [Strelets|strelet].",
+   "Le [Cosaque|cossack] et l’[Opritchnik|oprichnik] : cavalerie rapide et économique, terrible en raid.",
+   "On remplace une armée perdue plus vite que l’ennemi."
+  ],
+  "faibles": [
+   "Chaque soldat pris seul est mauvais.",
+   "L’artillerie ennemie adore les paquets d’infanterie.",
+   "Les colons par groupes de trois demandent une grosse somme de nourriture d’un coup."
+  ],
+  "plan": [
+   "Blockhaus près de l’ennemi, [Strelets|strelet] et [Recrues|rekrut] en continu, [Cosaques|cossack] contre les tireurs.",
+   "Strelets en masse, [Opritchniks|oprichnik] dans ses colons, [Fauconneaux|falconet] pour appuyer.",
+   "Streltsy de la garde, Dvoriane, puis [Grande bombarde|great-bombard]."
+  ],
+  "uniq": [
+   "blockhouse",
+   "strelet",
+   "rekrut",
+   "poruchik",
+   "cossack",
+   "oprichnik"
+  ],
+  "cartes": [
+   [
+    "Strelet Combat",
+    "Combat de strelets",
+    "Strelets : 20 % de vie et de dégâts en plus. La carte clé de la civ."
+   ],
+   [
+    "TEAM House of Romanov",
+    "Équipe : maison Romanov",
+    "Casernes et blockhaus bien plus solides."
+   ],
+   [
+    "Boyars",
+    "Boyards",
+    "Cosaques et archers à cheval gagnent en vie et en dégâts."
+   ],
+   [
+    "Blockhouse Cannon",
+    "Canons de blockhaus",
+    "Le blockhaus peut former des fauconneaux et des mortiers."
+   ],
+   [
+    "Ransack",
+    "Mise à sac",
+    "L’infanterie fait 50 % de dégâts en plus aux bâtiments."
+   ],
+   [
+    "Strelet Horde",
+    "Horde de strelets",
+    "Les blockhaus produisent des strelets tout seuls."
+   ],
+   [
+    "Tsar Cannon",
+    "Canon du Tsar",
+    "Une grande bombarde, et une artillerie moins chère à améliorer."
+   ]
+  ]
+ },
+ "ottomans": {
+  "src": "ottomans",
+  "en": "Ottomans",
+  "nom": "Ottomans",
+  "de": "des Ottomans",
+  "focus": "Janissaires et artillerie",
+  "vue": [
+   30.0,
+   39.5,
+   7.0
+  ],
+  "cap": [
+   "Istanbul",
+   28.98,
+   41.01
+  ],
+  "per": [
+   1453,
+   1922
+  ],
+  "periode": "De la prise de Constantinople à la fin du sultanat, 1453 à 1922",
+  "phrase": "Tes colons arrivent tout seuls et gratuitement : toute ta nourriture part dans l’armée, très tôt.",
+  "bonus": [
+   "Le forum ne forme pas de colons : des yuruks gratuits arrivent avec le temps",
+   "L’artillerie voit plus loin",
+   "La garde royale couvre le deli et l’humbaraci"
+  ],
+  "forces": [
+   "La pression la plus simple du jeu : [Janissaires|janissary] solides dès l’âge du commerce.",
+   "Le [Tireur d’abus|abus-gunner] tue l’infanterie en deux tirs.",
+   "Une artillerie très variée, jusqu’à la [Grande bombarde|great-bombard]."
+  ],
+  "faibles": [
+   "Le rythme des colons ne dépend pas de toi : perdus dans un raid, ils manquent longtemps.",
+   "Pas de tirailleur classique ni de cavalerie lourde.",
+   "Les janissaires tirent moins bien que des mousquetaires."
+  ],
+  "plan": [
+   "[Janissaires|janissary] et [Tireurs d’abus|abus-gunner], avec quelques [Delis|deli] : attaque tôt.",
+   "[Fauconneaux|falconet] et abus derrière les janissaires, [Archers à cheval|cavalry-archer] contre la cavalerie.",
+   "[Grandes bombardes|great-bombard] et [Fusiliers du Nizam|nizam-fusilier], protégés de près."
+  ],
+  "uniq": [
+   "janissary",
+   "azap",
+   "abus-gunner",
+   "deli",
+   "humbaraci",
+   "great-bombard",
+   "nizam-fusilier"
+  ],
+  "cartes": [
+   [
+    "Silk Road",
+    "Route de la soie",
+    "Les caisses et les comptoirs rapportent 25 % de plus."
+   ],
+   [
+    "TEAM House of Osman",
+    "Équipe : maison d’Osman",
+    "Comptoirs 40 % moins chers en bois."
+   ],
+   [
+    "Mosque Construction",
+    "Construction de mosquées",
+    "Les technologies de l’église coûtent bien moins cher."
+   ],
+   [
+    "Enderun School",
+    "École de l’Enderun",
+    "Janissaires et azaps : 20 % de vie et de dégâts en plus."
+   ],
+   [
+    "Topçular",
+    "Topçular",
+    "Toute l’artillerie, abus compris, gagne 15 % de vie et de dégâts."
+   ],
+   [
+    "Acemi Oglan School",
+    "École des Acemi Oğlan",
+    "Janissaires 20 % moins chers."
+   ],
+   [
+    "TEAM Timariots",
+    "Équipe : timariotes",
+    "Quatre sipahis, une cavalerie lourde que tu ne peux pas former autrement."
+   ]
+  ]
+ },
+ "suedois": {
+  "src": "swedes",
+  "en": "Swedes",
+  "nom": "Suédois",
+  "de": "des Suédois",
+  "focus": "Mercenaires et torps",
+  "vue": [
+   16.0,
+   61.0,
+   6.5
+  ],
+  "cap": [
+   "Stockholm",
+   18.07,
+   59.33
+  ],
+  "per": [
+   1611,
+   1721
+  ],
+  "periode": "De Gustave Adolphe à la paix de Nystad, 1611 à 1721",
+  "phrase": "Tes maisons récoltent toutes seules et ta taverne loue les meilleurs mercenaires : une petite armée, très chère et très forte.",
+  "bonus": [
+   "Le [Torp|torp] remplace la maison et récolte ce qui se trouve autour",
+   "Chasseurs et cavaliers noirs toujours disponibles à la taverne",
+   "Les envois de mercenaires sont moins chers et plus rapides",
+   "Des améliorations d’arsenal en plus"
+  ],
+  "forces": [
+   "Économie de départ excellente si tes [Torps|torp] sont bien placés.",
+   "Le [Caroléen|carolean] tire puis charge : très fort au contact.",
+   "Le [Canon de cuir|leather-cannon] arrive dès l’âge du commerce."
+  ],
+  "faibles": [
+   "Des torps mal placés ne rapportent rien, et l’ennemi les brûle facilement.",
+   "Pas de tirailleur ni de mousquetaire classiques : on dépend des mercenaires.",
+   "Les mercenaires coûtent surtout de l’or."
+  ],
+  "plan": [
+   "Torps sur le bois, le gibier ou la mine, [Caroléens|carolean] et un ou deux [Canons de cuir|leather-cannon].",
+   "[Hakkapélites|hakkapelit], caroléens et mercenaires de la taverne.",
+   "Dalkarls, Drabants, artillerie : tout ce qui dure, pendant que les torps paient."
+  ],
+  "uniq": [
+   "torp",
+   "carolean",
+   "leather-cannon",
+   "hakkapelit"
+  ],
+  "cartes": [
+   [
+    "TEAM New Sweden",
+    "Équipe : Nouvelle-Suède",
+    "Un torp gratuit tout de suite."
+   ],
+   [
+    "Blackberries",
+    "Mûres sauvages",
+    "Des buissons de baies poussent près des torps et des maisons."
+   ],
+   [
+    "Great Northern Forests",
+    "Grandes forêts du Nord",
+    "Des arbres apparaissent près des torps, qui les coupent mieux."
+   ],
+   [
+    "Platoon Fire",
+    "Feu de peloton",
+    "Les caroléens tirent plus fort."
+   ],
+   [
+    "March of the Hakkapelits",
+    "Marche des Hakkapélites",
+    "Trois hakkapélites, disponibles dès l’âge du commerce."
+   ],
+   [
+    "German Mercenary Contracts",
+    "Contrats allemands",
+    "Mercenaires : 20 % de vie et de dégâts en plus."
+   ],
+   [
+    "Svea Lifeguard",
+    "Garde de Svea",
+    "Les caroléens gagnent en vie et en armure."
+   ]
+  ]
+ },
+ "italiens": {
+  "src": "italians",
+  "en": "Italians",
+  "nom": "Italiens",
+  "de": "des Italiens",
+  "focus": "Technologie et finance",
+  "vue": [
+   12.5,
+   42.5,
+   6.0
+  ],
+  "cap": [
+   "Rome",
+   12.5,
+   41.9
+  ],
+  "per": [
+   1494,
+   1870
+  ],
+  "periode": "Des guerres d’Italie à l’unité, 1494 à 1870",
+  "phrase": "Chaque technologie recherchée t’offre un colon : plus tu améliores, plus ton économie grossit.",
+  "bonus": [
+   "Un colon gratuit avec chaque technologie recherchée",
+   "Les technologies des bâtiments économiques sont accessibles à tout âge",
+   "Tu commences avec un [Architecte|architect], mais seulement trois colons"
+  ],
+  "forces": [
+   "Économie très souple avec le [Mont-de-piété|lombard], qui change une ressource en deux autres.",
+   "L’[Architecte|architect] construit sans payer.",
+   "Le [Pavoisier|pavisier] à l’arrêt résiste très bien au tir."
+  ],
+  "faibles": [
+   "Trois colons au départ : rater une technologie coûte cher.",
+   "Beaucoup de choses à gérer en même temps.",
+   "L’armée reste ordinaire avant l’âge industriel et le [Bersaglier|bersagliere]."
+  ],
+  "plan": [
+   "Technologies bon marché d’abord, un [Mont-de-piété|lombard], puis [Pavoisiers|pavisier] et [Mousquetaires|musketeer].",
+   "[Lanciers|lancer], [Dragons|dragoon] et fauconneaux, avec la garde du pape à la [Basilique|basilica].",
+   "[Bersagliers|bersagliere], bombardes papales et un flot de colons."
+  ],
+  "uniq": [
+   "architect",
+   "lombard",
+   "basilica",
+   "pavisier",
+   "bersagliere",
+   "fire-thrower",
+   "schiavone"
+  ],
+  "cartes": [
+   [
+    "TEAM Lombardy",
+    "Équipe : Lombardie",
+    "Un chariot de mont-de-piété."
+   ],
+   [
+    "Advanced Politicians",
+    "Politiciens avancés",
+    "Les choix de changement d’âge donnent plus."
+   ],
+   [
+    "Uffizi",
+    "Offices",
+    "Une basilique de plus, et les monts-de-piété produisent de l’expérience."
+   ],
+   [
+    "Venetian Arsenal",
+    "Arsenal de Venise",
+    "Arsenal dès l’âge du commerce, qui accélère aussi les ports."
+   ],
+   [
+    "Advanced Lombards",
+    "Monts-de-piété avancés",
+    "Tes placements rapportent deux fois plus vite."
+   ],
+   [
+    "Garibaldini",
+    "Garibaldiens",
+    "Mousquetaires et bersagliers font 15 % de dégâts en plus."
+   ],
+   [
+    "Papal Company",
+    "Compagnie papale",
+    "Dix-huit gardes et trois bombardes du pape."
+   ]
+  ]
+ },
+ "maltais": {
+  "src": "maltese",
+  "en": "Maltese",
+  "nom": "Maltais",
+  "de": "des Maltais",
+  "focus": "Défense et chevaliers",
+  "vue": [
+   14.5,
+   36.6,
+   3.0
+  ],
+  "cap": [
+   "La Valette",
+   14.51,
+   35.9
+  ],
+  "per": [
+   1530,
+   1798
+  ],
+  "periode": "De l’installation des Hospitaliers à Bonaparte, 1530 à 1798",
+  "phrase": "Une armée de chevaliers qui se soigne toute seule et devient plus solide à chaque envoi de la métropole.",
+  "bonus": [
+   "Chaque envoi donne un peu de vie en plus à toutes les unités",
+   "Les unités au repos se soignent",
+   "Le grand maître remplace l’explorateur",
+   "La garde royale couvre l’arbalétrier et la couleuvrine"
+  ],
+  "forces": [
+   "Défense exceptionnelle : [Canon fixe|fixed-gun], [Commanderies|commandery], [Dépôts|depot].",
+   "L’[Hospitalier|hospitaller] tient seul contre la cavalerie.",
+   "La [Commanderie|commandery] te donne des unités d’autres nations."
+  ],
+  "faibles": [
+   "Économie sans bonus fort : il faut défendre longtemps pour en profiter.",
+   "Peu mobile, avec une armée lente.",
+   "Le [Canon fixe|fixed-gun] ne bouge pas : un ennemi qui prend la carte l’ignore."
+  ],
+  "plan": [
+   "[Sentinelles|sentinel] et [Hospitaliers|hospitaller] près de tes bâtiments, un [Hôpital|hospital] pour améliorer l’infanterie.",
+   "Une langue de l’Ordre par la métropole, donc une [Commanderie|commandery], et [Lanceurs de feu|fire-thrower].",
+   "Fusées, canons fixes et chevaliers à plein : tu avances avec tes défenses."
+  ],
+  "uniq": [
+   "hospitaller",
+   "sentinel",
+   "fire-thrower",
+   "fixed-gun",
+   "commandery",
+   "depot",
+   "hospital"
+  ],
+  "cartes": [
+   [
+    "British Tongue",
+    "Langue britannique",
+    "Une commanderie et dix archers à arc long, que tu pourras ensuite former."
+   ],
+   [
+    "German Tongue",
+    "Langue allemande",
+    "Une commanderie et deux chariots de colons."
+   ],
+   [
+    "French Tongue",
+    "Langue française",
+    "Une commanderie et neuf gendarmes."
+   ],
+   [
+    "Fort Construction",
+    "Construction de forts",
+    "Un fort de plus, un âge plus tôt, que les sentinelles peuvent bâtir."
+   ],
+   [
+    "Wall Guns",
+    "Fusils de rempart",
+    "Les sentinelles gagnent portée et dégâts près des murs."
+   ],
+   [
+    "Dignitaries",
+    "Dignitaires",
+    "Les hospitaliers résistent mieux et reçoivent un pistolet."
+   ],
+   [
+    "Sicilian Supply",
+    "Blé de Sicile",
+    "Un flux de nourriture, et des moulins 25 % plus rapides."
+   ]
+  ]
+ },
+ "danois": {
+  "src": "danes",
+  "en": "Danes",
+  "nom": "Danois",
+  "de": "des Danois",
+  "focus": "Garde royale et douane",
+  "vue": [
+   11.0,
+   56.5,
+   5.0
+  ],
+  "cap": [
+   "Copenhague",
+   12.57,
+   55.68
+  ],
+  "per": [
+   1523,
+   1864
+  ],
+  "periode": "De la fin de Kalmar à la guerre des Duchés, 1523 à 1864",
+  "phrase": "Tu touches une part de chaque envoi, même ceux de l’ennemi, et toute ton armée a droit à la garde royale.",
+  "bonus": [
+   "Tu commences avec une [Douane|customs-house] qui garde tes caisses et taxe les envois des autres",
+   "Changer d’âge coûte moins cher",
+   "Toute l’armée de terre a une version garde royale",
+   "Pas de révolution possible"
+  ],
+  "forces": [
+   "Revenus réguliers sans exposer de colons.",
+   "Une fin de partie très forte : chaque unité devient garde royale.",
+   "L’[Espingol|espingol] et la [Canonnière|gunboat] : deux armes faites pour tenir une position."
+  ],
+  "faibles": [
+   "Sa force arrive tard : avant, l’armée est ordinaire.",
+   "Perdre la [Douane|customs-house] fait mal.",
+   "Civ récente (septembre 2026) : elle gagne peu pour l’instant."
+  ],
+  "plan": [
+   "[Mousquetaires|musketeer] et [Hussards|hussar], [Maisons du guet|watch-house] bien placées, douane protégée.",
+   "[Tirailleurs|skirmisher], [Dragons|dragoon] et [Espingols|espingol].",
+   "Garde royale partout : c’est le moment d’attaquer."
+  ],
+  "uniq": [
+   "customs-house",
+   "watch-house",
+   "round-church",
+   "espingol",
+   "gunboat"
+  ],
+  "cartes": [
+   [
+    "Helsingør Customs Chamber",
+    "Chambre douanière d’Elseneur",
+    "Douane deux fois plus solide et moins chère."
+   ],
+   [
+    "Confiscation",
+    "Confiscation",
+    "La taxe sur les envois monte d’un coup."
+   ],
+   [
+    "Great Belt Tolls",
+    "Péages du Grand Belt",
+    "La plus grosse taxe sur les envois."
+   ],
+   [
+    "Kalmar Castle",
+    "Château de Kalmar",
+    "Un fort de plus, qui rapporte de l’expérience en combat."
+   ],
+   [
+    "Royal Guards",
+    "Gardes royales",
+    "Les améliorations de garde royale changent de prix : moins chères, mais des troupes plus coûteuses."
+   ],
+   [
+    "Order of the Elephant",
+    "Ordre de l’Éléphant",
+    "Quatre éléphants de guerre, et une cavalerie qui progresse en tuant."
+   ],
+   [
+    "Royal Naval Academy",
+    "Académie royale navale",
+    "Navires moins chers et plus rapides à former."
+   ]
+  ]
+ },
+ "polonais": {
+  "src": "poles",
+  "en": "Poles",
+  "nom": "Polonais",
+  "de": "des Polonais",
+  "focus": "Cavalerie et bâtiments",
+  "vue": [
+   21.0,
+   52.0,
+   6.0
+  ],
+  "cap": [
+   "Varsovie",
+   21.01,
+   52.23
+  ],
+  "per": [
+   1569,
+   1795
+  ],
+  "periode": "De l’Union de Lublin au troisième partage, 1569 à 1795",
+  "phrase": "Des bâtiments vite posés, une économie au folwark et les hussards ailés : tout pour charger.",
+  "bonus": [
+   "Les bâtiments coûtent moins cher et montent plus vite, mais ils sont plus fragiles",
+   "Tu commences avec un [Hetman|hetman], héros à cheval, qui bâtit la [Diète|sejm]",
+   "La [Diète|sejm] produit des ressources selon ton nombre de colons",
+   "La garde royale couvre plusieurs unités : Pancerni, Kurpie, faucheurs"
+  ],
+  "forces": [
+   "Le [Hussard ailé|winged-hussar] détruit tout ce qui n’a pas de pique, dès l’âge du commerce.",
+   "Le [Piechur|piechur] fait le travail du tirailleur un âge en avance.",
+   "Une économie qui se construit très vite."
+  ],
+  "faibles": [
+   "Les bâtiments tombent vite : un siège précoce fait mal.",
+   "Pas de [Mousquetaire|musketeer], et peu d’artillerie propre.",
+   "Civ récente (septembre 2026), avec le plus faible taux de victoire du moment."
+  ],
+  "plan": [
+   "[Diète|sejm] et [Folwark|folwark] tôt, [Piechurs|piechur] devant, quelques [Hussards ailés|winged-hussar].",
+   "[Archers à cheval|cavalry-archer], hussards ailés, [Écuyers lituaniens|retainer] : armée presque toute montée.",
+   "Une bannière de la métropole et les gardes royales."
+  ],
+  "uniq": [
+   "hetman",
+   "winged-hussar",
+   "piechur",
+   "retainer",
+   "sejm",
+   "folwark"
+  ],
+  "cartes": [
+   [
+    "Grand Hetman",
+    "Grand hetman",
+    "Le hetman soigne la cavalerie et se renforce avec elle."
+   ],
+   [
+    "TEAM Husaria",
+    "Équipe : hussards ailés",
+    "Un hussard ailé pour chaque membre de l’équipe."
+   ],
+   [
+    "Koncerz",
+    "Koncerz",
+    "Deux hussards ailés, et 10 % de dégâts en plus pour tous."
+   ],
+   [
+    "Polish Cavalry Combat",
+    "Combat de cavalerie polonaise",
+    "Hussards ailés et écuyers gagnent en vie et en dégâts."
+   ],
+   [
+    "Szlachta",
+    "Szlachta",
+    "Hussards ailés 20 % moins chers."
+   ],
+   [
+    "Piechota Wybraniecka",
+    "Infanterie de sélection",
+    "Piechurs plus forts, à plus longue portée."
+   ],
+   [
+    "Democracy of Nobles",
+    "Démocratie des nobles",
+    "La Diète rapporte un montant fixe, même avec peu de colons."
+   ]
+  ]
+ },
+ "azteques": {
+  "src": "aztecs",
+  "en": "Aztecs",
+  "nom": "Aztèques",
+  "de": "des Aztèques",
+  "focus": "Infanterie",
+  "vue": [
+   -98.5,
+   19.0,
+   5.0
+  ],
+  "cap": [
+   "Mexico-Tenochtitlan",
+   -99.13,
+   19.43
+  ],
+  "per": [
+   1428,
+   1521
+  ],
+  "periode": "De la Triple Alliance à la chute de Tenochtitlan, 1428 à 1521",
+  "phrase": "Pas un seul cheval : une infanterie rapide et variée, soutenue par les danses des prêtres guerriers.",
+  "bonus": [
+   "Les [Prêtres guerriers|warrior-priest] dansent sur la [Place communautaire|community-plaza] mieux que les villageois",
+   "Aucune cavalerie : l’infanterie de choc la remplace",
+   "L’or vient des mines, comme en Europe"
+  ],
+  "forces": [
+   "Pression très tôt avec [Coureurs coyotes|coyote-runner] et [Lanciers pumas|puma-spearman].",
+   "Les nobles de l’âge des forteresses couvrent tout : [Jaguar|jaguar-prowl-knight], [Aigle|eagle-runner-knight], [Flèche|arrow-knight].",
+   "Les prêtres guerriers accélèrent l’économie et l’armée sans occuper de villageois."
+  ],
+  "faibles": [
+   "Pas de canon : contre l’artillerie, il faut compter sur les [Chevaliers-flèches|arrow-knight].",
+   "L’infanterie de choc subit ce qui contre la cavalerie.",
+   "Faible taux de victoire en ce moment."
+  ],
+  "plan": [
+   "Coureurs coyotes et [Frondeurs otontins|otontin-slinger], pour attaquer vite ses villageois.",
+   "[Hutte des nobles|nobles-hut] : jaguars contre l’infanterie, aigles contre la cavalerie, flèches contre les canons.",
+   "Temples de la métropole et [Chevaliers au crâne|skull-knight] par la grande danse."
+  ],
+  "uniq": [
+   "warrior-priest",
+   "coyote-runner",
+   "puma-spearman",
+   "otontin-slinger",
+   "jaguar-prowl-knight",
+   "eagle-runner-knight",
+   "arrow-knight",
+   "skull-knight"
+  ],
+  "cartes": [
+   [
+    "Calendar Ceremony",
+    "Cérémonie du calendrier",
+    "Un prêtre guerrier de plus, et une danse en plus."
+   ],
+   [
+    "War Hut Training",
+    "Entraînement des guerriers",
+    "Les troupes de la hutte de guerre sortent 35 % plus vite."
+   ],
+   [
+    "Coyote Tactics",
+    "Tactiques du coyote",
+    "Coureurs coyotes plus rapides et plus solides."
+   ],
+   [
+    "Temple of Xochipilli Support",
+    "Soutien du temple de Xochipilli",
+    "Huit lanciers pumas, plus rapides."
+   ],
+   [
+    "Temple of Tlaloc Support",
+    "Soutien du temple de Tlaloc",
+    "Cinq chevaliers-aigles, à plus longue portée."
+   ],
+   [
+    "Temple of Coatlicue Support",
+    "Soutien du temple de Coatlicue",
+    "Six chevaliers-flèches, plus forts."
+   ],
+   [
+    "Great Temple of Huitzilopochtli Support",
+    "Soutien du Templo Mayor",
+    "Onze chevaliers au crâne qui frappent en zone."
+   ]
+  ]
+ },
+ "haudenosaunee": {
+  "src": "haudenosaunee",
+  "en": "Haudenosaunee",
+  "nom": "Haudenosaunee",
+  "de": "des Haudenosaunee",
+  "focus": "Infanterie et siège",
+  "vue": [
+   -75.5,
+   43.0,
+   3.5
+  ],
+  "cap": [
+   "Onondaga",
+   -76.15,
+   42.95
+  ],
+  "per": [
+   1570,
+   1794
+  ],
+  "periode": "De la Ligue au traité de Canandaigua, 1570 à 1794",
+  "phrase": "Aussi appelés Iroquois. Du bois économisé, des canons, une infanterie solide : la nation d’Amérique la plus proche des Européens.",
+  "bonus": [
+   "Les travois construisent gratuitement",
+   "Les arbres durent plus longtemps",
+   "L’or vient du [Marché tribal|tribal-marketplace], pas des mines"
+  ],
+  "forces": [
+   "Un très bon début grâce aux bâtiments offerts par les travois.",
+   "[Mantelets|mantlet] et [Béliers|ram] : aucun bâtiment ne tient.",
+   "Le [Canon léger|light-cannon] : une vraie artillerie, rare chez les nations d’Amérique."
+  ],
+  "faibles": [
+   "Pas de grosse cavalerie lourde : le [Cavalier kanya|kanya-horseman] reste léger.",
+   "Le commerce des fourrures expose les villageois loin du forum.",
+   "Peu de bonus en toute fin de partie."
+  ],
+  "plan": [
+   "[Guerriers au tomahawk|tomahawk] et [Aennas|aenna], bonne pression avec un travois avancé.",
+   "[Rôdeurs des forêts|forest-prowler] et [Cavaliers au mousquet|musket-rider], avec des mantelets devant.",
+   "[Canons légers|light-cannon] et infanterie améliorée au maximum."
+  ],
+  "uniq": [
+   "tomahawk",
+   "aenna",
+   "kanya-horseman",
+   "forest-prowler",
+   "musket-rider",
+   "mantlet",
+   "ram",
+   "light-cannon",
+   "longhouse"
+  ],
+  "cartes": [
+   [
+    "TEAM Furrier",
+    "Équipe : fourreur",
+    "Chasse et baies plus rapides pour toute l’équipe."
+   ],
+   [
+    "Lynx Pelt Trade",
+    "Commerce des peaux de lynx",
+    "Le marché tribal rapporte 20 % de plus."
+   ],
+   [
+    "Medicine Wheels",
+    "Roues de médecine",
+    "Les guérisseurs dansent mieux sur la place communautaire."
+   ],
+   [
+    "High Chief",
+    "Grand chef",
+    "Chef de guerre : 50 % de vie et de dégâts en plus."
+   ],
+   [
+    "Forest Mother",
+    "Mère de la forêt",
+    "Neuf cerfs livrés près du forum."
+   ],
+   [
+    "TEAM Food Silos",
+    "Équipe : silos",
+    "Moulins et fermes 10 % plus rapides pour l’équipe."
+   ]
+  ]
+ },
+ "lakotas": {
+  "src": "lakota",
+  "en": "Lakota",
+  "nom": "Lakotas",
+  "de": "des Lakotas",
+  "focus": "Cavalerie et raids",
+  "vue": [
+   -101.0,
+   45.0,
+   6.0
+  ],
+  "cap": [
+   "Mato Paha",
+   -103.45,
+   44.48
+  ],
+  "per": [
+   1700,
+   1890
+  ],
+  "periode": "De l’arrivée dans les Plaines à Wounded Knee, 1700 à 1890",
+  "phrase": "Aussi appelés Sioux. La meilleure cavalerie légère du jeu : tu es partout, tout le temps, et l’ennemi ne respire plus.",
+  "bonus": [
+   "Le gibier dure plus longtemps",
+   "La limite de population est à 200 dès le début, sans maisons à construire",
+   "Pas de murs avant l’âge industriel",
+   "L’or vient du [Marché tribal|tribal-marketplace], pas des mines"
+  ],
+  "forces": [
+   "Aucun bois perdu en maisons : tout part dans l’armée.",
+   "[Cavaliers à la hache|axe-rider], [Cavaliers archers|bow-rider], [Cavaliers au fusil|rifle-rider] : une cavalerie pour chaque cas.",
+   "Raids permanents : personne ne va plus vite."
+  ],
+  "faibles": [
+   "Base très fragile : ni maisons ni murs pour bloquer.",
+   "Pas d’artillerie, donc du mal contre les forts et les canons bien gardés.",
+   "Demande beaucoup d’attention : une cavalerie immobile ne vaut rien."
+  ],
+  "plan": [
+   "Cavaliers à la hache et [Archers cetans|cetan-bowman], raids dès les premières minutes.",
+   "[Rôdeurs tashunkes|tashunke-prowler] dans ses villageois, [Fusiliers wakinas|wakina-rifleman] et cavaliers au fusil au front.",
+   "Améliorations de légende, [Soldats tokalas|tokala-soldier], et la place communautaire à plein."
+  ],
+  "uniq": [
+   "axe-rider",
+   "bow-rider",
+   "rifle-rider",
+   "tashunke-prowler",
+   "cetan-bowman",
+   "club-warrior",
+   "wakina-rifleman",
+   "tokala-soldier",
+   "teepee"
+  ],
+  "cartes": [
+   [
+    "Friendly Territory",
+    "Territoire ami",
+    "Les tipis triplent leur vie et renforcent davantage les troupes."
+   ],
+   [
+    "TEAM Buffalo Hunt",
+    "Équipe : chasse au bison",
+    "Six bisons livrés."
+   ],
+   [
+    "Great Hunter",
+    "Grand chasseur",
+    "Chasse 20 % plus rapide."
+   ],
+   [
+    "New Ways",
+    "Nouvelles voies",
+    "Donne accès aux améliorations de l’arsenal européen."
+   ],
+   [
+    "TEAM Mustangs",
+    "Équipe : mustangs",
+    "Cavalerie 10 % moins chère pour l’équipe."
+   ],
+   [
+    "Dakota Support",
+    "Soutien dakota",
+    "Dix rôdeurs tashunkes, plus solides."
+   ],
+   [
+    "Akichita",
+    "Akichita",
+    "Chef de guerre et cavalerie : 20 % de vie en plus."
+   ]
+  ]
+ },
+ "incas": {
+  "src": "inca",
+  "en": "Inca",
+  "nom": "Incas",
+  "de": "des Incas",
+  "focus": "Forteresses et infanterie",
+  "vue": [
+   -73.0,
+   -13.0,
+   8.0
+  ],
+  "cap": [
+   "Cuzco",
+   -71.97,
+   -13.53
+  ],
+  "per": [
+   1438,
+   1572
+  ],
+  "periode": "De Pachacutec à Vilcabamba, 1438 à 1572",
+  "phrase": "Des maisons qui nourrissent, des forteresses de pierre et une infanterie qui sort de partout.",
+  "bonus": [
+   "La [Maison kancha|kancha-house] produit de la nourriture",
+   "Un [Chasqui|chasqui] gratuit à chaque changement d’âge, qui pose des comptoirs solides, les tambos",
+   "L’armée peut s’abriter dans les [Kallankas|kallanka] et les [Forteresses|stronghold]",
+   "L’or vient des mines, comme en Europe"
+  ],
+  "forces": [
+   "Économie de nourriture automatique, difficile à raider.",
+   "Défense énorme avec les forteresses.",
+   "Le [Guerrier aux bolas|bolas-warrior] ralentit et tue la cavalerie."
+  ],
+  "faibles": [
+   "Ni cavalerie ni canons classiques.",
+   "La [Huaraca|huaraca] coûte beaucoup d’or pour peu de vie.",
+   "Si les maisons brûlent, la nourriture s’arrête."
+  ],
+  "plan": [
+   "[Lanciers emplumés|plumed-spearman] et [Archers de la jungle|jungle-bowman], avec des tambos sur la route commerciale.",
+   "[Kallanka|kallanka] : guerriers aux bolas, [Porteurs de masse|maceman], huaracas contre les canons.",
+   "Forteresse avancée, l’armée à l’intérieur, et tu grignotes la carte."
+  ],
+  "uniq": [
+   "chasqui",
+   "plumed-spearman",
+   "jungle-bowman",
+   "chimu-runner",
+   "bolas-warrior",
+   "maceman",
+   "huaraca",
+   "kancha-house",
+   "kallanka",
+   "stronghold"
+  ],
+  "cartes": [
+   [
+    "Chicha Brewing",
+    "Brassage de la chicha",
+    "Les maisons kancha produisent beaucoup plus."
+   ],
+   [
+    "TEAM Festive Llamas",
+    "Équipe : lamas de fête",
+    "Des lamas pour l’équipe."
+   ],
+   [
+    "Wamani",
+    "Wamani",
+    "Deux kallankas dès l’âge du commerce, avec leurs guerriers."
+   ],
+   [
+    "Cloud Warriors",
+    "Guerriers des nuages",
+    "Les archers de la jungle peuvent se camoufler."
+   ],
+   [
+    "Machu Picchu",
+    "Machu Picchu",
+    "Une forteresse de plus."
+   ],
+   [
+    "Chachapoya Support",
+    "Soutien chachapoya",
+    "Vingt-deux huaracas, à plus longue portée."
+   ],
+   [
+    "Road Building",
+    "Construction de routes",
+    "Toute l’armée marche 10 % plus vite."
+   ]
+  ]
+ },
+ "chinois": {
+  "src": "chinese",
+  "en": "Chinese",
+  "nom": "Chinois",
+  "de": "des Chinois",
+  "focus": "Armées à bannière",
+  "vue": [
+   112.0,
+   36.0,
+   11.0
+  ],
+  "cap": [
+   "Pékin",
+   116.4,
+   39.9
+  ],
+  "per": [
+   1644,
+   1912
+  ],
+  "periode": "La dynastie Qing, 1644 à 1912",
+  "phrase": "Tu ne formes pas des soldats mais des petites armées toutes faites, et tu montes à 220 de population.",
+  "bonus": [
+   "La population maximale est de 220",
+   "L’[Académie militaire|war-academy] forme des groupes complets, les armées à bannière",
+   "Le [Village|village] loge 20 habitants et abrite le bétail",
+   "Changer d’âge se fait avec une merveille"
+  ],
+  "forces": [
+   "Une armée mixte sort d’un seul clic, au bon prix.",
+   "Le [Lance-flammes|flamethrower] brûle l’infanterie dès l’âge du commerce.",
+   "Une fin de partie immense, avec plus de population que tout le monde."
+  ],
+  "faibles": [
+   "On ne choisit pas une unité seule : il faut composer avec les groupes.",
+   "Le début est lent, avec des villages chers.",
+   "Les [Keshiks|keshik] et les tireurs meurent vite pris un par un."
+  ],
+  "plan": [
+   "[Vieille armée Han|old-han-army] pour défendre sans or, ou [Armée standard|standard-army] pour attaquer.",
+   "[Armée territoriale|territorial-army] et [Armée interdite|forbidden-army], avec des [Mortiers à main|hand-mortar].",
+   "[Corbeaux volants|flying-crow], armées impériales et une carte pleine de tes villages."
+  ],
+  "uniq": [
+   "shaolin-master",
+   "flamethrower",
+   "hand-mortar",
+   "flying-crow",
+   "old-han-army",
+   "standard-army",
+   "territorial-army",
+   "forbidden-army",
+   "imperial-army",
+   "village",
+   "war-academy"
+  ],
+  "cartes": [
+   [
+    "Northern Refugees",
+    "Réfugiés du Nord",
+    "Des villageois arrivent aux villages et au forum."
+   ],
+   [
+    "Banner School",
+    "École des bannières",
+    "Armées à bannière formées 30 % plus vite."
+   ],
+   [
+    "Old Dynasty Reforms",
+    "Réformes de l’ancienne dynastie",
+    "Chu Ko Nu et piquiers qiang : 50 % de vie et de dégâts en plus."
+   ],
+   [
+    "Western Reforms",
+    "Réformes à l’occidentale",
+    "Toute l’armée gagne 8 % de vie et de dégâts."
+   ],
+   [
+    "Confucius' Gift",
+    "Cadeau de Confucius",
+    "La plupart des technologies se recherchent presque instantanément."
+   ],
+   [
+    "Territorial Army Combat",
+    "Combat de l’armée territoriale",
+    "Arquebusiers et épéistes au changdao : 15 % de vie et de dégâts."
+   ],
+   [
+    "Great Migration",
+    "Grande migration",
+    "Une nouvelle vague de villageois dans les villages."
+   ]
+  ]
+ },
+ "indiens": {
+  "src": "indians",
+  "en": "Indians",
+  "nom": "Indiens",
+  "de": "des Indiens",
+  "focus": "Infanterie et éléphants",
+  "vue": [
+   78.5,
+   22.5,
+   11.0
+  ],
+  "cap": [
+   "Agra",
+   78.02,
+   27.18
+  ],
+  "per": [
+   1526,
+   1857
+  ],
+  "periode": "De Panipat à la révolte des cipayes, 1526 à 1857",
+  "phrase": "Presque chaque envoi amène aussi un villageois : ton économie grandit pendant que ton armée arrive.",
+  "bonus": [
+   "Presque chaque envoi de la métropole amène un villageois",
+   "Les [Villageois hindous|hindu-villager] coûtent du bois, pas de la nourriture",
+   "Pas de viande de bétail : les vaches sacrées donnent de l’expérience",
+   "Changer d’âge se fait avec une merveille"
+  ],
+  "forces": [
+   "Le [Cipaye|sepoy] est l’un des meilleurs fantassins à tout faire de l’âge du commerce.",
+   "[Zamburaks|zamburak], [Gurkhas|gurkha] et éléphants : une réponse à tout.",
+   "Les mansabdars renforcent leurs semblables autour d’eux."
+  ],
+  "faibles": [
+   "Il faut énormément de bois, pour les villageois comme pour les bâtiments.",
+   "Les éléphants prennent beaucoup de population et craignent les tireurs d’élite.",
+   "Deux ressources partent en même temps : tu dois toujours réajuster tes villageois."
+  ],
+  "plan": [
+   "Cipayes en masse, avec des [Sowars|sowar] ou des zamburaks. Le [Fort d’Agra|agra-fort] sert de base avancée.",
+   "[Gurkhas|gurkha] derrière les cipayes, [Lanciers mahouts|mahout-lancer] pour percer.",
+   "[Éléphants de siège|siege-elephant] et [Howdahs|howdah], avec tout l’arsenal."
+  ],
+  "uniq": [
+   "brahmin",
+   "sepoy",
+   "rajput",
+   "gurkha",
+   "sowar",
+   "zamburak",
+   "urumi-swordsman",
+   "mahout-lancer",
+   "howdah",
+   "siege-elephant",
+   "sacred-field"
+  ],
+  "cartes": [
+   [
+    "Foreign Logging",
+    "Bois étranger",
+    "Un flux de bois permanent, et un villageois. Presque obligatoire."
+   ],
+   [
+    "Goraksha",
+    "Goraksha",
+    "Les vaches sacrées donnent 80 % d’expérience en plus."
+   ],
+   [
+    "The Raj",
+    "Le Raj",
+    "Les villageois coûtent de la nourriture au lieu du bois."
+   ],
+   [
+    "Royal Green Jackets",
+    "Royal Green Jackets",
+    "Les gurkhas arrivent plus tôt et tuent mieux l’infanterie lourde."
+   ],
+   [
+    "British East India Company",
+    "Compagnie britannique des Indes",
+    "Cipayes, gurkhas et sowars gagnent en vie et en dégâts."
+   ],
+   [
+    "Elephant Combat",
+    "Combat d’éléphants",
+    "Éléphants : 20 % de vie et de dégâts en plus."
+   ],
+   [
+    "TEAM Shivaji's Tactics",
+    "Équipe : tactiques de Shivaji",
+    "Toute l’équipe gagne 5 % de vie et de dégâts."
+   ]
+  ]
+ },
+ "japonais": {
+  "src": "japanese",
+  "en": "Japanese",
+  "nom": "Japonais",
+  "de": "des Japonais",
+  "focus": "Sanctuaires et élite",
+  "vue": [
+   137.5,
+   36.5,
+   6.5
+  ],
+  "cap": [
+   "Edo",
+   139.75,
+   35.68
+  ],
+  "per": [
+   1573,
+   1868
+  ],
+  "periode": "De Nobunaga à Meiji, 1573 à 1868",
+  "phrase": "Le gibier que tu ne manges pas rapporte sans fin autour de tes sanctuaires, et ton armée est d’élite.",
+  "bonus": [
+   "Les villageois ne chassent pas : le [Sanctuaire|shrine] attire le gibier et produit la ressource choisie",
+   "Le sanctuaire sert aussi de maison",
+   "Le [Verger de cerisiers|cherry-orchard] fournit la nourriture du début",
+   "Changer d’âge se fait avec une merveille"
+  ],
+  "forces": [
+   "Une économie automatique qui ne s’arrête jamais.",
+   "[Ashigarus|ashigaru-musketeer], [Yumis|yumi-archer], [Samouraïs|samurai] : chaque unité est meilleure que son équivalent.",
+   "Le [Dojo|dojo] forme des troupes gratuitement."
+  ],
+  "faibles": [
+   "Les sanctuaires sont dispersés sur la carte, donc faciles à raider.",
+   "Chaque unité coûte cher : on ne perd pas ses troupes pour rien.",
+   "Le [Mortier morutaru|morutaru] et la [Flèche enflammée|flaming-arrow] sont vulnérables sans escorte."
+  ],
+  "plan": [
+   "Sanctuaires sur les troupeaux, puis ashigarus et yumis. Le [Pavillon d’or|golden-pavilion] améliore l’armée.",
+   "[Cavaliers au naginata|naginata-rider], [Archers yabusames|yabusame-archer], et un [Daimyo|daimyo-kiyomasa] au front.",
+   "Le [Shogunat|the-shogunate], les flèches enflammées et les améliorations exaltées."
+  ],
+  "uniq": [
+   "sohei-archer",
+   "ashigaru-musketeer",
+   "yumi-archer",
+   "samurai",
+   "naginata-rider",
+   "yabusame-archer",
+   "flaming-arrow",
+   "morutaru",
+   "daimyo-kiyomasa",
+   "shogun-tokugawa",
+   "shrine",
+   "dojo"
+  ],
+  "cartes": [
+   [
+    "Heavenly Kami",
+    "Kami célestes",
+    "Sanctuaires moins chers et 50 % plus productifs. La carte d’ouverture."
+   ],
+   [
+    "TEAM Ashikaga Castle",
+    "Équipe : château Ashikaga",
+    "Un château dès l’âge du commerce."
+   ],
+   [
+    "Way of the Bow",
+    "Voie de l’arc",
+    "Les archers yumis tirent plus loin."
+   ],
+   [
+    "Daimyo Kiyomasa",
+    "Daimyo Kiyomasa",
+    "Un général à cheval qui reçoit les envois sur le front."
+   ],
+   [
+    "Bakufu",
+    "Bakufu",
+    "L’armée se forme 20 % plus vite."
+   ],
+   [
+    "Shogun Tokugawa",
+    "Shogun Tokugawa",
+    "Le chef suprême, sans passer par le Shogunat."
+   ],
+   [
+    "Warring States",
+    "Royaumes combattants",
+    "Samouraïs et daimyos gagnent en vie et en dégâts."
+   ]
+  ]
+ },
+ "ethiopiens": {
+  "src": "ethiopians",
+  "en": "Ethiopians",
+  "nom": "Éthiopiens",
+  "de": "des Éthiopiens",
+  "focus": "Influence et tireurs",
+  "vue": [
+   39.0,
+   10.0,
+   6.0
+  ],
+  "cap": [
+   "Gondar",
+   37.47,
+   12.6
+  ],
+  "per": [
+   1632,
+   1896
+  ],
+  "periode": "De Gondar à Adoua, 1632 à 1896",
+  "phrase": "Tes monastères vident les mines sans se presser et rapportent de l’influence, la monnaie des alliances et des renforts.",
+  "bonus": [
+   "Un [Monastère de montagne|mountain-monastery] gratuit à chaque changement d’âge, posé sur une mine",
+   "L’influence remplace une partie de l’or : élites, mercenaires, technologies",
+   "Changer d’âge se fait avec une alliance, qui débloque ses unités",
+   "Le [Zébu|zebu-cattle] se vend au [Marché aux bestiaux|livestock-market]"
+  ],
+  "forces": [
+   "Bonne infanterie à distance : [Gascenya|gascenya] tôt, [Neftenya|neftenya] ensuite.",
+   "L’[Guerrier oromo|oromo-warrior] résiste aux tirs et charge.",
+   "Défense solide avec tours, levées et palais."
+  ],
+  "faibles": [
+   "Beaucoup de ressources à surveiller en même temps.",
+   "Un monastère perdu, c’est de l’or et de l’influence en moins.",
+   "L’artillerie passe par le palais, contre de l’influence."
+  ],
+  "plan": [
+   "[Gascenya|gascenya] et [Guerriers au shotel|shotel-warrior], monastères en route.",
+   "[Neftenya|neftenya] et [Guerriers oromos|oromo-warrior], canons du [Palais|palace].",
+   "[Mortier Sébastopol|sebastopol-mortar] et élites payées en influence."
+  ],
+  "uniq": [
+   "ras",
+   "abun",
+   "gascenya",
+   "shotel-warrior",
+   "javelin-rider",
+   "oromo-warrior",
+   "neftenya",
+   "sebastopol-mortar",
+   "mountain-monastery"
+  ],
+  "cartes": [
+   [
+    "Lalibela Rock Church",
+    "Églises de Lalibela",
+    "Un monastère et un abun de plus, avec un meilleur rendement."
+   ],
+   [
+    "Era of Princes",
+    "Ère des princes",
+    "Les combats réduisent le coût du prochain changement d’âge."
+   ],
+   [
+    "Fasilides' Castle",
+    "Château de Fasilidas",
+    "Un palais de plus, et 300 d’influence."
+   ],
+   [
+    "Fazogli Gold",
+    "Or de Fazogli",
+    "Récolte d’or 20 % plus rapide."
+   ],
+   [
+    "Coffee Berries",
+    "Baies de café",
+    "Une source de nourriture en plus."
+   ],
+   [
+    "Chewa Elites",
+    "Élites chewa",
+    "Gascenya et neftenya : 15 % de vie et de dégâts en plus."
+   ],
+   [
+    "Gondarine Architecture",
+    "Architecture de Gondar",
+    "Tous les bâtiments sont plus solides."
+   ]
+  ]
+ },
+ "haoussas": {
+  "src": "hausa",
+  "en": "Hausa",
+  "nom": "Haoussas",
+  "de": "des Haoussas",
+  "focus": "Influence et cavalerie",
+  "vue": [
+   8.0,
+   12.0,
+   6.0
+  ],
+  "cap": [
+   "Sokoto",
+   5.24,
+   13.06
+  ],
+  "per": [
+   1500,
+   1903
+  ],
+  "periode": "Des cités haoussas à la chute de Sokoto, 1500 à 1903",
+  "phrase": "Un bœuf gratuit à chaque envoi, une université qui fabrique de l’influence : la civ qui gagne le plus en ce moment.",
+  "bonus": [
+   "Chaque envoi amène un [Sanga|sanga-cattle] gratuit, à vendre au [Marché aux bestiaux|livestock-market]",
+   "L’[Université|university] produit de l’influence, encore plus près d’un forum, d’un palais ou d’un comptoir",
+   "Changer d’âge se fait avec une alliance, qui débloque ses unités",
+   "La maison africaine coûte peu"
+  ],
+  "forces": [
+   "Économie très régulière : bétail, université, champs.",
+   "Le [Chevalier lifidi|lifidi-knight], une vraie cavalerie lourde.",
+   "Le [Maigadi|maigadi] ne coûte que de l’influence : il s’ajoute à ton armée habituelle."
+  ],
+  "faibles": [
+   "Le bétail se gère à la main : l’oublier, c’est perdre une ressource.",
+   "L’artillerie passe par le [Palais|palace].",
+   "L’université mal placée ne vaut pas grand-chose."
+  ],
+  "plan": [
+   "[Archers peuls|fulani-archer] et [Pillards|raider], université près du forum.",
+   "[Chevaliers lifidis|lifidi-knight], maigadis et canons du palais.",
+   "L’alliance britannique ou marocaine, et des élites payées en influence."
+  ],
+  "uniq": [
+   "emir",
+   "griot",
+   "fulani-archer",
+   "raider",
+   "maigadi",
+   "lifidi-knight",
+   "corsair-marksman",
+   "university"
+  ],
+  "cartes": [
+   [
+    "University of Timbuktu",
+    "Université de Tombouctou",
+    "Une université et un griot de plus."
+   ],
+   [
+    "Rumfa's Riders",
+    "Cavaliers de Rumfa",
+    "Quatre chevaliers lifidis, dès l’âge du commerce."
+   ],
+   [
+    "Hausa Kingdom",
+    "Royaume haoussa",
+    "Un bâtisseur d’université tout de suite."
+   ],
+   [
+    "Dane Guns",
+    "Fusils danois",
+    "Maigadis : plus de dégâts, formation plus rapide, et de l’or à la place d’une partie de l’influence."
+   ],
+   [
+    "Fodio Tactics",
+    "Tactiques de dan Fodio",
+    "Les archers peuls tirent plus loin."
+   ],
+   [
+    "Hadejia Emirate",
+    "Émirat de Hadejia",
+    "Trois pillards et quatre chevaliers lifidis."
+   ],
+   [
+    "Palace of Amina",
+    "Palais d’Amina",
+    "Un palais de plus, et 300 d’influence."
+   ]
+  ]
+ },
+ "etats-unis": {
+  "src": "united-states",
+  "en": "United States",
+  "nom": "États-Unis",
+  "de": "des États-Unis",
+  "focus": "Immigration et poudre",
+  "vue": [
+   -86.0,
+   38.5,
+   11.0
+  ],
+  "cap": [
+   "Washington",
+   -77.04,
+   38.9
+  ],
+  "per": [
+   1776,
+   1865
+  ],
+  "periode": "De l’Indépendance à la fin de la guerre de Sécession, 1776 à 1865",
+  "phrase": "Tu changes d’âge en rejoignant des États, chacun avec ses cartes : la civ la plus adaptable, et l’une des plus compliquées.",
+  "bonus": [
+   "Changer d’âge se fait en choisissant un État, qui ajoute des cartes à ta métropole",
+   "Les forums et avant-postes lèvent des [Minutemen|minuteman]",
+   "Le général pose un drapeau qui renforce l’armée, et bâtit des forts",
+   "Des hors-la-loi au saloon, à la place de la taverne"
+  ],
+  "forces": [
+   "Le [Régulier|regular] se forme vite : tu reconstruis ton armée sans arrêt.",
+   "Le [Tireur d’élite|sharpshooter] tire plus loin que presque tout le monde.",
+   "La [Mitrailleuse Gatling|gatling-gun] efface l’infanterie."
+  ],
+  "faibles": [
+   "Beaucoup de choix : une mauvaise combinaison d’États se paie.",
+   "Tireurs très fragiles au contact.",
+   "Peu de cavalerie lourde sans carte."
+  ],
+  "plan": [
+   "Une carte d’immigration, puis [Milice d’État|state-militia], [Réguliers|regular] et [Hussards|hussar].",
+   "[Tireurs d’élite|sharpshooter] et [Cavalerie à carabine|carbine-cavalry], [Canons quakers|quaker-gun] en leurre.",
+   "[Gatling|gatling-gun], [Artillerie à cheval|horse-artillery] et forts avancés."
+  ],
+  "uniq": [
+   "minuteman",
+   "state-militia",
+   "regular",
+   "sharpshooter",
+   "carbine-cavalry",
+   "quaker-gun",
+   "gatling-gun",
+   "sloop",
+   "steamer",
+   "state-capitol"
+  ],
+  "cartes": [
+   [
+    "Dutch Immigrants",
+    "Immigrants néerlandais",
+    "Une banque, et des mines plus rentables."
+   ],
+   [
+    "German Immigrants",
+    "Immigrants allemands",
+    "Des chariots de colons sortent des moulins."
+   ],
+   [
+    "French Immigrants",
+    "Immigrants français",
+    "Trois coureurs des bois, et des colons plus solides."
+   ],
+   [
+    "Irish Immigrants",
+    "Immigrants irlandais",
+    "Des colons en plus, au fil de la partie."
+   ],
+   [
+    "Hamiltonian Economics",
+    "Économie hamiltonienne",
+    "Les améliorations du marché deviennent gratuites en bois et en or."
+   ],
+   [
+    "United States Army",
+    "Armée des États-Unis",
+    "Général et infanterie lourde : plus de vie et de dégâts."
+   ],
+   [
+    "Coffee Mill Guns",
+    "Canons « moulin à café »",
+    "Les Gatling tirent de façon plus continue."
+   ]
+  ]
+ },
+ "mexicains": {
+  "src": "mexicans",
+  "en": "Mexicans",
+  "nom": "Mexicains",
+  "de": "des Mexicains",
+  "focus": "Haciendas et révolutions",
+  "vue": [
+   -101.0,
+   23.0,
+   8.5
+  ],
+  "cap": [
+   "Mexico",
+   -99.13,
+   19.43
+  ],
+  "per": [
+   1810,
+   1867
+  ],
+  "periode": "Du cri de Dolores à la fin de Maximilien, 1810 à 1867",
+  "phrase": "Tes haciendas produisent ressources ou soldats, et tu peux faire la révolution puis revenir : du jamais vu.",
+  "bonus": [
+   "L’[Hacienda|hacienda] produit nourriture ou or, et peut former des unités",
+   "Changer d’âge se fait en choisissant un État mexicain",
+   "Les révolutions sont possibles plus tôt, et tu peux en revenir",
+   "Un second héros, le [Padre|padre], et un général avec son drapeau"
+  ],
+  "forces": [
+   "Le [Soldado|soldado] vaut presque deux mousquetaires en un.",
+   "Le [Chinaco|chinaco] : une bonne cavalerie de raid dès l’âge du commerce.",
+   "L’[Insurgé|insurgente] ne coûte que de la nourriture."
+  ],
+  "faibles": [
+   "Il faut connaître les cartes : la civ est touffue.",
+   "Le soldado prend deux points de population.",
+   "Les haciendas sont chères et attirent les raids."
+  ],
+  "plan": [
+   "[Insurgés|insurgente] et [Salteadores|salteador], une [Hacienda|hacienda] tôt.",
+   "Soldados et [Chinacos|chinaco], ou une petite révolution pour gagner du temps.",
+   "[Cathédrale|cathedral], haciendas pleines, et l’artillerie qui manquait."
+  ],
+  "uniq": [
+   "padre",
+   "insurgente",
+   "salteador",
+   "soldado",
+   "chinaco",
+   "hacienda",
+   "cathedral"
+  ],
+  "cartes": [
+   [
+    "Barbacoa",
+    "Barbacoa",
+    "Les haciendas tirent plus du bétail."
+   ],
+   [
+    "Rancheros",
+    "Rancheros",
+    "L’hacienda peut produire des cavaliers comancheros."
+   ],
+   [
+    "Presidios",
+    "Presidios",
+    "Un fort de plus, et le général construit des avant-postes."
+   ],
+   [
+    "Independence Movements",
+    "Mouvements d’indépendance",
+    "Les révolutions coûtent moins cher."
+   ],
+   [
+    "Mexican Mint",
+    "Monnaie de Mexico",
+    "De l’or, et une récolte d’or 15 % plus rapide."
+   ],
+   [
+    "Insurgente Combat",
+    "Combat d’insurgés",
+    "Insurgés : 15 % de vie et de dégâts en plus."
+   ],
+   [
+    "Porfiriato",
+    "Porfiriato",
+    "Une manufacture, aux améliorations gratuites."
+   ]
+  ]
+ }
+}

@@ -6,9 +6,9 @@ L'adresse nue ouvre l'écran « À quoi tu joues ? ». Chaque jeu garde ensuite 
 - **Age of Mythology: Retold** : `#/aom/…` ;
 - **Age of Empires I** (version Return of Rome, dans AoE II: DE) : `#/aoe1/…` ;
 - **Age of Empires II: Definitive Edition** (56 civs, hors mode Chronicles) : `#/aoe2/…` ;
-- Age of Empires III : annoncé, pas encore de contenu.
+- **Age of Empires III: Definitive Edition** (24 civs) : `#/aoe3/…`.
 
-Le registre des jeux est dans `js/jeux.js` (menu, recherche, pied de page de chaque jeu), la partie Mythology dans `js/aom.js`, la partie AoE I dans `js/aoe1.js`, la partie AoE II dans `js/aoe2.js`, leurs styles dans `hub.css`. Les réglages d'AoE IV (`codex.*` dans le navigateur) ne sont pas touchés ; Mythology utilise `codex.aom.dieux`, AoE I `codex.aoe1.civs`, AoE II `codex.aoe2.civs`, et `codex.jeu` retient le dernier jeu ouvert.
+Le registre des jeux est dans `js/jeux.js` (menu, recherche, pied de page de chaque jeu), la partie Mythology dans `js/aom.js`, la partie AoE I dans `js/aoe1.js`, la partie AoE II dans `js/aoe2.js`, la partie AoE III dans `js/aoe3.js`, leurs styles dans `hub.css`. Les réglages d'AoE IV (`codex.*` dans le navigateur) ne sont pas touchés ; Mythology utilise `codex.aom.dieux`, AoE I `codex.aoe1.civs`, AoE II `codex.aoe2.civs`, AoE III `codex.aoe3.civs`, et `codex.jeu` retient le dernier jeu ouvert.
 
 ### Données Mythology
 
@@ -34,8 +34,18 @@ Le registre des jeux est dans `js/jeux.js` (menu, recherche, pied de page de cha
 - `data/aoe2/bo.json` : 28 builds résumés et traduits de guides publiés, avec auteur et lien. Les pages d'origine ne sont pas datées, le site l'affiche.
 - `data/aoe2/meta.json` : taux de victoire et duels relevés à la main sur AoE2Ladder. À refaire de temps en temps ; les duels sont partiels.
 - `data/aoe2/histoire/<civ>.md` et `data/aoe2/histoire/cles/<civ>.json` : même format que les autres jeux, avec en plus `retenir`.
-- `tools/atlas.py` : illustrations « carte ancienne » communes à AoE I et AoE II.
+- `tools/atlas.py` : illustrations « carte ancienne » communes à AoE I, AoE II et AoE III.
 - `node tools/check-aoe2.mjs` vérifie le tout.
+
+### Données Age of Empires III
+
+- `data/aoe3/base.json`, `data/aoe3/db.json`, `img/aoe3/art-*.webp` : générés par `python3 -I tools/build_aoe3.py <copie de github.com/ikaros-ch/aoe3-de-skill> [dossier Natural Earth]` (licence MIT, jointe dans `tools/aoe3/`), données du jeu 19.17293. Les statistiques modifiées par la mise à jour 19.18806 du 11 novembre 2026 sont reportées dans le script (`maj()`), pas toutes les cartes.
+- `tools/aoe3/*.txt` et `civs.json` : noms et textes français, **traduction maison** (le nom anglais officiel est affiché partout).
+- Aucune image du jeu : pictogrammes dessinés dans `js/aoe3.js`, médaillons des civs par `node tools/aoe3/drapeaux.mjs`.
+- `data/aoe3/bo.json` : 13 builds résumés et traduits de guides de joueurs, avec auteur et lien. Une civ sans source reste vide.
+- `data/aoe3/meta.json` : taux de victoire relevés à la main sur AoE Scout. Pas de duels : aucune source publique trouvée.
+- `data/aoe3/histoire/<civ>.md` et `data/aoe3/histoire/cles/<civ>.json` : même format que pour AoE II.
+- `node tools/check-aoe3.mjs` vérifie le tout.
 
 ## Codex AoE IV
 

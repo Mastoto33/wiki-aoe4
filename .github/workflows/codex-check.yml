@@ -27,6 +27,7 @@ jobs:
           node tools/check-aom.mjs
           node tools/check-aoe1.mjs
           node tools/check-aoe2.mjs
+          node tools/check-aoe3.mjs
       - name: Installer le navigateur
         run: |
           npm install --no-save --package-lock=false playwright@1.58.2
