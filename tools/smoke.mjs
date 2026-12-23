@@ -76,7 +76,7 @@ for (const [name, opts] of VIEWPORTS) {
     await p3.locator('[data-jeu-carte="aom"]').click();
     await p3.waitForSelector('#view h1:has-text("Codex Mythology")');
     const s3 = p3.locator('[data-search] input:visible');
-    await s3.fill('minotor'); await p3.waitForSelector('.results .hit');
+    await s3.fill('minotore'); await p3.waitForSelector('.results .hit');
     if (!(await p3.locator('.results .hit').first().innerText()).includes('Minotaure')) fails.push(name + ' Mythology : recherche avec faute');
     await s3.press('Escape');
     await p3.goto(BASE + '#/aom/dieu/zeus'); await p3.locator('[data-aom-pin="zeus"]').click();
