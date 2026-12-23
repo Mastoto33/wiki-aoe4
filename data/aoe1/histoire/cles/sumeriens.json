@@ -1,0 +1,165 @@
+{
+ "essentiel": "Sumer, c’est l’endroit où presque tout commence : les **premières grandes villes**, la **première écriture** et les premiers rois dont on connaît le nom. Pas un empire, plutôt des cités voisines qui se disputent l’eau. Quand la dernière tombe, vers 2004 av. J.-C., Babylone et l’Assyrie héritent de tout.",
+ "avant": "Des villages de paysans qui apprennent à amener l’eau des fleuves jusqu’aux champs.",
+ "pendant": "Uruk grandit, l’écriture apparaît, puis une dizaine de cités se font la guerre avant d’être unies de force.",
+ "apres": "Les Babyloniens gardent l’écriture, les dieux et les histoires, dont celle de Gilgamesh.",
+ "dates": [
+  {
+   "d": "Vers 3500 av. J.-C.",
+   "t": "Uruk devient une ville",
+   "x": "Des temples immenses et des quartiers d’artisans apparaissent dans le sud de l’Irak.",
+   "suite": "Pour la première fois, des milliers de gens vivent sans produire leur nourriture."
+  },
+  {
+   "d": "Vers 3300 av. J.-C.",
+   "t": "Les premières tablettes",
+   "x": "Les temples notent leurs stocks sur de l’argile.",
+   "suite": "L’écriture est née, et avec elle les archives."
+  },
+  {
+   "d": "Vers 2450 av. J.-C.",
+   "t": "Lagash bat Umma",
+   "x": "Deux cités voisines se battent pour des terres irriguées.",
+   "suite": "La stèle des Vautours, gravée pour l’occasion, est l’une des plus anciennes images de bataille rangée."
+  },
+  {
+   "d": "Vers 2334 av. J.-C.",
+   "t": "Sargon unifie la région",
+   "x": "Le roi d’Akkad prend les cités l’une après l’autre.",
+   "suite": "C’est l’un des premiers empires de l’Histoire, et la fin de l’indépendance sumérienne."
+  },
+  {
+   "d": "Vers 2110 av. J.-C.",
+   "t": "Ur-Nammu relève Ur",
+   "x": "Il fonde la troisième dynastie d’Ur, bâtit la ziggurat et publie des lois.",
+   "suite": "Un dernier siècle brillant, très administré."
+  },
+  {
+   "d": "Vers 2004 av. J.-C.",
+   "t": "Chute d’Ur",
+   "x": "Les Élamites pillent la ville et emmènent son roi.",
+   "suite": "Le sumérien ne survit plus que chez les scribes et dans les temples."
+  }
+ ],
+ "cles": [
+  {
+   "q": "Pourquoi des villes ici, et pas ailleurs ?",
+   "r": "Parce que l’irrigation donne de grosses récoltes, mais demande de s’organiser : creuser, entretenir, partager l’eau. Il faut des chefs, des comptes et des stocks. C’est l’explication classique, même si les historiens y ajoutent aujourd’hui le commerce et la religion."
+  },
+  {
+   "q": "Sumer était-il un pays ?",
+   "r": "Non. C’est un ensemble de **cités-États** avec une langue et des dieux en commun. Un roi pouvait dominer les autres un temps, jamais très longtemps avant Sargon."
+  },
+  {
+   "q": "À quoi servait une ziggurat ?",
+   "r": "À porter un temple au sommet d’une haute plateforme en briques. Ce n’est pas une tombe, contrairement à une pyramide."
+  },
+  {
+   "q": "Gilgamesh a-t-il existé ?",
+   "r": "Peut-être. La liste royale sumérienne en fait un roi d’Uruk. L’épopée que l’on lit aujourd’hui a été écrite et réécrite bien après."
+  }
+ ],
+ "personnages": [
+  {
+   "n": "Enmerkar",
+   "d": "roi légendaire",
+   "r": "Une légende lui attribue l’invention de l’écriture, pour un message trop long à retenir."
+  },
+  {
+   "n": "Gilgamesh",
+   "d": "vers 2700 av. J.-C. ?",
+   "r": "Roi d’Uruk devenu le héros du plus vieux grand récit connu."
+  },
+  {
+   "n": "Eannatum",
+   "d": "vers 2450 av. J.-C.",
+   "r": "Roi de Lagash, vainqueur d’Umma sur la stèle des Vautours."
+  },
+  {
+   "n": "Sargon d’Akkad",
+   "d": "vers 2334-2279 av. J.-C.",
+   "r": "Le conquérant qui met fin aux cités indépendantes."
+  },
+  {
+   "n": "Enheduanna",
+   "d": "vers 2300 av. J.-C.",
+   "r": "Fille de Sargon et grande prêtresse à Ur. Souvent présentée comme la première autrice connue."
+  },
+  {
+   "n": "Ur-Nammu",
+   "d": "vers 2112-2095 av. J.-C.",
+   "r": "Bâtisseur de la ziggurat d’Ur et auteur du plus ancien code de lois retrouvé."
+  }
+ ],
+ "lieux": [
+  {
+   "n": "Uruk",
+   "lon": 45.64,
+   "lat": 31.32,
+   "r": "La première grande ville"
+  },
+  {
+   "n": "Ur",
+   "lon": 46.1,
+   "lat": 30.96,
+   "r": "La ziggurat et les tombes royales"
+  },
+  {
+   "n": "Lagash",
+   "lon": 46.41,
+   "lat": 31.41,
+   "r": "La stèle des Vautours"
+  },
+  {
+   "n": "Umma",
+   "lon": 45.89,
+   "lat": 31.67,
+   "r": "La rivale de Lagash"
+  },
+  {
+   "n": "Nippur",
+   "lon": 45.23,
+   "lat": 32.13,
+   "r": "Ville sainte du dieu Enlil"
+  },
+  {
+   "n": "Kish",
+   "lon": 44.6,
+   "lat": 32.54,
+   "r": "Selon la tradition, première royauté après le Déluge"
+  }
+ ],
+ "ailleurs": [
+  {
+   "d": "Vers 3100 av. J.-C.",
+   "x": "Le long du Nil, la Haute et la Basse-Égypte sont réunies sous un seul roi.",
+   "civ": "egyptiens"
+  },
+  {
+   "d": "Vers 2560 av. J.-C.",
+   "x": "Khéops se fait bâtir sa pyramide pendant que les cités de Sumer se font la guerre.",
+   "civ": "egyptiens"
+  },
+  {
+   "d": "Vers 2000 av. J.-C.",
+   "x": "Juste après la chute d’Ur, les premiers palais s’élèvent en Crète.",
+   "civ": "minoens"
+  }
+ ],
+ "reste": "Les tablettes : on en a retrouvé des centaines de milliers en Mésopotamie, la plus grande bibliothèque de l’Antiquité. La ziggurat d’Ur, en partie restaurée, se visite près de Nassiriya. Et chaque fois que tu regardes l’heure, tu comptes en base 60.",
+ "carte": {
+  "l": 480,
+  "h": 336,
+  "terre": "M0.0 336.0L0.0 0.0L480.0 0.0L480.0 336.0L464.4 336.0L460.8 333.6L457.2 332.4L453.4 331.7L449.9 331.6L446.8 332.5L441.1 335.6L440.6 333.1L440.3 330.2L439.7 327.5L438.4 325.7L439.4 328.8L439.5 330.0L439.3 331.3L438.9 332.4L438.9 333.5L439.5 334.3L439.4 336.0ZM450.1 335.6L445.9 336.0L447.2 334.2L448.1 333.6L451.3 333.2L452.6 333.3L452.3 334.3Z",
+  "lacs": "M107.2 78.0L105.9 85.3L100.2 92.6L95.9 93.0L90.0 90.9L86.8 88.3L82.6 86.8L74.9 82.3L71.2 75.4L70.0 66.2L70.8 60.6L72.4 59.6L74.3 55.7L73.8 47.0L77.0 42.3L80.4 40.4L83.1 44.2L94.3 66.4L102.5 73.7L107.2 78.0L107.2 78.0ZM411.7 269.8L408.8 272.3L402.1 272.3L395.3 270.9L382.1 267.8L370.5 264.9L365.3 264.7L358.2 265.6L352.1 266.2L350.0 266.7L347.5 266.4L346.3 265.2L346.1 262.7L345.9 260.5L345.0 259.0L342.9 257.6L341.7 257.0L339.1 255.7L338.5 252.8L341.5 249.4L345.8 248.4L347.2 248.2L350.7 248.0L353.6 249.6L356.0 250.4L360.7 253.8L367.2 256.5L370.5 256.7L374.0 257.9L377.9 259.2L385.7 261.9L391.2 260.9L397.1 258.1L400.6 257.9L402.8 258.3L403.2 259.5L405.3 262.3L410.2 267.6L411.7 269.8L411.7 269.8ZM84.1 18.6L81.7 27.0L74.9 29.7L70.9 28.9L68.4 23.4L60.3 18.3L60.7 14.5L66.7 6.2L70.4 10.6L74.5 15.5L80.7 14.6Z",
+  "fleuves": "M236.6 210.7L242.9 218.0L254.7 222.3L274.0 226.0L290.3 231.7L310.0 243.3L319.9 249.4L327.7 249.4L336.9 245.6L352.7 244.0L375.1 244.5L389.1 243.2L394.6 240.0L398.1 239.6L400.3 243.0M54.1 2.8L59.0 4.3L62.7 3.2L72.6 5.5L79.2 7.9L88.5 11.2L98.8 18.1L103.5 26.3L106.7 28.9L109.4 28.9L112.9 29.3L119.5 32.7L127.1 42.9L137.8 64.5L138.6 67.9L138.7 74.2L136.5 84.1L138.0 96.3L143.4 110.5L146.1 121.4L146.2 128.9L148.8 137.0L153.7 145.8L156.1 155.7L155.9 166.8L161.9 177.8L180.0 194.0L202.2 197.7L211.7 201.3L215.9 206.2L222.7 209.2L236.9 210.7M264.8 95.8L272.3 102.7L274.6 107.8L274.1 113.6L275.8 118.7L279.5 123.0L280.2 131.2L277.9 143.5L279.3 151.5L284.2 155.3L287.7 165.8L289.9 183.2L293.0 196.1L297.0 204.7L302.9 212.9L310.7 220.6L313.5 229.2L310.3 243.5M400.3 243.0L409.5 256.2L414.8 261.6L419.3 263.6L422.1 268.4L423.2 276.0L426.2 282.2L431.0 286.8L438.6 290.1L449.1 292.1L455.7 296.0L458.6 301.9L462.1 305.2L466.4 305.7L470.7 308.6L474.9 313.9L476.4 317.9L475.3 320.7L476.2 325.5L479.2 332.4M143.6 4.7L146.6 14.7L149.5 19.8L152.3 20.1L156.3 25.4L161.6 35.8L172.2 45.7L188.2 55.2L197.2 58.8L200.9 58.4L202.2 59.6L202.2 61.8L202.4 64.1L205.3 66.9L210.2 68.6L217.1 69.3L220.0 71.8L219.9 75.5L223.1 80.3L230.1 86.1L241.4 90.6L264.8 95.8L282.8 84.6L291.6 83.3L296.8 87.6L308.5 92.0L326.4 96.5L336.9 101.5L340.0 106.9L340.4 113.1L338.1 120.2L337.5 125.7L338.6 129.7L342.1 133.2L347.9 136.4L352.9 142.7L357.1 151.9L362.7 156.7L369.6 156.9L373.4 160.7L374.0 168.0L380.1 179.8L391.7 195.9L397.5 212.5L398.1 240.1",
+  "points": [
+   { "x": 251, "y": 209.3, "nom": [ 12, 4, "start" ] },
+   { "x": 288.6, "y": 243.8, "nom": [ 12, 4, "start" ] },
+   { "x": 313.9, "y": 200.7, "nom": [ 12, 4, "start" ] },
+   { "x": 271.5, "y": 175.7, "nom": [ 12, 4, "start" ] },
+   { "x": 217.6, "y": 131.5, "nom": [ 12, 4, "start" ] },
+   { "x": 166.2, "y": 92.2, "nom": [ 12, 4, "start" ] }
+  ]
+ }
+}

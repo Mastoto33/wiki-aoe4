@@ -32,7 +32,7 @@ function renderNav(r, a) {
   const tk = r === 'recherche' ? '' : (J.pillar[k] || 'plus');
   $('[data-tabs]').innerHTML = J.tabs().map(([key, href, ic, l]) => `<a href="#/${href}" class="${key === tk ? 'on' : ''}"${key === tk ? ' aria-current="page"' : ''}>${icon(ic)}<span>${l}</span></a>`).join('');
   $('.tbme')?.classList.toggle('on', k === 'moi');
-  if (J !== JEUX.iv) { $('[data-mine]').innerHTML = aomMine(); return; }
+  if (J !== JEUX.iv) { $('[data-mine]').innerHTML = J.mine(); return; }
   const f = favs();
   $('[data-mine]').innerHTML = f.length ? `<h4>${f.length > 1 ? 'Mes civs' : 'Ma civ'}</h4>${f.map((s, i) => `<a class="mine" href="#/civ/${s}">${badge(D.bySlug[s], 'sm')}<b>${esc(nomCourt(D.bySlug[s]))}</b>${i ? '' : '<small>principale</small>'}</a>`).join('')}` : '';
 }

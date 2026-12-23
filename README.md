@@ -4,9 +4,10 @@ L'adresse nue ouvre l'écran « À quoi tu joues ? ». Chaque jeu garde ensuite 
 
 - **Age of Empires IV** : `#/…` (toutes les adresses existantes sont inchangées) ;
 - **Age of Mythology: Retold** : `#/aom/…` ;
-- Age of Empires II, III et I : annoncés, pas encore de contenu.
+- **Age of Empires I** (version Return of Rome, dans AoE II: DE) : `#/aoe1/…` ;
+- Age of Empires II et III : annoncés, pas encore de contenu.
 
-Le registre des jeux est dans `js/jeux.js` (menu, recherche, pied de page de chaque jeu), la partie Mythology dans `js/aom.js`, leurs styles dans `hub.css`. Les réglages d'AoE IV (`codex.*` dans le navigateur) ne sont pas touchés ; Mythology utilise `codex.aom.dieux`, et `codex.jeu` retient le dernier jeu ouvert.
+Le registre des jeux est dans `js/jeux.js` (menu, recherche, pied de page de chaque jeu), la partie Mythology dans `js/aom.js`, la partie AoE I dans `js/aoe1.js`, leurs styles dans `hub.css`. Les réglages d'AoE IV (`codex.*` dans le navigateur) ne sont pas touchés ; Mythology utilise `codex.aom.dieux`, AoE I `codex.aoe1.civs`, et `codex.jeu` retient le dernier jeu ouvert.
 
 ### Données Mythology
 
@@ -16,6 +17,14 @@ Le registre des jeux est dans `js/jeux.js` (menu, recherche, pied de page de cha
 - `data/aom/histoire/<panthéon>.md` : récit du panthéon et mythe de chacun de ses dieux (accroche, texte, lien avec le jeu, sources).
 - `data/aom/histoire/cles/<panthéon>.json` : guide de lecture du panthéon, au même format que `data/histoire/cles` (carte dessinée par `tools/build_cartes.mjs`).
 - `node tools/check-aom.mjs` vérifie le tout.
+
+### Données Age of Empires I
+
+- `data/aoe1/base.json`, `data/aoe1/db.json`, `img/aoe1/` : générés par `python3 -I tools/build_aoe1.py <copie de github.com/SiegeEngineers/aoe2techtree>` (licence MIT, jointe dans `tools/aoe1/`), dossier `ror`, mise à jour 162286. Noms français officiels du jeu.
+- `tools/aoe1/civs.json` : textes des 17 civs (bonus, forces, faiblesses, plan de jeu), écrits à la main.
+- `data/aoe1/bo.json` : builds tirés de guides publiés, avec auteur, lien et date. Aucun taux de victoire : il n'existe pas de relevé fiable pour ce mode.
+- `data/aoe1/histoire/<civ>.md` et `data/aoe1/histoire/cles/<civ>.json` : récit et guide de lecture, au même format que les civs du IV (cartes par `tools/build_cartes.mjs`).
+- `node tools/check-aoe1.mjs` vérifie le tout.
 
 ## Codex AoE IV
 

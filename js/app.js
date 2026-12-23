@@ -6,7 +6,7 @@ let navN = 0;
 addEventListener('hashchange', () => navN++);
 function parentOf() {
   const [r = '', a, b] = location.hash.replace(/^#\/?/, '').split('/');
-  if (r === 'aom') return aomParent(hashParts().slice(1));
+  if (JEUX[jeuDe()]?.vue) return jeuCourant().parent(hashParts().slice(1));
   if (r === 'civ') return '#/civs';
   if (r === 'bo' && a) {
     const [, , , id, mode] = location.hash.replace(/^#\/?/, '').split('/');
@@ -31,9 +31,9 @@ const backBtn = `<button class="back" data-back>${icon('back')}Retour</button>`;
 let routeVersion = 0;
 async function route() {
   const version = ++routeVersion;
-  /* #/… : Codex AoE IV ; #/aom/… : Mythology ; adresse nue ou #/jeux : choix du jeu */
+  /* #/… : Codex AoE IV ; #/aom/… et #/aoe1/… : les autres jeux (js/jeux.js) ; adresse nue ou #/jeux : choix du jeu */
   const jeu = jeuDe(), parts = hashParts();
-  if (jeu === 'aom') parts.shift();
+  if (JEUX[jeu]?.vue) parts.shift();
   const [r = '', a, b] = parts;
   clearBuildTraining();
   closeModal();
@@ -43,7 +43,7 @@ async function route() {
   let html;
   try {
     if (jeu === 'hub') html = viewHub();
-    else if (jeu === 'aom') html = await aomRoute(parts);
+    else if (JEUX[jeu].vue) html = await JEUX[jeu].vue(parts);
     else if (r === '') html = viewHome();
     else if (r === 'civs') html = viewCivs();
     else if (r === 'civ') html = await viewCiv(a, b);
@@ -73,7 +73,7 @@ async function route() {
     : html.includes('<div class="dbhead"') ? html.replace(/(<div class="dbhead"[^>]*>)/, '$1' + backBtn) : html.includes('<div class="hhero"') ? html.replace(/(<div class="hhero"[^>]*>)/, '$1' + backBtn) : `<div class="backbar">${backBtn}</div>` + html;
   view.innerHTML = html;
   mountBuildTraining();
-  if (jeu !== 'iv') { document.title = jeu === 'hub' ? 'Hub Age of Empires' : aomTitre(parts); window.scrollTo(0, 0); return; }
+  if (jeu !== 'iv') { document.title = jeu === 'hub' ? 'Hub Age of Empires' : JEUX[jeu].titreDe(parts); window.scrollTo(0, 0); return; }
   if (r === 'bo' && b === 'build') {
     const build = D.fiches[a]?.bo.find(x => x.id === parts[3]);
     if (build && (boTraining || view.querySelector('.boacc[open]'))) store.set('lastBuild', { civ: a, id: build.id, name: build.nom, training: canTrainBuild(build) });

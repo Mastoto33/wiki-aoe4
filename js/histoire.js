@@ -24,7 +24,7 @@ function carteHist(g) {
 }
 
 /* sections placées avant et après le récit : { t: titre, html } */
-/* lien(a) : [adresse, nom] d'un événement « ailleurs » ; les panthéons de Mythology (js/aom.js) passent le leur */
+/* lien(a) : [adresse, nom] d'un événement « ailleurs » ; Mythology (js/aom.js) et AoE I (js/aoe1.js) passent le leur */
 function sectionsHist(g, lien = a => [`#/civ/${a.civ}/histoire`, nomCourt(D.bySlug[a.civ])]) {
   return {
     avant: [

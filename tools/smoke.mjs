@@ -13,6 +13,7 @@ try { ({ chromium } = require('playwright')); } catch {
 const BASE = process.env.BASE || 'http://localhost:8000/';
 const civs = JSON.parse(fs.readFileSync(new URL('../data/civs.json', import.meta.url))).civs.map(c => c.slug);
 const AOM = JSON.parse(fs.readFileSync(new URL('../data/aom/base.json', import.meta.url)));
+const AO1 = JSON.parse(fs.readFileSync(new URL('../data/aoe1/base.json', import.meta.url)));
 const ROUTES = [
   '', 'civs', 'bo', 'bo/agressif', 'matchups', 'matchups/japonais/francais', 'matchups/_/sengoku',
   'contres', 'contres/francais/anglais/2', 'comparer', 'comparer/civs', 'db', 'guide',
@@ -30,6 +31,11 @@ const ROUTES = [
   'aom/e/hoplite', 'aom/e/temple-greek', 'aom/e/pickaxe', 'aom/e/bolt', 'aom/e/obsidian-mirror', 'aom/e/way-of-the-sun-bushido', 'aom/e/inconnu',
   ...AOM.pantheons.flatMap(p => ['unites', 'batiments', 'technos'].map(t => `aom/db/${p.id}/${t}`)),
   ...Object.keys(AOM.dieux).map(g => `aom/dieu/${g}`), ...['mineurs', 'unites', 'batiments', 'technos', 'bo', 'histoire'].map(t => `aom/dieu/zeus/${t}`),
+  /* AoE I */
+  'aoe1', 'aoe1/civs', 'aoe1/bo', 'aoe1/bo/palmyriens', 'aoe1/contres', 'aoe1/contres/3', 'aoe1/contres/4/10', 'aoe1/comparer', 'aoe1/comparer/hoplite/legionary', 'aoe1/comparer/civs', 'aoe1/comparer/civs/grecs/romains',
+  'aoe1/bases', 'aoe1/versions', 'aoe1/histoire', 'aoe1/db', 'aoe1/apprendre', 'aoe1/outils', 'aoe1/encyclopedie', 'aoe1/plus', 'aoe1/sources', 'aoe1/recherche/hoplite', 'aoe1/page-inconnue', 'aoe1/constructor',
+  'aoe1/e/hoplite', 'aoe1/e/temple', 'aoe1/e/logistics', 'aoe1/e/inconnu', ...['unites', 'batiments', 'technos'].map(t => `aoe1/db/${t}`),
+  ...Object.keys(AO1.civs).flatMap(c => [`aoe1/civ/${c}`, `aoe1/civ/${c}/histoire`]), ...['unites', 'batiments', 'technos', 'bo'].map(t => `aoe1/civ/grecs/${t}`),
 ];
 const VIEWPORTS = [['PC', { viewport: { width: 1440, height: 900 } }], ['mobile', { viewport: { width: 390, height: 844 }, isMobile: true, hasTouch: true }]];
 
@@ -56,7 +62,7 @@ for (const [name, opts] of VIEWPORTS) {
     if (wide) fails.push(`${name} #/${r} : débordement horizontal`);
   }
   /* bouton Retour sur une page ouverte directement (lien partagé, appli installée) */
-  for (const [from, to] of [['bo/japonais', '#/bo'], ['bo/japonais/eco', '#/bo/japonais'], ['civ/japonais/bo', '#/civs'], ['savoir/glossaire', '#/encyclopedie'], ['contres/francais/anglais/2', '#/outils'], ['db/francais', '#/db'], ['e/unites/spearman', '#/encyclopedie'], ['aom/dieu/zeus', '#/aom/dieux'], ['aom/bo/hades/hades-deux-forums', '#/aom/bo/hades'], ['aom/e/hoplite', '#/aom/encyclopedie']]) {
+  for (const [from, to] of [['bo/japonais', '#/bo'], ['bo/japonais/eco', '#/bo/japonais'], ['civ/japonais/bo', '#/civs'], ['savoir/glossaire', '#/encyclopedie'], ['contres/francais/anglais/2', '#/outils'], ['db/francais', '#/db'], ['e/unites/spearman', '#/encyclopedie'], ['aom/dieu/zeus', '#/aom/dieux'], ['aom/bo/hades/hades-deux-forums', '#/aom/bo/hades'], ['aom/e/hoplite', '#/aom/encyclopedie'], ['aoe1/civ/grecs/histoire', '#/aoe1/civs'], ['aoe1/e/hoplite', '#/aoe1/db/unites']]) {
     errs = [];
     const p2 = await ctx.newPage();
     p2.on('pageerror', e => errs.push(e.message));
@@ -86,6 +92,16 @@ for (const [name, opts] of VIEWPORTS) {
     await p3.goto(BASE + '#/jeux'); await p3.locator('[data-jeu-carte="iv"]').click();
     await p3.waitForSelector('#view h1:has-text("Codex AoE IV")');
     if (await p3.locator('.tabbar a[href^="#/aom"],.side a[href^="#/aom"]').count()) fails.push(name + ' menu AoE IV mélangé avec Mythology');
+    await p3.goto(BASE + '#/jeux'); await p3.locator('[data-jeu-carte="aoe1"]').click();
+    await p3.waitForSelector('#view h1:has-text("Codex AoE I")');
+    const s1 = p3.locator('[data-search] input:visible');
+    await s1.fill('hoplitte'); await p3.waitForSelector('.results .hit');
+    if (!(await p3.locator('.results .hit').first().innerText()).includes('Hoplite')) fails.push(name + ' AoE I : recherche avec faute');
+    await s1.press('Escape');
+    await p3.goto(BASE + '#/aoe1/civ/grecs'); await p3.locator('[data-aoe1-pin="grecs"]').click();
+    await p3.goto(BASE + '#/aoe1'); await p3.waitForSelector('#view a[href="#/aoe1/civ/grecs"]');
+    if (await p3.evaluate(() => localStorage.getItem('codex.maCiv') || !(localStorage.getItem('codex.aoe1.civs') || '').includes('grecs'))) fails.push(name + ' AoE I : civ épinglée mal rangée');
+    if (await p3.locator('.tabbar a[href^="#/aom"],.side a[href^="#/aom"]').count()) fails.push(name + ' menu AoE I mélangé avec Mythology');
     if (errs.length) fails.push(name + ' hub : ' + errs.join(' ; '));
     await p3.close();
   }
