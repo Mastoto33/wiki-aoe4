@@ -3,9 +3,9 @@
    - données et images (data/, img/) : le cache d'abord (instantané, et hors ligne), mise à jour en arrière-plan.
    Chaque publication monte V : l'ancien cache est supprimé, les données sont donc rechargées à neuf.
    Le bouton « Tout télécharger » (Mon profil) demande simplement chaque fichier : ce service worker les garde. */
-const V = 'codex-v25';
+const V = 'codex-v26';
 const CORE = ['./', 'index.html', 'styles.css', 'progression.css', 'hub.css', 'js/core.js', 'js/contenu.js', 'js/db.js', 'js/icones.js', 'js/nav.js', 'js/vues.js', 'js/profil.js', 'js/combat.js', 'js/meta.js', 'js/savoir.js', 'js/piliers.js', 'js/encyclo.js', 'js/entrainement.js', 'js/aom.js', 'js/jeux.js', 'js/app.js', 'site.webmanifest', 'favicon.svg', 'icon-192.png', 'apple-touch-icon.png',
-  'data/aom/base.json', 'data/aom/db.json', 'data/aom/meta.json', 'data/aom/bo.json', 'img/covers/francais.webp', 'img/aom/art-zeus.webp',
+  'data/aom/base.json', 'data/aom/db.json', 'data/aom/meta.json', 'data/aom/bo.json', 'data/aom/histoire/grecs.md', 'data/aom/histoire/egyptiens.md', 'data/aom/histoire/nordiques.md', 'data/aom/histoire/atlantes.md', 'data/aom/histoire/chinois.md', 'data/aom/histoire/japonais.md', 'data/aom/histoire/azteques.md', 'img/covers/francais.webp', 'img/aom/art-zeus.webp',
   'data/civs.json', 'data/matchups.json', 'data/guides.json', 'data/meta.json',
   'img/flags/francais.png', 'img/flags/japonais.png', 'img/flags/ecossais.png',
   'data/fiches/abbassides.json', 'data/fiches/anglais.json', 'data/fiches/ayyubides.json', 'data/fiches/byzantins.json', 'data/fiches/chinois.json', 'data/fiches/delhi.json', 'data/fiches/ecossais.json', 'data/fiches/francais.json', 'data/fiches/horde-or.json', 'data/fiches/japonais.json', 'data/fiches/jeanne.json', 'data/fiches/jin.json', 'data/fiches/lancastre.json', 'data/fiches/macedonienne.json', 'data/fiches/maliens.json', 'data/fiches/mongols.json', 'data/fiches/ordre-dragon.json', 'data/fiches/ottomans.json', 'data/fiches/rus.json', 'data/fiches/saint-empire.json', 'data/fiches/sengoku.json', 'data/fiches/templiers.json', 'data/fiches/tughluq.json', 'data/fiches/vikings.json', 'data/fiches/zhu-xi.json',

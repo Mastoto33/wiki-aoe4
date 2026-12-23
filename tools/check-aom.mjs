@@ -24,5 +24,14 @@ for (const b of bo.bo) {
   const own = new Set([...base.dieux[b.d].start, ...base.dieux[b.d].choix.flatMap(c => c[1]), ...db.tree[b.d].flat().map(x => x[1])]);
   for (const s of [...b.e, ...(b.v || []).flatMap(v => v.e)]) for (const m of s.t.matchAll(/\[[^|\]]+\|([^\]]+)\]/g)) if (!own.has(m[1])) ko(`build ${b.id} : ${b.d} n'a pas ${m[1]}`);
 }
+/* histoire : un bloc complet par dieu, liens valides vers des objets du jeu */
+for (const p of base.pantheons) {
+  const t = fs.readFileSync(new URL(`data/aom/histoire/${p.id}.md`, root), 'utf8'), blocs = t.split(/^=== /m).slice(1);
+  const veut = new Set(p.dieux.flatMap(g => [g, ...base.dieux[g].choix.map(c => c[0])]));
+  if (!/^titre: .+ : .+$/m.test(t) || !/^sources: /m.test(t)) ko(`histoire ${p.id} : en-tête incomplet`);
+  for (const b of blocs) { const id = b.split('\n')[0].trim(); if (!veut.delete(id)) ko(`histoire ${p.id} : dieu inattendu ou en double ${id}`); for (const k of ['un', 'src', 'wiki', 'jeu']) if (!new RegExp(`^${k}: \\S`, 'm').test(b)) ko(`histoire ${p.id}/${id} : ${k} manquant`); }
+  if (veut.size) ko(`histoire ${p.id} : manque ${[...veut].join(', ')}`);
+  for (const m of t.matchAll(/\[[^|\]]+\|([^\]]+)\]|#\/aom\/e\/([\w-]+)/g)) if (!has(m[1] || m[2])) ko(`histoire ${p.id} : objet inconnu ${m[1] || m[2]}`);
+}
 console.log(errs.length ? `ÉCHEC (${errs.length}) :\n${errs.join('\n')}` : `OK : ${gods.length} dieux, ${Object.keys(base.mineurs).length} dieux mineurs, ${Object.keys(db.o).length} objets, ${bo.bo.length} builds sourcés`);
 process.exit(errs.length ? 1 : 0);

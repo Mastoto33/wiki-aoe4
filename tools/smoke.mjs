@@ -25,10 +25,10 @@ const ROUTES = [
   ...['bo', 'landmarks', 'matchups', 'unites', 'batiments', 'technos', 'histoire'].map(t => `civ/japonais/${t}`),
   /* hub et Mythology */
   'jeux', 'aom', 'aom/dieux', 'aom/dieux/grecs', 'aom/mineurs', 'aom/mineur/athena', 'aom/pouvoirs', 'aom/bo', 'aom/bo/poseidon', 'aom/db', 'aom/comparer', 'aom/comparer/hoplite/turma',
-  'aom/bases', 'aom/pantheons', 'aom/apprendre', 'aom/outils', 'aom/encyclopedie', 'aom/plus', 'aom/sources', 'aom/recherche/hoplite', 'aom/page-inconnue', 'aom/constructor',
+  'aom/bases', 'aom/pantheons', 'aom/histoire', ...AOM.pantheons.map(p => `aom/histoire/${p.id}`), 'aom/apprendre', 'aom/outils', 'aom/encyclopedie', 'aom/plus', 'aom/sources', 'aom/recherche/hoplite', 'aom/page-inconnue', 'aom/constructor',
   'aom/e/hoplite', 'aom/e/temple-greek', 'aom/e/pickaxe', 'aom/e/bolt', 'aom/e/obsidian-mirror', 'aom/e/way-of-the-sun-bushido', 'aom/e/inconnu',
   ...AOM.pantheons.flatMap(p => ['unites', 'batiments', 'technos'].map(t => `aom/db/${p.id}/${t}`)),
-  ...Object.keys(AOM.dieux).map(g => `aom/dieu/${g}`), ...['mineurs', 'unites', 'batiments', 'technos', 'bo'].map(t => `aom/dieu/zeus/${t}`),
+  ...Object.keys(AOM.dieux).map(g => `aom/dieu/${g}`), ...['mineurs', 'unites', 'batiments', 'technos', 'bo', 'histoire'].map(t => `aom/dieu/zeus/${t}`),
 ];
 const VIEWPORTS = [['PC', { viewport: { width: 1440, height: 900 } }], ['mobile', { viewport: { width: 390, height: 844 }, isMobile: true, hasTouch: true }]];
 

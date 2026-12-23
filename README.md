@@ -13,6 +13,7 @@ Le registre des jeux est dans `js/jeux.js` (menu, recherche, pied de page de cha
 - `data/aom/base.json`, `data/aom/db.json`, `img/aom/` : générés par `python3 -I tools/build_aom.py <copie de github.com/12sg3/aom_tech_tree>` (licence MIT, jointe dans `tools/aom/`), données du jeu 19.16313 avec l'équilibrage 19.18883 ajouté dans le script.
 - `tools/aom/*.txt` et `dieux.json` : noms et textes français, **traduction maison** (le nom anglais officiel est affiché partout).
 - `data/aom/meta.json` : patch et taux de victoire (relevé aomstats.io daté). `data/aom/bo.json` : builds tirés de guides publiés, avec auteur, lien et date. Un dieu sans source reste vide.
+- `data/aom/histoire/<panthéon>.md` : récit du panthéon et mythe de chacun de ses dieux (accroche, texte, lien avec le jeu, sources).
 - `node tools/check-aom.mjs` vérifie le tout.
 
 ## Codex AoE IV
