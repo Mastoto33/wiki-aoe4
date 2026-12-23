@@ -199,7 +199,7 @@ for k, n in (('u', 'unites'), ('b', 'batiments'), ('t', 'technos')):
         a = Image.open(SRC / f'img/{FOLD[k]}/{i}.png').convert('RGBA').resize((T, T), Image.LANCZOS); im.paste(a, (p % 16 * T, p // 16 * T), a)
     im.save(IMG / f'{n}.webp', quality=80, method=6)
 for s, c in CIVS.items(): Image.open(SRC / f"img/Civs/{c['en'].lower()}.png").convert('RGBA').save(IMG / f'civ-{s}.webp', quality=88, method=6)
-if len(sys.argv) > 2: atlas.illustrations(Path(sys.argv[2]), IMG, CIVS, (22, 45, 14))
+if len(sys.argv) > 2: atlas.illustrations(Path(sys.argv[2]), IMG, CIVS)
 
 dump = lambda p, x: p.write_text(json.dumps(x, ensure_ascii=False, separators=(',', ':')) + '\n', encoding='utf-8')
 dump(OUT / 'base.json', {'maj': MAJ, 'civs': civs})

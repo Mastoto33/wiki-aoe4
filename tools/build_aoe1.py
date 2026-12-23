@@ -155,7 +155,7 @@ for k, n, folder in (('u', 'unites', 'Units'), ('b', 'batiments', 'Buildings'), 
 for s, c in CIVS.items():
     Image.open(SRC / f"img/Civs/{c['en'].lower()}.png").convert('RGBA').save(IMG / f'civ-{s}.webp', quality=90, method=6)
 
-if len(sys.argv) > 2: atlas.illustrations(Path(sys.argv[2]), IMG, CIVS, (26, 36.5, 12))
+if len(sys.argv) > 2: atlas.illustrations(Path(sys.argv[2]), IMG, CIVS)
 
 dump = lambda p, x: p.write_text(json.dumps(x, ensure_ascii=False, separators=(',', ':')) + '\n', encoding='utf-8')
 dump(OUT / 'base.json', {'maj': MAJ, 'civs': civs})

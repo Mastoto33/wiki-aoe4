@@ -2,8 +2,8 @@
 import json, math
 from PIL import Image, ImageDraw, ImageFilter, ImageChops
 
-def illustrations(ne, dossier, civs, hub):
-    """Carte dessinée façon atlas ancien : une par civ, plus une pour l'écran de choix du jeu. Tracés Natural Earth (domaine public)."""
+def illustrations(ne, dossier, civs):
+    """Carte dessinée façon atlas ancien : une par civ. Tracés Natural Earth (domaine public)."""
     geo = lambda n: [f['geometry'] for f in json.loads((ne / f'{n}.geojson').read_text(encoding='utf-8'))['features'] if f['geometry']]
     polys = lambda g: [r for x in g for p in ([x['coordinates']] if x['type'] == 'Polygon' else x['coordinates'] if x['type'] == 'MultiPolygon' else []) for r in p[:1]]
     lines = lambda g: [l for x in g for l in ([x['coordinates']] if x['type'] == 'LineString' else x['coordinates'] if x['type'] == 'MultiLineString' else [])]
@@ -42,4 +42,3 @@ def illustrations(ne, dossier, civs, hub):
         im.paste('#14211f', mask=vign.point(lambda v: v * 6 // 10))
         im.save(dossier / f'art-{nom}.webp', quality=74, method=6)
     for s, c in civs.items(): carte(s, *c['vue'], [c['cap'][1:]])
-    carte('hub', *hub, [c['cap'][1:] for c in civs.values() if abs((c['cap'][1] - hub[0]) * math.cos(math.radians(hub[1]))) < hub[2] * 2 and abs(c['cap'][2] - hub[1]) < hub[2]])

@@ -3,7 +3,7 @@
    #/aoe3/contres/<âge>/<mode>/<civ>/<civ>, #/aoe3/comparer/<a>/<b>, #/aoe3/comparer/civs/<a>/<b>, #/aoe3/bases, #/aoe3/metropole, #/aoe3/histoire/<civ>,
    #/aoe3/db/<type>, #/aoe3/e/<objet>, #/aoe3/sources, #/aoe3/recherche/<texte>.
    Données : data/aoe3/ (base.json et db.json sont générés par tools/build_aoe3.py ; meta.json, bo.json et histoire/ sont écrits à la main).
-   Aucune image du jeu : les pictogrammes sont dessinés ici, les médaillons par tools/aoe3/drapeaux.mjs.
+   Aucune image du jeu, sauf la couverture du hub : les pictogrammes sont dessinés ici, les médaillons par tools/aoe3/drapeaux.mjs.
    Scripts classiques chargés dans l'ordre par index.html : ils partagent la portée globale (enTag, fr1… viennent de js/aom.js). */
 'use strict';
 const AO3_NAV = [
@@ -442,7 +442,7 @@ function ao3Sources() {
     ${li(M, 'Points forts, points faibles, plan par âge et cartes conseillées', 'Rédigés pour ce site à partir des données. Un joueur expert peut ne pas être d’accord.')}
     ${li(M, 'Build orders', `${O3.bo.bo.length} plans tirés de guides de joueurs, résumés et traduits. Tous ont plus d’un an : l’ordre des étapes reste une bonne base, vérifie les cartes.`)}
     ${li(M, 'Histoire', 'Récits écrits pour ce site. Pour la plupart des civs, les grandes dates ont été recoupées avec Wikipédia, pas chaque détail. Les sujets sensibles, comme la conquête et l’esclavage, sont traités sans détour.')}
-    ${li(S, 'Cartes, illustrations, icônes et médaillons', 'Dessinés pour ce site, tracés Natural Earth. Les icônes montrent un type d’unité, pas l’icône du jeu. Les médaillons s’inspirent de drapeaux et d’emblèmes historiques, simplifiés.')}
+    ${li(S, 'Cartes, illustrations, icônes et médaillons', 'Dessinés pour ce site, tracés Natural Earth. Les icônes montrent un type d’unité, pas l’icône du jeu. Les médaillons s’inspirent de drapeaux et d’emblèmes historiques, simplifiés. Seule l’image de l’écran de choix vient du jeu (© Microsoft).')}
     ${li(N, 'Matchups civ contre civ', 'Aucune source publique fiable trouvée. Le tableau des contres permet de comparer les troupes de deux civs.')}
     ${li(N, 'Améliorations de troupes, révolutions, maisons royales, guerriers natifs', 'Pas encore couverts.')}
     ${li(N, 'Civs sans build', `${sans.map(c => esc(C3(c).nom)).join(', ')}. Leur page donne un plan par âge, sans minutage.`)}

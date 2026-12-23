@@ -30,7 +30,7 @@ const JEUX = {
   },
   aoe1: {
     nom: 'Age of Empires I', court: 'AoE I', blason: 'I', titre: 'Codex AoE I', sous: 'Compagnon de partie', mini: 'Codex', home: '#/aoe1', pre: 'aoe1/',
-    fond: 'img/aoe1/art-hub.webp', resume: 'L’Antiquité, de Sumer à Rome : civilisations, build orders sourcés, contres et histoire. Version Return of Rome.', chiffres: () => '17 civilisations',
+    fond: 'img/aoe1/couverture.webp', resume: 'L’Antiquité, de Sumer à Rome : civilisations, build orders sourcés, contres et histoire. Version Return of Rome.', chiffres: () => '17 civilisations',
     cherche: 'Rechercher une civ, une unité, une techno, un build…',
     nav: () => AO1_NAV, tabs: () => AO1_TABS, key: ao1NavKey, pillar: AO1_PILLAR, liens: () => AO1_LIENS,
     index: () => ao1Index(), parent: p => ao1Parent(p), vue: p => ao1Route(p), titreDe: p => ao1Titre(p), mine: () => ao1Mine(),
@@ -40,7 +40,7 @@ const JEUX = {
   },
   aoe2: {
     nom: 'Age of Empires II', court: 'AoE II', blason: 'II', titre: 'Codex AoE II', sous: 'Compagnon de partie', mini: 'Codex', home: '#/aoe2', pre: 'aoe2/',
-    fond: 'img/aoe2/art-hub.webp', resume: 'Le Moyen Âge au complet : fiches de civ, build orders sourcés, matchups, contres et histoire. Definitive Edition.', chiffres: () => '56 civilisations',
+    fond: 'img/aoe2/couverture.webp', resume: 'Le Moyen Âge au complet : fiches de civ, build orders sourcés, matchups, contres et histoire. Definitive Edition.', chiffres: () => '56 civilisations',
     cherche: 'Rechercher une civ, une unité, une techno, un build…',
     nav: () => AO2_NAV, tabs: () => AO2_TABS, key: ao2NavKey, pillar: AO2_PILLAR, liens: () => AO2_LIENS,
     index: () => ao2Index(), parent: p => ao2Parent(p), vue: p => ao2Route(p), titreDe: p => ao2Titre(p), mine: () => ao2Mine(),
@@ -50,7 +50,7 @@ const JEUX = {
   },
   aoe3: {
     nom: 'Age of Empires III', court: 'AoE III', blason: 'III', titre: 'Codex AoE III', sous: 'Compagnon de partie', mini: 'Codex', home: '#/aoe3', pre: 'aoe3/',
-    fond: 'img/aoe3/art-hub.webp', resume: 'De la Renaissance aux empires coloniaux : métropoles, cartes et envois, contres, build orders sourcés et histoire. Definitive Edition.', chiffres: () => '24 civilisations', neuf: true,
+    fond: 'img/aoe3/couverture.webp', resume: 'De la Renaissance aux empires coloniaux : métropoles, cartes et envois, contres, build orders sourcés et histoire. Definitive Edition.', chiffres: () => '24 civilisations', neuf: true,
     cherche: 'Rechercher une civ, une unité, une carte, un build…',
     nav: () => AO3_NAV, tabs: () => AO3_TABS, key: ao3NavKey, pillar: AO3_PILLAR, liens: () => AO3_LIENS,
     index: () => ao3Index(), parent: p => ao3Parent(p), vue: p => ao3Route(p), titreDe: p => ao3Titre(p), mine: () => ao3Mine(),
