@@ -2,6 +2,7 @@
 import fs from 'fs';
 const root = new URL('../', import.meta.url), J = f => JSON.parse(fs.readFileSync(new URL('data/aom/' + f + '.json', root)));
 const base = J('base'), db = J('db'), meta = J('meta'), bo = J('bo'), errs = [], ko = m => errs.push(m);
+const read = f => JSON.parse(fs.readFileSync(new URL(f, root))), sw = fs.readFileSync(new URL('sw.js', root), 'utf8');
 const gods = Object.keys(base.dieux), has = id => Object.hasOwn(db.o, id);
 if (gods.length !== 23) ko(`${gods.length} dieux majeurs au lieu de 23`);
 if (base.pantheons.flatMap(p => p.dieux).sort().join() !== [...gods].sort().join()) ko('panthéons et dieux ne correspondent pas');
@@ -32,6 +33,13 @@ for (const p of base.pantheons) {
   for (const b of blocs) { const id = b.split('\n')[0].trim(); if (!veut.delete(id)) ko(`histoire ${p.id} : dieu inattendu ou en double ${id}`); for (const k of ['un', 'src', 'wiki', 'jeu']) if (!new RegExp(`^${k}: \\S`, 'm').test(b)) ko(`histoire ${p.id}/${id} : ${k} manquant`); }
   if (veut.size) ko(`histoire ${p.id} : manque ${[...veut].join(', ')}`);
   for (const m of t.matchAll(/\[[^|\]]+\|([^\]]+)\]|#\/aom\/e\/([\w-]+)/g)) if (!has(m[1] || m[2])) ko(`histoire ${p.id} : objet inconnu ${m[1] || m[2]}`);
+  /* guide de lecture : même format que data/histoire/cles, avec « pan » pour les liens entre panthéons */
+  const f = `data/aom/histoire/cles/${p.id}.json`, g = read(f);
+  if (!sw.includes(f)) ko(`${f} absent de sw.js`);
+  for (const k of ['essentiel', 'avant', 'pendant', 'apres', 'reste']) if (!g[k]) ko(`${f} : champ ${k} vide`);
+  for (const [k, min] of [['dates', 6], ['cles', 3], ['personnages', 4], ['lieux', 4], ['ailleurs', 2]]) if (!(g[k]?.length >= min)) ko(`${f} : ${k}, au moins ${min} attendus`);
+  for (const a of g.ailleurs) if (a.pan === p.id || !base.pantheons.some(x => x.id === a.pan)) ko(`${f} : lien « ailleurs » invalide (${a.pan})`);
+  if (g.carte?.points.length !== g.lieux.length) ko(`${f} : carte à redessiner (node tools/build_cartes.mjs)`);
 }
 console.log(errs.length ? `ÉCHEC (${errs.length}) :\n${errs.join('\n')}` : `OK : ${gods.length} dieux, ${Object.keys(base.mineurs).length} dieux mineurs, ${Object.keys(db.o).length} objets, ${bo.bo.length} builds sourcés`);
 process.exit(errs.length ? 1 : 0);

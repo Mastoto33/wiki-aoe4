@@ -28,7 +28,7 @@ function aomParent([r = '', a, b] = []) {
 }
 
 /* ---------- données ---------- */
-const A = { ok: null, idx: null, base: null, o: {}, own: {}, age: {}, by: {}, mi: {}, hist: {} };
+const A = { ok: null, idx: null, base: null, o: {}, own: {}, age: {}, by: {}, mi: {}, hist: {}, guide: {} };
 const AOM_AGES = { 1: 'Âge archaïque', 2: 'Âge classique', 3: 'Âge héroïque', 4: 'Âge mythique' };
 const AOM_T = { u: ['Unité', 'Unités', 'unites'], b: ['Bâtiment', 'Bâtiments', 'batiments'], t: ['Technologie', 'Technologies', 'technos'], p: ['Pouvoir divin', 'Pouvoirs divins', 'pouvoirs'] };
 const AOM_RES = [['Nourriture', 'food'], ['Bois', 'wood'], ['Or', 'goldr'], ['Faveur', 'favor']];
@@ -108,6 +108,11 @@ function aomHist(pan) {
     return H;
   }).catch(e => { delete A.hist[pan]; throw e; });
 }
+/* guide de lecture du panthéon (essentiel, carte, dates, clés, personnages, traces) : même format que le IV, rendu par js/histoire.js.
+   Dans « ailleurs », pan remplace civ. */
+function aomGuide(pan) {
+  return A.guide[pan] ||= getJSON(`data/aom/histoire/cles/${pan}.json`).catch(() => { delete A.guide[pan]; return null; }); // le récit s'affiche quand même
+}
 const refMd = t => t.replace(REFO, (_, n, id) => A.o[id] ? `[${n}](#/aom/e/${id})` : n);
 const wikiUrl = w => w.startsWith('fr:') ? 'https://fr.wikipedia.org/wiki/' + w.slice(3) : 'https://en.wikipedia.org/wiki/' + w;
 const mythe = X => `${md(refMd(X.txt))}<div class="callout"><b>Dans le jeu</b> ${inline(refMd(X.jeu))}</div>
@@ -118,12 +123,12 @@ async function aomHistoire(pan) {
   if (pan && !A.panth[pan]) return aom404();
   if (!pan) return aHead('zeus', 'Apprendre', 'Histoire et mythes', 'D\'où viennent les dieux du jeu, et ce que racontent les textes anciens.') +
     `<div class="gallery" style="margin-top:18px">${A.base.pantheons.map(p => `<a class="gcard" href="#/aom/histoire/${p.id}"><div class="gc aomb" style="background-image:url(${art(p.dieux[0])})"></div><div class="gb"><b>${p.nom}</b><p>${p.dieux.map(g => esc(G_(g).nom)).join(', ')} et leurs dieux mineurs</p></div></a>`).join('')}</div>`;
-  const P = A.panth[pan], H = await aomHist(pan), min = [...new Set(P.dieux.flatMap(g => G_(g).choix.map(c => c[0])))];
+  const P = A.panth[pan], [H, g] = await Promise.all([aomHist(pan), aomGuide(pan)]), min = [...new Set(P.dieux.flatMap(g => G_(g).choix.map(c => c[0])))];
   const rep = `<p class="muted" style="margin:0 0 8px;font-size:14px">${P.dieux.length} dieux majeurs, ${min.length} dieux mineurs</p><p class="src">Textes d'origine : ${inline(H.sources)}.</p>`;
   const ages = [2, 3, 4].map(a => `<div class="sec-title"><h2>${AOM_AGES[a]}</h2><span class="muted" style="font-size:13px">dieux mineurs</span></div><div class="bolist">${min.filter(m => A.base.mineurs[m].age === a).map(m => mineurAcc(H, m)).join('')}</div>`).join('');
   return aHead(P.dieux[0], 'Histoire et mythes', esc(P.nom), esc(H.titre.split(' : ')[1].replace(/^./, c => c.toUpperCase()))) +
     `<div class="filters">${A.base.pantheons.map(p => `<a class="chip ${p.id === pan ? 'on' : ''}" href="#/aom/histoire/${p.id}">${p.nom}</a>`).join('')}</div>
-    <p style="margin:14px 0 16px"><button class="btn sm" data-goto="dieux-ages">Aller aux dieux, âge par âge</button></p>${mdHist(refMd(H.txt), {}, rep)}
+    <p style="margin:14px 0 16px"><button class="btn sm" data-goto="dieux-ages">Aller aux dieux, âge par âge</button></p>${mdHist(refMd(H.txt), g ? sectionsHist(g, a => [`#/aom/histoire/${a.pan}`, A.panth[a.pan].nom]) : {}, rep)}
     <div class="sec-title" id="dieux-ages"><h2>${AOM_AGES[1]}</h2><span class="muted" style="font-size:13px">dieux majeurs</span></div><div class="bolist">${P.dieux.map(g => mytheAcc(H, g, `${esc(G_(g).nom)} <small>${esc(G_(g).titre)}</small>`, gico(g), '#/aom/dieu/' + g)).join('')}</div>${ages}`;
 }
 async function dieuHistoire(g) {
