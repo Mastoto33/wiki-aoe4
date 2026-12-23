@@ -171,25 +171,6 @@
   }
  ],
  "reste": "L’Écosse a gardé son droit, ses écoles et son Église après 1707, et retrouvé un Parlement en 1999. En 2014, elle a voté contre l’indépendance à 55 %, et le débat continue. L’hymne officieux, *Flower of Scotland*, parle de Bannockburn. Le tartan de clan, lui, est surtout une création du XIXᵉ siècle.",
- "test": [
-  {
-   "q": "Quelle crise ouvre la porte à Édouard Iᵉʳ ?",
-   "r": "La mort d’Alexandre III sans héritier direct, en 1286."
-  },
-  {
-   "q": "Avec quel pays l’Écosse s’allie-t-elle en 1295 ?",
-   "r": "La France : c’est l’Auld Alliance."
-  },
-  {
-   "q": "Quelle bataille assure l’indépendance ?",
-   "r": "Bannockburn, en 1314."
-  },
-  {
-   "q": "Comment les deux couronnes s’unissent-elles ?",
-   "r": "Par héritage : Jacques VI d’Écosse devient roi d’Angleterre en 1603."
-  }
- ],
- "lire": "Michel Duchein, *Histoire de l’Écosse*",
  "carte": {
   "l": 480,
   "h": 336,

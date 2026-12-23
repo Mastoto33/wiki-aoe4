@@ -171,25 +171,6 @@
   }
  ],
  "reste": "Le duché de Lancastre existe toujours : c’est le patrimoine privé du roi du Royaume-Uni, qui en tire des millions de livres par an. La chapelle de King’s College, à Cambridge, est célèbre pour ses voûtes et ses chants de Noël. George R. R. Martin s’est inspiré de ce conflit pour *Game of Thrones* : Lannister et Stark, Lancastre et York.",
- "test": [
-  {
-   "q": "Comment les Lancastre prennent-ils le trône ?",
-   "r": "Henri IV dépose son cousin Richard II en 1399."
-  },
-  {
-   "q": "Pourquoi les victoires d’Henri V comptent-elles autant ?",
-   "r": "Elles font oublier que la dynastie est issue d’une usurpation."
-  },
-  {
-   "q": "Qui dirige vraiment le camp lancastrien sous Henri VI ?",
-   "r": "Sa femme, Marguerite d’Anjou."
-  },
-  {
-   "q": "Quelle bataille met fin à la lignée ?",
-   "r": "Tewkesbury, en 1471."
-  }
- ],
- "lire": "Anne Curry, *Agincourt: A New History* ; Dan Jones, *The Hollow Crown* (en anglais)",
  "carte": {
   "l": 480,
   "h": 384,

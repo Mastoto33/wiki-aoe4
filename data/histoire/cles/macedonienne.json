@@ -171,25 +171,6 @@
   }
  ],
  "reste": "À Sainte-Sophie, un Varègue nommé Halfdan a gravé son nom en runes sur un parapet, toujours visible. Le lion du Pirée, couvert de runes, est à Venise. Les mosaïques de Hosios Loukas, en Grèce, donnent une idée de l’art de l’époque. En Bulgarie, Basile II reste un personnage détesté.",
- "test": [
-  {
-   "q": "Comment Basile Iᵉʳ arrive-t-il au pouvoir ?",
-   "r": "Par l’assassinat de l’empereur Michel III."
-  },
-  {
-   "q": "Que gagne Byzance en 988 ?",
-   "r": "6 000 guerriers, une alliance avec Kiev et sa conversion."
-  },
-  {
-   "q": "Pourquoi des gardes varègues ?",
-   "r": "Ils n’ont pas de liens avec les familles qui convoitent le trône."
-  },
-  {
-   "q": "Quel est le point faible du règne de Basile II ?",
-   "r": "Il meurt sans héritier capable."
-  }
- ],
- "lire": "Michel Psellos, *Chronographie* ; Jean-Claude Cheynet, *Pouvoir et contestations à Byzance*",
  "carte": {
   "l": 480,
   "h": 384,

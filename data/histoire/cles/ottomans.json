@@ -182,25 +182,6 @@
   }
  ],
  "reste": "À Istanbul, Topkapı, la mosquée Süleymaniye et le Grand Bazar tournent toujours. Le pont de Mostar et des dizaines de mosquées rappellent la présence ottomane dans les Balkans. Le café et le yaourt nous sont arrivés par là : le mot « yaourt » est turc.",
- "test": [
-  {
-   "q": "Quel avantage de départ a le beylik d’Osman ?",
-   "r": "Il touche l’Empire byzantin, faible et riche."
-  },
-  {
-   "q": "Qui a failli détruire l’empire en 1402 ?",
-   "r": "Timur, à Ankara."
-  },
-  {
-   "q": "À quoi sert le devshirmé ?",
-   "r": "À former des soldats et des administrateurs qui ne dépendent que du sultan."
-  },
-  {
-   "q": "Quelle conquête donne Le Caire et La Mecque ?",
-   "r": "Celle de Selim Iᵉʳ sur les Mamelouks, en 1516-1517."
-  }
- ],
- "lire": "Robert Mantran (dir.), *Histoire de l’Empire ottoman* ; Halil İnalcık, *The Ottoman Empire: The Classical Age*",
  "carte": {
   "l": 480,
   "h": 384,

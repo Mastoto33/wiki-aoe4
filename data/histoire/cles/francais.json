@@ -171,25 +171,6 @@
   }
  ],
  "reste": "Le Louvre, Notre-Dame, la Sainte-Chapelle et la cathédrale de Reims se visitent toujours. L’ordonnance de **Villers-Cotterêts** (1539), qui impose le français dans les actes officiels, est l’un des plus anciens textes encore en vigueur en France. Et si on dit encore « la France » pour un pays très centralisé autour de Paris, l’histoire commence ici.",
- "test": [
-  {
-   "q": "Pourquoi le premier roi capétien est-il faible ?",
-   "r": "Il ne contrôle directement que son domaine, autour de Paris et d’Orléans. Ses vassaux sont souvent plus puissants que lui."
-  },
-  {
-   "q": "Quelle bataille de 1214 installe la suprématie royale ?",
-   "r": "Bouvines, gagnée par Philippe Auguste."
-  },
-  {
-   "q": "Citer deux causes de la guerre de Cent Ans.",
-   "r": "La Guyenne tenue par le roi d’Angleterre, et sa prétention au trône de France après 1328."
-  },
-  {
-   "q": "Qu’est-ce qui fait gagner la France à la fin ?",
-   "r": "Une armée permanente et l’artillerie des frères Bureau."
-  }
- ],
- "lire": "Claude Gauvard, *Le Temps des Capétiens* et *Le Temps des Valois* ; Georges Duby, *Le Dimanche de Bouvines*",
  "carte": {
   "l": 480,
   "h": 384,

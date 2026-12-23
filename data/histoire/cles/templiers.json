@@ -171,25 +171,6 @@
   }
  ],
  "reste": "Il reste de belles commanderies en France, comme La Couvertoirade, dans le Larzac, et le château de Tomar au Portugal. À Londres, Temple Church a donné son nom à tout un quartier de juristes. À Paris, le square et le métro Temple gardent la trace de leur enclos. La malédiction de Molay, elle, est une légende tardive.",
- "test": [
-  {
-   "q": "Quelle est la double nature d’un Templier ?",
-   "r": "Il est à la fois moine et combattant."
-  },
-  {
-   "q": "De qui dépend l’ordre à partir de 1139 ?",
-   "r": "Du pape seul."
-  },
-  {
-   "q": "Quelle perte leur enlève leur raison d’être ?",
-   "r": "Celle d’Acre et de la Terre sainte, en 1291."
-  },
-  {
-   "q": "Pourquoi Philippe le Bel les attaque-t-il ?",
-   "r": "Pour leur richesse, et parce qu’ils échappent à son autorité."
-  }
- ],
- "lire": "Alain Demurger, *Les Templiers. Une chevalerie chrétienne au Moyen Âge*",
  "carte": {
   "l": 480,
   "h": 267,

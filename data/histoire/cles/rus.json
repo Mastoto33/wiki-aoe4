@@ -171,25 +171,6 @@
   }
  ],
  "reste": "L’alphabet cyrillique, l’orthodoxie et les églises à bulbes sont l’héritage direct de cette époque. Sainte-Sophie de Kiev, commencée au XIᵉ siècle, et les cathédrales du Kremlin de Moscou se visitent. L’hryvnia, la monnaie ukrainienne, porte le nom de l’unité d’argent de la Rus’.",
- "test": [
-  {
-   "q": "D’où vient la richesse de la première Rus’ ?",
-   "r": "De la route fluviale entre la Baltique et Constantinople."
-  },
-  {
-   "q": "Que décide Vladimir en 988 ?",
-   "r": "Il adopte le christianisme byzantin."
-  },
-  {
-   "q": "C’est quoi, un iarlik ?",
-   "r": "L’autorisation de régner, donnée par le khan."
-  },
-  {
-   "q": "Pourquoi Moscou monte-t-elle ?",
-   "r": "Elle collecte le tribut pour la Horde et accueille le chef de l’Église."
-  }
- ],
- "lire": "Pierre Gonneau et Aleksandr Lavrov, *Des Rhôs à la Russie*",
  "carte": {
   "l": 480,
   "h": 384,

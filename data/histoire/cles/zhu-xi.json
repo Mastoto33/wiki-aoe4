@@ -160,25 +160,6 @@
   }
  ],
  "reste": "L’Académie de la Grotte du Cerf blanc se visite dans le Jiangxi, et les monts Wuyi, où il a enseigné, sont classés à l’UNESCO. En Corée, les académies confucéennes *seowon* le sont aussi. Le poids des études et des examens en Asie de l’Est doit beaucoup à ce programme.",
- "test": [
-  {
-   "q": "Dans quel contexte Zhu Xi grandit-il ?",
-   "r": "Dans une Chine coupée en deux, dont le nord est tenu par les Jin."
-  },
-  {
-   "q": "Que sont les Quatre Livres ?",
-   "r": "Quatre textes confucéens qu’il choisit et commente, devenus la base des examens."
-  },
-  {
-   "q": "Était-il célébré de son vivant ?",
-   "r": "Non, son école a même été interdite. La reconnaissance vient après sa mort."
-  },
-  {
-   "q": "Qui impose ses commentaires en 1313 ?",
-   "r": "Les Yuan, une dynastie mongole."
-  }
- ],
- "lire": "Anne Cheng, *Histoire de la pensée chinoise*",
  "carte": {
   "l": 480,
   "h": 384,

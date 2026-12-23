@@ -36,8 +36,8 @@ for (const c of civs) {
   else if (c.histoire) {
     const g = read(cles);
     if (!sw.includes(cles)) errs.push(`${cles} absent de sw.js`);
-    for (const k of ['essentiel', 'avant', 'pendant', 'apres', 'reste', 'lire']) if (!g[k]) errs.push(`${cles} : champ ${k} vide`);
-    for (const [k, min] of [['dates', 6], ['cles', 3], ['personnages', 4], ['lieux', 4], ['ailleurs', 2], ['test', 3]]) if (!(g[k]?.length >= min)) errs.push(`${cles} : ${k}, au moins ${min} attendus`);
+    for (const k of ['essentiel', 'avant', 'pendant', 'apres', 'reste']) if (!g[k]) errs.push(`${cles} : champ ${k} vide`);
+    for (const [k, min] of [['dates', 6], ['cles', 3], ['personnages', 4], ['lieux', 4], ['ailleurs', 2]]) if (!(g[k]?.length >= min)) errs.push(`${cles} : ${k}, au moins ${min} attendus`);
     for (const a of g.ailleurs) if (!slugs.has(a.civ) || a.civ === c.slug) errs.push(`${cles} : lien « ailleurs » invalide (${a.civ})`);
     if (g.carte?.points.length !== g.lieux.length) errs.push(`${cles} : carte à redessiner (node tools/build_cartes.mjs)`);
   }

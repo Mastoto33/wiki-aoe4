@@ -171,25 +171,6 @@
   }
  ],
  "reste": "L’Allemagne fédérale, avec ses *Länder* puissants, prolonge cette tradition de pouvoirs locaux forts. Hambourg et Brême sont toujours des villes-États. La couronne impériale se voit à Vienne, dans le palais de la Hofburg, et la chapelle de Charlemagne se visite à Aix.",
- "test": [
-  {
-   "q": "Qui choisit l’empereur après 1356 ?",
-   "r": "Sept princes électeurs, selon la Bulle d’or."
-  },
-  {
-   "q": "Quel est l’enjeu de Canossa ?",
-   "r": "Savoir qui, du pape ou de l’empereur, nomme les évêques."
-  },
-  {
-   "q": "Pourquoi un évêque est-il si utile à l’empereur ?",
-   "r": "Il gouverne des terres sans pouvoir les léguer à un héritier."
-  },
-  {
-   "q": "Pourquoi l’Empire reste-t-il morcelé ?",
-   "r": "L’empereur est élu, il achète ses soutiens et se disperse en Italie."
-  }
- ],
- "lire": "Francis Rapp, *Le Saint Empire romain germanique, d’Otton le Grand à Charles Quint*",
  "carte": {
   "l": 480,
   "h": 384,

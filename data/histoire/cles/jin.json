@@ -160,25 +160,6 @@
   }
  ],
  "reste": "Près de Harbin, on visite le site de leur première capitale. À Pékin, le vieux pont Marco-Polo (Lugou), achevé en 1192, est un ouvrage Jin. Au XVIIᵉ siècle, Nurhaci, le père de l’État mandchou, appelle d’abord sa dynastie « Jin postérieurs » avant qu’elle devienne les Qing.",
- "test": [
-  {
-   "q": "À quel empire les Jürchen étaient-ils soumis ?",
-   "r": "Aux Liao, un empire khitan."
-  },
-  {
-   "q": "Que se passe-t-il en 1127 ?",
-   "r": "Les Jin prennent Kaifeng et capturent l’empereur des Song."
-  },
-  {
-   "q": "Quel dilemme traverse leur règne ?",
-   "r": "Gouverner la Chine à la chinoise, ou rester jürchen."
-  },
-  {
-   "q": "Qui les détruit en 1234 ?",
-   "r": "Les Mongols, avec l’aide des Song."
-  }
- ],
- "lire": "*The Cambridge History of China*, vol. 6 ; Jacques Gernet, *Le Monde chinois*",
  "carte": {
   "l": 480,
   "h": 384,

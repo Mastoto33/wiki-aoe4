@@ -171,25 +171,6 @@
   }
  ],
  "reste": "La famille impériale actuelle revendique la même lignée. Le sanctuaire d’Itsukushima, les châteaux de Matsumoto et de Himeji et les temples de Kyoto se visitent. La cérémonie du thé, les jardins secs et le théâtre nō viennent en grande partie de l’époque des Ashikaga.",
- "test": [
-  {
-   "q": "Qui gouverne vraiment après 1185 ?",
-   "r": "Les guerriers, avec un shogun à leur tête. L’empereur garde le prestige."
-  },
-  {
-   "q": "Pourquoi la victoire sur les Mongols affaiblit-elle le shogunat ?",
-   "r": "Il n’y a pas de terres à distribuer aux vassaux."
-  },
-  {
-   "q": "Quel événement ouvre le Sengoku ?",
-   "r": "La guerre d’Ōnin, en 1467."
-  },
-  {
-   "q": "Citer les trois unificateurs, dans l’ordre.",
-   "r": "Nobunaga, Hideyoshi, Ieyasu."
-  }
- ],
- "lire": "Pierre-François Souyri, *Les Guerriers dans la rizière* et *Nouvelle histoire du Japon*",
  "carte": {
   "l": 480,
   "h": 298,

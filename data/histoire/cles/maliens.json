@@ -177,25 +177,6 @@
   }
  ],
  "reste": "Le pays d’aujourd’hui a repris le nom de l’empire en 1960. Les griots jouent encore de la kora et récitent l’épopée. La mosquée de Djenné (reconstruite en 1907) est recrépie chaque année par les habitants, et des milliers de manuscrits de Tombouctou ont été sauvés en 2012, quand des jihadistes occupaient la ville.",
- "test": [
-  {
-   "q": "Quels sont les deux produits au cœur de la richesse du Mali ?",
-   "r": "L’or du sud et le sel du Sahara."
-  },
-  {
-   "q": "Qui fonde l’empire et contre qui ?",
-   "r": "Sundiata Keita, contre Soumaoro Kanté."
-  },
-  {
-   "q": "Pourquoi 1324 est-elle célèbre ?",
-   "r": "C’est l’année du pèlerinage de Mansa Moussa et de son passage au Caire."
-  },
-  {
-   "q": "Qui remplace le Mali ?",
-   "r": "L’Empire songhaï."
-  }
- ],
- "lire": "François-Xavier Fauvelle, *Le Rhinocéros d’or* ; Djibril Tamsir Niane, *Soundjata ou l’épopée mandingue*",
  "carte": {
   "l": 480,
   "h": 384,

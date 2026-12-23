@@ -171,25 +171,6 @@
   }
  ],
  "reste": "Les donjons de Himeji, de Matsumoto et d’Inuyama sont d’origine. Tokyo est née du choix de Ieyasu. L’époque remplit encore les séries, les mangas et les jeux, de *Kagemusha* à *Nioh*. Et le haïku du coucou s’apprend toujours à l’école.",
- "test": [
-  {
-   "q": "Quel événement déclenche le Sengoku ?",
-   "r": "La guerre d’Ōnin, en 1467."
-  },
-  {
-   "q": "Que veut dire *gekokujō* ?",
-   "r": "« Le bas renverse le haut » : les vassaux renversent leurs maîtres."
-  },
-  {
-   "q": "Pourquoi l’arquebuse compte-t-elle ?",
-   "r": "Elle rend un paysan vite formé dangereux pour un guerrier d’élite."
-  },
-  {
-   "q": "Comment les Tokugawa tiennent-ils les seigneurs ?",
-   "r": "Par la résidence alternée à Edo, avec leur famille sur place."
-  }
- ],
- "lire": "Pierre-François Souyri, *Les Guerriers dans la rizière* ; Danielle Elisseeff, *Hideyoshi, bâtisseur du Japon moderne*",
  "carte": {
   "l": 480,
   "h": 336,

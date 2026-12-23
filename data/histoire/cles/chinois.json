@@ -165,25 +165,6 @@
   }
  ],
  "reste": "La Grande Muraille en briques, la Cité interdite et le Grand Canal, encore navigable par endroits, datent en grande partie de cette période. L’idée d’un concours national exigeant se retrouve dans le *gaokao*, l’équivalent du bac. Et les Chinois se désignent encore comme les Han.",
- "test": [
-  {
-   "q": "Qu’est-ce que le mandat du Ciel ?",
-   "r": "La légitimité que le Ciel donne à une dynastie, et qu’il peut retirer."
-  },
-  {
-   "q": "Quelle dynastie est mongole ?",
-   "r": "Les Yuan, fondés par Kubilai Khan."
-  },
-  {
-   "q": "Quelle est la faiblesse des Song ?",
-   "r": "L’armée : peu de chevaux et une méfiance envers les généraux."
-  },
-  {
-   "q": "Pourquoi les Ming renforcent-ils la muraille ?",
-   "r": "Parce que la menace vient toujours de la steppe, au nord."
-  }
- ],
- "lire": "Jacques Gernet, *Le Monde chinois* et *La Vie quotidienne en Chine à la veille de l’invasion mongole*",
  "carte": {
   "l": 480,
   "h": 384,

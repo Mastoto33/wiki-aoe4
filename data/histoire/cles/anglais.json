@@ -171,25 +171,6 @@
   }
  ],
  "reste": "La Tour de Londres, Windsor et l’abbaye de Westminster servent encore. La **Common Law** reste la base du droit au Royaume-Uni, aux États-Unis, en Australie et ailleurs. Quelques clauses de la Magna Carta sont toujours en vigueur, dont celle qui interdit d’emprisonner quelqu’un sans jugement.",
- "test": [
-  {
-   "q": "Que change 1066 ?",
-   "r": "Une élite normande et francophone prend le pouvoir et lie l’Angleterre au continent."
-  },
-  {
-   "q": "Pourquoi la Magna Carta compte-t-elle ?",
-   "r": "Elle pose que le roi aussi doit respecter la loi."
-  },
-  {
-   "q": "Quelle conséquence sociale a la Peste noire ?",
-   "r": "La main-d’œuvre devient rare, les salaires montent et le servage recule."
-  },
-  {
-   "q": "Quelle guerre suit la perte de la Guyenne ?",
-   "r": "La guerre des Deux-Roses, entre Lancastre et York."
-  }
- ],
- "lire": "Jean-Philippe Genet, *Les Îles Britanniques au Moyen Âge* ; Jean Favier, *La Guerre de Cent Ans*",
  "carte": {
   "l": 480,
   "h": 384,

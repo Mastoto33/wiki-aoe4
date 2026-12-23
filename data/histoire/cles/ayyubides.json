@@ -171,25 +171,6 @@
   }
  ],
  "reste": "La citadelle du Caire domine toujours la ville, et le tombeau de Saladin est à côté de la grande mosquée de Damas. L’aigle qu’on lui attribue figure sur les armoiries de l’Égypte. Dans le monde arabe comme en Europe, il reste le modèle du prince juste, et chaque camp politique essaie de s’en réclamer.",
- "test": [
-  {
-   "q": "Que fait Saladin avant d’attaquer les croisés ?",
-   "r": "Il unit l’Égypte et la Syrie."
-  },
-  {
-   "q": "Qu’est-ce qui change en 1171 ?",
-   "r": "Le califat fatimide chiite disparaît, l’Égypte redevient sunnite."
-  },
-  {
-   "q": "En quoi la prise de Jérusalem en 1187 diffère-t-elle de 1099 ?",
-   "r": "La ville se rend et les habitants peuvent partir contre rançon, sans massacre général."
-  },
-  {
-   "q": "Qui remplace les Ayyubides en Égypte ?",
-   "r": "Les Mamelouks, leurs propres soldats-esclaves."
-  }
- ],
- "lire": "Anne-Marie Eddé, *Saladin* ; Amin Maalouf, *Les Croisades vues par les Arabes*",
  "carte": {
   "l": 480,
   "h": 284,

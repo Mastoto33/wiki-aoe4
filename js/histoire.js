@@ -39,8 +39,6 @@ function sectionsHist(g) {
     ],
     apres: [
       { t: 'Ce qu’il en reste aujourd’hui', html: `<p>${inline(g.reste)}</p>` },
-      { t: 'Vérifie ce que tu as retenu', html: `<p class="hnote">Réponds dans ta tête, puis ouvre pour vérifier.</p><div class="htest">${g.test.map(q => `<details><summary>${esc(q.q)}</summary><p>${inline(q.r)}</p></details>`).join('')}</div>
-        <p class="hlire"><b>Pour aller plus loin</b> ${inline(g.lire)}</p>` },
     ],
   };
 }

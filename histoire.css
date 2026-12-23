@@ -40,11 +40,6 @@
 .hpers{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px 28px}
 .hpers small{margin-left:8px;color:var(--muted);font-size:13.5px}
 .hpers p{margin:2px 0 0;font-size:15px;line-height:1.55}
-.htest details{border:1px solid var(--line);border-radius:var(--r);background:var(--card);margin-bottom:8px}
-.htest summary{cursor:pointer;padding:12px 16px;font-weight:600}
-.htest details p{margin:0;padding:0 16px 14px}
-.hlire{margin-top:18px;font-size:15px}
-.hlire b{margin-right:6px}
 .htocm{display:none;border:1px solid var(--line);border-radius:var(--r);background:var(--card);margin-bottom:20px}
 .htocm summary{cursor:pointer;padding:12px 16px;font-weight:600}
 .htocm .htoc{display:block!important;padding:0 8px 10px}

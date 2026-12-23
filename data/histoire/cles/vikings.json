@@ -177,25 +177,6 @@
   }
  ],
  "reste": "Les navires d’Oseberg et de Gokstad sont conservés à Oslo. À L’Anse aux Meadows, à Terre-Neuve, on voit les traces du seul site viking reconnu d’Amérique. En anglais, *window*, *sky* ou *law* viennent du vieux norrois. En Normandie, les noms en « -bec », « -tot » ou « -fleur » aussi.",
- "test": [
-  {
-   "q": "Que veut dire « viking » ?",
-   "r": "Celui qui part en expédition. C’est une activité, pas un peuple."
-  },
-  {
-   "q": "Pourquoi leurs bateaux changent-ils tout ?",
-   "r": "Ils traversent la mer et remontent aussi les fleuves."
-  },
-  {
-   "q": "D’où vient la Normandie ?",
-   "r": "De terres cédées à Rollon par le roi de France, en 911."
-  },
-  {
-   "q": "Comment l’époque se termine-t-elle ?",
-   "r": "Par la christianisation et la formation de royaumes, avec 1066 comme date symbole."
-  }
- ],
- "lire": "Régis Boyer, *Les Vikings* ; Neil Price, *Children of Ash and Elm*",
  "carte": {
   "l": 480,
   "h": 351,

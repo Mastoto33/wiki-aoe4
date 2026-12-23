@@ -171,25 +171,6 @@
   }
  ],
  "reste": "Les Tatars de Kazan et de Crimée sont en partie les héritiers de la Horde. Le nom des Ouzbeks est souvent rattaché au khan Özbeg. En russe, *dengui* (l’argent), *tamojnia* (la douane) et *yam* (le relais) viennent de cette époque. Les objets de Saraï sont à voir à l’Ermitage, à Saint-Pétersbourg.",
- "test": [
-  {
-   "q": "Quel fils de Gengis Khan est à l’origine de la Horde ?",
-   "r": "Jochi, dont Batu est le fils."
-  },
-  {
-   "q": "Pourquoi 1259 ?",
-   "r": "À la mort de Möngke, l’empire mongol n’a plus de chef reconnu et la Horde devient autonome."
-  },
-  {
-   "q": "Comment la Horde domine-t-elle les Russes ?",
-   "r": "Par le tribut et les autorisations de régner, sans les occuper."
-  },
-  {
-   "q": "Koulikovo met-il fin à la Horde ?",
-   "r": "Non : elle brûle Moscou en 1382. C’est Timur qui la casse, en 1395."
-  }
- ],
- "lire": "Marie Favereau, *La Horde. Comment les Mongols ont changé le monde*",
  "carte": {
   "l": 480,
   "h": 384,

@@ -171,25 +171,6 @@
   }
  ],
  "reste": "Sainte-Sophie, redevenue mosquée en 2020, la Citerne Basilique et les murailles sont toujours debout à Istanbul. Les monastères du mont Athos fonctionnent encore. Le droit de Justinien a inspiré le Code civil français, et l’essentiel des textes grecs anciens nous est parvenu par des copies byzantines.",
- "test": [
-  {
-   "q": "Comment les Byzantins s’appelaient-ils ?",
-   "r": "Les Romains (*Rhômaioi*)."
-  },
-  {
-   "q": "Que perd l’Empire au VIIᵉ siècle ?",
-   "r": "La Syrie et l’Égypte, prises par les armées arabes."
-  },
-  {
-   "q": "Qui pille Constantinople en 1204 ?",
-   "r": "Les croisés de la quatrième croisade, avec Venise."
-  },
-  {
-   "q": "Pourquoi la ville résistait-elle si longtemps ?",
-   "r": "La mer, la chaîne du port et la triple muraille de Théodose II."
-  }
- ],
- "lire": "Michel Kaplan, *Pourquoi Byzance ? Un empire de onze siècles*",
  "carte": {
   "l": 480,
   "h": 267,

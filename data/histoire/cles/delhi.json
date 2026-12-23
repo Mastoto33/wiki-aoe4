@@ -171,25 +171,6 @@
   }
  ],
  "reste": "À Delhi, le Qutub Minar est classé à l’UNESCO et reçoit des foules chaque année. On traverse les ruines de Tughlaqabad et de Firoz Shah Kotla au milieu de la ville moderne. La musique *qawwali*, encore jouée au sanctuaire de Nizamuddin, est attribuée par la tradition à Amir Khusrau.",
- "test": [
-  {
-   "q": "D’où viennent les premiers sultans ?",
-   "r": "Ce sont d’anciens esclaves militaires turcs, liés à Muhammad de Ghor."
-  },
-  {
-   "q": "Quel exploit militaire distingue Delhi ?",
-   "r": "Avoir repoussé plusieurs invasions mongoles."
-  },
-  {
-   "q": "Quel sac brise le sultanat en 1398 ?",
-   "r": "Celui de Timur (Tamerlan)."
-  },
-  {
-   "q": "Qui met fin au sultanat, et où ?",
-   "r": "Babur, à Panipat, en 1526."
-  }
- ],
- "lire": "Peter Jackson, *The Delhi Sultanate* (en anglais)",
  "carte": {
   "l": 480,
   "h": 384,

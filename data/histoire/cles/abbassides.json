@@ -171,25 +171,6 @@
   }
  ],
  "reste": "Le minaret en spirale de Samarra est toujours debout, mais il ne reste rien de visible de la Ville ronde. L’héritage est surtout dans les mots : algèbre, algorithme, zéro, chiffre, alcool viennent de l’arabe. Et une bonne partie d’Aristote est revenue en Europe par cette route.",
- "test": [
-  {
-   "q": "Pourquoi la révolte de 750 prend-elle ?",
-   "r": "Les convertis non arabes, mal traités par les Omeyyades, la soutiennent."
-  },
-  {
-   "q": "Qui gouverne à la place du calife à partir de 945 ?",
-   "r": "Les Bouyides, puis les Seldjoukides."
-  },
-  {
-   "q": "Quel savant a donné le mot « algorithme » ?",
-   "r": "Al-Khwarizmi."
-  },
-  {
-   "q": "Qui détruit Bagdad en 1258 ?",
-   "r": "Houlagou, petit-fils de Gengis Khan."
-  }
- ],
- "lire": "Dimitri Gutas, *Pensée grecque, culture arabe* ; Hugh Kennedy, *The Court of the Caliphs*",
  "carte": {
   "l": 480,
   "h": 267,

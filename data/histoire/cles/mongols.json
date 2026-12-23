@@ -171,25 +171,6 @@
   }
  ],
  "reste": "En Mongolie, Gengis Khan est partout : billets, aéroport, statue équestre de 40 mètres près d’Oulan-Bator. Une bonne partie de la population vit encore sous la yourte, et le Naadam, la fête nationale, réunit toujours lutte, tir à l’arc et courses de chevaux. Pékin est restée capitale depuis le choix de Kubilai, à quelques parenthèses près.",
- "test": [
-  {
-   "q": "Sur quoi Gengis Khan organise-t-il son armée ?",
-   "r": "Des unités de 10, 100, 1 000 et 10 000 hommes qui mélangent les clans."
-  },
-  {
-   "q": "Comment les Mongols prennent-ils des villes fortifiées ?",
-   "r": "Avec des ingénieurs chinois et perses enrôlés après leurs victoires."
-  },
-  {
-   "q": "Où leur avancée vers l’ouest musulman s’arrête-t-elle ?",
-   "r": "À Aïn Djalout, en 1260, contre les Mamelouks."
-  },
-  {
-   "q": "Pourquoi l’empire éclate-t-il ?",
-   "r": "L’héritage se partage et les successions se règlent entre cousins rivaux."
-  }
- ],
- "lire": "*Histoire secrète des Mongols* ; Jean-Paul Roux, *Histoire de l’Empire mongol*",
  "carte": {
   "l": 480,
   "h": 267,

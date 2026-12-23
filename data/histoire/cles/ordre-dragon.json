@@ -165,25 +165,6 @@
   }
  ],
  "reste": "L’insigne brodé de l’ordre est conservé dans quelques musées, à Munich et à Berlin notamment. Le château de Bran, en Roumanie, est vendu comme celui de Dracula sans vrai lien avec lui. Et si les cloches catholiques sonnent à midi, c’est une prière lancée en 1456, liée au siège de Belgrade par Jean Hunyadi.",
- "test": [
-  {
-   "q": "Quelle défaite précède la création de l’ordre ?",
-   "r": "Nicopolis, en 1396."
-  },
-  {
-   "q": "Contre qui l’ordre protège-t-il Sigismond ?",
-   "r": "Contre les Ottomans, et aussi contre ses propres barons."
-  },
-  {
-   "q": "D’où vient le nom « Dracula » ?",
-   "r": "De Vlad II « Dracul », membre de l’ordre. Dracula est « le fils du Dragon »."
-  },
-  {
-   "q": "Qui sont les Hussites ?",
-   "r": "Des partisans tchèques de Jan Hus, brûlé à Constance en 1415."
-  }
- ],
- "lire": "Francis Rapp, *Le Saint Empire romain germanique* ; Matei Cazacu, *Dracula*",
  "carte": {
   "l": 480,
   "h": 276,
