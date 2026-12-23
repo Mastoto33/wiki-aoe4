@@ -1,7 +1,7 @@
 {
-  "name": "Codex AoE IV",
-  "short_name": "Codex AoE",
-  "description": "Compagnon Age of Empires IV : fiches des civilisations, build orders pas à pas, matchups.",
+  "name": "Hub Age of Empires",
+  "short_name": "Hub AoE",
+  "description": "Compagnon pour Age of Empires IV et Age of Mythology: Retold : civilisations, dieux, build orders et encyclopédie.",
   "lang": "fr",
   "start_url": "./",
   "scope": "./",

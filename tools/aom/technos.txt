@@ -1,0 +1,360 @@
+637|Secrets des Titans|Donne le pouvoir de poser une Porte du Titan.
+673|Ascendance olympienne|Les héros ont plus de PV et se régénèrent.
+676|Coffres de l'Érèbe|Donne un revenu d'or continu et sans fin.
+679|Seigneur des chevaux|Cavalerie et éclaireurs voient plus loin et se régénèrent.
+681|Labeur divin|Les villageois récoltent plus vite aux fermes et sur le bétail, et se soignent en déposant.
+682|Murs d'épines|Murs et fortifications renvoient des dégâts aux attaquants de mêlée.
+683|Pionniers de Pan|Bâtiments moins chers en bois, et plus de villageois par ferme.
+686|Instinct de prédateur|Les Lycaons deviennent alphas (plus de dégâts) et tes Forums et Centres de village en fournissent gratuitement.
+687|Flèches du destin|Les flèches rebondissent sur 3 ennemis proches au plus, avec moins de dégâts à chaque rebond.
+688|Hospitalité généreuse|Permet de construire des maisons supplémentaires.
+689|Bois sacrés|Les Hamadryades deviennent sylvestres : plus solides, plus de dégâts à distance.
+690|Terre sacrée|Chaque ferme soigne une unité qui se tient dessus.
+691|Sacrifice pieux|Un fantassin qui tombe accélère un moment les attaques des humains alliés proches.
+692|Hymne enchanté|Les Sirènes font plus de dégâts et attirent leurs victimes plus vite.
+693|Poigne de fer|Les Harpies sont plus rapides, portent leurs victimes plus longtemps et les lâchent à volonté.
+694|Hymne de la forêt|Les héros peuvent soigner les alliés proches.
+695|Flamme guide|Les navires voient et tirent plus loin.
+696|Moisson d'âmes|Après chaque ennemi vaincu, l'infanterie frappe plus fort et plus vite un court moment.
+711|Labyrinthe de Minos|Les Minotaures sont plus rapides et ont plus de PV.
+712|Égide|L'infanterie résiste mieux aux dégâts perforants, comme les flèches.
+714|Sarisse|Les Hoplites frappent de plus loin et plus fort.
+716|Savoir sylvestre|Les Centaures ont plus de PV, de portée et de vision.
+717|Messager ailé|Donne un Pégase qui réapparaît, et des Pégases bien plus rapides qui voient plus loin.
+719|Charge fougueuse|Plus d'attaque et de vitesse pour la cavalerie et les Centaures.
+720|Phobos, lance de la panique|Hoplites, Milices et Prodromoi infligent en plus des dégâts divins, qui ignorent l'armure.
+723|Déimos, épée de l'effroi|Les Hypaspistes attaquent plus fort et sont disponibles un âge plus tôt.
+725|Ényo, arc de l'horreur|Les flèches des Toxotes volent très vite et font plus de dégâts.
+727|Volonté de Cronos|Les Cyclopes infligent leurs dégâts sur une zone plus large.
+728|Oracle|Unités et bâtiments voient plus loin, et tu vois ce que forment les bâtiments ennemis.
+729|Temple de guérison|Tes Temples soignent les alliés proches.
+730|Rayon de soleil|Les projectiles font plus de dégâts et révèlent les alentours.
+732|Anastrophe|Les Pentécontères portent des coups critiques qui ralentissent la cible.
+733|Dionysies|Toutes les unités gagnent un peu de PV.
+734|Chevaux de Thrace|La cavalerie se soigne en attaquant.
+735|Rites chthoniens|Hydres et Scyllas se régénèrent.
+737|Sang divin|Les villageois marchent et construisent plus vite et portent plus.
+738|Pommes d'or|Les villageois gagnent plus vite de la faveur au Temple.
+740|Rugissement d'Orthos|Le rugissement des Lions de Némée touche une zone plus large.
+741|Argonautes|Donne l'Argo, navire héroïque reconstructible s'il coule.
+742|Visage de la Gorgone|Les Méduses ont plus de portée et pétrifient plus souvent.
+743|Rage monstrueuse|Les unités mythiques bougent et attaquent plus vite.
+746|Traits de la peste|Les soldats à distance font plus de dégâts et empoisonnent.
+748|Flammes de Typhon|Les Chimères ont une attaque et un souffle plus forts, avec des dégâts dans la durée.
+749|Tueur de bêtes|Les héros sont plus rapides et plus forts contre les unités mythiques.
+750|Main de Talos|Les Colosses passent à l'argent : plus de PV.
+751|Épaule de Talos|Les Colosses passent à l'or : plus de PV et d'armure tranchante.
+752|Armes de l'Olympe|Hétaïres, Myrmidons et Gastraphétès attaquent plus fort, surtout contre les unités mythiques.
+753|Forge de l'Olympe|Améliorations d'Armurerie moins chères et plus rapides à rechercher.
+781|Peau de rhinocéros|Les Ouvriers sont mieux protégés.
+782|Crue du Nil|Donne un revenu continu de nourriture.
+783|Clairvoyance|Les charges supplémentaires de Vision ne coûtent plus de faveur et arrivent plus vite.
+793|Pattes de chacal|Les Anubites ont plus de PV et d'attaque et sautent plus loin.
+794|Nécropole|Les monuments génèrent plus vite de la faveur.
+795|Lance-serpent|Les Lanciers empoisonnent leurs cibles.
+796|Chadouf|Fermes moins chères et construites plus vite.
+798|Hache festonnée|Plus d'attaque pour les Hommes à la hache.
+800|Bouclier de cuir|Les Lanciers résistent mieux aux dégâts perforants.
+802|Balles d'électrum|Les Frondeurs infligent en plus des dégâts divins.
+804|Herminette d'Oupouaout|Les Ouvriers récoltent le bois plus vite.
+805|Chats sacrés|Toute la nourriture se récolte plus vite.
+806|Criosphinx|Les Sphinx ont plus de PV et d'attaque.
+807|Hiéracosphinx|Les Sphinx gagnent encore en vitesse et en attaque.
+808|Arc en os|Les Archers sur char tirent et voient plus loin.
+810|Frondes du soleil|Les Frondeurs font des dégâts supplémentaires à l'infanterie.
+812|Force du vent d'ouest|Catapultes un âge plus tôt ; Scarabées et siège plus destructeurs.
+813|Lin cramoisi|Les unités mythiques, surtout les Scarabées, se soignent en attaquant.
+815|Brique séchée au soleil|Bâtiments plus solides, moins chers et construits plus vite.
+816|Crocodilopolis|Les Petsouchos ont plus de portée.
+817|Eau noire|Les unités à chameau ont plus de PV et se régénèrent.
+819|Barque solaire|Tes Kébénits invoquent parfois des serpents de mer près de leurs cibles.
+820|Esprit de Maât|Pharaons et Prêtres soignent plus vite, et les Prêtres coûtent moins cher.
+822|Rites funéraires|Te rend de l'or quand tes guerriers tombent.
+824|Nebty|Prêtres et Pharaons ont plus de PV et frappent plus fort les unités mythiques.
+826|Barque funéraire|Un Léviathan prend parfois la place d'une Barge de guerre coulée.
+827|Couronne Atef|Les Momies ont plus de PV et d'attaque, et leurs serviteurs durent plus longtemps.
+828|Nouvel Empire|Tu as deux Pharaons au lieu d'un.
+831|Vent du désert|Les Chameliers gagnent en vitesse, attaque et PV.
+832|Livre de Thot|Les Ouvriers récoltent plus vite nourriture, bois et or.
+833|Défenses d'Apédémak|Éléphants de guerre plus forts, moins chers, et qui prennent moins de population.
+834|Vallée des Rois|Casernes et Bastions Migdol dynamisés produisent des unités supplémentaires.
+835|Hache de la vengeance|Les Hommes à la hache frappent plus fort quand ils perdent des PV, et font plus mal aux bâtiments.
+836|Le plus grand des Cinquante|L'infanterie a plus de PV et va plus vite.
+837|Lance d'Horus|Les Lanciers attaquent plus fort et contrent mieux la cavalerie.
+863|Mains du Pharaon|Les Prêtres ramassent les reliques et attaquent de plus loin.
+864|Mur de citadelle|Murs encore plus solides.
+865|Tour à baliste|Tours plus solides et plus puissantes.
+890|Marteau du tonnerre|Les Hersirs font plus de dégâts et gagnent plus vite de la faveur.
+892|Armes naines|Plus d'attaque pour soldats, héros, navires et bâtiments.
+893|Armure en fer météorique|Soldats, héros et navires résistent mieux aux dégâts tranchants (et les navires à l'écrasement).
+894|Boucliers d'écailles de dragon|Soldats, héros et navires résistent mieux aux dégâts perforants.
+895|Hamask|Les Berserks vont plus vite et font plus mal aux unités mythiques.
+896|Des yeux dans la forêt|Arbres et animaux près de tes unités te donnent de la vision, et tes héros vont plus vite.
+897|Don de Freyr|Toutes les unités ont plus de PV. Coûte moins de faveur à chaque technologie recherchée.
+913|Disablot|Les Valkyries attaquent et soignent mieux.
+914|Sabots tonnants|Cavalerie et Valkyries ont plus de vitesse et de PV.
+915|Sessrumnir|Les héros ont plus de PV, et les Godis sont disponibles un âge plus tôt.
+916|Troll des cavernes|L'attaque spéciale des Trolls devient bien plus forte.
+917|Salle des thanes|Tous les fantassins vont plus vite, surtout les Hersirs.
+919|Plastron nain|Hirdmen et Berserks résistent mieux aux dégâts tranchants.
+921|Gjallarhorn|Les Einherjar ont plus de PV et d'attaque, et leur cor agit plus longtemps.
+922|Sauvegarde|Murs et tours plus solides, et tous les bâtiments coûtent moins d'or.
+923|Rigsthula|Bâtiments plus rapides pour former, rechercher et même changer d'âge.
+924|Valgaldr|Les Draugar tirent plus loin et plus fort.
+925|Serviteurs de la gloire|Les unités de la Maison longue vont plus vite, avec une accélération après un temps d'arrêt.
+926|Serment sur l'anneau|Relancer le Bastion d'Asgard coûte beaucoup moins de faveur.
+927|Ydalir|Béliers portatifs un âge plus tôt, et Forts de colline plus rapides.
+928|Appel du Valhalla|Les Berserks ont plus de PV et rapportent de la faveur en tombant.
+929|Rune Thurisaz|Les unités mythiques vont plus vite et se régénèrent.
+930|Formation du sanglier|Les Hirdmen font plus de dégâts, surtout à la cavalerie.
+931|Long Serpent|Tes drakkars longs grandissent et tirent plus de flèches à mesure qu'ils infligent des dégâts.
+932|Rime|Les Géants de givre ont plus de PV et d'attaque.
+933|Hache de la chasseresse|Les Lanceurs de haches tirent plus loin et ne ratent jamais.
+934|Moisson d'hiver|Nourriture récoltée plus vite, surtout aux fermes.
+935|Vents arctiques|Les attaques des Drekar ralentissent et peuvent geler les ennemis.
+936|Jötunns|Les Géants des montagnes sont plus forts, et bien plus efficaces contre les soldats humains.
+937|Donneur d'anneaux|Les Jarls ont plus de PV et font plus mal aux unités mythiques.
+938|Vikings|La Cavalerie de raid rapporte de l'or en plus de la faveur au combat, et inflige des dégâts divins.
+939|Colère des profondeurs|Les Krakens ont plus de PV et font chavirer plus souvent.
+940|Gueule de granit|Les Géants de roche se soignent en attaquant des bâtiments et font plus de dégâts.
+941|Festins renommés|Forums et Forts de colline soignent les unités proches et produisent de la nourriture.
+943|Neuf vagues|Héros et siège font plus de dégâts et vont plus vite.
+945|Étreinte de Rán|Tes Navires-dragons invoquent parfois des Krakens près de leurs cibles.
+946|Déchaînement|Les unités mythiques sont formées presque instantanément.
+947|Sang de granit|Les Géants de feu, et tous les autres Géants, ont plus de PV.
+948|Fils de Sleipnir|La cavalerie fait plus de dégâts, surtout aux soldats à distance.
+949|Tarière naine|Béliers portatifs plus rapides, formés plus vite et plus puissants.
+950|Fureur des berserks|Les Berserks se soignent en infligeant des dégâts.
+951|Vaillance|Les Huscarls font plus de dégâts, surtout aux bâtiments.
+952|Crépuscule des dieux|Les soldats humains ont plus de PV et font plus mal aux héros.
+954|Esprit vengeur|Le marteau des Hersirs gagne en puissance à chaque coup.
+955|Résolution silencieuse|Les Berserks à l'arrêt accumulent peu à peu des dégâts.
+956|Fureur des disparus|Les Berserks frappent plus fort un moment quand une unité alliée tombe près d'eux.
+985|Chaos temporel|Plus de bâtiments déplaçables en même temps, et des défenses moins chères et plus rapides à déplacer.
+986|Vitesse empyréenne|L'infanterie va plus vite.
+987|Canaux|Les unités vont plus vite sur la végétation de Gaïa.
+997|Argile alluviale|Les Prométhéens et leur descendance ont plus de PV et se multiplient davantage.
+998|Cœur des Titans|Promouvoir une unité humaine en héros prend moins de temps.
+999|Vol du feu|Les Citoyens héros récoltent et construisent plus vite.
+1000|Morsure du requin|Murmillos et Fanatiques font plus de dégâts et font saigner.
+1002|Masse légère|Les Catapeltes vont plus vite et frappent plus fort.
+1004|Héroïsme de première ligne|Promouvoir l'infanterie en héros coûte moins cher.
+1007|Revanche d'Héphaïstos|Les Automates ont plus de PV et se régénèrent.
+1008|Forge volcanique|Automates, soldats, héros et navires résistent mieux aux dégâts perforants.
+1010|Perception|Les Oracles voient plus loin.
+1011|Gémeaux|Les Satyres lancent plus de javelots.
+1012|Renouveau héroïque|Les héros ont plus de PV et se régénèrent.
+1014|Fils du soleil|Tous tes Oracles, présents et futurs, deviennent des héros.
+1015|Pionnier des cieux|Les Birèmes de siège tirent des boules de feu à dégâts de zone.
+1016|Vision prophétique|Les Oracles génèrent plus de faveur et révèlent ce que préparent les bâtiments ennemis.
+1017|Secret de Poséidon|Cavalerie moins chère, plus rapide, et moins chère à promouvoir en héros.
+1018|Lance de pierre|Les Contarii attaquent plus fort et ralentissent davantage.
+1019|Filles de la mer|Les Néréides vont plus vite et rechargent bien plus vite leur attaque spéciale.
+1020|Cornes de consécration|Fanatiques un âge plus tôt, et formés plus vite.
+1021|Cotte d'orichalque|L'infanterie résiste mieux aux dégâts tranchants.
+1024|Don de Rhéa|Les améliorations mythologiques ne coûtent plus de faveur, et celle déjà dépensée t'est rendue.
+1025|Dactyles|Les navires alliés près de tes Ports sont réparés tout seuls.
+1026|Sang d'aspic|Les Lampades peuvent changer des unités humaines en poulets.
+1027|Rajeunissement mythique|Les unités mythiques se régénèrent.
+1028|Célérité|Les unités mythiques bougent et attaquent plus vite.
+1029|Halo du soleil|Siphons à feu et Arci gagnent en dégâts, portée et vision.
+1031|Pétrification|Le siège résiste mieux aux dégâts tranchants, encore plus à l'arrêt.
+1032|Titanomachie|Les Centimanes gagnent des bras et attaquent plus vite.
+1033|Gardien d'Io|Les Argus voient plus loin et rechargent plus vite leur attaque spéciale.
+1034|Dévots d'Atlas|Plus un Fanatique est blessé, plus il va et frappe vite.
+1035|Bouclier du Titan|Les Destructeurs résistent mieux aux dégâts perforants.
+1061|Tai-chi|Héros formés plus vite et mieux protégés.
+1062|Armes célestes|Les héros infligent en plus des dégâts divins.
+1063|Force des montagnes|Les Kuafus deviennent beaucoup plus forts.
+1064|Chef kuafu|Donne un Kuafu héros, qui réapparaît s'il meurt.
+1066|Médecine par les plantes|Les Sages soignent plus vite et plusieurs unités à la fois.
+1067|Pêche d'immortalité|Héros et unités mythiques ont plus de PV.
+1078|Réincarnation|Un nouveau soldat apparaît chaque fois qu'un certain nombre des tiens sont tombés.
+1079|Livres divins|Cours d'entraînement moins chères et plus rapides.
+1081|Bénédiction du Qilin|Les Qilins soignent mieux et de plus loin.
+1083|Maître d'armes|Les Hallebardiers au ge frappent plus vite et de plus loin.
+1085|Butin de guerre|Détruire des bâtiments ennemis te rapporte des ressources.
+1086|Fils de Loong|Les Yazis ont plus de PV et de dégâts.
+1087|Rage du carnage|Les Yazis ont plus de PV et se soignent en attaquant.
+1088|Défenses avancées|Tours et Baoleis plus puissants, à plus longue portée ; les tours de mur peuvent tirer.
+1090|Profusion|Tes dépôts en terre favorisée rapportent plus à chaque livraison.
+1091|À la poursuite du soleil|Kuafus et Paysans construisent plus vite.
+1092|Défi sinistre|Les Qiongqis gagnent de l'armure pour chaque ennemi proche.
+1093|Terre vibrante|Des arbres poussent près des Maisons, qui servent de dépôt de bois ; récolte de bois plus rapide.
+1095|Sabots du vent|La cavalerie va plus vite et résiste mieux aux dégâts tranchants.
+1096|Maelström|Les navires à flèches créent des tourbillons en attaquant.
+1097|Ruée frénétique|Les Taowus chargent plus vite et plus fort.
+1098|Plumes ardentes|Les tirs de tes soldats font fondre l'armure ennemie et partent plus vite.
+1101|Solide comme le roc|Les unités mythiques renvoient une partie des dégâts de mêlée.
+1102|Navires de sécheresse|Les Bateaux de pêche coulés explosent et piègent les unités proches dans le sable.
+1103|Estomac sans fond|Les Taoties utilisent plus souvent leur attaque spéciale.
+1104|Boucliers dorés|Les Épéistes au dao résistent beaucoup mieux aux dégâts perforants.
+1105|Jugement divin|L'infanterie fait plus de dégâts, surtout aux unités mythiques.
+1107|Automne d'abondance|Les Pixius rapportent aussi de la nourriture et du bois en commerçant.
+1108|Flotte de la Falaise rouge|Un Mengchong gratuit chaque fois que tu en perds plusieurs.
+1109|Ébranleur du ciel|Les héros ont plus de PV et font plus mal aux unités mythiques.
+1110|Tempête tumultueuse|Les capacités des héros coûtent moins et reviennent bien plus vite.
+1111|Baroud d'honneur|La cavalerie gagne de l'armure à mesure qu'elle perd des PV.
+1112|Marée montante|Les Qinglongs attaquent de plus en plus vite au fil des combats.
+1113|Lignée de Xuanyuan|Quand un fantassin tombe, ses alliés proches frappent plus fort et se régénèrent un moment.
+1114|Ordre impérial|Camps militaires et unités du Camp moins chers.
+1115|Soie de Leizu|Les unités humaines ont plus de PV et résistent mieux aux dégâts tranchants.
+1118|Puissance du chaos|Les Hunduns blessent bien plus les unités qu'ils bannissent.
+1119|Feu du sud|Les Archers de feu font plus de dégâts et enflamment leurs cibles.
+1120|Culture sur brûlis|Fermes beaucoup moins chères et plus productives.
+1121|Sang ardent|Les unités mythiques brûlent les ennemis proches.
+1122|Chant du plein été|Les Zhuques ont plus de PV et se régénèrent vite une fois posés.
+1125|Lumière divine|Pionniers et Lanternes célestes voient plus loin ; les Pionniers ramassent les reliques.
+1127|Vent d'est|Les Lanternes célestes durent plus longtemps.
+1129|Feu du ciel|Les Lanternes célestes explosent quand elles sont détruites.
+1131|Route de la soie|Caravanes un âge plus tôt et plus rapides en terre favorisée ; le commerce avec un allié lui rapporte aussi.
+1132|Grande Muraille|Murs encore plus solides.
+1133|Tour à arbalètes|Tours plus solides et plus rapides à tirer.
+1134|Panier à poissons|Les Bateaux de pêche récoltent plus vite et portent plus.
+1152|Kagura|Donne une Miko, et les Mikos sont formées et soignent plus vite.
+1153|Tenshu|Tours et Châteaux font plus de dégâts et voient plus loin.
+1154|Vagues écrasantes|Les unités mythiques vont plus vite et infligent en plus des dégâts divins.
+1164|Piège mortel|Les Jorogumos empoisonnent.
+1165|Sagesse des neuf|Les Kitsunes ont plus de PV et voient plus loin ; l'accélération de deux Kitsunes se cumule.
+1166|Porte-bannières sashimono|La cavalerie a plus de PV et un bonus contre la cavalerie.
+1167|Netsuke d'ivoire|Les unités mythiques rapportent de l'or en attaquant.
+1168|Faucilles du vent|Les Kamaitachis font bien plus de dégâts.
+1169|Katagi|L'infanterie a plus de PV, et ses pertes font monter ton Bushido.
+1171|Baguettes gohei|Les Mikos gagnent plus vite de la faveur, et les Sanctuaires agissent sur une zone plus large.
+1172|Âme condamnée|Les Wanyudos font plus de dégâts sur une zone plus large.
+1173|Source d'eau salée|Les Roturiers chassent plus vite.
+1174|Force du chasseur|Les archers tirent plus loin et plus fort.
+1176|Kumiki|Archers et siège coûtent moins cher.
+1178|Pratiques ascétiques|Le bond des Tengus va plus loin et frappe plus fort.
+1179|Milan d'or|Archers et héros font plus de dégâts, surtout aux unités mythiques.
+1181|Huit bannières|Héros formés plus vite, avec régénération.
+1182|Tactique de Dan-no-ura|Plus tes Wasens sont nombreux, plus ils sont forts.
+1183|Présence tonitruante|Les Raijus vont plus vite et font plus de dégâts.
+1184|Tambours den-den|Relancer un pouvoir divin coûte moins de faveur.
+1185|Masque hannya|L'infanterie a plus de PV et se régénère au combat.
+1187|Barrage céleste|Les Junkozosens lancent des éclairs en chaîne à dégâts divins.
+1188|Rage mortelle|Les Onis font plus de dégâts et résistent mieux aux dégâts tranchants.
+1189|Masque d'oni|Les unités mythiques ont plus de PV et sont formées plus vite.
+1190|Fureur des bourrasques|La cavalerie bouge et attaque plus vite.
+1191|Malveillance ardente|Les Asuras attaquent plus vite et utilisent plus souvent leur capacité.
+1192|Entraînement de sumo|L'infanterie a plus de PV et fait plus mal aux bâtiments.
+1194|Épée de dix poings|Les Samouraïs frappent plus fort et laissent à leur mort une épée qui porte un dernier coup.
+1195|Sojutsu|Les Lanciers au yari bougent et attaquent beaucoup plus vite.
+1196|Armée sans repos|Les Onmorakis vont plus vite et tirent plus de projectiles.
+1197|Préfecture divine|Les bâtiments forment et recherchent plus vite.
+1198|Artisans mécaniques|Les Oyumis tirent plus loin et plus fort.
+1199|Hantise éternelle|Les Shinigamis réapparaissent une fois de plus.
+1200|Infiltrés du littoral|Les Shinobis vont plus vite et peuvent se rendre invisibles un moment.
+1202|Arcs asymétriques|Les Archers montés au yumi tirent plus loin et plus fort.
+1220|Gardiennes sacrées|Les Mikos soignent plus vite et ramassent les reliques.
+1221|Jardins de sakura|Les Sanctuaires font pousser des cerisiers s'il y en a peu autour.
+1238|Ailes du Sud|Les unités de la Hutte de guerre vont plus vite et sont formées plus vite.
+1239|Portée de Tepeyollotl|Guerriers ocelots et Cavaliers jaguars frappent plus fort et sautent plus loin.
+1240|Fête de Tlaxochimaco|Le bétail peut être dévoué au Temple pour accélérer un moment toute la récolte.
+1250|Ivresse d'Ometochtli|Les Centzon Totochtin ont plus de PV et mangent plus vite pour se soigner.
+1251|Infusions d'ocpatli|Colons et soldats humains ont plus de PV et se régénèrent.
+1254|Culture du maguey|Les fermes produisent plus vite et donnent de la nourriture dès leur construction.
+1255|Esprit du vieux coyote|Les Chaneques résistent mieux et peuvent laisser un piège en mourant.
+1256|Entraînement du cuicacalli|Les Guerriers coyotes résistent mieux aux dégâts perforants.
+1257|Tambours teponaztli|Villageois, soldats humains et héros vont plus vite.
+1258|Nahuallatolli|Pièges moins chers, et tu peux en poser plus.
+1259|Présage de Malinalco|À leur mort, les Maquizcoatls lâchent un nuage qui blesse et ronge l'armure.
+1260|Dard de Yappan|Les soldats de la Hutte de guerre empoisonnent.
+1261|Transe de toloache|Chaque coup de tes guerriers ralentit les attaques de l'ennemi.
+1264|Ailes d'Itzpapalotl|Les Papillons d'obsidienne vont plus vite et font plus de dégâts.
+1265|Taille de l'obsidienne|Les unités de la Hutte des nobles attaquent plus fort.
+1266|Guerres fleuries|Le tonalli des ennemis tombés rapporte plus de faveur.
+1267|Éclats d'Itztli|Les Pirogues à flèches attaquent plus fort.
+1268|Jupe de serpents|Des anacondas sortent de tes bâtiments détruits et défendent la zone un moment.
+1269|Sanctuaires de Coatepec|Réparations gratuites, et les bâtiments se régénèrent.
+1270|Collier de cœurs|Les soldats humains font plus de dégâts, surtout aux bâtiments.
+1271|Écailles de Cipactli|Les Pirogues de siège gagnent de l'armure à mesure qu'elles perdent des PV.
+1272|Centzon Huitznahua|Les Tzitzimitl frappent plus fort et plus vite.
+1273|Pierre de Coyolxauhqui|Améliorations du Temple et du Grand Temple moins chères.
+1274|Pénitence de Tecciztecatl|Dévouer des Colons rapporte plus de faveur.
+1275|Metzliapan|Axolotls moins chers en faveur, avec des attaques spéciales plus fréquentes.
+1276|Collier d'yeux|Les héros ont plus d'attaque, de PV et de vision.
+1277|Présage de mort|À leur mort, les Teixiptlas font tomber une frappe du ciel sur les ennemis proches.
+1278|Os précieux|Les soldats à distance font plus de dégâts et te rendent du bois en tombant.
+1280|Mictecah|Les Tondus tuent plus vite, surtout les héros.
+1281|Eau brûlée|Fortifications plus solides, capables d'attaquer à leur pied.
+1282|Tlaloques|Améliorations de Calpulli moins chères et plus rapides, avec 75 or à chaque recherche terminée.
+1296|Tonacatepetl|Les Colons près des Enclos à bétail récoltent plus vite la nourriture, surtout la viande.
+1297|Quatre jarres|Grands Temples moins chers, et ils donnent de la population.
+1298|Torche du malheur|Les Guides des âmes lancent des éclairs en chaîne.
+1299|Étoile du soir|Un Guide des âmes gratuit par Grand Temple, présent ou futur.
+1300|Membres tordus|Les Guerriers ocelots ont plus de PV et leur bond fait plus de dégâts.
+1302|Quinametzin de pierre|Les Quinametzin ont plus de portée, d'attaque et de PV.
+1303|Chinampas|Les fermes deviennent des chinampas, plus productives.
+1307|Tour de garde tzompantli|Tes tours tzompantli attaquent et ralentissent les ennemis.
+1308|Épreuves du temiminaloyan|Les tours tzompantli tirent un projectile de plus et ralentissent davantage.
+1309|Créneaux|Tours à plus longue portée, plus précises, avec un bonus contre la cavalerie.
+1310|Armes en silex|$ATT
+1311|Armes en jade|$ATT
+1312|Armes en obsidienne|$ATT
+1313|Armure à plumes|$ARM
+1314|Armure cérémonielle|$ARM
+1315|Armure sacrée|$ARM
+1316|Boucliers à plumes|$BOU
+1317|Boucliers cérémoniels|$BOU
+1318|Boucliers sacrés|$BOU
+1322|Pièges avancés|Pièges à pieux en obsidienne (plus de dégâts) et pièges à fumée au piment (aveuglent et ralentissent plus).
+1335|Cérémonie du Feu nouveau|Dévoue 3 bêtes au Grand Temple : pendant 60 s, dévouer des Colons rapporte plus de faveur et le bétail engraisse plus vite.
+1336|Garde cosmique|Dévoue 12 soldats humains au Grand Temple : tu reçois 4 unités mythiques, 2 de l'Âge IV et 2 de l'Âge III.
+1337|Arrivée des dieux|Dévoue 6 Prêtres guerriers au Grand Temple : ton dieu majeur s'incarne en Teixiptla bien plus fort et plus durable.
+1338|Maçons|Bâtiments plus solides.
+1339|Architectes|Bâtiments nettement plus solides.
+1340|Forum fortifié|Forums plus solides, plus puissants, à plus longue portée, et avec plus de population.
+1341|Élevage|Le bétail engraisse plus vite et se récolte plus vite, comme les poulets. Les villageois portent plus de nourriture.
+1342|Équipement de survie|Les villageois ont plus de PV et d'attaque.
+1343|Charrue|Récolte plus rapide aux fermes.
+1344|Irrigation|Récolte plus rapide aux fermes.
+1345|Contrôle des crues|Récolte plus rapide aux fermes.
+1346|Hachette|Récolte de bois plus rapide et plus grosse charge.
+1347|Scie à arc|Récolte de bois plus rapide et plus grosse charge.
+1348|Charpentiers|Récolte de bois plus rapide et plus grosse charge.
+1349|Pioche|Récolte d'or plus rapide et plus grosse charge.
+1350|Puits de mine|Récolte d'or plus rapide et plus grosse charge.
+1351|Carrière|Récolte d'or plus rapide et plus grosse charge.
+1352|Collecteurs d'impôts|Meilleurs taux au marché et moins de taxe sur les envois aux alliés.
+1353|Ambassadeurs|Meilleurs taux au marché et moins de taxe sur les envois aux alliés.
+1354|Monnaie|Caravanes plus rapides.
+1355|Senne|Pêche plus rapide.
+1356|Amphore de sel|Pêche plus rapide et plus grosse charge.
+1357|Pont couvert|Navires de transport plus solides, plus rapides et plus grands ; les navires à flèches transportent aussi plus.
+1358|Flotte héroïque|Les navires à flèches combattent mieux les unités mythiques.
+1359|Navires de guerre lourds|Navires de guerre avec plus de PV et d'attaque.
+1360|Navires de guerre champions|Navires de guerre avec plus de PV et d'attaque, et plus de portée pour les navires de siège.
+1361|Marins conscrits|Navires construits plus vite.
+1362|Mur en pierre|Murs plus solides, avec plus de vision.
+1369|Mur fortifié|Murs plus solides, avec plus de vision.
+1373|Tour de garde|Permet aux tours de tirer.
+1379|Tour de défense|Tours plus solides et plus puissantes.
+1384|Feux d'alarme|Tous les bâtiments voient plus loin et repèrent mieux les unités furtives.
+1385|Pigeons voyageurs|Tous les bâtiments voient plus loin et repèrent mieux les unités furtives.
+1386|Huile bouillante|Les fortifications peuvent attaquer à leur pied.
+1387|Omniscience|Tu vois toutes les unités ennemies. Le prix dépend de leur nombre.
+1388|Armes en cuivre|$ATT
+1390|Armes en bronze|$ATT
+1392|Armes en fer|$ATT
+1394|Armure en cuivre|$ARM
+1396|Armure en bronze|$ARM
+1398|Armure en fer|$ARM
+1400|Boucliers en cuivre|$BOU
+1402|Boucliers en bronze|$BOU
+1404|Boucliers en fer|$BOU
+1406|Poix brûlante|Tireurs et navires font plus de dégâts aux bâtiments et aux navires.
+1408|Balistique|Tireurs, navires et fortifications touchent mieux les cibles en mouvement.
+1457|Chevaux de trait|Engins de siège plus rapides.
+1458|Ingénieurs|Siège à plus longue portée et plus puissant, surtout contre les murs.
+1459|Fortifications avancées|Ta forteresse et tes tours font plus de dégâts.
+1830|Patronage d'Argos|Chaque Forteresse produit une Archère amazone gratuite toutes les 60 s.
+1831|Patronage d'Argos|Chaque Forteresse produit un Myrmidon gratuit toutes les 60 s.
+1832|Mur en bronze|Murs plus solides, avec plus de vision.
+1852|Atelier d'artisanat|Extension de Calpulli : +15 % sur l'or déposé, et 20 % des autres ressources déposées deviennent de l'or. Une seule par joueur.
+1878|Mur en fer|Murs plus solides, avec plus de vision.
+1882|Enclos à bétail|Extension de Calpulli : +15 % sur la nourriture déposée, et du bétail apparaît régulièrement. Une seule par joueur.
+1883|Avant-poste de bûcherons|Extension de Calpulli : +15 % sur le bois déposé, une attaque à distance et 5 places d'abri. Une seule par joueur.
+1901|Onmyodo|Les Onmyojis font 20 % de dégâts en plus.
+1902|Mur en orichalque|Murs plus solides, avec plus de vision.
+1912|Appel des cavaliers en terre cuite|Une fois par Forum, invoque des cavaliers pour une défense d'urgence. Ils perdent des PV avec le temps, surtout hors terre favorisée.

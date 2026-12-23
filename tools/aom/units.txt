@@ -1,0 +1,256 @@
+0|Villageois|Récolte les ressources et construit les bâtiments.
+1|Caravane d'ânes|$CV
+3|Milice|Infanterie. Apparaît quand un bâtiment de Poséidon est détruit, pour défendre la ville.
+4|Hoplite|Infanterie. Bon contre la cavalerie.
+5|Toxote|Soldat à distance. Bon contre l'infanterie.
+6|Hippeus|Cavalerie. Bon contre les soldats à distance et les engins de siège.
+7|Hypaspiste|Contre-infanterie : bon seulement contre les autres fantassins.
+8|Prodromos|Contre-cavalerie : bon seulement contre les autres cavaliers.
+9|Peltaste|Contre-tireur : bon seulement contre les autres soldats à distance.
+10|Myrmidon|Infanterie de Zeus. Inflige des dégâts divins, qui ignorent l'armure. Profite des améliorations d'infanterie.
+11|Gastraphétès|Tireur d'Hadès. Bon contre l'infanterie et les bâtiments. Profite des améliorations des soldats à distance.
+12|Hétaïre|Cavalerie de Poséidon. Dégâts de zone, bon contre presque tout. Profite des améliorations de cavalerie.
+13|Pétrobole|Siège à distance. Bon contre les bâtiments et les navires.
+14|Hélépole|Tour de siège roulante : transporte des unités et tire des carreaux sur les bâtiments.
+15|Jason|Héros. $M $R
+17|Ajax|Héros. $M $R
+19|Thésée|Héros. $M $R
+21|Héraclès|Héros. $M $R
+23|Achille|Héros monté. $M $R
+25|Atalante|Héroïne rapide. $M $R
+27|Ulysse|Héros à distance. $M
+29|Chiron|Héros à distance. $M
+31|Hippolyte|Héroïne à distance. $M
+33|Bellérophon|Héros monté sur Pégase, qui bondit dans la mêlée. $M $R
+35|Persée|Héros. Pétrifie les unités mythiques avec la tête de Méduse. $M $R
+37|Polyphème|Héros cyclope avec une puissante attaque de zone. $M $R
+39|Orphée|Héros. Les soldats humains alliés proches gagnent un bonus de dégâts contre les unités mythiques. $M $R
+41|Icare|Héros volant à distance. $M Ramasse les reliques.
+43|Iolaos|Héros. $M $R
+45|Roi Midas|Héros. Peut changer un ennemi en or massif : le tuer rapporte alors de l'or. $M $R
+47|Pégase|Éclaireur volant sans attaque. $F
+48|Hippocampe|Éclaireur naval de Poséidon. Sans attaque, mais réapparaît s'il meurt.
+49|Ombre d'Hadès|Soldat tombé, revenu des morts. $H
+50|Minotaure|Son coup de cornes projette les unités dans les airs. $H
+51|Centaure|Archer rapide, avec une volée de flèches en attaque spéciale. $H
+52|Cyclope|Géant qui lance les ennemis sur d'autres ennemis ou sur des bâtiments. $H
+53|Hydre|Des têtes lui poussent au fil des combats. $H
+54|Scylla|Des têtes lui poussent au fil des combats. Bon contre les soldats humains et les navires.
+55|Manticore|À distance : tire une volée d'épines avec sa queue. $H
+56|Lion de Némée|Son rugissement blesse tous les ennemis de la zone. $H
+57|Colosse|Siège mythique. Mange des arbres ou des mines pour se soigner. $B
+58|Chimère|Crache du feu sur les unités proches. $H
+59|Méduse|À distance : pétrifie la plupart des unités. $H
+60|Carcinos|Crustacé géant. Bon contre les navires.
+64|Trirème|$A
+65|Pentécontère|$C1
+66|Juggernaut|$C2
+67|L'Argo|Trirème héroïque. $M Peut transporter des unités.
+68|Ouvrier|Récolte les ressources et construit les bâtiments (Égyptiens).
+69|Caravane de chameaux|$CV
+70|Mercenaire|Entraîné très vite, mais cher et de courte durée de vie. Bon contre la cavalerie.
+71|Lancier|Contre-cavalerie : bon seulement contre la cavalerie.
+72|Homme à la hache|Contre-infanterie : bon seulement contre les autres fantassins.
+73|Frondeur|Contre-tireur : bon seulement contre les autres soldats à distance.
+74|Mercenaire à cheval|Entraîné très vite, mais cher et de courte durée de vie. Bon contre les soldats à distance.
+75|Archer sur char|Soldat à distance monté. Bon contre l'infanterie.
+76|Chamelier|Cavalerie rapide et chère. Bon contre les soldats à distance et la cavalerie.
+77|Éléphant de guerre|Cavalerie forte, lente et chère. Bon contre les bâtiments et tout ce qui se met en travers.
+78|Tour de siège|Transporte des unités, tire des flèches et bélier contre les bâtiments.
+79|Catapulte|Siège à distance. Bon contre les bâtiments et les navires.
+80|Prêtre|Héros à distance. Soigne les alliés et construit les obélisques. $M Plus fort à chaque âge.
+82|Pharaon|Héros qui dynamise les bâtiments, soigne et ramasse les reliques. $M Un successeur le remplace s'il meurt.
+86|Sphinx|Rapide, attaque en se changeant en tourbillon de sable. $B
+87|Ouadjet|Cobra magique qui crache du venin. $H
+88|Anubite|Très rapide, bondit dans la mêlée. $H
+91|Petsouchos|Crocodile paré de bijoux qui tire un rayon de soleil. $H
+92|Roc|Transport volant, sans attaque. $F
+94|Scarabée|Siège mythique : une arme de siège vivante. $B
+95|Homme-scorpion|Empoisonne les ennemis avec sa queue. $H
+97|Léviathan|Transport naval vivant. Bon contre les navires.
+98|Momie|Maudit les ennemis, qui deviennent des serviteurs s'ils tombent. $H
+99|Phénix|Crache le feu depuis les airs. $F Peut renaître de son œuf.
+101|Vengeur|Rapide, frappe plusieurs ennemis à la fois. $H
+102|Tortue de guerre|Tortue massive. Bon contre les navires.
+106|Kébénit|$A
+107|Galère-bélier|$C1
+108|Barge de guerre|$C2
+110|Récolteur|Récolte et construit seulement fermes, maisons et chars à bœufs. Chez les Nordiques, c'est l'infanterie qui bâtit le reste.
+111|Nain|Très bon à la mine d'or, faible sur la nourriture et le bois. Construit fermes, maisons et chars à bœufs.
+112|Char à bœufs|Point de dépôt mobile pour la nourriture, l'or et le bois.
+113|Caravane de bœufs|$CV
+114|Berserk|Infanterie. Bon contre tout ce qu'il peut atteindre.
+116|Lanceur de haches|Infanterie à distance, contre-infanterie : bon seulement contre les autres fantassins.
+117|Cavalerie de raid|Contre-tireur : bonne seulement contre les soldats à distance et les engins de siège.
+118|Hirdman|Contre-cavalerie : bon seulement contre la cavalerie.
+119|Huscarl|Contre-tireur : bon seulement contre les soldats à distance.
+120|Jarl|Cavalerie lourde d'élite. $H
+121|Bélier portatif|Siège : des soldats portent un bélier pour abattre murs et bâtiments.
+122|Baliste|Siège à distance. Forte contre les unités et les navires, correcte contre les bâtiments.
+123|Hersir|Infanterie héroïque. $M Génère plus vite de la faveur et ramasse les reliques.
+125|Godi|Héros à distance. $M Ramasse les reliques.
+128|Corbeau|Éclaireur volant, sans attaque. $F
+129|Troll|Lent mais puissant, lance des rochers. $H
+130|Einheri|Lent ; son cor augmente la vitesse et l'attaque des unités proches. $B
+131|Valkyrie|Guerrière capable de soigner les alliés. $H
+132|Draugr|Archer revenu des morts ; ses flèches traversent tous les ennemis sur leur chemin. $H
+133|Sanglier de combat|Rapide, entre en furie et rue sur tout ce qui l'entoure. $B
+134|Géant des montagnes|Siège mythique : écrase les petites unités et fracasse les bâtiments. Bon contre les bâtiments.
+136|Kraken|Coule des navires ou projette des soldats. Bon contre les soldats humains et les navires.
+137|Géant de roche|Géant qui absorbe les dégâts, extrêmement solide. $B
+138|Géant de givre|Gèle les unités avec son souffle. $H
+139|Géant de feu|Lance des boules de feu. $B
+141|Portée de Fenris|Plus la meute est grande, plus ces loups sont forts. $H
+142|Fafnir|Dragon sans ailes, feu et poison. Donne de l'or à qui le tue. Exceptionnel contre les soldats humains et les bâtiments.
+144|Jormun|Serpent de mer qui crache de la vapeur. Bon contre les soldats humains et les navires.
+149|Drakkar long|$A
+150|Dreki|$C1
+151|Navire-dragon|$C2
+152|Citoyen|Récolte et construit. N'a pas besoin de point de dépôt (Atlantes).
+154|Caravane de lamas|$CV
+155|Oracle|Éclaireur dont la vision grandit à l'arrêt. N'attaque pas. Génère de la faveur.
+157|Catapeltes|Contre-cavalerie : bon seulement contre la cavalerie.
+159|Turma|Lanceur de javelots monté, bon seulement contre les autres soldats à distance.
+161|Murmillo|Infanterie. Bon au corps-à-corps.
+163|Cheirobaliste|Siège à distance. Fragile, mais redoutable contre l'infanterie et les navires.
+165|Contarius|Cavalerie. Bon contre les soldats à distance et les engins de siège.
+167|Arcus|Soldat à distance. Bon contre l'infanterie.
+169|Destructeur|Infanterie. Bon contre les bâtiments.
+171|Fanatique|Infanterie. Bon contre l'infanterie et la cavalerie.
+173|Siphon à feu|Siège lance-flammes. Bon contre les bâtiments.
+177|Prométhéen|Homme d'argile qui se divise en deux à sa mort. $H
+179|Automate|Hommes de métal capables de se réparer et de se reconstruire. $H
+180|Caladre|Soigne les alliés et ralentit les ennemis. Sans attaque. $F
+181|Harpie|Attaque depuis les airs et enlève des unités. $F
+182|Lycaon|Villageois mythique : récolte mieux le gibier et le bétail, et se change en loup au combat.
+184|Hamadryade|Se cache en arbre à l'arrêt et tend une embuscade aux ennemis qui passent.
+185|Sirène|Fragile : charme les ennemis, les éloigne du combat, puis les attaque.
+186|Archère amazone|Tireuse d'élite de Déméter, à très longue portée et grande vision. Bonne contre l'infanterie et les unités lentes. Profite des améliorations des soldats à distance.
+187|Servante|Soigne les alliés, surtout les navires.
+188|Satyre|À distance : lance des javelots perforants. $H
+189|Béhémoth|Siège mythique vivant, qui se régénère. $B
+190|Dryade|Entraînée à l'Arbre des Hespérides. $H
+191|Néréide|Bonne contre les autres unités mythiques navales.
+192|Oiseau du lac Stymphale|Attaque à distance depuis les airs. $F $H
+193|Lampade|Sème le chaos à distance. $H
+195|Centimane|Géant qui frappe le sol et repousse les ennemis. $H
+196|Galère portugaise|Méduse géante qui lance des éclairs en chaîne. Bonne contre les navires et les soldats humains.
+197|Argus|Projette une boule d'acide aux énormes dégâts de zone, avec un léger délai. $H
+201|Birème|$A
+202|Brûlot|$C1
+203|Birème de siège|$C2
+274|Paysan|Récolte les ressources et construit les bâtiments (Chinois).
+277|Kuafu|Villageois géant, excellent au bois et à l'or, et bâtisseur très rapide.
+279|Épéiste au dao|Infanterie lente mais solide. Correcte contre tout.
+280|Hallebardier au ge|Contre-cavalerie : bon seulement contre la cavalerie.
+281|Archer de feu|Contre-infanterie à distance. Bon contre l'infanterie, correct contre les bâtiments.
+282|Javelinier de Wuzu|Soldat à distance mobile. Bon contre les autres soldats à distance.
+283|Cavalerie du Tigre|Cavalerie d'élite très blindée, qui continue le combat à pied une fois abattue. Bonne contre la cavalerie et les soldats à distance.
+285|Chu Ko Nu|Arbalétrier polyvalent à tir rapide.
+286|Cavalerie au cheval blanc|Cavalerie avec une attaque spéciale à distance. Bonne contre les soldats à distance.
+290|Arbalète de siège|Siège à longue portée, correct contre les bâtiments, les navires et les unités.
+291|Chariot à lame|Siège : une grande lame en éventail abat murs et bâtiments.
+292|Pionnier|Héros à distance. Éclaire la carte avec des lanternes célestes. Correct contre les unités mythiques.
+295|Sage|Héros à distance qui vise de lui-même les unités mythiques. Soigne, invoque des copies des unités mythiques ennemies, ramasse les reliques.
+296|Nezha|Héros. Bon contre tout, surtout les unités mythiques. Ramasse les reliques. Gagne en puissance à chaque âge.
+298|Jiang Ziya|Héros à distance. Bon contre tout, surtout les unités mythiques. Ramasse les reliques.
+299|Yang Jian|Héros qui appelle son fidèle compagnon. Bon contre tout, surtout les unités mythiques. $R
+300|Li Jing|Héros à distance qui piège les ennemis dans sa Pagode dorée. Bon contre tout, surtout les unités mythiques. Ramasse les reliques.
+301|Wen Zhong|Héros à cheval avec une grande attaque de zone. Bon contre tout, surtout les unités mythiques. $R
+302|Pixiu|Caravane mythique. $CV
+303|Qilin|Soigne les unités proches. Bon contre les soldats humains et les autres unités mythiques.
+304|Yazi|Rapide, se téléporte sur ses ennemis. $H
+305|Qiongqi|Peut prendre son envol. $H
+306|Taowu|Siège mythique très résistant, capable de charger. Bon contre les bâtiments.
+307|Baihu|Ses frappes projettent les unités. $H
+308|Taotie|Gagne en force en dévorant des soldats humains. $H
+309|Qinglong|Projette des trombes d'eau depuis les airs. $F $H
+310|Hundun|Être sans visage qui bannit et terrifie les ennemis pour un temps. $H
+311|Zhuque|Crée un tourbillon de feu qui repousse les ennemis. $B
+313|Chiwen|Unité aquatique robuste, au bouclier qui se régénère. Bon contre les navires.
+314|Xuanwu|Duo tortue et serpent, amphibie et très blindé. Bon contre les soldats humains et les navires.
+320|Doujian|$A
+321|Mengchong|$C1
+322|Louchuan|$C2
+335|Roturier|Récolte les ressources et construit les bâtiments (Japonais).
+336|Miko|Prêtresse héroïque : construit les sanctuaires et y travaille pour gagner de la faveur. Soigne les alliés.
+337|Caravane de cerfs|$CV
+338|Lancier au yari|Contre-cavalerie : bon seulement contre la cavalerie.
+339|Archer au yumi|Soldat à distance. Bon contre l'infanterie.
+340|Samouraï|Infanterie chère mais solide. Bon contre tout ce qu'il peut atteindre.
+341|Cavalier au naginata|Cavalerie. Bon contre les soldats à distance.
+342|Archer monté au yumi|Tireur à cheval rapide. Bon contre l'infanterie.
+343|Shinobi|Infanterie. Bon contre les soldats à distance et les bâtiments.
+348|Oyumi|Siège à distance. Fort contre les unités et les navires, correct contre les bâtiments.
+349|Bushi|Héros à distance. $M
+350|Onna-musha|Puissante héroïne d'infanterie. $M
+351|Daimyo|Héros à cheval. $M
+352|Onmyoji|Héros sorcier dévastateur. Fort contre les bâtiments et les unités mythiques. Soigne les alliés.
+354|Kitsune|Éclaireur à faible attaque, qui accélère les unités alliées proches.
+355|Jorogumo|Femme-araignée aux membres perforants. $H
+357|Wanyudo|Roue démoniaque qui crache des flammes. Excellente contre les bâtiments, correcte contre les soldats humains.
+358|Kamaitachi|Belette aux mains-lames qui tournoie dans la mêlée. $H
+359|Tengu|Maître d'épée ailé qui bondit au combat et renforce ses statistiques. $H
+360|Raiju|Loup de foudre qui étourdit les ennemis. $H
+361|Oni|Siège mythique : géant qui peut entrer en rage. Bon contre les bâtiments, correct contre les soldats humains.
+362|Honengyo|Plonge dans les profondeurs pour resurgir sur les navires ennemis. Bon contre les navires.
+363|Asura|Géant qui incinère ses ennemis. $B
+364|Shinigami|Esprit qui lance la foudre et réapparaît plus puissant une fois vaincu. $H
+366|Shinigami vengeur|Forme renforcée du Shinigami, quand il réapparaît après sa mort.
+367|Onmoraki|Attaque à distance depuis les airs. $F $H
+369|Umibozu|Colosse sombre qui se téléporte d'un plan d'eau à l'autre. Bon contre les navires, correct contre les soldats humains.
+373|Wasen|$A
+374|Wasen-bélier|$C1
+375|Junkozosen|$C2
+396|Colon|Récolte les ressources et construit les bâtiments (Aztèques).
+397|Caravane pochtecatl|$CV
+398|Espion quimichin|Éclaireur à distance dont la vision grandit à l'arrêt. Faible au combat.
+399|Lancier tlamanih|Contre-cavalerie : bon seulement contre la cavalerie.
+400|Archer tequihua|Soldat à distance. Bon contre l'infanterie.
+401|Guerrier coyote|Contre-tireur : infanterie bonne seulement contre les soldats à distance.
+402|Guerrier ocelot|Infanterie d'élite. Bon contre tout ce qu'il peut atteindre.
+403|Guerrier aigle|Soldat à distance d'élite. Bon contre tout, surtout les soldats à distance.
+405|Broyeur otontin|Infanterie. Bon contre les bâtiments.
+406|Tondu|Contre-infanterie d'élite. Son sifflet de terreur étourdit et réduit les dégâts ennemis.
+407|Cavalier jaguar|Cavalerie d'élite. Bon contre tout ce qu'il peut atteindre.
+408|Prêtre guerrier|Héros. $M Tire sur les unités volantes, bâtit les bâtiments religieux, ramasse les reliques.
+409|Teixiptla|Héros puissant à durée de vie limitée, né d'un Prêtre guerrier possédé par ton dieu majeur. $M Ramasse les reliques.
+415|Chaneque|Petite créature à rayon, qui se change en tourelle immobile plus forte et à plus longue portée. $H
+417|Centzon Totochtin|Bande de lapins qui grossit en combattant ou en mangeant fermes et baies. $H
+418|Maquizcoatl|Serpent à deux têtes qui empoisonne et brûle. $H
+419|Papillon d'obsidienne|Tournoie pour faire saigner les ennemis proches, les attire puis les expulse. Passe au-dessus de l'eau. $H
+420|Ayotochtli|Créature mi-tortue mi-lapin. Bon contre les bâtiments.
+422|Tzitzimitl|Démon-étoile squelettique, frappe très vite et se nourrit de la vie de ses victimes.
+423|Axolotl|Naval : invoque des boucliers qui soignent les alliés et broie des navires pour se soigner. Bon contre les navires et les bâtiments.
+424|Quinametzin|Géant bâtisseur de cités. Bon contre les bâtiments.
+425|Ahuizotl|Gardien furtif et amphibie, étourdit à distance avec sa longue queue. $H
+426|Guide des âmes|Corrompt ses ennemis pour en faire des Tlacanexquimilli. $H
+427|Tunkuluchu|Grand hibou qui marque les ennemis pour la mort et réduit leurs PV un temps. $H
+428|Axolotl mutant|Monstre marin amphibie, solide et mortel : écrasement et poison. Bon contre les navires.
+434|Pirogue à flèches|$A
+435|Pirogue tepoztli|$C1
+436|Pirogue de siège à atlatl|$C2
+1651|Babouin de Seth|Animal de Seth, invoqué par le Pharaon. Sert d'éclaireur.
+1652|Crocodile de Seth|Animal de Seth, invoqué par le Pharaon.
+1653|Éléphant de Seth|Animal de Seth, invoqué par le Pharaon.
+1661|Gazelle de Seth|Animal de Seth, invoqué par le Pharaon.
+1662|Girafe de Seth|Animal de Seth, invoqué par le Pharaon.
+1664|Hippopotame de Seth|Animal de Seth, invoqué par le Pharaon.
+1667|Hyène de Seth|Animal de Seth, invoqué par le Pharaon.
+1686|Rhinocéros de Seth|Animal de Seth, invoqué par le Pharaon.
+1654|Bateau de pêche|Pêche le poisson.
+1655|Bateau de pêche|Pêche le poisson.
+1656|Bateau de pêche|Pêche le poisson.
+1657|Bateau de pêche|Pêche le poisson.
+1658|Bateau de pêche|Pêche le poisson.
+1659|Bateau de pêche|Pêche le poisson.
+1660|Bateau de pêche|Pêche le poisson et peut construire quelques bâtiments.
+1673|Nezha enfant|Première forme de Nezha. Héros, bon contre tout, surtout les unités mythiques.
+1674|Nezha adolescent|Deuxième forme de Nezha. Héros, bon contre tout, surtout les unités mythiques.
+1699|Navire de transport|Transporte des unités, sans attaque.
+1700|Navire de transport|Transporte des unités, sans attaque.
+1701|Navire de transport|Transporte des unités, sans attaque.
+1702|Navire de transport|Transporte des unités, sans attaque.
+1703|Navire de transport|Transporte des unités, sans attaque.
+1704|Navire de transport|Transporte des unités, sans attaque.
+1705|Navire de transport|Transporte des unités, sans attaque.

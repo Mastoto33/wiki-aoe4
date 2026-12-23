@@ -1,0 +1,57 @@
+Town Center|Forum|Forme les villageois, fait passer les âges, sert de dépôt pour tout et augmente la population. Se construit sur une colonie.
+Wooden Wall|Mur en bois|Protège la ville.
+House|Maison|+10 de population. Au-delà de la limite de maisons, il faut des Forums.
+Farm|Ferme|Nourriture illimitée, mais plus lente que la chasse ou l'élevage.
+Dock|Port|Construit les navires et unités mythiques navales, dépôt pour le poisson. Au bord de l'eau.
+Granary|Grenier|Dépôt de nourriture.
+Temple|Temple|Forme les unités mythiques et recherche les améliorations offertes par tes dieux.
+Sentry Tower|Tour de guet|Donne de la vision et abrite des unités. Il faut l'améliorer pour qu'elle tire.
+Armory|Armurerie|Améliore armes et armures de l'infanterie, des tireurs, de la cavalerie et des navires.
+Market|Marché|Forme les caravanes et permet d'échanger des ressources.
+Titan Gate|Porte du Titan|Des villageois (ou l'infanterie nordique) y déterrent un Titan.
+Wonder|Merveille|Fait passer à l'Âge de la Merveille, avec un pouvoir de fin du monde à la clé.
+Storehouse|Entrepôt|Dépôt de bois et d'or.
+Military Academy|Académie militaire|Forme et améliore l'infanterie et la contre-infanterie grecques.
+Stable|Écurie|Forme et améliore la cavalerie.
+Archery Range|Champ de tir|Forme et améliore les soldats à distance grecs.
+Fortress|Forteresse|Tire des flèches, abrite des unités, forme siège, héros et unités uniques.
+Obelisk|Obélisque|Dressé par les Prêtres pour éclairer la carte.
+Monument to Villagers|Monument aux villageois|Petit monument, génère de la faveur. Les monuments se construisent du plus petit au plus grand.
+Monument to Soldiers|Monument aux soldats|Monument moyen, génère de la faveur.
+Monument to Priests|Monument aux prêtres|Grand monument, génère de la faveur.
+Monument to Pharaohs|Monument aux pharaons|Très grand monument, génère de la faveur.
+Monument to Gods|Monument aux dieux|Le plus grand des monuments, génère de la faveur.
+Mining Camp|Camp minier|Dépôt d'or.
+Lumber Camp|Camp de bûcherons|Dépôt de bois.
+Barracks|Caserne|Forme Lanciers, Hommes à la hache et Frondeurs.
+Migdol Stronghold|Bastion Migdol|Tire des flèches, abrite des unités, forme et améliore les unités montées.
+Siege Works|Atelier de siège|Construit et améliore les engins de siège.
+Lighthouse|Phare|Vision gigantesque, mais n'attaque pas.
+Dwarven Armory|Armurerie naine|L'armurerie spéciale de Thor : un Nain gratuit par amélioration recherchée, et recherche plus rapide aux âges suivants.
+Great Hall|Grande halle|Forme et améliore héros et cavalerie.
+Longhouse|Maison longue|Forme et améliore l'infanterie de base.
+Hill Fort|Fort de colline|Tire des flèches, abrite des unités, forme unités d'élite et siège.
+Manor|Manoir|+20 de population.
+Economic Guild|Guilde économique|Recherche toutes les améliorations économiques atlantes.
+Sky Passage|Passage céleste|Les unités à l'intérieur se téléportent d'un Passage à l'autre.
+Military Barracks|Caserne militaire|Forme Murmillos, Contarii et Arci.
+Counter Barracks|Caserne de contre|Forme les unités de contre : cavalerie, tireurs, infanterie.
+Palace|Palais|Tire des flèches, abrite des unités, forme unités d'élite et siège.
+Mirror Tower|Tour à miroirs|Tour qui tire un rayon de soleil concentré.
+Shrine|Sanctuaire|Petit lieu de culte, où travaillent les Mikos.
+Silo|Silo|Dépôt de nourriture, de bois et d'or.
+Machine Workshop|Atelier de machines|Forme tireurs avancés et siège. Extension au choix : Tour ou Cour d'entraînement.
+Military Camp|Camp militaire|Forme les fantassins. Extension au choix : Tour ou Cour d'entraînement.
+Imperial Academy|Académie impériale|Forme les héros et recherche les améliorations uniques chinoises.
+Baolei|Baolei|Tire des flèches, abrite des unités, forme la cavalerie d'élite.
+Watermill|Moulin à eau|Dépôt de nourriture et de bois.
+Guardhouse|Corps de garde|Forme et améliore infanterie et archers.
+Dojo|Dojo|Forme et améliore les guerriers d'élite.
+Castle|Château|Tire des flèches, abrite des unités, forme siège et héros.
+Calpulli|Calpulli|Dépôt de nourriture, de bois et d'or.
+War Hut|Hutte de guerre|Forme et améliore infanterie et contre-infanterie.
+Noble's Hut|Hutte des nobles|Forme et améliore les unités d'élite.
+Great Temple|Grand Temple|Tire des flèches, abrite des unités, forme unités d'élite, et permet les grandes dévotions.
+Smoke Trap|Piège à fumée|Réduit fortement la vision des unités prises dedans. 6 pièges maximum.
+Spike Trap|Piège à pieux|Inflige de gros dégâts aux ennemis proches. 6 pièges maximum.
+tzompantli tower|Tour tzompantli|La tour aztèque. Il faut l'améliorer pour qu'elle attaque.

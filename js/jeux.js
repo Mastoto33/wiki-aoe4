@@ -1,0 +1,77 @@
+/* Hub Age of Empires — Choix du jeu : registre des jeux, écran d'arrivée, bouton « Changer de jeu ».
+   L'adresse nue ouvre le choix du jeu ; #/… reste le Codex AoE IV (tous ses anciens liens), #/aom/… est Mythology.
+   Pour ajouter un jeu : une entrée dans JEUX, avec son menu, ses vues et son index de recherche.
+   Scripts classiques chargés dans l'ordre par index.html : ils partagent la portée globale. */
+'use strict';
+/* blason maison (aucun logo officiel) */
+const shield = (t, cls = 'logo') => `<svg class="${cls}" viewBox="0 0 64 64" aria-hidden="true"><path d="M32 4 56 13v17c0 15.5-10.3 25.7-24 30C18.3 55.7 8 45.5 8 30V13z" fill="#37352F"/><path d="M32 9.5 51 16.6V30c0 12.4-8 20.8-19 24.6C21 50.8 13 42.4 13 30V16.6z" fill="none" stroke="#C9A85A" stroke-width="1.6"/><text x="32" y="${t.length > 2 ? 37.5 : 39.5}" text-anchor="middle" font-family="Georgia,'Times New Roman',serif" font-weight="700" font-size="${t.length > 2 ? 18 : 23}" fill="#fff">${t}</text></svg>`;
+const LEGAL = jeu => `${jeu} © Microsoft Corporation. Ce site utilise des éléments du jeu selon les Game Content Usage Rules de Microsoft ; non affilié à Microsoft.`;
+
+const JEUX = {
+  iv: {
+    nom: 'Age of Empires IV', court: 'AoE IV', blason: 'IV', titre: 'Codex AoE IV', sous: 'Compagnon de partie', mini: 'Codex', home: '#/', pre: '',
+    fond: 'img/covers/francais.webp', resume: 'Civilisations, build orders pas à pas, matchups, encyclopédie et suivi de tes parties.', chiffres: () => `${D.civs.length || 25} civilisations`,
+    cherche: 'Rechercher une civ, une unité, un landmark, un build…',
+    nav: () => NAV, tabs: () => TABS, key: navKey, pillar: PILLAR, liens: () => D.liens,
+    index: () => loadIndex(), parent: () => parentOf(),
+    quoi: 'Une civ, une unité, un landmark, un build, un mot du jeu…',
+    aide: 'Cherche dans les 25 civs, toutes les unités, bâtiments et technologies, les landmarks, les build orders et le glossaire.',
+    legal: 'Age of Empires IV © Microsoft Corporation. Codex AoE IV utilise des éléments du jeu selon les Game Content Usage Rules de Microsoft ; non affilié à Microsoft.',
+  },
+  aom: {
+    nom: 'Age of Mythology: Retold', court: 'Mythology', blason: 'M', titre: 'Codex Mythology', sous: 'Compagnon de partie', mini: 'Codex', home: '#/aom', pre: 'aom/',
+    fond: 'img/aom/art-zeus.webp', resume: 'Dieux majeurs et mineurs, pouvoirs divins, unités mythiques et build orders sourcés.', chiffres: () => '23 dieux majeurs, 7 panthéons', neuf: true,
+    cherche: 'Rechercher un dieu, une unité, un pouvoir, une techno…',
+    nav: () => AOM_NAV, tabs: () => AOM_TABS, key: aomNavKey, pillar: AOM_PILLAR, liens: () => AOM_LIENS,
+    index: () => aomIndex(), parent: p => aomParent(p),
+    quoi: 'Un dieu, une unité, un pouvoir, une technologie…',
+    aide: 'Cherche dans les 23 dieux majeurs, les dieux mineurs, les unités, bâtiments, technologies, pouvoirs divins et build orders.',
+    legal: LEGAL('Age of Mythology: Retold'),
+  },
+};
+const JEUX_BIENTOT = [
+  { nom: 'Age of Empires II', blason: 'II', note: 'Definitive Edition' },
+  { nom: 'Age of Empires III', blason: 'III', note: 'Definitive Edition' },
+  { nom: 'Age of Empires', blason: 'I', note: 'Definitive Edition' },
+];
+
+/* jeu affiché, d'après l'adresse */
+const hashParts = () => location.hash.replace(/^#\/?/, '').split('/').map(p => { try { return decodeURIComponent(p); } catch { return p; } });
+function jeuDe() {
+  if (!location.hash || location.hash === '#') return 'hub';
+  const r = hashParts()[0];
+  return r === 'jeux' ? 'hub' : r === 'aom' ? 'aom' : 'iv';
+}
+const jeuCourant = () => JEUX[jeuDe()] || JEUX.iv;
+const rechercheUrl = q => `#/${jeuCourant().pre}recherche/${encodeURIComponent(q)}`;
+
+/* habille le cadre commun (blason, titre, recherche, pied de page) aux couleurs du jeu affiché */
+let jeuHabille = null;
+function habillerJeu() {
+  const id = jeuDe();
+  if (id !== 'hub') store.set('jeu', id);
+  if (id === jeuHabille) return;
+  jeuHabille = id;
+  document.documentElement.dataset.jeu = id;
+  const J = JEUX[id];
+  if (J) {
+    $$('.brand').forEach(b => { b.href = J.home; $('svg', b).outerHTML = shield(J.blason); $('b', b).textContent = b.closest('.topbar') ? J.mini : J.titre; });
+    $$('[data-search] input').forEach(i => i.setAttribute('aria-label', J.cherche));
+    $('.side .brand small').textContent = J.sous;
+  }
+  renderFoot();
+}
+const jeuLien = `<a class="jeusw" href="#/jeux">${icon('more')}<span>Changer de jeu</span></a>`;
+
+/* ---------- écran d'arrivée ---------- */
+function viewHub() {
+  const last = store.get('jeu', null);
+  const ordre = Object.keys(JEUX);
+  const carte = id => { const J = JEUX[id]; return `<a class="jeu" href="${J.home}" data-jeu-carte="${id}"><div class="jeu-c" style="background-image:url(${J.fond})">${shield(J.blason, 'jeu-b')}${id === last ? '<span class="dot">Dernier ouvert</span>' : J.neuf ? '<span class="dot">Nouveau</span>' : ''}</div>
+    <div class="jeu-t"><h2>${J.nom}</h2><p>${J.resume}</p><span class="muted">${J.chiffres()}</span><span class="btn primary">Entrer</span></div></a>`; };
+  return `<div class="hub"><header class="hubh"><h1>À quoi tu joues ?</h1><p class="lead">Choisis ton jeu. Tu pourras en changer à tout moment depuis le menu.</p></header>
+    <div class="jeux">${ordre.map(carte).join('')}</div>
+    <div class="sec-title"><h2>Prochains jeux</h2><span class="muted" style="font-size:13px">pas encore de contenu</span></div>
+    <div class="jeux-b">${JEUX_BIENTOT.map(j => `<div class="jeu-off">${shield(j.blason, 'jeu-s')}<div><b>${j.nom}</b><span>${j.note} · à venir</span></div></div>`).join('')}</div>
+    <footer class="hubf"><a href="#" data-theme-toggle>${curTheme() === 'dark' ? icon('sun', 'h-ic') + 'Thème clair' : icon('moon', 'h-ic') + 'Thème sombre'}</a><p class="legal">Age of Empires et Age of Mythology © Microsoft Corporation. Site de fan qui utilise des éléments des jeux selon les Game Content Usage Rules de Microsoft ; non affilié à Microsoft.</p></footer></div>`;
+}

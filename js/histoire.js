@@ -24,16 +24,16 @@ function carteHist(g) {
 }
 
 /* sections placées avant et après le récit : { t: titre, html } */
-function sectionsHist(g) {
-  const court = s => nomCourt(D.bySlug[s]);
+/* lien(a) : [adresse, nom] d'un événement « ailleurs » ; les panthéons de Mythology (js/aom.js) passent le leur */
+function sectionsHist(g, lien = a => [`#/civ/${a.civ}/histoire`, nomCourt(D.bySlug[a.civ])]) {
   return {
     avant: [
       { t: 'L’essentiel en une minute', html: `<p class="hlead">${inline(g.essentiel)}</p>
         <div class="h3t"><div><b>Avant</b><p>${inline(g.avant)}</p></div><div class="now"><b>Pendant</b><p>${inline(g.pendant)}</p></div><div><b>Après</b><p>${inline(g.apres)}</p></div></div>` },
       { t: 'Où ça se passe', html: carteHist(g) },
-      { t: 'Les dates qui font tout basculer', html: `<ol class="hdates">${g.dates.map(d => `<li><time>${esc(d.d)}</time><div><b>${esc(d.t)}</b><p>${inline(d.x)}</p><p class="suite"><span>Conséquence</span> ${inline(d.suite)}</p></div></li>`).join('')}</ol>
+      { t: 'Les dates qui font tout basculer', html: `<ol class="hdates">${g.dates.map(d => `<li><time>${esc(d.d)}</time><div><b>${inline(d.t)}</b><p>${inline(d.x)}</p><p class="suite"><span>Conséquence</span> ${inline(d.suite)}</p></div></li>`).join('')}</ol>
         <h3 class="hsub">Au même moment, ailleurs</h3>
-        <div class="hailleurs">${g.ailleurs.map(a => `<a href="#/civ/${a.civ}/histoire"><b>${esc(a.d)}</b><p>${inline(a.x)}</p><span>Histoire : ${esc(court(a.civ))}</span></a>`).join('')}</div>` },
+        <div class="hailleurs">${g.ailleurs.map(a => [a, ...lien(a)]).map(([a, url, nom]) => `<a href="${url}"><b>${esc(a.d)}</b><p>${inline(a.x)}</p><span>Histoire : ${esc(nom)}</span></a>`).join('')}</div>` },
       { t: 'Les clés pour comprendre', html: `<div class="hcles">${g.cles.map(k => `<section class="hcard"><h3>${inline(k.q)}</h3><p>${inline(k.r)}</p></section>`).join('')}</div>` },
       { t: 'Les personnages à connaître', html: `<div class="hpers">${g.personnages.map(p => `<div><b>${esc(p.n)}</b><small>${esc(p.d)}</small><p>${inline(p.r)}</p></div>`).join('')}</div>` },
     ],
