@@ -1,0 +1,69 @@
+699|Athéna|Déesse de la sagesse et de la stratégie|infanterie
+700|Hermès|Dieu des messagers|cavalerie
+701|Arès|Dieu de la guerre et du carnage|fantassins
+702|Pan|Dieu de la nature sauvage|défense
+703|Dionysos|Dieu du vin et de la fête|points de vie et cavalerie
+704|Apollon|Dieu du soleil et de la musique|soldats à distance et vision
+705|Aphrodite|Déesse de l'amour et de la beauté|villageois
+706|Hestia|Déesse du foyer et de l'hospitalité|population et soldats à distance
+707|Héphaïstos|Dieu de la forge et du labeur|Armurerie et unités uniques
+708|Héra|Déesse du foyer|Myrmidons et unités mythiques
+709|Artémis|Déesse de la chasse et de la nature|héros et soldats à distance
+710|Perséphone|Reine des Enfers|infanterie
+784|Anubis|Dieu du jugement et des morts|Anubites et monuments
+785|Bastet|Déesse de la protection et des chats|Ouvriers
+786|Ptah|Dieu de l'innovation|technologie
+787|Sekhmet|Déesse de la guerre et du désert|armes à distance et siège
+788|Sobek|Dieu de la royauté et de la défense|bâtiments et chameaux
+789|Nephthys|Déesse de la nuit et de la mort|Pharaons et Prêtres
+790|Osiris|Dieu de la vie et de la résurrection|Chameliers et Pharaons
+791|Horus|Dieu de la vengeance|infanterie
+792|Thot|Dieu de la sagesse|Ouvriers et Éléphants de guerre
+898|Freyja|Déesse de l'amour et de la magie|cavalerie et héros
+899|Forseti|Dieu de la justice|infanterie
+900|Heimdall|Dieu de la vigilance|bâtiments
+901|Ull|Dieu des serments et de l'archerie|unités de la Maison longue et défenses
+905|Bragi|Dieu de la poésie et des scaldes|unités mythiques et gain de faveur
+906|Skadi|Déesse de l'hiver et de la chasse|économie et Lanceurs de haches
+907|Njörd|Dieu du vent et de la prospérité|cavalerie
+908|Ægir|Dieu de la mer et des tempêtes|héros et siège
+909|Hel|Déesse du monde des morts|unités mythiques
+910|Baldr|Dieu de la beauté et de la bonté|cavalerie et siège
+911|Tyr|Dieu de la guerre et de la protection|infanterie
+912|Vidar|Dieu de la vengeance et de l'endurance|soldats humains et héros
+988|Prométhée|Titan de la prévoyance et de l'audace|création de héros
+989|Océan|Titan de l'eau|infanterie
+990|Léto|Titanide de la maternité et de la discrétion|Automates
+991|Hypérion|Titan de l'observation|héros
+992|Théia|Titanide de la vue|cavalerie
+993|Rhéa|Titanide de la fertilité|faveur et infanterie
+994|Hécate|Titanide de la sorcellerie|unités mythiques
+995|Hélios|Titan du soleil|siège
+996|Atlas|Titan de l'endurance|infanterie
+1069|Xuannü|Déesse de la sagesse et de la stratégie|soins et production d'armée
+1070|Chiyou|Dieu du chaos et de la guerre|armée et pillage
+1071|Houtu|Déesse de la terre|économie et défense
+1072|Goumang|Dieu du printemps|cavalerie et bois
+1073|Nüba|Déesse de la sécheresse|unités mythiques et soldats à distance
+1074|Rushou|Dieu de l'or et de l'automne|infanterie et commerce
+1075|Gonggong|Dieu des crues et de la rébellion|héros et cavalerie
+1076|Huangdi|Dieu du pouvoir et de l'invention|soldats humains
+1077|Zhurong|Dieu du feu et de l'été|unités mythiques et fermes
+1155|Inari Okami|Déesse des renards et de la prospérité|cavalerie et unités mythiques
+1156|Ame-no-Uzume|Déesse de l'aube et des arts|Mikos et infanterie
+1157|Minakatatomi|Dieu de la chasse et de la guerre|chasse et unités à distance
+1158|Hachiman|Dieu de l'archerie et de la stratégie|archers et héros
+1159|Raijin|Dieu du tonnerre et de la foudre|infanterie et pouvoirs divins
+1160|Fujin|Dieu du vent|cavalerie et unités mythiques
+1161|Takemikazuchi|Dieu des sabres et de la conquête|Samouraïs et infanterie
+1162|Watatsumi|Dieu de la mer et des tempêtes|Shinobis et Archers montés au yumi
+1163|Okuninushi|Dieu bâtisseur de nations et de l'autre monde|bâtiments et siège
+1241|Huehuecoyotl|Dieu de la musique, de la danse et des farces|pièges et furtivité
+1242|Patecatl|Dieu de la guérison, de la fertilité et du pulque|Colons et soins
+1243|Malinalxochitl|Déesse des serpents, des scorpions et de la magie noire|poison et malédictions
+1244|Itzpapalotl|Déesse de la guerre et de l'obsidienne|tonalli et soldats de la Hutte des nobles
+1245|Coatlicue|Déesse mère de la Terre|bâtiments et siège
+1246|Coyolxauhqui|Déesse de la lune et du mystère|dévotion et améliorations
+1247|Mictlantecuhtli|Dieu des morts et du monde souterrain|Prêtres guerriers et mort
+1248|Tlaloc|Dieu des tempêtes, de la pluie et du maïs|économie et Grands Temples
+1249|Xolotl|Dieu des monstres et des difformités|unités mythiques

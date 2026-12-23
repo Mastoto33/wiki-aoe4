@@ -26,26 +26,28 @@ function navKey(r, a) {
 }
 const PILLAR = { home: 'home', civs: 'civs', bo: 'outils', mu: 'outils', counter: 'outils', cmpu: 'outils', cmpc: 'outils', outils: 'outils', guide: 'apprendre', focus: 'apprendre', apprendre: 'apprendre' };
 function renderNav(r, a) {
-  const k = navKey(r, a);
+  const J = jeuCourant(), k = J.key(r, a); // menu du jeu affiché (js/jeux.js)
   const link = ([key, href, ic, l]) => `<a href="#/${href}" class="${key === k ? 'on' : ''}"${key === k ? ' aria-current="page"' : ''}>${icon(ic)}<span>${l}</span></a>`;
-  $('.side [data-nav]').innerHTML = NAV.map(([t, hub, items]) => `<div class="ngroup">${t ? (hub ? `<a class="nh ${k === hub ? 'on' : ''}" href="#/${hub}">${t}</a>` : `<span class="nh">${t}</span>`) : ''}${items.map(link).join('')}</div>`).join('');
-  const tk = r === 'recherche' ? '' : (PILLAR[k] || 'plus');
-  $('[data-tabs]').innerHTML = TABS.map(([key, href, ic, l]) => `<a href="#/${href}" class="${key === tk ? 'on' : ''}"${key === tk ? ' aria-current="page"' : ''}>${icon(ic)}<span>${l}</span></a>`).join('');
+  $('.side [data-nav]').innerHTML = jeuLien + J.nav().map(([t, hub, items]) => `<div class="ngroup">${t ? (hub ? `<a class="nh ${k === hub ? 'on' : ''}" href="#/${hub}">${t}</a>` : `<span class="nh">${t}</span>`) : ''}${items.map(link).join('')}</div>`).join('');
+  const tk = r === 'recherche' ? '' : (J.pillar[k] || 'plus');
+  $('[data-tabs]').innerHTML = J.tabs().map(([key, href, ic, l]) => `<a href="#/${href}" class="${key === tk ? 'on' : ''}"${key === tk ? ' aria-current="page"' : ''}>${icon(ic)}<span>${l}</span></a>`).join('');
   $('.tbme')?.classList.toggle('on', k === 'moi');
+  if (J !== JEUX.iv) { $('[data-mine]').innerHTML = aomMine(); return; }
   const f = favs();
   $('[data-mine]').innerHTML = f.length ? `<h4>${f.length > 1 ? 'Mes civs' : 'Ma civ'}</h4>${f.map((s, i) => `<a class="mine" href="#/civ/${s}">${badge(D.bySlug[s], 'sm')}<b>${esc(nomCourt(D.bySlug[s]))}</b>${i ? '' : '<small>principale</small>'}</a>`).join('')}` : '';
 }
 function renderFoot() {
-  $$('[data-foot]').forEach(el => el.innerHTML = `<h4>Ressources</h4>${D.liens.map(l => `<a href="${esc(l.url)}" target="_blank" rel="noopener">${esc(l.nom)} ↗</a>`).join('')}
+  const J = jeuCourant();
+  $$('[data-foot]').forEach(el => el.innerHTML = `<h4>Ressources</h4>${J.liens().map(l => `<a href="${esc(l.url)}" target="_blank" rel="noopener">${esc(l.nom)} ↗</a>`).join('')}
     <a href="#" data-theme-toggle>${curTheme() === 'dark' ? icon('sun', 'h-ic') + 'Thème clair' : icon('moon', 'h-ic') + 'Thème sombre'}</a>
-    <p class="legal">Age of Empires IV © Microsoft Corporation. Codex AoE IV utilise des éléments du jeu selon les Game Content Usage Rules de Microsoft ; non affilié à Microsoft.</p>`);
+    <p class="legal">${J.legal}</p>`);
 }
 
 /* ---------- recherche universelle ---------- */
 /* index généré par tools/build_index.mjs : civs, unités, bâtiments, technos, landmarks, BO, glossaire, focus, pages */
-const KIND = { civ: 'Civ', unite: 'Unité', batiment: 'Bâtiment', techno: 'Techno', landmark: 'Landmark', merveille: 'Merveille', bo: 'Build order', mot: 'Glossaire', focus: 'Focus', page: 'Page' };
-const KIND_ORDER = ['civ', 'page', 'unite', 'landmark', 'merveille', 'bo', 'batiment', 'mot', 'focus', 'techno'];
-const KIND_TITLE = { civ: 'Civilisations', page: 'Pages', unite: 'Unités', landmark: 'Landmarks', merveille: 'Merveilles', bo: 'Build orders', batiment: 'Bâtiments', mot: 'Glossaire', focus: 'Focus mécaniques', techno: 'Technologies' };
+const KIND = { civ: 'Civ', unite: 'Unité', batiment: 'Bâtiment', techno: 'Techno', landmark: 'Landmark', merveille: 'Merveille', bo: 'Build order', mot: 'Glossaire', focus: 'Focus', page: 'Page', dieu: 'Dieu majeur', mineur: 'Dieu mineur', pouvoir: 'Pouvoir' };
+const KIND_ORDER = ['civ', 'dieu', 'mineur', 'page', 'pouvoir', 'unite', 'landmark', 'merveille', 'bo', 'batiment', 'mot', 'focus', 'techno'];
+const KIND_TITLE = { civ: 'Civilisations', page: 'Pages', unite: 'Unités', landmark: 'Landmarks', merveille: 'Merveilles', bo: 'Build orders', batiment: 'Bâtiments', mot: 'Glossaire', focus: 'Focus mécaniques', techno: 'Technologies', dieu: 'Dieux majeurs', mineur: 'Dieux mineurs', pouvoir: 'Pouvoirs divins' };
 const SPRITE_COLS = 16; // tools/build_db.py : 16 icônes par ligne
 let searchIndex = null;
 function loadIndex() {
@@ -69,6 +71,7 @@ function hitUrl(e) {
   return eUrl(T, p[2], p[0]);
 }
 function hitIcon(e) {
+  if (e.html) return e.html; // icône fournie par l'index du jeu
   if (e.k === 'civ') return badge(D.bySlug[e.c[0]], 'sm');
   const p = pickCiv(e);
   if (p && p[1] >= 0) return `<span class="ico sm" style="background-image:url(img/db/${p[0]}.webp);background-size:${SPRITE_COLS * 30}px auto;background-position:-${(p[1] % SPRITE_COLS) * 30}px -${Math.floor(p[1] / SPRITE_COLS) * 30}px"></span>`;
@@ -85,7 +88,7 @@ function searchScore(e, q, words) {
     else if (words.every(w => (hay + e._s).includes(w))) s = 10;
     else return 0;
   }
-  if (e.k === 'civ') s += 15; else if (e.k === 'page') s += 8;
+  if (e.k === 'civ' || e.k === 'dieu') s += 15; else if (e.k === 'page') s += 8;
   else if (e.k === 'unite' || e.k === 'landmark') s += 4;
   if (e.ic && favs().some(f => e.ic.some(x => x[0] === f))) s += 3;
   return s - Math.min(n.length, 40) / 20;
@@ -116,7 +119,7 @@ function typoScore(e, words) {
   return edits ? 27 - edits * 4 - Math.min(e._n.length,40)/20 : 0;
 }
 async function runQuery(raw) {
-  const all = await loadIndex();
+  const all = await jeuCourant().index();
   const q = searchNorm(raw).slice(0,120); if (!q) return [];
   const words = q.split(' ').filter(Boolean);
   return all.map(e => [searchScore(e, q, words) || typoScore(e, words), e]).filter(x => x[0] > 0).sort((a,b) => b[0]-a[0]).map(x => x[1]);
@@ -152,10 +155,10 @@ function setupSearch() {
       if (!all) { res.innerHTML = '<div role="status" class="search-status">Recherche indisponible. Réessaie avec une connexion.</div>'; return; }
       hits = all.slice(0,8);
       res.innerHTML = hits.length
-        ? hits.map((e,j) => hitRow(e,false,`id="${id}-${j}" role="option" aria-selected="false"`)).join('') + `<a class="hit all" id="${id}-${hits.length}" role="option" aria-selected="false" href="#/recherche/${encodeURIComponent(raw)}">Tous les résultats (${all.length}) →</a>`
+        ? hits.map((e,j) => hitRow(e,false,`id="${id}-${j}" role="option" aria-selected="false"`)).join('') + `<a class="hit all" id="${id}-${hits.length}" role="option" aria-selected="false" href="${rechercheUrl(raw)}">Tous les résultats (${all.length}) →</a>`
         : `<div class="search-status" role="status">Rien trouvé pour « ${esc(raw)} ». Essaie un terme plus court.</div>`;
     };
-    input.addEventListener('focus', () => { clearTimeout(blurTimer); if (input.value.trim()) draw(); else loadIndex().catch(() => {}); });
+    input.addEventListener('focus', () => { clearTimeout(blurTimer); if (input.value.trim()) draw(); else jeuCourant().index().catch(() => {}); });
     input.addEventListener('input', draw);
     input.addEventListener('keydown', e => {
       if ((e.key === 'ArrowDown' || e.key === 'ArrowUp') && hits.length) { select(e.key === 'ArrowDown' ? Math.min(idx+1,hits.length) : Math.max(idx-1,-1)); e.preventDefault(); }
@@ -163,7 +166,7 @@ function setupSearch() {
         e.preventDefault();
         const raw = input.value.trim(), h = hits[idx];
         if (h) { if (h.sc && h.k !== 'bo') sessionStorage.setItem('codex.scroll',h.sc); location.hash = hitUrl(h); }
-        else location.hash = '#/recherche/' + encodeURIComponent(raw);
+        else location.hash = rechercheUrl(raw);
         input.value = ''; close(); input.blur();
       } else if (e.key === 'Escape') { e.preventDefault(); close(); input.blur(); }
     });
@@ -183,8 +186,8 @@ async function viewRecherche(q = '') {
   const all = q ? await runQuery(q) : [];
   const by = {}; all.forEach(e => (by[e.k] ||= []).push(e));
   return `<h1 style="font-size:34px">Recherche</h1>
-  <form class="psearch" data-qsearch style="margin-top:10px"><input name="q" type="search" value="${esc(q)}" placeholder="Une civ, une unité, un landmark, un build, un mot du jeu…" aria-label="Rechercher"><button class="btn primary" type="submit">Chercher</button></form>
-  ${q ? `<p class="muted" style="margin:12px 0 0">${all.length ? `${all.length} résultat${all.length > 1 ? 's' : ''} pour « ${esc(q)} »` : `Rien trouvé pour « ${esc(q)} ». Essaie un nom plus court ou sans accent.`}</p>` : '<p class="muted">Cherche dans les 25 civs, toutes les unités, bâtiments et technologies, les landmarks, les build orders et le glossaire.</p>'}
+  <form class="psearch" data-qsearch style="margin-top:10px"><input name="q" type="search" value="${esc(q)}" placeholder="${jeuCourant().quoi}" aria-label="Rechercher"><button class="btn primary" type="submit">Chercher</button></form>
+  ${q ? `<p class="muted" style="margin:12px 0 0">${all.length ? `${all.length} résultat${all.length > 1 ? 's' : ''} pour « ${esc(q)} »` : `Rien trouvé pour « ${esc(q)} ». Essaie un nom plus court ou sans accent.`}</p>` : `<p class="muted">${jeuCourant().aide}</p>`}
   ${all.length ? `<nav class="search-categories" aria-label="Catégories de résultats">${KIND_ORDER.filter(k => by[k]).map(k => `<button class="chip" data-goto="search-kind-${k}">${KIND_TITLE[k]} · ${by[k].length}</button>`).join('')}</nav>` : ''}
   ${KIND_ORDER.filter(k => by[k]).map(k => `<div class="sec-title" id="search-kind-${k}"><h2>${KIND_TITLE[k]}</h2><span class="muted" style="font-size:13px">${by[k].length}</span></div>
     <div class="hits">${by[k].slice(0, 30).map(e => hitRow(e)).join('')}${by[k].length > 30 ? `<p class="muted fine">… et ${by[k].length - 30} autres : précise ta recherche.</p>` : ''}</div>`).join('')}`;

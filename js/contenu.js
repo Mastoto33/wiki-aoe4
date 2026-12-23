@@ -103,7 +103,8 @@ const HICO = [[/guerr|bataille|arm[ée]e|conqu|invasion|si[èe]ge|militaire|sold
   [/savoir|écriture|lettr|culture|art|thé|wabi|école|science|chronique|religi|islam|bouddh|église|foi/i, 'scroll']];
 const hico = t => (HICO.find(([r]) => r.test(t)) || [0, 'compass'])[1];
 const AGEC = t => /^Âges? I\b|^Âge I$/.test(t) ? 'a1' : /^Âge II\b/.test(t) ? 'a2' : /^Âge III\b/.test(t) ? 'a3' : /^Âge IV\b/.test(t) ? 'a4' : /Merveille/i.test(t) ? 'aw' : 'ad';
-function mdHist(src, c) {
+/* reperes : contenu de la carte « Repères » (par défaut, la période et l'origine de la civ) */
+function mdHist(src, c, reperes) {
   const L = src.replace(/\r/g, '').split('\n');
   const secs = []; let cur = null;
   for (const l of L) {
@@ -167,8 +168,8 @@ function mdHist(src, c) {
     <div class="hmain">${c.avant ? `<details class="htocm"><summary>Sommaire</summary><div class="htoc">${boutons()}</div></details>` : ''}${body}</div>
     <aside class="haside">
       <div class="card"><h3>Repères</h3>
-        <dl><dt>Période dans le jeu</dt><dd>${esc(c.periode || '')}</dd><dt>Origine</dt><dd>${esc(c.origine || '')}</dd>${c.base ? `<dt>Variante de</dt><dd><a href="#/civ/${c.base}/histoire">${esc(D.bySlug[c.base]?.nom || '')}</a></dd>` : ''}</dl>
-        <div class="hband" title="Dates citées dans le récit, sur l'échelle 500-1700"><span class="hb-r" style="left:${pos(lo)};width:calc(${pos(hi)} - ${pos(lo)})"></span>${marks.map(y => `<i style="left:${pos(y)}" title="${y}"></i>`).join('')}<small style="left:0">500</small><small style="left:50%">1100</small><small style="right:0">1700</small></div>
+        ${reperes || `<dl><dt>Période dans le jeu</dt><dd>${esc(c.periode || '')}</dd><dt>Origine</dt><dd>${esc(c.origine || '')}</dd>${c.base ? `<dt>Variante de</dt><dd><a href="#/civ/${c.base}/histoire">${esc(D.bySlug[c.base]?.nom || '')}</a></dd>` : ''}</dl>
+        <div class="hband" title="Dates citées dans le récit, sur l'échelle 500-1700"><span class="hb-r" style="left:${pos(lo)};width:calc(${pos(hi)} - ${pos(lo)})"></span>${marks.map(y => `<i style="left:${pos(y)}" title="${y}"></i>`).join('')}<small style="left:0">500</small><small style="left:50%">1100</small><small style="right:0">1700</small></div>`}
       </div>
       ${toc.length > 1 ? `<div class="card htoc"><h3>Sommaire</h3>${boutons()}</div>` : ''}
     </aside></div>`;

@@ -1,4 +1,23 @@
-# Codex AoE IV
+# Hub Age of Empires
+
+L'adresse nue ouvre l'écran « À quoi tu joues ? ». Chaque jeu garde ensuite la même mise en page :
+
+- **Age of Empires IV** : `#/…` (toutes les adresses existantes sont inchangées) ;
+- **Age of Mythology: Retold** : `#/aom/…` ;
+- Age of Empires II, III et I : annoncés, pas encore de contenu.
+
+Le registre des jeux est dans `js/jeux.js` (menu, recherche, pied de page de chaque jeu), la partie Mythology dans `js/aom.js`, leurs styles dans `hub.css`. Les réglages d'AoE IV (`codex.*` dans le navigateur) ne sont pas touchés ; Mythology utilise `codex.aom.dieux`, et `codex.jeu` retient le dernier jeu ouvert.
+
+### Données Mythology
+
+- `data/aom/base.json`, `data/aom/db.json`, `img/aom/` : générés par `python3 -I tools/build_aom.py <copie de github.com/12sg3/aom_tech_tree>` (licence MIT, jointe dans `tools/aom/`), données du jeu 19.16313 avec l'équilibrage 19.18883 ajouté dans le script.
+- `tools/aom/*.txt` et `dieux.json` : noms et textes français, **traduction maison** (le nom anglais officiel est affiché partout).
+- `data/aom/meta.json` : patch et taux de victoire (relevé aomstats.io daté). `data/aom/bo.json` : builds tirés de guides publiés, avec auteur, lien et date. Un dieu sans source reste vide.
+- `data/aom/histoire/<panthéon>.md` : récit du panthéon et mythe de chacun de ses dieux (accroche, texte, lien avec le jeu, sources).
+- `data/aom/histoire/cles/<panthéon>.json` : guide de lecture du panthéon, au même format que `data/histoire/cles` (carte dessinée par `tools/build_cartes.mjs`).
+- `node tools/check-aom.mjs` vérifie le tout.
+
+## Codex AoE IV
 
 Le compagnon de partie tiré du **Wiki AoE4** : une web app installable pour avoir la fiche d'une civ en deux secondes, suivre un build order étape par étape pendant la partie, préparer un matchup et consulter toutes les unités et tous les bâtiments du jeu. Tout le contenu est dans l'app, sans renvoi vers Notion.
 

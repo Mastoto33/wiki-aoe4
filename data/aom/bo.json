@@ -1,0 +1,129 @@
+{
+"sources":{
+ "nobs":{"site":"nobsgameguides.gr","auteur":"bakapito"},
+ "pgg":{"site":"progameguides.com","auteur":"Lyssa Chatterton"}
+},
+"bo":[
+{"id":"hades-deux-forums","d":"hades","nom":"Deuxième Forum et gros or","src":"nobs","url":"https://nobsgameguides.gr/hades-build-order-aom-retold-age-of-mythology-guides/","date":"2026-03-25",
+ "but":"Économie solide, deuxième Forum à l'Âge classique, puis passage héroïque.",
+ "att":"L'auteur le dit lui-même : ce n'est pas le build à la mode, et il craint les attaques très tôt.",
+ "e":[
+  {"a":1,"t":"2 villageois à la chasse, 2 à l'or. Pose l'[Entrepôt|storehouse] de façon à couvrir aussi des arbres. Lance [Coffres de l'Érèbe|vaults-of-erebus] tout de suite.","r":[2,0,2,0]},
+  {"a":1,"t":"4 nouveaux villageois à la nourriture, puis 2 au bois.","r":[6,2,2,0]},
+  {"a":1,"t":"À 150 or, les deux mineurs construisent le [Temple|temple-greek], et 2 villageois de plus les rejoignent. À 50 bois, un bûcheron construit une [Maison|house-greek] puis va au Temple.","r":[6,1,0,5]},
+  {"a":1,"t":"4 villageois à la nourriture, le dernier à l'or.","r":[10,1,1,5]},
+  {"a":1,"t":"À 16 de faveur, 4 villageois du Temple passent au bois. À 18 de faveur, le dernier passe à l'or, et tu lances l'Âge classique à 18 de population.","r":[10,5,2,0],"cle":1},
+  {"a":1,"t":"Pendant le passage d'âge : 7 villageois de la nourriture vers l'or. Premier héros, puis une Maison.","r":[3,6,8,0]},
+  {"a":2,"t":"Deuxième héros. Les nouveaux villageois vont à la nourriture (moutons)."},
+  {"a":2,"t":"À 350 bois et 350 or, les 7 mineurs posent le deuxième [Forum|town-center-greek], défendus par 2 héros et un [Minotaure|minotaur].","cle":1},
+  {"a":2,"t":"Monte à une vingtaine de villageois à la nourriture pour réunir 800, avec 2 bâtiments militaires et l'[Armurerie|armory-greek]."},
+  {"a":3,"t":"Âge héroïque avec environ 10 à la nourriture, 6 à l'or, 4 à la faveur, le reste au bois. [Forteresse|fortress] près de la prochaine mine d'or, puis passage aux [Fermes|farm-greek].","cle":1}
+ ]},
+{"id":"zeus-temple","d":"zeus","nom":"Temple rapide, puis attaque ou deuxième Forum","src":"nobs","url":"https://nobsgameguides.gr/zeus-build-order-aom-retold-age-of-mythology-guides/","date":"2025-08-16","maj":"2025-10-01",
+ "but":"Une ouverture commune, et deux suites au choix à l'Âge classique.",
+ "e":[
+  {"a":1,"t":"Départ à la chasse, 1 villageois au bois. Production automatique de villageois activée."},
+  {"a":1,"t":"2 villageois à l'or, puis 6 à la nourriture."},
+  {"a":1,"t":"À 150 bois et 150 or, un mineur construit le [Temple|temple-greek], puis une [Maison|house-greek].","cle":1},
+  {"a":1,"t":"9 villageois à la chasse, les 2 suivants à l'or. Passe à l'Âge classique vers 400 de nourriture.","cle":1}
+ ],
+ "v":[
+  {"n":"Suite 1 : armée tôt","e":[
+   {"a":2,"t":"Garde au moins 2 villageois au bois et 1 à la faveur pour les [Minotaures|minotaur]."},
+   {"a":2,"t":"Vers 5:00 : environ 5 [Hoplites|hoplite], 2 héros et 1 Minotaure. Attaque les villageois adverses.","cle":1}]},
+  {"n":"Suite 2 : deuxième Forum rapide","e":[
+   {"a":2,"t":"6 villageois de la nourriture vers le bois, 1 vers l'or.","r":[2,7,5,0]},
+   {"a":2,"t":"À 350 bois et 350 or, 5 bûcherons construisent le [Forum|town-center-greek].","cle":1},
+   {"a":2,"t":"1 mineur passe au bois, 2 à la nourriture, et les nouveaux villageois vont à la nourriture."}]}
+ ]},
+{"id":"odin-grande-halle","d":"odin","nom":"Grande halle et cavalerie de raid","src":"nobs","url":"https://nobsgameguides.gr/odin-build-order-aom-retold-age-of-mythology-guides/","date":"2025-08-17",
+ "but":"Harceler tôt avec la cavalerie, soutenue par Freyja.",
+ "e":[
+  {"a":1,"t":"Production automatique de [Nains|dwarf], puis de [Récolteurs|gatherer]. Les 3 premiers construisent un [Char à bœufs|ox-cart] à la chasse, celui du départ va à l'or."},
+  {"a":1,"t":"1er Nain à l'or, Récolteur suivant à la nourriture. Le [Berserk|berserk-tc] construit une [Maison|house-norse], puis explore."},
+  {"a":1,"t":"Récolteur suivant au bois près de l'or, Nain suivant à l'or, puis arrête les Nains."},
+  {"a":1,"t":"3 Récolteurs à la chasse, puis le [Temple|temple-norse]. 2 de plus au bois (4 en tout), et passe à l'Âge classique.","cle":1},
+  {"a":2,"t":"Un [Hersir|hersir-hero-tn], une Maison, un Nain de plus à l'or si besoin."},
+  {"a":2,"t":"[Grande halle|great-hall] et [Cavalerie de raid|raiding-cavalry]. Avec Freyja, ajoute des [Valkyries|valkyrie].","cle":1},
+  {"a":2,"t":"Contre de l'infanterie anti-cavalerie : [Lanceurs de haches|throwing-axeman] depuis la [Maison longue|longhouse]."}
+ ]},
+{"id":"amaterasu-push-10","d":"amaterasu","nom":"Poussée mythique à 10 minutes","src":"nobs","url":"https://nobsgameguides.gr/amaterasu-build-order-aom-retold-age-of-mythology-guides/","date":"2026-01-26",
+ "but":"Accumuler des unités mythiques et attaquer d'un coup à 10:00.",
+ "e":[
+  {"a":1,"t":"Tout le monde à la chasse. La [Miko|miko-hero] construit un [Sanctuaire|shrine] près de l'or."},
+  {"a":1,"t":"1er villageois à l'or, 2 au bois, 7 à la nourriture.","r":[10,2,1,0]},
+  {"a":1,"t":"À 150 or, le mineur construit le [Temple|temple-greek]. Les deux améliorations de Sanctuaire, et une [Maison|house-greek] avant le 2e Sanctuaire."},
+  {"a":1,"t":"1 villageois de plus au bois, 1 Miko de plus, puis passage à l'Âge classique avec Minakatatomi.","cle":1},
+  {"a":1,"t":"Pendant le passage : technologies économiques dans l'ordre bois, nourriture, or.","r":[5,6,3,0]},
+  {"a":2,"t":"[Sanctuaire de la chasse|shrine-of-the-hunt-god-power]. Un constructeur fait les Maisons, 1 [Dojo|dojo] et 1 [Corps de garde|guardhouse]."},
+  {"a":2,"t":"Une unité mythique dès que tu as 15 de faveur : environ 5 vers 10:00."},
+  {"a":2,"t":"Juste avant 10:00 : [Armurerie|armory-greek] et 3 améliorations.","r":[10,8,8,0]},
+  {"a":2,"t":"Attaque à 10:00.","cle":1}
+ ]},
+{"id":"nuwa-creation","d":"nuwa","nom":"Deuxième Forum avec Création","src":"nobs","url":"https://nobsgameguides.gr/nuwa-build-order-aom-retold-age-of-mythology-guides/","date":"2025-08-13","maj":"2025-10-01",
+ "but":"Utiliser les Paysans du pouvoir de départ pour poser vite un deuxième Forum.",
+ "e":[
+  {"a":1,"t":"[Paysans|peasant] à la chasse, [Kuafu|kuafu] à l'or, production automatique. Le Kuafu construit 2 [Maisons|house-greek] éloignées l'une de l'autre."},
+  {"a":1,"t":"Kuafu à l'or jusqu'à 7 Paysans à la nourriture. Les 3 suivants au bois."},
+  {"a":1,"t":"Vers 240 or, le Kuafu passe au bois. Recrute le 2e Kuafu juste avant le 3e bûcheron : il va à l'or avec le dernier Paysan."},
+  {"a":1,"t":"Le Kuafu construit le [Temple|temple-greek]. À 400 de nourriture, passe à l'Âge classique, et 5 Paysans de la nourriture vont au bois.","cle":1},
+  {"a":2,"t":"Pouvoir [Création|creation] : ces Paysans temporaires construisent le 2e [Forum|town-center-greek].","cle":1},
+  {"a":2,"t":"Les 5 bûcherons retournent à la nourriture. Ensuite, le militaire."}
+ ]},
+{"id":"gaia-guilde","d":"gaia","nom":"Guilde économique d'abord","src":"nobs","url":"https://nobsgameguides.gr/gaia-guide-age-of-mythology-retold/","date":"2024-11-09","maj":"2024-12-04",
+ "but":"Prendre l'avance économique de Gaïa, puis une armée d'infanterie à l'Âge classique.",
+ "e":[
+  {"a":1,"t":"2 [Citoyens|citizen] à la chasse, un construit la [Guilde économique|economic-guild] en premier. Technologies du bois et de l'or."},
+  {"a":1,"t":"1er nouveau Citoyen à l'or, 2e au bois. [Forêt de Gaïa|gaia-forest]. Les suivants à la nourriture."},
+  {"a":1,"t":"Le mineur construit un [Manoir|manor], puis le [Temple|temple-greek]."},
+  {"a":1,"t":"Répartition au passage d'âge.","r":[3,3,4,0],"cle":1},
+  {"a":2,"t":"Un Manoir, 2 à 3 [Casernes militaires|military-barracks] et l'[Armurerie|armory-greek]. Contre la cavalerie : 2 [Casernes de contre|counter-barracks]. Au moins 10 Citoyens à la nourriture."},
+  {"a":2,"t":"Environ 10 [Murmillos|murmillo] ou [Catapeltes|katapeltes] et 5 [Turmas|turma], puis l'amélioration de niveau moyen."},
+  {"a":3,"t":"Âge héroïque vers 9:00 avec Théia, et l'[Arbre des Hespérides|hesperides-tree-god-power].","cle":1}
+ ]},
+{"id":"isis-eco","d":"isis","nom":"Économie et technologies jusqu'à l'Âge mythique","src":"nobs","url":"https://nobsgameguides.gr/isis-guide-aom-retold-egypt-build-order-and-unit-roster/","date":"2024-10-21","maj":"2024-12-04",
+ "but":"Profiter des technologies moins chères et monter tranquillement les âges.",
+ "e":[
+  {"a":1,"t":"2 [Ouvriers|laborer] et le [Pharaon|pharaoh-hero-tc] sur le premier [Monument|monument-to-villagers], le 3e construit le [Grenier|granary-egyptian] à la chasse. 5 à la nourriture."},
+  {"a":1,"t":"[Camp minier|mining-camp-egyptian]. Les 8 suivants au bois, puis à l'or. Recherche [Crue du Nil|flood-of-the-nile]. 7 à la nourriture."},
+  {"a":1,"t":"[Temple|temple-egyptian] près de l'or avec 3 mineurs. À 9 sur la nourriture, une [Maison|house-egyptian] et un Grenier."},
+  {"a":1,"t":"Passe à l'Âge classique avec Bastet, 4 Ouvriers de plus à l'or.","cle":1},
+  {"a":2,"t":"[Chats sacrés|sacred-cats], [Marché|market-egyptian], un autre Monument."},
+  {"a":2,"t":"Avant l'âge suivant : 10 à la nourriture et 9 à l'or, lance [Prospérité|prosperity], puis passe à 6 et 13. 3e Monument, [Éclipse|eclipse].","cle":1},
+  {"a":3,"t":"8 à la nourriture. [Bastion Migdol|migdol-stronghold] sur la nouvelle mine d'or."},
+  {"a":4,"t":"Âge mythique avec Thot : [Vallée des Rois|valley-of-the-kings], [Balistique|ballistics], puis [Phénix|phoenix] et [Archers sur char|chariot-archer].","cle":1}
+ ]},
+{"id":"loki-ouverture","d":"loki","nom":"Âge classique très rapide","src":"nobs","url":"https://nobsgameguides.gr/loki-guide-aom-retold-norse-build-order-and-unit-roster/","date":"2024-10-01","partiel":1,
+ "but":"Arriver à l'Âge classique vers 2:50. La source ne détaille que l'ouverture.",
+ "e":[
+  {"a":1,"t":"Un [Nain|dwarf] en file puis des [Récolteurs|gatherer]. Les Nains à l'or, 2 Récolteurs à la chasse."},
+  {"a":1,"t":"Le 3e construit un [Char à bœufs|ox-cart] à l'or, puis va au bois. Le [Berserk|berserk-tc] explore."},
+  {"a":2,"t":"Âge classique vers 2:50, [Temple|temple-norse], puis [Grande halle|great-hall].","cle":1}
+ ]},
+{"id":"seth-animaux","d":"set","nom":"Caserne et Animaux de Seth","src":"pgg","url":"https://progameguides.com/age-of-mythology-retold/build-orders-guide-age-of-mythology-retold/","date":"2024-09-09",
+ "but":"Explorer avec les babouins, ramasser les reliques et enchaîner sur la Caserne.",
+ "e":[
+  {"a":1,"t":"3 [Ouvriers|laborer] à la nourriture, 2 à l'or. [Camp minier|mining-camp-egyptian]. Le [Pharaon|pharaoh-hero-tc] dynamise le [Grenier|granary-egyptian].","r":[3,0,2,0]},
+  {"a":1,"t":"Monte à 8 à la nourriture. Un [Monument|monument-to-villagers], une [Maison|house-egyptian]. Explore avec des [Babouins de Seth|baboon-of-set]."},
+  {"a":1,"t":"[Temple|temple-egyptian], puis [Mains du Pharaon|hands-of-the-pharaoh] pour que les Prêtres ramassent les reliques."},
+  {"a":1,"t":"2 ou 3 au bois avec un [Camp de bûcherons|lumber-camp], 2 de plus à l'or, puis Âge classique.","cle":1},
+  {"a":2,"t":"[Pioche|pickaxe], un 2e Grenier, 2 [Casernes|barracks] et un 2e Monument.","cle":1}
+ ]},
+{"id":"thor-armurerie","d":"thor","nom":"Armurerie naine dès l'Âge archaïque","src":"pgg","url":"https://progameguides.com/age-of-mythology-retold/build-orders-guide-age-of-mythology-retold/","date":"2024-09-09",
+ "but":"Prendre l'avance d'armure et des Nains gratuits.",
+ "e":[
+  {"a":1,"t":"[Nains|dwarf] au bois, puis [Mine naine|dwarven-mine-god-power] et 3 Nains à l'or. 2 [Récolteurs|gatherer] à la chasse, 2 au bois avec un [Char à bœufs|ox-cart]."},
+  {"a":1,"t":"[Armurerie naine|dwarven-armory] et [Boucliers en cuivre|copper-shields-thor] : le Nain gratuit va au bois.","cle":1},
+  {"a":1,"t":"Une [Maison|house-norse], 2 [Berserks|berserk-tc]. 8 puis 12 à la nourriture. [Armure en cuivre|copper-armor-thor]."},
+  {"a":1,"t":"[Temple|temple-norse] et un héros, puis Âge classique avec Freyja.","cle":1},
+  {"a":2,"t":"3 Chars à bœufs, [Maison longue|longhouse] et [Grande halle|great-hall]."}
+ ]},
+{"id":"ouranos-contre","d":"oranos","nom":"Oracles, puis Turmas et Murmillos","src":"pgg","url":"https://progameguides.com/age-of-mythology-retold/build-orders-guide-age-of-mythology-retold/","date":"2024-09-09",
+ "but":"Une ouverture simple et une armée équilibrée à l'Âge classique.",
+ "e":[
+  {"a":1,"t":"2 [Citoyens|citizen] à la nourriture, 1 à l'or, 1 au bois. [Manoir|manor].","r":[2,1,1,0]},
+  {"a":1,"t":"2 de plus à la nourriture, 1 au bois. [Temple|temple-greek] si tu peux. Puis 1 au bois et 1 à l'or.","r":[4,3,2,0]},
+  {"a":1,"t":"Garde les [Oracles|oracle-unit] éloignés les uns des autres pour la faveur, puis Âge classique.","cle":1},
+  {"a":2,"t":"[Guilde économique|economic-guild], [Caserne de contre|counter-barracks] pour les [Turmas|turma], [Caserne militaire|military-barracks] pour les [Murmillos|murmillo].","cle":1}
+ ]}
+]}

@@ -6,6 +6,7 @@ let navN = 0;
 addEventListener('hashchange', () => navN++);
 function parentOf() {
   const [r = '', a, b] = location.hash.replace(/^#\/?/, '').split('/');
+  if (r === 'aom') return aomParent(hashParts().slice(1));
   if (r === 'civ') return '#/civs';
   if (r === 'bo' && a) {
     const [, , , id, mode] = location.hash.replace(/^#\/?/, '').split('/');
@@ -30,15 +31,20 @@ const backBtn = `<button class="back" data-back>${icon('back')}Retour</button>`;
 let routeVersion = 0;
 async function route() {
   const version = ++routeVersion;
-  const parts = location.hash.replace(/^#\/?/, '').split('/').map(p => { try { return decodeURIComponent(p); } catch { return p; } });
+  /* #/… : Codex AoE IV ; #/aom/… : Mythology ; adresse nue ou #/jeux : choix du jeu */
+  const jeu = jeuDe(), parts = hashParts();
+  if (jeu === 'aom') parts.shift();
   const [r = '', a, b] = parts;
   clearBuildTraining();
   closeModal();
-  renderNav(r, a);
+  habillerJeu();
+  if (jeu !== 'hub') renderNav(r, a);
   const view = $('#view');
   let html;
   try {
-    if (r === '') html = viewHome();
+    if (jeu === 'hub') html = viewHub();
+    else if (jeu === 'aom') html = await aomRoute(parts);
+    else if (r === '') html = viewHome();
     else if (r === 'civs') html = viewCivs();
     else if (r === 'civ') html = await viewCiv(a, b);
     else if (r === 'bo') html = await viewBO(a, b, parts[3], parts[4]);
@@ -63,10 +69,11 @@ async function route() {
     html = `<h1>Oups</h1><p>Impossible de charger les données (${esc(e.message)}). Vérifie ta connexion et recharge.</p>`;
   }
   if (version !== routeVersion) return; // une navigation plus récente a priorité
-  if (r !== '') html = html.includes('<div class="cover">') ? html.replace('<div class="cover">', '<div class="cover">' + backBtn)
+  if (r !== '' && jeu !== 'hub') html = html.includes('<div class="cover">') ? html.replace('<div class="cover">', '<div class="cover">' + backBtn)
     : html.includes('<div class="dbhead"') ? html.replace(/(<div class="dbhead"[^>]*>)/, '$1' + backBtn) : html.includes('<div class="hhero"') ? html.replace(/(<div class="hhero"[^>]*>)/, '$1' + backBtn) : `<div class="backbar">${backBtn}</div>` + html;
   view.innerHTML = html;
   mountBuildTraining();
+  if (jeu !== 'iv') { document.title = jeu === 'hub' ? 'Hub Age of Empires' : aomTitre(parts); window.scrollTo(0, 0); return; }
   if (r === 'bo' && b === 'build') {
     const build = D.fiches[a]?.bo.find(x => x.id === parts[3]);
     if (build && (boTraining || view.querySelector('.boacc[open]'))) store.set('lastBuild', { civ: a, id: build.id, name: build.nom, training: canTrainBuild(build) });
@@ -121,7 +128,7 @@ document.addEventListener('click', e => {
     const f = store.get('filtres', {}); const v = t.dataset.v;
     f[t.dataset.filter] = t.dataset.filter === 'diff' ? +v : v; store.set('filtres', f); route();
   }
-  else if (t.dataset.themeToggle !== undefined) { e.preventDefault(); const th = curTheme() === 'dark' ? 'light' : 'dark'; store.set('theme', th); applyTheme(); renderFoot(); }
+  else if (t.dataset.themeToggle !== undefined) { e.preventDefault(); const th = curTheme() === 'dark' ? 'light' : 'dark'; store.set('theme', th); applyTheme(); renderFoot(); if (jeuDe() === 'hub') route(); }
   else if (t.dataset.scroll) {
     const el = document.getElementById(t.dataset.scroll);
     if (el && location.hash === t.getAttribute('href')) { e.preventDefault(); el.scrollIntoView({ behavior: 'smooth', block: 'start' }); }
@@ -134,7 +141,7 @@ function refreshDb() {
   $('[data-dblist]').innerHTML = dbList(c, ty, q.value, +($('[data-dbage].on')?.dataset.dbage || 0), !!$('[data-dbuq].on'));
 }
 document.addEventListener('submit', e => {
-  if (e.target.matches('[data-qsearch]')) { e.preventDefault(); location.hash = '#/recherche/' + encodeURIComponent(e.target.q.value.trim()); return; }
+  if (e.target.matches('[data-qsearch]')) { e.preventDefault(); location.hash = rechercheUrl(e.target.q.value.trim()); return; }
   if (e.target.matches('[data-debrief]')) { e.preventDefault(); saveDebrief(e.target, e.submitter?.name === 'clear'); return; }
   if (e.target.matches('[data-chiffres]')) { e.preventDefault(); saveChiffres(e.target); return; }
   if (!e.target.matches('[data-psearch]')) return;

@@ -1,0 +1,191 @@
+{
+ "essentiel": "Les Mexicas arrivent tard dans la vallée de Mexico, pauvres et méprisés. En deux siècles, ils bâtissent un empire et **réécrivent leur passé** : leur dieu guerrier, Huitzilopochtli, rejoint des dieux bien plus anciens, comme Tlaloc ou le Serpent à plumes. Leur idée centrale est une dette : les dieux ont donné leur vie pour le monde, il faut leur rendre. La conquête espagnole brise tout ça en deux ans.",
+ "avant": "Teotihuacan puis Tula honorent déjà un dieu de la pluie et un serpent à plumes.",
+ "pendant": "De 1325 à 1521, Mexico-Tenochtitlan grandit autour de son Templo Mayor, agrandi règne après règne.",
+ "apres": "Les temples sont rasés et les livres brûlés. Des lettrés nahuas et des moines notent ce qui reste.",
+ "dates": [
+  {
+   "d": "Vers 200",
+   "t": "Le temple du Serpent à plumes",
+   "x": "Il est bâti à Teotihuacan, avec plus d’une centaine de personnes sacrifiées.",
+   "suite": "Les Aztèques visiteront ces ruines et y placeront la naissance du soleil."
+  },
+  {
+   "d": "Xe-XIIe s.",
+   "t": "Tula et les Toltèques",
+   "x": "Leur capitale sera vue plus tard comme un âge d’or.",
+   "suite": "Quetzalcoatl devient aussi le nom d’un roi sage, chassé par Tezcatlipoca."
+  },
+  {
+   "d": "1325",
+   "t": "Fondation de Tenochtitlan",
+   "x": "Un aigle sur un cactus aurait indiqué l’endroit.",
+   "suite": "La promesse d’Huitzilopochtli justifie l’installation sur une île dont personne ne veut."
+  },
+  {
+   "d": "Vers 1428",
+   "t": "La Triple Alliance",
+   "x": "Itzcoatl bat Azcapotzalco et s’allie à Texcoco et Tlacopan.",
+   "suite": "Selon le *Codex de Florence*, il fait brûler les anciens livres : l’histoire repart à zéro."
+  },
+  {
+   "d": "1487",
+   "t": "Le Templo Mayor inauguré",
+   "x": "Un immense sacrifice célèbre un agrandissement du temple.",
+   "suite": "C’est l’origine du chiffre de 80 000 victimes, jugé impossible aujourd’hui."
+  },
+  {
+   "d": "1519-1521",
+   "t": "La conquête",
+   "x": "Cortés, ses alliés tlaxcaltèques et la variole font tomber la ville.",
+   "suite": "Le culte public disparaît, une partie des croyances continue en privé."
+  },
+  {
+   "d": "Vers 1577",
+   "t": "Le *Codex de Florence*",
+   "x": "Sahagún et des lettrés nahuas finissent douze livres en nahuatl et en espagnol.",
+   "suite": "C’est la meilleure source sur les dieux aztèques, malgré son regard chrétien."
+  },
+  {
+   "d": "21 février 1978",
+   "t": "La pierre de Coyolxauhqui",
+   "x": "Des ouvriers de l’électricité tombent dessus en plein Mexico.",
+   "suite": "On fouille enfin le Templo Mayor, sous la ville moderne."
+  }
+ ],
+ "cles": [
+  {
+   "q": "Pourquoi le même dieu a-t-il quatre versions ?",
+   "r": "Dans un récit, quatre frères Tezcatlipoca, un par direction et par couleur, créent le monde. Le noir est Tezcatlipoca lui-même, le bleu Huitzilopochtli, le blanc Quetzalcoatl, le rouge Xipe Totec. Un dieu aztèque est moins une personne qu’un faisceau de pouvoirs."
+  },
+  {
+   "q": "Ont-ils pris Cortés pour Quetzalcoatl ?",
+   "r": "Probablement pas. L’histoire apparaît dans des textes écrits des décennies après la conquête. Beaucoup d’historiens y voient une explication inventée après coup, commode pour les vainqueurs comme pour les vaincus."
+  },
+  {
+   "q": "Que cherchait-on dans la guerre ?",
+   "r": "Du tribut, des terres, et des prisonniers. Un guerrier montait en grade en **capturant**, pas en tuant. Des combats convenus à l’avance, les « guerres fleuries », servaient aussi à ça. Ramasser le tonalli dans le jeu en est un écho."
+  },
+  {
+   "q": "Pourquoi autant de liens avec le calendrier ?",
+   "r": "Un cycle de 260 jours pour les destins et un autre de 365 pour les saisons se recroisent tous les 52 ans. Cette nuit-là, on éteint tous les feux et on attend de voir si le monde continue."
+  }
+ ],
+ "personnages": [
+  {
+   "n": "Itzcoatl",
+   "d": "règne 1427-1440",
+   "r": "Le souverain qui fonde la puissance mexica."
+  },
+  {
+   "n": "Tlacaelel",
+   "d": "1398-1487",
+   "r": "Conseiller de plusieurs souverains, souvent vu comme celui qui place Huitzilopochtli au sommet."
+  },
+  {
+   "n": "Nezahualcoyotl",
+   "d": "1402-1472",
+   "r": "Roi de Texcoco, bâtisseur et poète."
+  },
+  {
+   "n": "Topiltzin Quetzalcoatl",
+   "d": "Tula, vers le Xe s.",
+   "r": "Le roi-prêtre légendaire, confondu avec le dieu."
+  },
+  {
+   "n": "Moctezuma II",
+   "d": "règne 1502-1520",
+   "r": "Le souverain qui reçoit Cortés."
+  },
+  {
+   "n": "Bernardino de Sahagún",
+   "d": "vers 1499-1590",
+   "r": "Le moine qui interroge les anciens pendant des décennies."
+  }
+ ],
+ "lieux": [
+  {
+   "n": "Tenochtitlan",
+   "lon": -99.13,
+   "lat": 19.43,
+   "r": "Le Templo Mayor"
+  },
+  {
+   "n": "Teotihuacan",
+   "lon": -98.84,
+   "lat": 19.69,
+   "r": "Où naît le cinquième soleil"
+  },
+  {
+   "n": "Mont Tlaloc",
+   "lon": -98.71,
+   "lat": 19.41,
+   "r": "Sanctuaire de la pluie, au sommet"
+  },
+  {
+   "n": "Tula",
+   "lon": -99.34,
+   "lat": 20.06,
+   "r": "Capitale des Toltèques"
+  },
+  {
+   "n": "Cholula",
+   "lon": -98.3,
+   "lat": 19.06,
+   "r": "Grande pyramide, culte de Quetzalcoatl"
+  },
+  {
+   "n": "Malinalco",
+   "lon": -99.5,
+   "lat": 18.95,
+   "r": "La ville liée à Malinalxochitl"
+  },
+  {
+   "n": "Tepoztlán",
+   "lon": -99.1,
+   "lat": 18.98,
+   "r": "Temple d’un dieu du pulque"
+  },
+  {
+   "n": "Veracruz",
+   "lon": -96.13,
+   "lat": 19.2,
+   "r": "Le débarquement de Cortés"
+  }
+ ],
+ "ailleurs": [
+  {
+   "d": "1281",
+   "x": "Une génération avant Tenochtitlan, un typhon sauve le Japon des Mongols.",
+   "pan": "japonais"
+  },
+  {
+   "d": "XVIe s.",
+   "x": "Pendant la conquête et ses suites, la Chine lit *L’Investiture des dieux*.",
+   "pan": "chinois"
+  },
+  {
+   "d": "1643",
+   "x": "Un siècle après la chute de Mexico, on retrouve les poèmes de l’*Edda* en Islande.",
+   "pan": "nordiques"
+  }
+ ],
+ "reste": "L’aigle, le cactus et le serpent sont au centre du drapeau mexicain. Le Templo Mayor se visite à côté de la cathédrale, avec la pierre de Coyolxauhqui dans son musée. Plus d’un million de personnes parlent encore nahuatl, et on lui doit chocolat, tomate et avocat. Le jour des Morts mêle fêtes catholiques et héritage indigène, dans des proportions discutées.",
+ "carte": {
+  "l": 480,
+  "h": 336,
+  "terre": "M480.0 336.0L0.0 336.0L0.0 0.0L276.4 0.0L277.1 1.3L277.8 4.8L283.2 19.2L289.5 31.4L295.9 42.7L296.8 45.9L297.7 47.6L296.7 48.3L295.8 49.5L300.1 58.4L310.6 71.1L313.7 73.8L317.4 75.9L319.1 77.4L320.5 81.1L321.8 82.8L324.3 85.1L330.5 92.6L336.1 97.4L337.8 99.3L338.9 102.0L339.8 103.0L340.8 103.8L342.3 104.5L343.1 105.3L346.2 110.9L352.2 117.9L358.1 127.2L363.0 133.1L364.4 136.1L367.6 145.3L368.6 153.7L371.7 164.9L372.6 166.6L375.7 170.2L376.2 172.0L375.2 174.4L375.4 175.7L376.7 178.8L377.2 182.5L378.0 184.6L379.1 186.3L381.2 187.5L388.7 194.0L390.0 194.9L392.3 193.8L393.2 195.2L393.5 197.4L394.1 199.2L394.9 200.6L396.2 205.4L397.2 207.3L398.7 208.9L400.5 210.2L402.7 210.7L405.0 210.6L406.3 210.9L406.9 212.1L408.2 218.8L409.5 222.3L411.1 225.3L413.0 227.8L416.2 231.0L418.3 232.5L420.1 233.1L421.6 233.3L423.6 233.9L425.5 234.7L426.6 235.7L426.6 239.0L424.3 237.7L420.1 234.4L415.1 232.9L412.0 229.7L409.9 229.1L408.0 230.3L410.0 232.0L413.2 233.5L414.9 234.0L415.7 235.8L417.8 237.6L421.7 240.3L420.1 240.9L417.7 239.9L416.3 239.6L415.3 240.3L415.7 241.6L416.7 243.0L417.6 243.7L419.1 243.6L420.1 243.3L422.2 242.3L422.9 241.1L423.8 241.0L434.2 243.9L436.2 244.3L437.9 245.2L439.9 247.1L441.8 248.2L443.3 246.9L439.7 244.5L433.7 242.5L428.8 239.8L428.4 235.7L434.6 240.4L441.9 243.2L449.9 244.6L461.7 245.0L469.8 244.3L475.9 244.5L477.5 244.8L479.1 245.6L480.0 246.4Z",
+  "lacs": "",
+  "fleuves": "",
+  "points": [
+   { "x": 121, "y": 175.2, "nom": [ -12, 4, "end" ] },
+   { "x": 147.3, "y": 150.2, "nom": [ 12, 4, "start" ] },
+   { "x": 159, "y": 177.1, "nom": [ 12, 4, "start" ] },
+   { "x": 102, "y": 114.7, "nom": [ 12, 4, "start" ] },
+   { "x": 196.2, "y": 210.7, "nom": [ 12, 4, "start" ] },
+   { "x": 87.6, "y": 221.3, "nom": [ -12, 4, "end" ] },
+   { "x": 123.8, "y": 218.4, "nom": [ 0, -13, "middle" ] },
+   { "x": 392.5, "y": 197.3, "nom": [ 12, 4, "start" ] }
+  ]
+ }
+}
