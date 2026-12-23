@@ -4,7 +4,7 @@ L'**ère viking** démarre conventionnellement le 8 juin **793**, quand des raid
 
 ### Raids, commerce et colonisation
 
-Vers l'est, les **Varègues**, surtout suédois, descendent la Volga et le Dniepr, fondent **Novgorod** et **Kiev**, à l'origine de la Rus', et servent l'empereur de Constantinople (*Miklagård*) dans la **garde varègue**. Vers l'ouest, l'**Islande** est colonisée dès 870, puis le **Groenland**, et vers l'an 1000 **Leif Erikson** atteint le **Vinland**. En Angleterre s'installe le **Danelaw**, et **Knut le Grand** réunit les couronnes d'Angleterre, du Danemark et de Norvège.
+Vers l'est, les **Varègues**, surtout suédois, descendent la Volga et le Dniepr, prennent le contrôle de **Novgorod** et de **Kiev**, à l'origine de la Rus', et servent l'empereur de Constantinople (*Miklagård*) dans la **garde varègue**. Vers l'ouest, l'**Islande** est colonisée dès 870, puis le **Groenland**, et vers l'an 1000 **Leif Erikson** atteint le **Vinland**. En Angleterre s'installe le **Danelaw**, et **Knut le Grand** réunit les couronnes d'Angleterre, du Danemark et de Norvège.
 
 ### Jarls, bondis et thralls
 

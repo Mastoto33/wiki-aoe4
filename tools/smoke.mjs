@@ -21,7 +21,8 @@ const ROUTES = [
   'bo/francais/build/deux-forums', 'bo/francais/build/deux-forums/entrainement', 'bo/francais/build/inconnu',
   'recherche', 'recherche/lancier', 'recherche/notre%20dame', 'recherche/zzzz', 'db/francais/unites/spearman',
   ...civs.flatMap(s => [`civ/${s}`, `bo/${s}`]),
-  ...['bo', 'landmarks', 'matchups', 'unites', 'batiments', 'technos', 'histoire'].map(t => `civ/japonais/${t}`),
+  ...civs.map(s => `civ/${s}/histoire`),
+  ...['bo', 'landmarks', 'matchups', 'unites', 'batiments', 'technos'].map(t => `civ/japonais/${t}`),
 ];
 const VIEWPORTS = [['PC', { viewport: { width: 1440, height: 900 } }], ['mobile', { viewport: { width: 390, height: 844 }, isMobile: true, hasTouch: true }]];
 

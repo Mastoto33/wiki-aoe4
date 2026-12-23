@@ -28,7 +28,7 @@ Petite bourgade au départ, **Moscou** grandit en se rendant indispensable aux M
 
 ### La garde varègue
 
-Des Rus' servent Byzance dès le traité de 874. En **988**, l'empereur **Basile II** reçoit 6 000 guerriers de Vladimir et en fait sa garde personnelle, réputée pour sa loyauté et ses haches. Après 1066, des Anglo-Saxons chassés par les Normands viennent la renforcer ; elle sert jusqu'à la chute de Constantinople.
+Des Rus' servent Byzance dès le traité de 874. En **988**, l'empereur **Basile II** reçoit 6 000 guerriers de Vladimir et en fait sa garde personnelle, réputée pour sa loyauté et ses haches. Après 1066, des Anglo-Saxons chassés par les Normands viennent la renforcer ; elle est encore attestée au XIIIᵉ siècle.
 
 ### La république de Novgorod
 

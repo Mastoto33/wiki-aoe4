@@ -24,7 +24,7 @@ Les griots forment une caste héréditaire de conteurs, musiciens et généalogi
 
 ### Le sel contre l'or
 
-L'économie repose sur un échange simple : le **sel** des mines sahariennes comme **Taghaza** contre l'**or** du sud. Absent de la savane mais vital, le sel y vaut parfois presque son poids d'or. Des caravanes de chameaux, guidées par des Berbères qui connaissent chaque point d'eau, mettent deux mois ou plus à traverser le désert.
+L'économie repose sur un échange simple : le **sel** des mines sahariennes comme **Taghaza** contre l'**or** du sud. Absent de la savane mais vital, le sel s'y paie très cher (l'image du sel échangé « contre son poids d'or » est sans doute exagérée). Des caravanes de chameaux, guidées par des Berbères qui connaissent chaque point d'eau, mettent deux mois ou plus à traverser le désert.
 
 ### Garder le secret des mines
 

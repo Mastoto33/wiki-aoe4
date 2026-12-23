@@ -29,7 +29,7 @@ La **guerre d'Ōnin** (**1467**) dégénère en guerre civile généralisée. Pa
 
 **Oda Nobunaga** comprend très tôt l'importance des **arquebuses portugaises** (*tanegashima*), arrivées en **1543**. À **Nagashino (1575)**, il organise méthodiquement le feu d'arquebuse contre la cavalerie Takeda : la guerre des samouraïs entre dans une nouvelle ère.
 
-Après son assassinat en **1582**, **Toyotomi Hideyoshi**, issu d'un milieu très modeste, poursuit l'unification, mais lance deux invasions désastreuses de la Corée (**1592** et **1597**) et meurt en **1598** sans régler sa succession.
+Après sa mort en **1582**, trahi par un de ses généraux, **Toyotomi Hideyoshi**, issu d'un milieu très modeste, poursuit l'unification, mais lance deux invasions désastreuses de la Corée (**1592** et **1597**) et meurt en **1598** sans régler sa succession.
 
 Enfin, **Tokugawa Ieyasu** l'emporte à **Sekigahara** en **1600**, élimine ses derniers opposants au **siège d'Osaka** en **1615** et fonde le shogunat Tokugawa, qui impose une paix durable. Sa mort en **1616** marque la borne historique de la civilisation.
 
@@ -41,7 +41,7 @@ Les **Onna-Bugeisha** étaient des femmes de la classe guerrière, formées au c
 
 Contrairement à une idée reçue, le **bushidō** (« la voie du guerrier ») n'est pas un code écrit dès l'émergence des samouraïs : il se construit sur plusieurs siècles en puisant dans le **bouddhisme zen**, le **confucianisme** et le **shintoïsme**. Le confucianisme lui apporte loyauté, devoir et respect hiérarchique ; le shintoïsme, son ancrage spirituel japonais. Ce n'est qu'au début de la période Edo (après 1615) qu'il est formalisé par écrit, notamment par Yamaga Sokō.
 
-Le code repose sur sept vertus souvent citées : courage, respect, bienveillance, honneur, droiture, honnêteté et loyauté. Un samouraï est formé dès l'enfance aux armes autant qu'à la calligraphie et à la poésie.
+Les sept vertus qu'on cite partout (droiture, courage, bienveillance, respect, honnêteté, honneur, loyauté) viennent surtout du livre *Bushido* de Nitobe Inazō, publié en 1900 pour expliquer le Japon aux Occidentaux. Un samouraï est formé dès l'enfance aux armes autant qu'à la calligraphie et à la poésie.
 
 ### Le zen et la cérémonie du thé
 

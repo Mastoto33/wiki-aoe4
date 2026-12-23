@@ -12,7 +12,7 @@ Le calife **al-Mansur** fonde Bagdad en 762 : un cercle presque parfait d'enviro
 
 ### La Maison de la sagesse
 
-Sous **Harun al-Rashid** puis **al-Ma'mun** (813-833), la *Bayt al-Hikma*, bibliothèque et centre d'étude, devient le symbole d'un immense mouvement de traduction : Aristote, Platon, Galien, Ptolémée, textes indiens et persans passent en arabe. Le chrétien nestorien **Hunayn ibn Ishaq** dirige une équipe entière de traducteurs. **Al-Khwarizmi** y pose les bases de l'algèbre et diffuse les chiffres indiens et le zéro.
+Sous **Harun al-Rashid** puis **al-Ma'mun** (813-833), la *Bayt al-Hikma*, bibliothèque et centre d'étude, devient le symbole, un peu idéalisé, d'un immense mouvement de traduction : Aristote, Platon, Galien, Ptolémée, textes indiens et persans passent en arabe. Le chrétien nestorien **Hunayn ibn Ishaq** dirige une équipe entière de traducteurs. **Al-Khwarizmi**, savant de la cour, pose les bases de l'algèbre et diffuse les chiffres indiens et le zéro.
 
 *« Le Tigre coula noir d'encre, puis rouge de sang » : la légende du sac de 1258.*
 
