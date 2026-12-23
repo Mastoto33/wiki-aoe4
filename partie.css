@@ -1,0 +1,29 @@
+/* Détail et analyse d'une partie (js/partie.js). */
+.pt-h1{font-size:34px}.pt-sub{margin:6px 0 0}
+.partie .vsban{margin-top:16px}.partie .vsside>div{min-width:0}.partie .vsside b{overflow-wrap:anywhere}.partie .vsside small{display:block;font-size:14px;opacity:.9}
+.pt-tw{overflow-x:auto;margin-top:14px;border:1px solid var(--line);border-radius:var(--r)}
+.pt-t{width:100%;border-collapse:collapse;font-size:14px}
+.pt-t th{font-size:12.5px;font-weight:600;color:var(--muted);background:var(--panel)}
+.pt-t th,.pt-t td{text-align:left;padding:8px 12px;font-variant-numeric:tabular-nums}
+.pt-t th:nth-child(n+3),.pt-t td:nth-child(n+3){text-align:right}
+.pt-t tbody{border-top:1px solid var(--line)}.pt-t .moi{background:var(--accent-soft)}
+.pt-t td b{overflow-wrap:anywhere}.pt-t td small{display:block;color:var(--muted)}.pt-t small.up{color:var(--good-tx)}.pt-t small.dn{color:var(--bad-tx)}
+.pt-t td a{display:inline-flex;align-items:center;gap:8px;text-decoration:none}
+.game-links.pt-l{padding-left:0;margin-top:4px}
+.pt-go{margin-top:18px;padding:11px 20px;font-size:16px}
+[data-analyse]{margin-top:18px}
+.partie .big{font-size:18px;font-weight:600;margin:6px 0 0;line-height:1.4}
+.partie .card h3{display:flex;align-items:center;gap:8px;font-size:16px}.partie .card h3 svg{width:18px;height:18px;flex:none;color:var(--accent-tx)}
+.pt-verdict.w{background:var(--good-soft)}.pt-verdict.l{background:var(--bad-soft)}.pt-verdict h2{font-size:20px}
+.pt-cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:12px;margin-top:12px;align-items:start}
+.pt-cols p{margin:8px 0 0}
+.pt-f{list-style:none;margin:10px 0 0;padding:0;display:grid;gap:14px}
+.pt-f li{display:flex;gap:10px}.pt-f svg{width:19px;height:19px;flex:none;margin-top:2px;color:var(--muted)}
+.pt-f.p svg{color:var(--good-tx)}.pt-f.m svg{color:var(--bad-tx)}
+.pt-f p{margin:2px 0 0;font-size:14px}.pt-f small{color:var(--muted)}
+.pt-prio{margin-top:12px}.pt-prio p{margin:6px 0 10px}
+.pt-q{margin:10px 0 0;padding-left:20px;display:grid;gap:8px}
+.pt-ch{margin-top:12px}.pt-ch summary{cursor:pointer;font-weight:600}
+.pt-g{display:grid;grid-template-columns:minmax(0,1fr) 84px 84px;gap:8px 10px;align-items:center;max-width:460px;margin-bottom:12px;font-size:14px}
+.pt-g input{width:100%;padding:7px 9px;border:1px solid var(--line);border-radius:6px;background:var(--raise)}
+@media (max-width:600px){.pt-h1{font-size:27px}.pt-t th,.pt-t td{padding:7px 8px}}

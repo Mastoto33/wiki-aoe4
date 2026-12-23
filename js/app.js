@@ -18,7 +18,7 @@ function parentOf() {
   if (r === 'guide' || (r === 'apprendre' && a)) return '#/apprendre';
   if (r === 'matchups' && a) return '#/matchups';
   if (r === 'matchups' || r === 'contres' || r === 'comparer') return '#/outils';
-  if (r === 'quiz') return '#/profil';
+  if (r === 'quiz' || (r === 'profil' && a)) return '#/profil';
   return '#/';
 }
 function goBack() {
@@ -54,7 +54,7 @@ async function route() {
     else if (r === 'plus') html = viewPlus();
     else if (r === 'e') html = await viewEncyclo(a, b, parts[3]);
     else if (r === 'recherche') html = await viewRecherche(a || '');
-    else if (r === 'profil') html = viewProfil();
+    else if (r === 'profil') html = a === 'partie' ? await viewPartie(b, parts[3] === 'analyse') : viewProfil();
     else if (r === 'quiz') { if (a === 'nouveau') quizState = null; html = viewQuiz(); }
     else if (r === 'partie') { location.replace(`#/civ/${a}/bo`); return; }
     else html = viewNotFound();
@@ -76,7 +76,7 @@ async function route() {
   const pending = sessionStorage.getItem('codex.scroll');
   if (pending && document.getElementById(pending)) { sessionStorage.removeItem('codex.scroll'); const el = document.getElementById(pending); if (el.tagName === 'DETAILS') { document.querySelectorAll('details.boacc[open]').forEach(d => d !== el && d.removeAttribute('open')); el.open = true; } el.scrollIntoView({ behavior: 'smooth', block: 'start' }); }
   else window.scrollTo(0, 0);
-  if (r === 'profil') loadPlayer();
+  if (r === 'profil' && !a) loadPlayer();
   /* #/db/<civ>/<type>/<id> : ouvre directement la fiche de l'objet (lien de la recherche) */
   if (r === 'db' && parts[3] && D.db[a]?.[b]) dbModal(a, b, parts[3]);
 }
@@ -87,6 +87,8 @@ document.addEventListener('click', e => {
   if (del) { deleteDebrief(del); return; }
   const lt = e.target.closest('[data-lesson-toggle]');
   if (lt) { const y = scrollY; toggleLesson(lt.dataset.lessonToggle); setTimeout(() => scrollTo(0, y), 0); return; }
+  const an = e.target.closest('[data-analyser]');
+  if (an) { lancerAnalyse(an); return; }
   const off = e.target.closest('[data-offline-all]');
   if (off) { offlineAll(off); return; }
   const m = e.target.closest('[data-dbi],[data-close],[data-dbage],[data-dbuq]');
@@ -134,6 +136,7 @@ function refreshDb() {
 document.addEventListener('submit', e => {
   if (e.target.matches('[data-qsearch]')) { e.preventDefault(); location.hash = '#/recherche/' + encodeURIComponent(e.target.q.value.trim()); return; }
   if (e.target.matches('[data-debrief]')) { e.preventDefault(); saveDebrief(e.target, e.submitter?.name === 'clear'); return; }
+  if (e.target.matches('[data-chiffres]')) { e.preventDefault(); saveChiffres(e.target); return; }
   if (!e.target.matches('[data-psearch]')) return;
   e.preventDefault(); runSearch(e.target.q.value.trim());
 });
