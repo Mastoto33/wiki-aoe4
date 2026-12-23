@@ -1,0 +1,167 @@
+{
+ "essentiel": "Un pays plusieurs fois conquis, qui **finit toujours par convertir ses conquérants à sa culture**. Deux grands moments ici : les **Sassanides**, face à Rome, et les **Séfévides**, face aux Ottomans.",
+ "avant": "Les Parthes, cavaliers et rivaux de Rome, dominent l’Iran depuis près de cinq siècles.",
+ "pendant": "Quatre siècles d’empire sassanide, une longue période sous des maîtres étrangers, puis le retour d’un État iranien.",
+ "apres": "D’autres dynasties se succèdent jusqu’en 1979. Le chiisme et la langue persane restent.",
+ "dates": [
+  {
+   "d": "224",
+   "t": "Ardachir Ier bat les Parthes",
+   "x": "Il prend le titre de roi des rois.",
+   "suite": "Un empire plus centralisé commence."
+  },
+  {
+   "d": "260",
+   "t": "Capture de Valérien",
+   "x": "Près d’Édesse, Shapur fait prisonnier un empereur romain.",
+   "suite": "L’humiliation est gravée dans la roche."
+  },
+  {
+   "d": "531",
+   "t": "Khosro Ier devient roi",
+   "x": "Impôts, armée et savoir sont réformés.",
+   "suite": "L’âge d’or sassanide."
+  },
+  {
+   "d": "628",
+   "t": "Défaite face à Byzance",
+   "x": "Khosro II est renversé par son fils.",
+   "suite": "L’empire est à genoux."
+  },
+  {
+   "d": "651",
+   "t": "Mort du dernier roi",
+   "x": "Yazdgard III est tué en fuite.",
+   "suite": "L’Iran entre dans le monde musulman."
+  },
+  {
+   "d": "Vers 1010",
+   "t": "Le Livre des rois",
+   "x": "Ferdowsi raconte l’Iran d’avant l’islam.",
+   "suite": "La langue persane est sauvée."
+  },
+  {
+   "d": "1501",
+   "t": "Ismaïl Ier couronné à Tabriz",
+   "x": "Il a environ quatorze ans.",
+   "suite": "L’Iran devient chiite."
+  },
+  {
+   "d": "1598",
+   "t": "Ispahan capitale",
+   "x": "Abbas le Grand la reconstruit.",
+   "suite": "Un nouveau sommet."
+  }
+ ],
+ "cles": [
+  {
+   "q": "Perse ou Iran ?",
+   "r": "Iran est le nom que le pays se donne depuis l’époque sassanide. Perse vient des Grecs et d’une seule province, le Fars."
+  },
+  {
+   "q": "Pourquoi l’empire est-il tombé si vite ?",
+   "r": "Vingt-six ans de guerre contre Byzance, la peste, puis une dizaine de souverains en quatre ans. Les Arabes ont poussé une porte déjà ouverte."
+  },
+  {
+   "q": "Sunnites et chiites, d’où vient la différence ?",
+   "r": "D’un désaccord sur la succession du prophète Mahomet. Les Séfévides choisissent le chiisme en partie pour se distinguer des Ottomans."
+  }
+ ],
+ "personnages": [
+  {
+   "n": "Ardachir Ier",
+   "d": "roi de 224 à 242 environ",
+   "r": "Le fondateur des Sassanides."
+  },
+  {
+   "n": "Shapur Ier",
+   "d": "roi de 240 à 270 environ",
+   "r": "Celui qui capture un empereur."
+  },
+  {
+   "n": "Khosro Ier",
+   "d": "roi de 531 à 579",
+   "r": "L’âme immortelle, modèle du roi juste."
+  },
+  {
+   "n": "Ferdowsi",
+   "d": "vers 940-1020",
+   "r": "Le poète du Livre des rois."
+  },
+  {
+   "n": "Ismaïl Ier",
+   "d": "shah de 1501 à 1524",
+   "r": "Le fondateur séfévide, et poète."
+  },
+  {
+   "n": "Abbas le Grand",
+   "d": "shah de 1588 à 1629",
+   "r": "Le bâtisseur d’Ispahan."
+  }
+ ],
+ "lieux": [
+  {
+   "n": "Ctésiphon",
+   "lon": 44.58,
+   "lat": 33.09,
+   "r": "La capitale sassanide"
+  },
+  {
+   "n": "Persépolis",
+   "lon": 52.89,
+   "lat": 29.93,
+   "r": "Près des reliefs royaux des Sassanides"
+  },
+  {
+   "n": "Nishapur",
+   "lon": 58.8,
+   "lat": 36.21,
+   "r": "Turquoises et savants"
+  },
+  {
+   "n": "Tabriz",
+   "lon": 46.29,
+   "lat": 38.08,
+   "r": "La première capitale séfévide"
+  },
+  {
+   "n": "Ispahan",
+   "lon": 51.68,
+   "lat": 32.65,
+   "r": "La ville d’Abbas"
+  }
+ ],
+ "ailleurs": [
+  {
+   "d": "626",
+   "x": "Perses et Avars assiègent Constantinople, sans succès.",
+   "civ": "byzantins"
+  },
+  {
+   "d": "642",
+   "x": "Les Arabes gagnent à Nahavand, la victoire des victoires.",
+   "civ": "sarrasins"
+  },
+  {
+   "d": "1514",
+   "x": "Les canons ottomans battent Ismaïl à Tchaldiran.",
+   "civ": "turcs"
+  }
+ ],
+ "retenir": "L’Iran perd des guerres, mais **gagne à la longue** : langue, poésie, administration. Deux noms de dynastie à garder : **Sassanides** et **Séfévides**.",
+ "reste": "Les places et mosquées d’Ispahan, le Nouvel An du printemps, Norouz, fêté par environ 300 millions de personnes, et le jeu d’échecs, passé par la Perse.",
+ "carte": {
+  "l": 480,
+  "h": 332,
+  "terre": "M275.2 22.3L275.0 23.7L273.7 19.5L273.0 14.8L273.8 13.5L274.8 13.6L273.9 15.2ZM155.2 297.1L153.8 297.8L152.9 297.5L152.0 295.9L150.4 291.9L151.3 290.4L151.4 289.2L152.4 287.0L154.1 287.7L157.1 292.3L157.0 294.2L156.9 295.0ZM0.0 331.9L0.0 0.0L480.0 0.0L480.0 331.9L225.8 331.9L225.2 330.4L224.4 324.0L223.4 322.3L219.6 319.7L219.0 317.9L219.8 315.6L219.8 313.9L217.8 312.3L214.8 311.4L214.1 309.4L214.6 305.6L214.2 303.2L211.5 299.4L207.7 295.4L203.8 289.6L202.2 288.2L201.3 284.4L199.8 279.9L197.6 279.6L187.0 285.0L183.9 281.9L174.6 276.6L173.9 275.9L173.3 274.6L174.5 273.9L175.6 273.7L178.0 274.6L179.4 273.5L178.8 271.7L176.5 270.6L173.3 270.7L174.2 272.4L171.2 273.9L170.5 276.0L171.0 278.6L171.2 282.2L170.0 284.0L169.1 284.8L165.1 285.0L163.2 286.6L162.0 287.0L159.7 287.7L157.2 287.1L151.9 284.6L150.2 284.5L148.0 285.5L147.8 287.5L148.6 290.8L150.3 294.4L151.8 297.3L152.0 298.6L150.6 298.4L149.6 297.9L147.7 297.3L143.9 301.2L141.6 303.3L144.6 304.8L146.8 304.8L148.4 304.2L149.7 305.1L150.6 307.5L150.9 309.5L153.0 316.4L154.7 318.7L156.8 322.9L157.6 325.0L158.1 326.8L159.4 329.5L160.6 331.9ZM181.3 0.0L181.4 1.4L182.4 4.4L182.2 5.9L181.2 6.5L179.9 7.8L178.2 14.2L177.3 15.5L176.2 16.3L176.0 13.8L173.6 12.4L172.3 14.0L171.4 17.5L169.6 21.2L170.0 33.3L170.0 34.6L170.8 42.0L171.4 45.9L172.2 49.6L173.6 53.0L175.2 56.3L177.5 58.3L182.5 60.7L184.9 61.4L191.3 61.9L197.6 62.9L201.3 64.1L202.4 64.9L203.4 66.1L206.4 71.8L211.3 75.8L221.1 81.9L225.8 84.0L241.8 87.8L252.4 87.6L281.8 80.2L291.6 78.3L295.2 78.3L293.1 79.8L289.4 80.7L291.6 81.7L295.0 81.9L296.6 81.7L297.7 80.8L297.9 79.2L297.8 77.7L296.1 70.8L295.2 66.0L294.8 63.9L293.6 56.2L293.0 48.5L293.0 44.9L293.7 37.8L293.7 34.2L293.4 30.9L293.7 27.7L294.2 24.1L294.5 20.4L294.1 17.9L292.7 15.8L290.5 13.3L290.1 11.8L290.0 10.1L287.8 9.9L285.9 8.2L284.3 7.2L280.9 6.2L279.1 6.1L277.6 6.9L276.4 8.4L275.6 6.0L275.6 3.4L277.4 0.0L281.1 0.0L282.2 0.3L284.9 0.4L287.5 0.0L287.5 0.0Z",
+  "lacs": "M30.8 174.2L29.2 172.3L26.9 168.6L26.1 162.7L26.0 158.4L26.4 156.7L27.2 156.2L30.2 161.8L33.3 164.8L35.9 167.6L36.5 169.4L36.1 171.9L36.2 174.2L34.7 174.9L32.5 174.5L30.8 174.2L30.8 174.2ZM46.1 205.4L45.7 207.6L44.0 209.9L42.7 210.1L40.9 209.4L39.9 208.6L38.6 208.1L36.3 206.7L35.2 204.6L34.8 201.7L35.0 199.9L36.1 198.4L35.9 195.7L36.9 194.2L38.0 193.6L38.8 194.8L42.2 201.8L44.7 204.0L46.1 205.4L46.1 205.4ZM90.5 54.0L92.5 55.3L92.5 56.4L92.7 59.0L95.2 63.5L94.6 66.1L91.4 67.2L90.4 67.6L89.2 69.9L87.2 72.2L85.1 71.8L83.0 69.5L81.2 63.1L80.3 57.8L80.2 55.7L79.8 53.4L76.1 49.7L75.9 46.7L77.8 45.0L78.6 43.1L78.2 42.0L76.2 42.1L74.3 42.0L74.6 40.5L76.6 38.4L82.8 38.4L85.3 41.1L86.0 44.1L85.1 48.3L84.8 52.1L85.9 53.7L87.5 53.7ZM24.0 36.0L22.4 34.6L22.1 33.6L21.4 32.0L18.9 32.6L16.5 32.6L14.0 31.9L12.9 31.7L8.3 31.4L8.5 29.9L10.3 28.0L10.9 27.1L10.9 25.6L12.5 24.0L17.4 22.9L20.5 22.5L22.7 22.5L26.3 22.1L28.4 21.0L27.5 19.9L26.5 19.9L26.2 18.9L28.1 17.9L31.4 17.5L35.1 16.7L38.2 17.0L39.5 18.0L37.5 19.4L33.8 21.3L31.6 22.0L29.5 24.9L28.9 28.3L31.4 29.9L32.2 31.7L30.1 34.1L28.0 36.2L26.5 36.6L24.0 36.0L24.0 36.0ZM138.7 265.2L137.8 266.0L135.8 266.0L133.7 265.5L129.7 264.6L126.2 263.7L124.6 263.6L122.4 263.9L120.6 264.1L119.2 264.1L118.7 263.0L118.4 261.8L117.4 261.2L116.4 259.9L117.4 258.8L118.7 258.5L120.1 258.4L121.0 258.9L123.2 260.2L125.2 261.0L126.2 261.1L127.2 261.5L128.4 261.9L130.8 262.7L132.5 262.4L134.2 261.5L135.3 261.5L136.1 262.0L136.8 262.9L138.2 264.5L138.7 265.2ZM39.1 186.9L38.4 189.5L36.3 190.3L35.1 190.0L34.3 188.3L31.9 186.8L32.0 185.6L33.8 183.0L34.9 184.4L36.2 185.9L38.1 185.6Z",
+  "fleuves": "M1.8 64.4L5.1 66.6L7.3 69.4L8.8 74.4M85.4 246.8L87.4 249.1L91.0 250.4L96.8 251.5L101.8 253.3L107.8 256.9L110.8 258.8L113.2 258.8L116.0 257.6L120.8 257.1L127.6 257.3L131.8 256.9L133.5 255.9L135.2 256.8M0.9 155.0L2.5 157.0L4.9 156.9L6.6 157.3L7.7 155.7L8.6 157.0L7.7 159.2L9.0 161.1L8.8 162.7L9.8 164.3L12.1 166.1L13.2 167.8L12.9 169.4L14.8 169.3L17.6 170.1L17.5 173.5L18.5 175.9L21.3 178.7L23.5 180.4L25.1 181.0L26.9 180.3L30.0 181.9L31.5 182.4L35.6 182.8L37.6 183.5L40.4 184.5L43.6 186.7L45.0 189.3L46.8 190.1L49.9 191.2L52.2 194.4L55.4 201.2L55.7 204.2L55.0 207.3L55.5 211.1L57.1 215.5L57.9 218.9L58.0 221.3L58.7 223.8L60.2 226.5L61.0 229.6L60.9 233.1L62.7 236.5L68.2 241.6L75.0 242.7L77.9 243.8L79.1 245.4L81.2 246.3L85.5 246.8M94.0 210.9L96.3 213.1L97.0 214.7L96.9 216.5L97.4 218.1L98.5 219.4L98.7 222.0L98.0 225.8L98.4 228.3L99.9 229.5L101.0 232.8L101.7 238.2L102.6 242.2L103.8 244.9L105.6 247.4L108.0 249.8L108.8 252.5L107.9 257.0M135.2 256.8L138.0 261.0L139.6 262.6L141.8 264.8L142.2 267.1L143.1 269.0L144.6 270.5L146.9 271.5L150.1 272.1L152.1 273.4L152.9 275.2L155.3 276.4L156.6 277.3L157.9 278.9L158.0 281.1L158.3 282.6L159.2 284.7L162.0 287.0M8.8 74.4L10.3 76.6L11.6 77.5L12.2 80.0L13.4 81.3L17.2 82.7L18.7 84.2L20.8 85.0L21.9 86.4L19.6 88.0L18.6 90.0L20.5 91.9L25.1 93.5L28.5 96.2L30.7 100.0L32.2 103.9L32.9 107.8L32.8 110.5L32.0 111.8L32.0 114.6L30.8 116.5L30.5 118.6L30.8 122.1L33.0 126.7L36.9 132.4L38.4 136.0L37.7 137.4L38.8 141.2L41.9 147.2L43.8 152.5L44.5 157.1L45.5 160.3L46.7 162.0L48.1 163.1L50.5 163.8L54.9 164.6L57.3 165.5L59.1 166.9L59.7 168.8L59.1 171.3L59.0 173.0L59.1 175.2L57.8 176.8L57.0 178.5L56.8 180.1L57.2 182.5L58.1 185.6L59.0 187.2L61.0 189.0L62.6 192.2L65.9 195.3L70.8 198.3L73.5 199.4L75.0 199.6L75.9 201.9L77.4 202.4L79.5 202.7L80.4 204.6L81.4 206.1L83.5 207.9L86.9 209.3L94.0 210.9L99.5 207.4L102.2 207.0L103.8 208.4L107.3 209.7L112.8 211.2L116.0 212.7L116.9 214.4L117.0 216.3L116.3 218.5L116.1 220.2L117.5 222.6L119.3 223.6L120.8 225.5L122.1 228.4L123.8 229.9L125.9 230.0L127.0 231.2L127.2 233.5L129.1 237.1L132.6 242.2L134.4 247.3L134.5 255.9",
+  "points": [
+   { "x": 63.5, "y": 193.3, "nom": [ 12, 4, "start" ] },
+   { "x": 269.8, "y": 287.9, "nom": [ 12, 4, "start" ] },
+   { "x": 416.5, "y": 99.9, "nom": [ 12, 4, "start" ] },
+   { "x": 106, "y": 43.9, "nom": [ 12, 4, "start" ] },
+   { "x": 239.8, "y": 206.5, "nom": [ 12, 4, "start" ] }
+  ]
+ }
+}

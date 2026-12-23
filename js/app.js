@@ -31,7 +31,7 @@ const backBtn = `<button class="back" data-back>${icon('back')}Retour</button>`;
 let routeVersion = 0;
 async function route() {
   const version = ++routeVersion;
-  /* #/… : Codex AoE IV ; #/aom/… et #/aoe1/… : les autres jeux (js/jeux.js) ; adresse nue ou #/jeux : choix du jeu */
+  /* #/… : Codex AoE IV ; #/aom/… #/aoe1/… et #/aoe2/… : les autres jeux (js/jeux.js) ; adresse nue ou #/jeux : choix du jeu */
   const jeu = jeuDe(), parts = hashParts();
   if (JEUX[jeu]?.vue) parts.shift();
   const [r = '', a, b] = parts;

@@ -1,0 +1,156 @@
+{
+ "essentiel": "Les bâtisseurs d’**Angkor**. Leur puissance venait de l’**eau** : stockée, canalisée, elle nourrissait la plus grande ville étalée du monde de l’époque. Quand l’eau s’est déréglée, la ville s’est vidée.",
+ "avant": "De petits royaumes marqués par l’Inde, ses dieux et son écriture.",
+ "pendant": "Quatre siècles d’expansion, avec un sommet autour de 1200.",
+ "apres": "Un Cambodge plus petit, coincé entre Siam et Viêt Nam, puis protectorat français en 1863.",
+ "dates": [
+  {
+   "d": "802",
+   "t": "Sacre de Jayavarman II",
+   "x": "Il se dit souverain universel.",
+   "suite": "La naissance traditionnelle de l’empire."
+  },
+  {
+   "d": "Vers 900",
+   "t": "Angkor devient capitale",
+   "x": "Yashovarman Ier creuse le premier grand réservoir.",
+   "suite": "La ville restera au même endroit cinq siècles."
+  },
+  {
+   "d": "1113",
+   "t": "Suryavarman II prend le pouvoir",
+   "x": "Il tue son grand-oncle au combat.",
+   "suite": "Il lance le chantier d’Angkor Vat."
+  },
+  {
+   "d": "1177",
+   "t": "Raid des Chams",
+   "x": "La capitale est pillée.",
+   "suite": "Date et détails sont discutés aujourd’hui."
+  },
+  {
+   "d": "1181",
+   "t": "Jayavarman VII devient roi",
+   "x": "Il a sans doute près de soixante ans.",
+   "suite": "Le plus grand bâtisseur khmer."
+  },
+  {
+   "d": "1296",
+   "t": "Visite de Zhou Daguan",
+   "x": "Il reste presque un an.",
+   "suite": "Notre meilleur témoignage."
+  },
+  {
+   "d": "1431",
+   "t": "Prise d’Angkor",
+   "x": "Les armées d’Ayutthaya s’en emparent.",
+   "suite": "La cour part vers le sud."
+  }
+ ],
+ "cles": [
+  {
+   "q": "Angkor Vat, hindou ou bouddhiste ?",
+   "r": "Les deux, l’un après l’autre. Construit pour le dieu Vishnou, il devient bouddhiste ensuite et l’est toujours. Il figure sur le drapeau du pays."
+  },
+  {
+   "q": "Angkor a-t-elle été perdue puis redécouverte ?",
+   "r": "Non. Les moines n’ont jamais quitté Angkor Vat, et les Cambodgiens savaient très bien où c’était. Seuls les Européens l’ont « découverte »."
+  },
+  {
+   "q": "Pourquoi bâtir autant ?",
+   "r": "Un temple neuf prouvait la légitimité du roi. Beaucoup avaient pris le trône par la force."
+  }
+ ],
+ "personnages": [
+  {
+   "n": "Jayavarman II",
+   "d": "roi de 802 à 835 environ",
+   "r": "Le fondateur."
+  },
+  {
+   "n": "Suryavarman II",
+   "d": "roi de 1113 à 1150 environ",
+   "r": "Angkor Vat."
+  },
+  {
+   "n": "Jayavarman VII",
+   "d": "roi de 1181 à 1218 environ",
+   "r": "Le Bayon et les hôpitaux."
+  },
+  {
+   "n": "Indradevi",
+   "d": "fin du XIIe siècle",
+   "r": "Reine et savante, autrice d’une grande inscription."
+  },
+  {
+   "n": "Zhou Daguan",
+   "d": "vers 1270-1350",
+   "r": "Le témoin chinois."
+  }
+ ],
+ "lieux": [
+  {
+   "n": "Angkor",
+   "lon": 103.87,
+   "lat": 13.41,
+   "r": "La capitale"
+  },
+  {
+   "n": "Phnom Kulen",
+   "lon": 104.11,
+   "lat": 13.57,
+   "r": "Le sacre de 802"
+  },
+  {
+   "n": "Koh Ker",
+   "lon": 104.53,
+   "lat": 13.78,
+   "r": "Une capitale éphémère"
+  },
+  {
+   "n": "Preah Vihear",
+   "lon": 104.68,
+   "lat": 14.39,
+   "r": "Le temple sur la falaise"
+  },
+  {
+   "n": "Phnom Penh",
+   "lon": 104.92,
+   "lat": 11.57,
+   "r": "La capitale d’après"
+  }
+ ],
+ "ailleurs": [
+  {
+   "d": "1163",
+   "x": "Le chantier de Notre-Dame de Paris commence.",
+   "civ": "francs"
+  },
+  {
+   "d": "1177",
+   "x": "Les Chams attaquent aussi régulièrement le Dai Viet.",
+   "civ": "vietnamiens"
+  },
+  {
+   "d": "1287",
+   "x": "Pagan, l’autre grande ville de temples, s’effondre.",
+   "civ": "birmans"
+  }
+ ],
+ "retenir": "Un empire **d’eau et de pierre**. Les temples se voient encore, les canaux presque plus, mais c’est eux qui faisaient tenir le reste.",
+ "reste": "Angkor, premier site touristique du Cambodge, sur le drapeau du pays depuis l’indépendance.",
+ "carte": {
+  "l": 480,
+  "h": 368,
+  "terre": "M0.0 368.2L0.0 0.0L480.0 0.0L480.0 368.2L172.6 368.2L170.8 366.6L169.9 366.3L167.1 366.0L166.0 365.5L165.2 364.7L164.1 361.3L162.1 359.6L159.4 358.5L156.5 358.2L157.2 358.9L155.9 360.8L154.8 360.2L153.3 359.6L153.9 361.3L153.3 362.7L151.4 365.5L153.3 364.6L153.5 365.6L152.8 367.4L152.3 368.2L118.9 368.2L118.7 366.4L119.0 365.5L119.7 364.5L120.4 363.2L120.6 361.5L120.5 359.9L120.1 358.7L118.7 356.3L118.4 354.7L117.8 353.3L115.3 353.1L115.1 351.9L116.1 351.3L116.9 350.6L116.2 349.6L116.9 347.9L119.4 345.5L122.0 343.8L123.3 345.1L123.7 343.6L122.8 341.2L122.6 339.8L121.3 340.4L120.1 341.2L118.9 340.0L118.5 338.9L118.5 337.7L118.1 335.9L117.5 334.4L116.1 332.5L115.5 331.2L116.6 331.5L116.9 332.6L118.0 331.5L119.0 330.7L120.2 330.2L121.7 330.0L122.9 330.5L124.4 332.8L125.8 333.3L122.9 327.6L122.0 326.7L122.4 325.7L121.3 326.7L121.5 328.3L120.9 329.0L119.1 328.8L118.0 327.1L115.5 325.8L114.9 323.7L114.8 321.3L114.9 319.4L114.3 320.1L114.6 318.1L114.0 317.4L113.0 316.1L113.0 319.4L112.8 320.9L112.3 322.1L110.7 321.7L109.4 322.0L108.1 322.7L107.2 323.4L105.3 320.7L107.2 319.4L109.1 321.4L109.4 320.5L108.4 319.2L107.9 318.1L107.9 314.2L108.9 313.1L110.2 313.6L111.8 314.3L113.6 314.2L112.4 313.6L111.5 313.3L110.4 312.2L111.1 311.5L110.1 311.3L109.1 311.5L108.5 309.5L107.9 311.5L107.2 310.9L107.2 312.9L106.7 310.2L107.2 308.2L108.2 306.7L109.8 305.6L110.7 305.2L112.3 305.2L113.3 305.9L114.4 306.4L115.7 306.2L116.9 305.4L117.5 304.3L116.0 305.5L114.7 305.4L113.4 304.6L112.3 303.6L107.9 305.6L106.7 303.8L106.1 302.4L105.9 301.4L105.4 300.5L103.2 299.4L100.1 294.5L100.9 297.6L105.5 302.5L106.6 305.6L106.4 307.2L105.3 310.1L105.3 311.5L106.2 315.6L106.1 317.3L105.3 319.4L105.1 318.2L104.2 316.5L104.0 315.1L102.0 312.9L101.4 312.2L100.7 310.2L101.0 305.2L100.8 303.0L99.5 300.3L93.2 291.8L89.2 288.5L88.6 287.5L88.6 281.3L87.7 277.0L86.1 274.3L75.1 263.6L74.9 262.7L77.1 262.9L76.0 261.3L72.5 258.6L72.6 257.6L71.1 257.8L69.6 258.1L68.5 258.8L68.1 260.5L69.4 269.4L70.6 271.7L70.4 273.4L68.7 273.0L67.8 272.7L67.5 270.2L65.7 267.3L63.1 265.4L60.3 263.9L50.2 260.3L48.7 259.4L47.4 259.2L46.3 260.9L43.6 259.9L42.8 258.7L43.0 257.4L42.5 255.0L40.8 252.1L40.6 250.4L43.1 251.0L45.4 250.2L47.4 248.7L48.9 247.1L49.6 244.9L48.9 242.9L47.5 242.1L46.3 243.1L47.6 243.9L48.2 245.1L46.9 246.7L45.0 247.8L43.2 247.6L42.5 245.4L42.7 241.1L43.3 239.1L44.4 237.1L43.2 237.9L41.8 240.5L40.8 239.3L40.6 238.1L40.7 236.9L41.2 235.9L40.1 236.7L38.6 237.2L37.3 237.1L36.7 235.9L35.2 236.3L35.7 237.1L35.9 238.8L35.5 239.8L38.0 238.5L38.6 239.5L39.1 240.4L39.1 241.4L38.7 242.4L40.6 243.9L41.5 246.9L40.7 248.8L37.3 247.1L31.6 241.1L28.8 239.6L27.6 238.8L27.7 237.9L26.2 235.8L24.1 233.6L22.7 231.3L23.3 229.3L24.0 230.3L25.2 230.6L23.9 229.8L24.6 229.0L25.8 228.0L26.5 226.6L25.3 227.5L23.9 227.8L24.2 226.5L25.2 226.0L20.4 226.1L22.0 223.4L18.0 223.6L16.8 224.0L18.1 225.6L18.9 226.9L20.0 227.9L22.0 228.0L21.5 229.2L21.3 230.4L21.3 233.2L18.1 228.3L16.8 226.9L15.2 226.4L13.5 226.2L12.3 226.6L12.3 222.4L12.1 221.4L11.7 220.4L10.9 221.0L10.1 221.6L11.0 226.3L11.1 227.3L7.9 224.9L6.6 223.5L5.9 222.1L7.8 222.7L7.5 221.1L6.1 220.9L4.5 220.0L3.8 218.5L3.3 217.5L1.8 215.3L0.1 213.6L0.0 368.2ZM53.3 274.0L54.0 274.7L55.0 276.5L56.4 278.1L57.4 279.7L57.2 281.3L55.9 281.9L54.4 280.9L51.4 277.9L51.1 279.0L51.3 280.1L49.8 281.3L48.6 281.2L45.0 280.0L45.3 280.9L45.7 281.9L44.6 281.1L43.1 280.6L43.5 278.7L43.5 272.7L42.6 271.8L39.9 265.5L41.2 265.5L40.4 264.3L39.3 263.5L40.9 263.5L43.4 264.2L45.0 264.1L48.0 266.3L49.2 267.5L50.2 268.8L51.3 271.3L52.1 272.6L53.3 273.4ZM112.3 326.0L112.8 326.9L113.9 328.5L114.3 330.0L112.8 332.7L111.4 333.2L111.3 332.2L111.7 330.0L110.9 328.4L109.6 326.6L109.1 324.9L110.4 323.4L112.0 324.3L112.5 325.2L112.4 326.0ZM113.0 339.8L113.4 340.9L113.9 341.7L113.6 343.1L114.0 344.4L114.0 346.2L113.6 347.9L113.0 349.0L111.7 349.7L110.2 349.7L109.3 349.2L109.8 348.3L108.7 347.3L108.4 345.3L108.5 341.8L107.8 337.7L107.8 335.3L108.5 333.3L108.9 334.1L110.1 333.7L111.0 333.6L111.8 334.1L112.9 336.5L113.0 337.6L112.9 338.6ZM68.7 306.2L71.1 306.0L72.6 308.5L72.8 311.9L71.3 314.8L72.6 315.4L71.8 316.7L71.6 317.6L71.9 320.1L70.7 319.6L69.9 318.0L68.5 317.0L65.5 316.1L66.3 315.1L66.9 314.1L66.8 312.9L66.5 312.0L65.6 309.8L65.5 308.9L67.4 301.9L68.7 301.7L69.1 302.7L69.4 303.8L69.3 305.0ZM61.5 294.8L63.3 294.8L63.8 296.1L61.9 296.9L62.1 297.8L60.9 297.4L60.3 296.7L58.2 296.6L58.2 295.6L60.2 295.0L60.5 294.0Z",
+  "lacs": "M256.4 237.2L252.8 234.2L246.5 229.6L240.6 229.4L227.2 224.0L216.2 213.7L212.8 202.5L203.8 201.0L193.3 194.9L184.9 187.3L180.1 178.4L177.2 170.5L174.9 162.3L177.9 158.2L188.3 159.6L201.2 165.0L212.4 178.8L221.7 197.1L225.0 204.8L228.1 207.3L237.6 206.5L244.2 208.6L246.8 216.8L246.8 223.4L247.1 224.5L249.7 226.3L254.9 228.8L255.2 231.5L255.9 233.7L258.3 236.7L256.4 237.2L256.4 237.2Z",
+  "fleuves": "M292.0 317.4L292.0 325.4L294.4 328.9L299.0 330.7L300.5 333.1L298.7 336.3L300.7 353.8M292.0 317.4L313.5 331.3L321.5 340.0L323.0 347.9L321.5 356.9L317.0 367.0M383.2 6.9L382.2 17.7L378.3 28.0L377.0 38.7L378.3 49.7L377.4 60.5L374.4 71.0L376.6 79.4L383.9 85.7L388.3 91.2L389.7 95.7L389.8 100.4L388.5 105.1L389.3 110.0L392.2 115.2L390.6 123.7L384.5 135.6L382.5 143.3L385.4 148.6L392.3 163.4L392.5 176.3L388.4 192.4L388.1 212.6L391.8 237.1L388.7 250.4L378.9 252.6L368.0 252.8L356.1 250.9L347.4 258.6L342.1 275.8L333.0 284.3L320.2 284.0L312.3 285.8L309.4 289.7L305.0 292.1L299.0 293.1L296.6 295.3L297.8 298.7L296.8 302.5L293.3 306.4L291.8 310.6L292.0 317.4",
+  "points": [
+   { "x": 190.9, "y": 142.8, "nom": [ -12, 4, "end" ] },
+   { "x": 213.3, "y": 127.5, "nom": [ 12, 4, "start" ] },
+   { "x": 252.6, "y": 107.3, "nom": [ 12, 4, "start" ] },
+   { "x": 266.7, "y": 48.8, "nom": [ 12, 4, "start" ] },
+   { "x": 289.2, "y": 319.5, "nom": [ 12, 4, "start" ] }
+  ]
+ }
+}

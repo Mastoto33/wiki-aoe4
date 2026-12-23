@@ -1,0 +1,1953 @@
+{
+ "maj": "2026-12-23",
+ "sources": {
+  "ci": {
+   "auteur": "Cicero",
+   "site": "Build Order Reference"
+  },
+  "la": {
+   "auteur": "AoE2Ladder",
+   "site": "AoE2Ladder"
+  }
+ },
+ "cats": [
+  [
+   "rush",
+   "Pression au féodal",
+   "Attaquer avant que l’autre soit prêt"
+  ],
+  [
+   "chateaux",
+   "Châteaux rapide",
+   "Des chevaliers ou du siège avant les autres"
+  ],
+  [
+   "eco",
+   "Économie",
+   "Grossir d’abord, frapper plus fort ensuite"
+  ],
+  [
+   "arene",
+   "Cartes fermées",
+   "Arena et cartes murées : reliques, poudre, châteaux"
+  ],
+  [
+   "eau",
+   "Sur l’eau",
+   "Ports, pêche et navires"
+  ]
+ ],
+ "bo": [
+  {
+   "id": "eclaireurs-22",
+   "nom": "22 pop éclaireurs",
+   "cat": "rush",
+   "but": "Le plan de cavalerie à apprendre en premier : des éclaireurs au féodal, puis des chevaliers.",
+   "civs": [
+    "francs",
+    "magyars",
+    "huns",
+    "mongols"
+   ],
+   "src": "ci",
+   "url": "https://johsaoe2debuildorderreference.site44.com/22-pop-scouts.html",
+   "date": "",
+   "niv": "Débutant",
+   "e": [
+    {
+     "a": 1,
+     "q": "Vill. 1 à 6",
+     "t": "Aux [moutons|town-center], sous le Forum."
+    },
+    {
+     "a": 1,
+     "q": "Vill. 7 à 9",
+     "t": "Au bois."
+    },
+    {
+     "a": 1,
+     "q": "Sanglier",
+     "t": "Un villageois l’attire, un autre s’ajoute aux moutons.",
+     "cle": 1
+    },
+    {
+     "a": 1,
+     "q": "4 suivants",
+     "t": "Aux baies, avec un [Moulin|mill]."
+    },
+    {
+     "a": 1,
+     "q": "2e sanglier",
+     "t": "Un villageois l’attire, deux de plus vont aux premières [fermes|farm]."
+    },
+    {
+     "a": 1,
+     "q": "Le reste",
+     "t": "Au bois, avec un 2e [camp de bûcherons|lumber-camp]. [Métier à tisser|loom], puis féodal."
+    },
+    {
+     "a": 1,
+     "q": "Pendant le passage",
+     "t": "10 villageois au bois, puis la [Caserne|barracks].",
+     "cle": 1
+    },
+    {
+     "a": 2,
+     "q": "En arrivant",
+     "t": "[Écurie|stable], puis [éclaireurs|scout-cavalry] sans arrêt. [Hache|double-bit-axe] et [Harnais|horse-collar]."
+    },
+    {
+     "a": 2,
+     "q": "Ensuite",
+     "t": "Passe à 14 fermes, puis 5 villageois à l’or."
+    },
+    {
+     "a": 2,
+     "q": "Avant de cliquer",
+     "t": "[Brouette|wheelbarrow] et [Forge|blacksmith], puis âge des châteaux.",
+     "cle": 1
+    }
+   ],
+   "rep": [
+    "Féodal vers 8:20.",
+    "6 éclaireurs vers 14:00.",
+    "Passage aux châteaux lancé vers 17:20."
+   ],
+   "contre": "Des lanciers bien placés et des palissades. Si la base est murée, garde tes éclaireurs en vie et passe aux châteaux.",
+   "style": [
+    "cav"
+   ],
+   "req": [
+    "scout-cavalry",
+    "knight"
+   ]
+  },
+  {
+   "id": "archers-23",
+   "nom": "23 pop archers",
+   "cat": "rush",
+   "but": "Le classique : deux camps de tir, une masse d’archers, puis des arbalétriers.",
+   "civs": [
+    "britanniques",
+    "mayas",
+    "ethiopiens",
+    "vietnamiens"
+   ],
+   "src": "ci",
+   "url": "https://johsaoe2debuildorderreference.site44.com/23-pop-archers.html",
+   "date": "",
+   "niv": "Intermédiaire",
+   "e": [
+    {
+     "a": 1,
+     "q": "Vill. 1 à 6",
+     "t": "Aux moutons."
+    },
+    {
+     "a": 1,
+     "q": "4 suivants",
+     "t": "Au bois."
+    },
+    {
+     "a": 1,
+     "q": "Sanglier",
+     "t": "Un villageois l’attire.",
+     "cle": 1
+    },
+    {
+     "a": 1,
+     "q": "4 suivants",
+     "t": "Aux baies, avec un [Moulin|mill]."
+    },
+    {
+     "a": 1,
+     "q": "2e sanglier",
+     "t": "Un villageois l’attire, un autre fait une [ferme|farm]. Le reste au bois. [Métier à tisser|loom]."
+    },
+    {
+     "a": 1,
+     "q": "Pendant le passage",
+     "t": "11 au bois, 3 à l’or, et la [Caserne|barracks].",
+     "cle": 1
+    },
+    {
+     "a": 2,
+     "q": "En arrivant",
+     "t": "Deux [camps de tir|archery-range], [Hache|double-bit-axe]."
+    },
+    {
+     "a": 2,
+     "q": "Ensuite",
+     "t": "8 villageois à l’or, [archers|archer] sans arrêt."
+    },
+    {
+     "a": 2,
+     "q": "Forge",
+     "t": "[Forge|blacksmith] et [Empennage|fletching], puis [Harnais|horse-collar] et [Brouette|wheelbarrow].",
+     "cle": 1
+    },
+    {
+     "a": 2,
+     "q": "Avant de cliquer",
+     "t": "Continue les fermes jusqu’à pouvoir payer l’âge des châteaux."
+    },
+    {
+     "a": 3,
+     "q": "En arrivant",
+     "t": "[Arbalétrier|crossbowman] et [Flèche à poinçon|bodkin-arrow] tout de suite."
+    }
+   ],
+   "rep": [
+    "Féodal entre 8:25 et 9:55.",
+    "6 archers avec Empennage entre 13:30 et 15:45.",
+    "Âge des châteaux avec 24 archers entre 19:15 et 22:15."
+   ],
+   "contre": "Des tirailleurs et un mangonneau dès l’âge des châteaux.",
+   "style": [
+    "arc"
+   ],
+   "req": [
+    "crossbowman"
+   ]
+  },
+  {
+   "id": "hommes-armes-archers-22",
+   "nom": "22 pop hommes d’armes puis archers",
+   "cat": "rush",
+   "but": "Trois hommes d’armes dérangent la récolte pendant que tes archers arrivent.",
+   "civs": [
+    "vikings",
+    "japonais",
+    "bulgares",
+    "celtes",
+    "romains"
+   ],
+   "src": "ci",
+   "url": "https://johsaoe2debuildorderreference.site44.com/22-pop-men-at-arms-archers.html",
+   "date": "",
+   "niv": "Intermédiaire",
+   "e": [
+    {
+     "a": 1,
+     "q": "Vill. 1 à 6",
+     "t": "Aux moutons."
+    },
+    {
+     "a": 1,
+     "q": "4 suivants",
+     "t": "Au bois."
+    },
+    {
+     "a": 1,
+     "q": "Sanglier",
+     "t": "Un villageois l’attire.",
+     "cle": 1
+    },
+    {
+     "a": 1,
+     "q": "4 suivants",
+     "t": "Aux baies."
+    },
+    {
+     "a": 1,
+     "q": "2e sanglier",
+     "t": "Un villageois l’attire, un autre va au bois."
+    },
+    {
+     "a": 1,
+     "q": "Avant le féodal",
+     "t": "[Caserne|barracks] et 2 villageois à l’or. [Métier à tisser|loom].",
+     "cle": 1
+    },
+    {
+     "a": 1,
+     "q": "Pendant le passage",
+     "t": "3 de plus au bois avec un 2e camp, 3 [Miliciens|militia], 2 [fermes|farm]."
+    },
+    {
+     "a": 2,
+     "q": "En arrivant",
+     "t": "[Homme d’armes|man-at-arms] et [Hache|double-bit-axe]. Envoie-les au bois ou à l’or de l’autre.",
+     "cle": 1
+    },
+    {
+     "a": 2,
+     "q": "Ensuite",
+     "t": "[Camp de tir|archery-range], [archers|archer], 5 de plus à l’or."
+    },
+    {
+     "a": 2,
+     "q": "La suite",
+     "t": "6 fermes, [Forge|blacksmith] et [Empennage|fletching], [Brouette|wheelbarrow], 2e camp de tir."
+    }
+   ],
+   "rep": [
+    "Féodal entre 8:00 et 9:30.",
+    "3 hommes d’armes entre 11:00 et 12:45.",
+    "5 archers entre 14:20 et 16:35.",
+    "Âge des châteaux entre 17:45 et 20:45."
+   ],
+   "contre": "Des murs complets avant l’arrivée des hommes d’armes, ou des archers sortis tôt.",
+   "style": [
+    "inf",
+    "arc"
+   ],
+   "req": [
+    "man-at-arms",
+    "archer"
+   ]
+  },
+  {
+   "id": "eclaireurs-archers-huns",
+   "nom": "21 pop éclaireurs puis archers",
+   "cat": "rush",
+   "but": "Les Huns n’ont pas de maison à bâtir : un villageois de moins au bois et un féodal très tôt.",
+   "civs": [
+    "huns"
+   ],
+   "src": "ci",
+   "url": "https://johsaoe2debuildorderreference.site44.com/21-pop-scouts-archers.html",
+   "date": "",
+   "niv": "Intermédiaire",
+   "e": [
+    {
+     "a": 1,
+     "q": "Vill. 1 à 6",
+     "t": "Aux moutons."
+    },
+    {
+     "a": 1,
+     "q": "3 suivants",
+     "t": "Au bois."
+    },
+    {
+     "a": 1,
+     "q": "Sanglier puis baies",
+     "t": "Comme le 22 pop éclaireurs, mais sans aucune maison."
+    },
+    {
+     "a": 1,
+     "q": "Avant le féodal",
+     "t": "6 au bois, [Métier à tisser|loom], [Caserne|barracks].",
+     "cle": 1
+    },
+    {
+     "a": 2,
+     "q": "En arrivant",
+     "t": "[Écurie|stable] et [éclaireurs|scout-cavalry], [Hache|double-bit-axe]."
+    },
+    {
+     "a": 2,
+     "q": "Ensuite",
+     "t": "Monte à 14 [fermes|farm], puis deux [camps de tir|archery-range] et 10 villageois à l’or."
+    },
+    {
+     "a": 2,
+     "q": "Technologies",
+     "t": "[Lignes de sang|bloodlines], [Forge|blacksmith], [Empennage|fletching], [Brouette|wheelbarrow].",
+     "cle": 1
+    }
+   ],
+   "rep": [
+    "Féodal vers 7:55.",
+    "8 éclaireurs avec Lignes de sang vers 16:50.",
+    "10 archers et passage aux châteaux vers 20:30."
+   ],
+   "propre": 1
+  },
+  {
+   "id": "fast-castle-chevaliers",
+   "nom": "28 + 2 châteaux rapide, chevaliers",
+   "cat": "chateaux",
+   "but": "Aucune armée au féodal : des chevaliers avant tout le monde. Idéal en équipe, derrière un allié.",
+   "civs": [
+    "francs",
+    "berberes",
+    "teutons",
+    "lituaniens"
+   ],
+   "src": "ci",
+   "url": "https://johsaoe2debuildorderreference.site44.com/28+2-fc-knights.html",
+   "date": "",
+   "niv": "Débutant",
+   "e": [
+    {
+     "a": 1,
+     "q": "Vill. 1 à 6",
+     "t": "Aux moutons."
+    },
+    {
+     "a": 1,
+     "q": "4 suivants",
+     "t": "Au bois."
+    },
+    {
+     "a": 1,
+     "q": "Sanglier",
+     "t": "Un villageois l’attire.",
+     "cle": 1
+    },
+    {
+     "a": 1,
+     "q": "5 suivants",
+     "t": "Aux baies."
+    },
+    {
+     "a": 1,
+     "q": "2e sanglier",
+     "t": "Un villageois l’attire, d’autres commencent les [fermes|farm]."
+    },
+    {
+     "a": 1,
+     "q": "Le reste",
+     "t": "10 au bois au total, puis 3 à l’or. [Métier à tisser|loom], puis féodal."
+    },
+    {
+     "a": 1,
+     "q": "Pendant le passage",
+     "t": "Monte à 8 fermes et bâtis la [Caserne|barracks]."
+    },
+    {
+     "a": 2,
+     "q": "En arrivant",
+     "t": "[Écurie|stable] et [Forge|blacksmith] en même temps, 2 villageois de plus à l’or. Clique aussitôt.",
+     "cle": 1
+    },
+    {
+     "a": 3,
+     "q": "En arrivant",
+     "t": "[Chevaliers|knight] sans arrêt. [Hache|double-bit-axe] et [Harnais|horse-collar], que tu n’avais pas pris."
+    },
+    {
+     "a": 3,
+     "q": "Ensuite",
+     "t": "10 fermes, puis une 2e écurie."
+    }
+   ],
+   "rep": [
+    "Féodal vers 10:55.",
+    "Âge des châteaux vers 14:05.",
+    "6 chevaliers vers 18:30."
+   ],
+   "contre": "Une attaque au féodal : sans armée ni mur, tu souffres. Mure tôt ou joue-le loin du front.",
+   "style": [
+    "cav"
+   ],
+   "req": [
+    "knight"
+   ]
+  },
+  {
+   "id": "fast-castle-boom",
+   "nom": "27 + 2 châteaux rapide, trois Forums",
+   "cat": "eco",
+   "but": "Aller aux châteaux sans se battre, puis poser des Forums partout.",
+   "civs": [
+    "khmers",
+    "slaves",
+    "perses",
+    "teutons",
+    "bengalis"
+   ],
+   "src": "ci",
+   "url": "https://johsaoe2debuildorderreference.site44.com/27+2-fc-boom.html",
+   "date": "",
+   "niv": "Débutant",
+   "e": [
+    {
+     "a": 1,
+     "q": "Vill. 1 à 6",
+     "t": "Aux moutons."
+    },
+    {
+     "a": 1,
+     "q": "4 suivants",
+     "t": "Au bois."
+    },
+    {
+     "a": 1,
+     "q": "Sanglier",
+     "t": "Un villageois l’attire.",
+     "cle": 1
+    },
+    {
+     "a": 1,
+     "q": "5 suivants",
+     "t": "Aux baies."
+    },
+    {
+     "a": 1,
+     "q": "2e sanglier",
+     "t": "Un villageois l’attire, d’autres commencent les [fermes|farm]."
+    },
+    {
+     "a": 1,
+     "q": "Le reste",
+     "t": "9 au bois avec un 2e camp, 3 à l’or. [Métier à tisser|loom]."
+    },
+    {
+     "a": 1,
+     "q": "Pendant le passage",
+     "t": "Monte à 8 fermes."
+    },
+    {
+     "a": 2,
+     "q": "En arrivant",
+     "t": "[Marché|market] et [Forge|blacksmith], 2 de plus au bois. Clique aussitôt.",
+     "cle": 1
+    },
+    {
+     "a": 3,
+     "q": "En arrivant",
+     "t": "[Hache|double-bit-axe], [Harnais|horse-collar], 14 au bois et deux [Forums|town-center] de plus."
+    },
+    {
+     "a": 3,
+     "q": "Ensuite",
+     "t": "[Scie à archet|bow-saw], 18 fermes, [Brouette|wheelbarrow], puis un 4e Forum."
+    }
+   ],
+   "rep": [
+    "Féodal entre 10:05 et 11:50.",
+    "Âge des châteaux entre 13:10 et 15:05.",
+    "60 villageois entre 21:30 et 24:30."
+   ],
+   "contre": "Une pression continue dès le féodal. Sur carte ouverte, mure avant de partir là-dessus.",
+   "style": [
+    "def",
+    "inf",
+    "ele"
+   ],
+   "req": [
+    "town-center"
+   ]
+  },
+  {
+   "id": "drush-fast-castle",
+   "nom": "32 + 2 rush de miliciens puis châteaux",
+   "cat": "chateaux",
+   "but": "Trois miliciens à l’âge sombre pour gêner, des murs, puis des arbalétriers.",
+   "civs": [
+    "azteques",
+    "mayas",
+    "britanniques"
+   ],
+   "src": "ci",
+   "url": "https://johsaoe2debuildorderreference.site44.com/32+2-drush-fc.html",
+   "date": "",
+   "niv": "Avancé",
+   "e": [
+    {
+     "a": 1,
+     "q": "Vill. 1 à 6",
+     "t": "Aux moutons."
+    },
+    {
+     "a": 1,
+     "q": "4 suivants",
+     "t": "Au bois."
+    },
+    {
+     "a": 1,
+     "q": "Sanglier puis baies",
+     "t": "Un villageois pour l’attirer, puis 4 aux baies.",
+     "cle": 1
+    },
+    {
+     "a": 1,
+     "q": "Or",
+     "t": "Un villageois mine juste 10 d’or, le temps de payer les miliciens."
+    },
+    {
+     "a": 1,
+     "q": "Caserne",
+     "t": "[Caserne|barracks], 3 [Miliciens|militia], et [palissades|palisade-wall] chez toi.",
+     "cle": 1
+    },
+    {
+     "a": 1,
+     "q": "Le reste",
+     "t": "8 au bois, 8 [fermes|farm], [Métier à tisser|loom], puis 4 à l’or."
+    },
+    {
+     "a": 2,
+     "q": "En arrivant",
+     "t": "[Camp de tir|archery-range] et [Forge|blacksmith], 2 de plus à l’or."
+    },
+    {
+     "a": 2,
+     "q": "Ensuite",
+     "t": "9 à l’or, [archers|archer], [Hache|double-bit-axe], 2e camp de tir, [Empennage|fletching]. Clique.",
+     "cle": 1
+    },
+    {
+     "a": 3,
+     "q": "En arrivant",
+     "t": "[Arbalétrier|crossbowman] et [Flèche à poinçon|bodkin-arrow]."
+    }
+   ],
+   "rep": [
+    "3 miliciens entre 8:40 et 10:10.",
+    "Féodal entre 10:55 et 12:25.",
+    "Âge des châteaux entre 14:00 et 15:45.",
+    "8 arbalétriers entre 18:00 et 20:15."
+   ],
+   "style": [
+    "arc"
+   ],
+   "req": [
+    "crossbowman",
+    "militia"
+   ]
+  },
+  {
+   "id": "eau-26",
+   "nom": "26 pop, tout sur l’eau",
+   "cat": "eau",
+   "but": "Tenir la mer avec des galères incendiaires et nourrir ta base avec la pêche.",
+   "civs": [
+    "italiens",
+    "vikings",
+    "portugais",
+    "byzantins",
+    "danois"
+   ],
+   "src": "ci",
+   "url": "https://johsaoe2debuildorderreference.site44.com/26-pop-full-water.html",
+   "date": "",
+   "niv": "Intermédiaire",
+   "e": [
+    {
+     "a": 1,
+     "q": "Vill. 1 à 6",
+     "t": "Aux moutons."
+    },
+    {
+     "a": 1,
+     "q": "4 suivants",
+     "t": "Au bois."
+    },
+    {
+     "a": 1,
+     "q": "Sanglier",
+     "t": "Un villageois l’attire."
+    },
+    {
+     "a": 1,
+     "q": "Port",
+     "t": "[Port|dock] tôt, puis 4 [navires de pêche|fishing-ship].",
+     "cle": 1
+    },
+    {
+     "a": 1,
+     "q": "Le reste",
+     "t": "2 de plus au bois, les autres à la nourriture. [Métier à tisser|loom]."
+    },
+    {
+     "a": 1,
+     "q": "Pendant le passage",
+     "t": "14 au bois, 6 à l’or, 2e port."
+    },
+    {
+     "a": 2,
+     "q": "En arrivant",
+     "t": "[Galères d’incendie|fire-galley] en continu, [Hache|double-bit-axe], 3e port.",
+     "cle": 1
+    },
+    {
+     "a": 2,
+     "q": "Ensuite",
+     "t": "Baies, puis [fermes|farm]. [Marché|market] et [Forge|blacksmith] pour passer aux châteaux."
+    }
+   ],
+   "rep": [
+    "Féodal entre 8:00 et 9:30.",
+    "5 galères d’incendie entre 12:30 et 14:30.",
+    "Âge des châteaux avec 16 navires entre 17:00 et 20:00."
+   ],
+   "contre": "Les houlques battent les navires incendiaires. Si l’autre en fait, réponds avec des galères.",
+   "style": [
+    "eau"
+   ],
+   "req": [
+    "fire-galley"
+   ]
+  },
+  {
+   "id": "hybride-26",
+   "nom": "26 pop carte mixte",
+   "cat": "eau",
+   "but": "Un peu de marine pour la pêche, des archers sur la plage. L’auteur crédite Hera.",
+   "civs": [
+    "italiens",
+    "vietnamiens",
+    "mayas",
+    "britanniques"
+   ],
+   "src": "ci",
+   "url": "https://johsaoe2debuildorderreference.site44.com/26-pop-hybrid.html",
+   "date": "",
+   "niv": "Avancé",
+   "e": [
+    {
+     "a": 1,
+     "q": "Départ",
+     "t": "Comme le plan 100 % eau : 6 aux moutons, 4 au bois, sanglier, [Port|dock] et 4 [navires de pêche|fishing-ship]."
+    },
+    {
+     "a": 1,
+     "q": "Pendant le passage",
+     "t": "14 au bois, 4 à l’or, et la [Caserne|barracks]."
+    },
+    {
+     "a": 2,
+     "q": "En arrivant",
+     "t": "[Galères d’incendie|fire-galley], [Hache|double-bit-axe], puis deux [camps de tir|archery-range].",
+     "cle": 1
+    },
+    {
+     "a": 2,
+     "q": "Ensuite",
+     "t": "8 de plus à l’or, [Forge|blacksmith] et [Empennage|fletching]."
+    },
+    {
+     "a": 2,
+     "q": "La suite",
+     "t": "Baies, [fermes|farm], [Brouette|wheelbarrow]."
+    }
+   ],
+   "rep": [
+    "Féodal vers 8:20.",
+    "3 galères et 8 archers vers 15:15.",
+    "Âge des châteaux avec 18 archers vers 18:30."
+   ],
+   "style": [
+    "eau"
+   ],
+   "req": [
+    "fire-galley",
+    "archer"
+   ]
+  },
+  {
+   "id": "arena-eclaireurs-moines",
+   "nom": "27 + 2 éclaireurs et moines",
+   "cat": "arene",
+   "but": "Sur Arena : des éclaireurs pour la carte, des moines pour les reliques, puis l’impérial.",
+   "civs": [
+    "lituaniens",
+    "bohemiens",
+    "siciliens",
+    "slaves"
+   ],
+   "src": "ci",
+   "url": "https://johsaoe2debuildorderreference.site44.com/27+2-arena-scouts+monks.html",
+   "date": "",
+   "niv": "Intermédiaire",
+   "e": [
+    {
+     "a": 1,
+     "q": "Vill. 1 à 6",
+     "t": "Aux moutons."
+    },
+    {
+     "a": 1,
+     "q": "4 suivants",
+     "t": "Au bois."
+    },
+    {
+     "a": 1,
+     "q": "Sanglier puis baies",
+     "t": "Un villageois l’attire, 4 aux baies."
+    },
+    {
+     "a": 1,
+     "q": "2e sanglier",
+     "t": "3 de plus, avec les premières [fermes|farm]."
+    },
+    {
+     "a": 1,
+     "q": "Le reste",
+     "t": "10 au bois, 2 à l’or."
+    },
+    {
+     "a": 1,
+     "q": "Pendant le passage",
+     "t": "4 fermes de plus et la [Caserne|barracks]."
+    },
+    {
+     "a": 2,
+     "q": "En arrivant",
+     "t": "[Écurie|stable] et [Forge|blacksmith], 14 au bois.",
+     "cle": 1
+    },
+    {
+     "a": 2,
+     "q": "Ensuite",
+     "t": "[Hache|double-bit-axe], [Harnais|horse-collar], 10 fermes, quelques [éclaireurs|scout-cavalry]. Clique."
+    },
+    {
+     "a": 3,
+     "q": "En arrivant",
+     "t": "[Monastère|monastery] et 2e [Forum|town-center], 4 à l’or, [Moines|monk] vers les reliques.",
+     "cle": 1
+    },
+    {
+     "a": 3,
+     "q": "La suite",
+     "t": "[Scie à archet|bow-saw], [Brouette|wheelbarrow], 3e Forum, 35 fermes, [Université|university], puis impérial."
+    }
+   ],
+   "rep": [
+    "Féodal entre 9:40 et 11:10.",
+    "Âge des châteaux entre 15:25 et 17:10.",
+    "Âge impérial entre 23:20 et 26:20."
+   ],
+   "style": [
+    "moine"
+   ],
+   "req": [
+    "scout-cavalry"
+   ]
+  },
+  {
+   "id": "arena-chateau-avance",
+   "nom": "26 + 2 château avancé",
+   "cat": "arene",
+   "but": "Un château posé sous les murs de l’autre, avec une unité unique à poudre.",
+   "civs": [
+    "espagnols",
+    "turcs"
+   ],
+   "src": "ci",
+   "url": "https://johsaoe2debuildorderreference.site44.com/26+2-arena-castle-drop.html",
+   "date": "",
+   "niv": "Avancé",
+   "e": [
+    {
+     "a": 1,
+     "q": "Vill. 1 à 6",
+     "t": "Aux moutons."
+    },
+    {
+     "a": 1,
+     "q": "4 suivants",
+     "t": "Au bois."
+    },
+    {
+     "a": 1,
+     "q": "Sanglier puis baies",
+     "t": "Un villageois l’attire, 4 aux baies."
+    },
+    {
+     "a": 1,
+     "q": "2e sanglier",
+     "t": "3 de plus, avec 3 [fermes|farm]."
+    },
+    {
+     "a": 1,
+     "q": "Le reste",
+     "t": "6 au bois, 3 à la pierre, 2 à l’or.",
+     "cle": 1
+    },
+    {
+     "a": 2,
+     "q": "En arrivant",
+     "t": "[Marché|market] et [Forge|blacksmith], 2 de plus à la pierre. Clique."
+    },
+    {
+     "a": 3,
+     "q": "En arrivant",
+     "t": "8 au bois, [Hache|double-bit-axe], [Harnais|horse-collar], 8 fermes."
+    },
+    {
+     "a": 3,
+     "q": "Château",
+     "t": "Envoie des villageois bâtir le [Château|castle] devant l’autre. Forme tes [Conquistadors|conquistador] ou tes [Janissaires|janissary].",
+     "cle": 1
+    },
+    {
+     "a": 3,
+     "q": "La suite",
+     "t": "[Scie à archet|bow-saw], 13 fermes, 8 à l’or, [Brouette|wheelbarrow]."
+    }
+   ],
+   "rep": [
+    "Féodal entre 9:15 et 10:45.",
+    "Âge des châteaux entre 12:20 et 14:05.",
+    "6 conquistadors entre 18:40 et 20:55."
+   ],
+   "contre": "Un monastère et des moines tôt, ou un château défensif en réponse.",
+   "propre": 1,
+   "att": "L’auteur crédite le guide « AoE2 Arena »."
+  },
+  {
+   "id": "arena-imperial-rapide-turcs",
+   "nom": "Impérial rapide des Turcs",
+   "cat": "arene",
+   "but": "Sauter presque directement à la poudre à canon, avec la chimie gratuite.",
+   "civs": [
+    "turcs"
+   ],
+   "src": "ci",
+   "url": "https://johsaoe2debuildorderreference.site44.com/29+2+2-fi-TURKS.html",
+   "date": "",
+   "niv": "Avancé",
+   "e": [
+    {
+     "a": 1,
+     "q": "Vill. 1 à 6",
+     "t": "Aux moutons."
+    },
+    {
+     "a": 1,
+     "q": "4 suivants",
+     "t": "Au bois."
+    },
+    {
+     "a": 1,
+     "q": "Sanglier puis baies",
+     "t": "Un villageois l’attire, 4 aux baies."
+    },
+    {
+     "a": 1,
+     "q": "Le reste",
+     "t": "8 au bois, 4 de plus à la nourriture, 5 à l’or."
+    },
+    {
+     "a": 1,
+     "q": "Pendant le passage",
+     "t": "8 [fermes|farm]."
+    },
+    {
+     "a": 2,
+     "q": "En arrivant",
+     "t": "[Marché|market] et [Forge|blacksmith], 2 de plus à l’or. Clique."
+    },
+    {
+     "a": 3,
+     "q": "En arrivant",
+     "t": "[Hache|double-bit-axe], [Mine d’or|gold-mining]. Vends 200 de pierre. [Atelier de siège|siege-workshop] et [Monastère|monastery], puis clique.",
+     "cle": 1
+    },
+    {
+     "a": 4,
+     "q": "En arrivant",
+     "t": "[Caserne|barracks] et deux [camps de tir|archery-range] : [Canonniers à main|hand-cannoneer] et [Canons à bombarde|bombard-cannon].",
+     "cle": 1
+    }
+   ],
+   "rep": [
+    "Féodal vers 10:30.",
+    "Âge impérial vers 17:05.",
+    "10 canonniers et 3 canons vers 22:40, pour un très bon joueur."
+   ],
+   "contre": "Une pression à l’âge des châteaux : le plan n’a presque pas de défense.",
+   "propre": 1
+  },
+  {
+   "id": "arena-double-arambai",
+   "nom": "Deux châteaux d’Arambai",
+   "cat": "arene",
+   "but": "Miser la pierre de départ et tout l’or sur les Arambai.",
+   "civs": [
+    "birmans"
+   ],
+   "src": "ci",
+   "url": "https://johsaoe2debuildorderreference.site44.com/28+2-double-arambai.html",
+   "date": "",
+   "niv": "Avancé",
+   "e": [
+    {
+     "a": 1,
+     "q": "Vill. 1 à 6",
+     "t": "Aux moutons."
+    },
+    {
+     "a": 1,
+     "q": "4 suivants",
+     "t": "Au bois."
+    },
+    {
+     "a": 1,
+     "q": "Sanglier puis baies",
+     "t": "Un villageois l’attire, 4 aux baies."
+    },
+    {
+     "a": 1,
+     "q": "Pierre",
+     "t": "6 à la pierre, 1 au bois.",
+     "cle": 1
+    },
+    {
+     "a": 1,
+     "q": "2e sanglier",
+     "t": "3 de plus, avec 3 [fermes|farm]. 2 à l’or."
+    },
+    {
+     "a": 2,
+     "q": "En arrivant",
+     "t": "[Marché|market] et [Forge|blacksmith], 8 à la pierre. Clique."
+    },
+    {
+     "a": 3,
+     "q": "En arrivant",
+     "t": "10 au bois, 4 à l’or, [Mine d’or|gold-mining] et [Harnais|horse-collar]."
+    },
+    {
+     "a": 3,
+     "q": "Châteaux",
+     "t": "Deux [Châteaux|castle], [Arambai|arambai] sans arrêt et leur armure.",
+     "cle": 1
+    },
+    {
+     "a": 3,
+     "q": "La suite",
+     "t": "La pierre passe à l’or. Vise 18 au bois et 14 à l’or."
+    }
+   ],
+   "propre": 1
+  },
+  {
+   "id": "arena-khmers-4-forums",
+   "nom": "Quatre Forums des Khmers",
+   "cat": "arene",
+   "but": "Profiter de l’absence de bâtiments requis pour passer directement à la suite.",
+   "civs": [
+    "khmers"
+   ],
+   "src": "ci",
+   "url": "https://johsaoe2debuildorderreference.site44.com/28+0-arena-4tc-boom-KHMER.html",
+   "date": "",
+   "niv": "Intermédiaire",
+   "e": [
+    {
+     "a": 1,
+     "q": "Vill. 1 à 6",
+     "t": "Aux moutons."
+    },
+    {
+     "a": 1,
+     "q": "4 suivants",
+     "t": "Au bois."
+    },
+    {
+     "a": 1,
+     "q": "Sanglier puis baies",
+     "t": "Un villageois l’attire, 4 aux baies."
+    },
+    {
+     "a": 1,
+     "q": "2e sanglier",
+     "t": "3 de plus, avec les premières [fermes|farm]."
+    },
+    {
+     "a": 1,
+     "q": "Le reste",
+     "t": "8 au bois, 1 à la pierre, 2 à l’or, puis 10 au bois."
+    },
+    {
+     "a": 2,
+     "q": "En arrivant",
+     "t": "Clique tout de suite sur l’âge des châteaux : aucun bâtiment n’est exigé. 7 fermes en attendant.",
+     "cle": 1
+    },
+    {
+     "a": 3,
+     "q": "En arrivant",
+     "t": "[Hache|double-bit-axe], [Harnais|horse-collar], 15 au bois, et trois [Forums|town-center] de plus.",
+     "cle": 1
+    },
+    {
+     "a": 3,
+     "q": "La suite",
+     "t": "[Brouette|wheelbarrow], [Scie à archet|bow-saw], [Labourage lourd|heavy-plow]."
+    }
+   ],
+   "propre": 1
+  },
+  {
+   "id": "britanniques-archers-18",
+   "nom": "Archers rapides des Britanniques",
+   "cat": "rush",
+   "but": "18 de population au clic, et des moutons mangés plus vite grâce au bonus de la civ.",
+   "civs": [
+    "britanniques"
+   ],
+   "src": "la",
+   "url": "https://aoe2ladder.com/build-orders/briton-feudal-archer-rush",
+   "date": "",
+   "niv": "Intermédiaire",
+   "e": [
+    {
+     "a": 1,
+     "q": "Pop 3 à 6",
+     "t": "Deux [maisons|house]. 5 aux moutons, 1 bâtit le [camp de bûcherons|lumber-camp]."
+    },
+    {
+     "a": 1,
+     "q": "Pop 9",
+     "t": "3 au bois."
+    },
+    {
+     "a": 1,
+     "q": "Pop 10",
+     "t": "Attire le sanglier.",
+     "cle": 1
+    },
+    {
+     "a": 1,
+     "q": "Pop 11 à 14",
+     "t": "Une maison près des baies, puis le [Moulin|mill], et 4 aux baies. Le 2e sanglier vers 13."
+    },
+    {
+     "a": 1,
+     "q": "Pop 18",
+     "t": "2 au bois avec un 2e camp. [Métier à tisser|loom], puis féodal. Répartition : 12 nourriture, 6 bois."
+    },
+    {
+     "a": 2,
+     "q": "Pop 21",
+     "t": "Les animaux finissent : 4 de plus au bois, 3 à l’or. Répartition : 8, 10 et 3.",
+     "cle": 1
+    },
+    {
+     "a": 2,
+     "q": "Pop 25",
+     "t": "Les suivants à l’or (7). Un ou deux [camps de tir|archery-range], [Hache|double-bit-axe]."
+    },
+    {
+     "a": 2,
+     "q": "Ensuite",
+     "t": "[Archers|archer], [Forge|blacksmith], [Empennage|fletching], puis des fermes jusqu’à l’âge des châteaux."
+    },
+    {
+     "a": 3,
+     "q": "En arrivant",
+     "t": "[Flèche à poinçon|bodkin-arrow], [Arbalétrier|crossbowman], [Scie à archet|bow-saw]."
+    }
+   ],
+   "propre": 1
+  },
+  {
+   "id": "francs-eclaireurs-chevaliers",
+   "nom": "Éclaireurs puis chevaliers des Francs",
+   "cat": "rush",
+   "but": "Peu de bois au départ, beaucoup de baies, et deux écuries de chevaliers.",
+   "civs": [
+    "francs"
+   ],
+   "src": "la",
+   "url": "https://aoe2ladder.com/build-orders/franks-fast-scouts-into-knights",
+   "date": "",
+   "niv": "Intermédiaire",
+   "e": [
+    {
+     "a": 1,
+     "q": "Pop 7",
+     "t": "7 aux moutons, deux [maisons|house]."
+    },
+    {
+     "a": 1,
+     "q": "Pop 9",
+     "t": "2 au bois."
+    },
+    {
+     "a": 1,
+     "q": "Pop 10",
+     "t": "Attire le sanglier avant la fin du 3e mouton.",
+     "cle": 1
+    },
+    {
+     "a": 1,
+     "q": "Pop 12 à 16",
+     "t": "Une maison et un [Moulin|mill] près des baies, puis 4 dessus. 2e sanglier vers 15."
+    },
+    {
+     "a": 1,
+     "q": "Pop 18",
+     "t": "Féodal. Déplace 5 villageois vers le bois et bâtis la [Caserne|barracks]. Répartition : 11 nourriture, 7 bois.",
+     "cle": 1
+    },
+    {
+     "a": 2,
+     "q": "En arrivant",
+     "t": "[Écurie|stable], 3 [éclaireurs|scout-cavalry], [Hache|double-bit-axe]."
+    },
+    {
+     "a": 2,
+     "q": "Pop 20",
+     "t": "2 au bois, [palissades|palisade-wall], 5 villageois passent aux [fermes|farm]."
+    },
+    {
+     "a": 2,
+     "q": "Pop 29",
+     "t": "9 de plus aux fermes."
+    },
+    {
+     "a": 2,
+     "q": "Pop 35",
+     "t": "6 à l’or, [Forge|blacksmith], puis âge des châteaux.",
+     "cle": 1
+    },
+    {
+     "a": 3,
+     "q": "En arrivant",
+     "t": "[Mine d’or|gold-mining], [Forge (attaque)|forging], [Barde écaillée|scale-barding-armor], 2e écurie."
+    },
+    {
+     "a": 3,
+     "q": "Ensuite",
+     "t": "[Chevaliers|knight] en continu, 9 à l’or, puis [Élevage|husbandry]."
+    }
+   ],
+   "propre": 1
+  },
+  {
+   "id": "bulgares-hommes-armes",
+   "nom": "Hommes d’armes gratuits des Bulgares",
+   "cat": "rush",
+   "but": "L’amélioration est offerte : trois miliciens deviennent des hommes d’armes à l’instant du féodal.",
+   "civs": [
+    "bulgares"
+   ],
+   "src": "la",
+   "url": "https://aoe2ladder.com/build-orders/bulgarian-men-at-arms-rush",
+   "date": "",
+   "niv": "Débutant",
+   "e": [
+    {
+     "a": 1,
+     "q": "Pop 6",
+     "t": "6 aux moutons."
+    },
+    {
+     "a": 1,
+     "q": "Pop 8",
+     "t": "2 au bois."
+    },
+    {
+     "a": 1,
+     "q": "Pop 9",
+     "t": "Attire le sanglier.",
+     "cle": 1
+    },
+    {
+     "a": 1,
+     "q": "Pop 10 à 14",
+     "t": "1 au bois, puis 4 aux baies."
+    },
+    {
+     "a": 1,
+     "q": "Pop 16",
+     "t": "2e sanglier, 1 au bois. Bâtis la [Caserne|barracks] et une [maison|house]."
+    },
+    {
+     "a": 1,
+     "q": "Pop 18",
+     "t": "2 à l’or, [Métier à tisser|loom], féodal. 3 [Miliciens|militia] pendant le passage. Répartition : 12, 4 et 2.",
+     "cle": 1
+    },
+    {
+     "a": 2,
+     "q": "En arrivant",
+     "t": "[Hommes d’armes|man-at-arms] sans rien payer, [Hache|double-bit-axe]. Déplace vers le bois : 7 nourriture, 9 bois.",
+     "cle": 1
+    }
+   ],
+   "propre": 1
+  },
+  {
+   "id": "goths-hommes-armes",
+   "nom": "Hommes d’armes des Goths",
+   "cat": "rush",
+   "but": "L’infanterie moins chère dès l’âge sombre rend cette ouverture presque gratuite.",
+   "civs": [
+    "goths"
+   ],
+   "src": "la",
+   "url": "https://aoe2ladder.com/build-orders/goths-man-at-arms-rush",
+   "date": "",
+   "niv": "Débutant",
+   "e": [
+    {
+     "a": 1,
+     "q": "Pop 6",
+     "t": "6 aux moutons."
+    },
+    {
+     "a": 1,
+     "q": "Pop 10",
+     "t": "4 au bois."
+    },
+    {
+     "a": 1,
+     "q": "Pop 11",
+     "t": "Attire le sanglier, et fais une [maison|house].",
+     "cle": 1
+    },
+    {
+     "a": 1,
+     "q": "Pop 15",
+     "t": "4 aux baies."
+    },
+    {
+     "a": 1,
+     "q": "Pop 16",
+     "t": "Attire le 2e sanglier."
+    },
+    {
+     "a": 1,
+     "q": "Pop 18",
+     "t": "Le reste à la nourriture, puis féodal. Répartition : 14 et 4."
+    },
+    {
+     "a": 1,
+     "q": "Pop 19",
+     "t": "1 puis 2 à l’or, 3 [Miliciens|militia] pendant le passage."
+    },
+    {
+     "a": 2,
+     "q": "En arrivant",
+     "t": "[Homme d’armes|man-at-arms] et [Hache|double-bit-axe].",
+     "cle": 1
+    }
+   ],
+   "propre": 1
+  },
+  {
+   "id": "japonais-hommes-armes",
+   "nom": "Hommes d’armes rapides des Japonais",
+   "cat": "rush",
+   "but": "Camps à moitié prix : seulement 2 villageois au bois à l’âge sombre.",
+   "civs": [
+    "japonais"
+   ],
+   "src": "la",
+   "url": "https://aoe2ladder.com/build-orders/japanese-fast-men-at-arms",
+   "date": "",
+   "niv": "Intermédiaire",
+   "e": [
+    {
+     "a": 1,
+     "q": "Pop 6",
+     "t": "6 aux moutons."
+    },
+    {
+     "a": 1,
+     "q": "Pop 8",
+     "t": "2 au bois. C’est peu, mais tes camps coûtent moitié moins."
+    },
+    {
+     "a": 1,
+     "q": "Pop 9",
+     "t": "Attire le sanglier.",
+     "cle": 1
+    },
+    {
+     "a": 1,
+     "q": "Pop 12",
+     "t": "3 aux baies avec une [maison|house] à côté."
+    },
+    {
+     "a": 1,
+     "q": "Pop 13 à 17",
+     "t": "2e sanglier, puis 4 aux moutons."
+    },
+    {
+     "a": 1,
+     "q": "Pop 18",
+     "t": "[Caserne|barracks], 1 à l’or, [Métier à tisser|loom], féodal. Répartition : 15, 2 et 1.",
+     "cle": 1
+    },
+    {
+     "a": 2,
+     "q": "En arrivant",
+     "t": "3 [Miliciens|militia] améliorés en [Hommes d’armes|man-at-arms], [Hache|double-bit-axe]. 5 villageois passent au bois, 1 à l’or.",
+     "cle": 1
+    },
+    {
+     "a": 2,
+     "q": "Ensuite",
+     "t": "[Archers|archer] ou [tours|watch-tower], selon ce que tu vois."
+    }
+   ],
+   "propre": 1
+  },
+  {
+   "id": "magyars-eclaireurs-archers-cavalerie",
+   "nom": "Éclaireurs puis archers de cavalerie des Magyars",
+   "cat": "chateaux",
+   "but": "Des éclaireurs moins chers, puis trois camps de tir pour l’âge des châteaux.",
+   "civs": [
+    "magyars"
+   ],
+   "src": "la",
+   "url": "https://aoe2ladder.com/build-orders/magyar-scouts-into-cavalry-archers",
+   "date": "",
+   "niv": "Avancé",
+   "e": [
+    {
+     "a": 1,
+     "q": "Pop 6",
+     "t": "6 aux moutons."
+    },
+    {
+     "a": 1,
+     "q": "Pop 9",
+     "t": "3 au bois."
+    },
+    {
+     "a": 1,
+     "q": "Pop 11 à 16",
+     "t": "Sangliers, 3 aux baies, deux [maisons|house]."
+    },
+    {
+     "a": 1,
+     "q": "Pop 18",
+     "t": "[Métier à tisser|loom], féodal. Déplace 7 villageois au bois et bâtis la [Caserne|barracks].",
+     "cle": 1
+    },
+    {
+     "a": 2,
+     "q": "En arrivant",
+     "t": "[Hache|double-bit-axe], [Harnais|horse-collar], [Écurie|stable], [palissades|palisade-wall]. 5 passent aux [fermes|farm]."
+    },
+    {
+     "a": 2,
+     "q": "Pop 28",
+     "t": "10 aux fermes et 8 [éclaireurs|scout-cavalry]."
+    },
+    {
+     "a": 2,
+     "q": "Pop 33 à 36",
+     "t": "8 à l’or, trois [camps de tir|archery-range], [Forge|blacksmith].",
+     "cle": 1
+    },
+    {
+     "a": 2,
+     "q": "Pop 38",
+     "t": "[Empennage|fletching], [Armure d’archer|padded-archer-armor], [Lignes de sang|bloodlines], puis âge des châteaux."
+    },
+    {
+     "a": 3,
+     "q": "En arrivant",
+     "t": "[Archers de cavalerie|cavalry-archer], [Flèche à poinçon|bodkin-arrow], [Scie à archet|bow-saw], [Université|university].",
+     "cle": 1
+    }
+   ],
+   "propre": 1
+  },
+  {
+   "id": "perses-eclaireurs",
+   "nom": "Éclaireurs puis économie des Perses",
+   "cat": "rush",
+   "but": "Deux éclaireurs pour la carte, et ton Forum plus rapide fait la différence derrière.",
+   "civs": [
+    "perses"
+   ],
+   "src": "la",
+   "url": "https://aoe2ladder.com/build-orders/persian-scout-rush-into-boom",
+   "date": "",
+   "niv": "Intermédiaire",
+   "e": [
+    {
+     "a": 1,
+     "q": "Pop 6",
+     "t": "6 aux moutons."
+    },
+    {
+     "a": 1,
+     "q": "Pop 8",
+     "t": "2 au bois."
+    },
+    {
+     "a": 1,
+     "q": "Pop 9",
+     "t": "Attire le sanglier.",
+     "cle": 1
+    },
+    {
+     "a": 1,
+     "q": "Pop 11 à 13",
+     "t": "3 aux baies, et le 2e sanglier vers 12."
+    },
+    {
+     "a": 1,
+     "q": "Pop 16",
+     "t": "3 aux moutons."
+    },
+    {
+     "a": 1,
+     "q": "Pop 18",
+     "t": "2 aux baies, [Métier à tisser|loom], féodal. 5 villageois passent au bois. Répartition : 11 et 7.",
+     "cle": 1
+    },
+    {
+     "a": 1,
+     "q": "Pendant le passage",
+     "t": "[Caserne|barracks] et [maison|house]."
+    },
+    {
+     "a": 2,
+     "q": "En arrivant",
+     "t": "[Écurie|stable] et 2 [éclaireurs|scout-cavalry]. Ensuite, le Forum ne s’arrête plus.",
+     "cle": 1
+    }
+   ],
+   "propre": 1
+  },
+  {
+   "id": "malais-archers",
+   "nom": "Archers rapides des Malais",
+   "cat": "rush",
+   "but": "24 de population, et un passage d’âge si court que tes archers sortent en premier.",
+   "civs": [
+    "malais"
+   ],
+   "src": "la",
+   "url": "https://aoe2ladder.com/build-orders/malay-fast-archers",
+   "date": "",
+   "niv": "Intermédiaire",
+   "e": [
+    {
+     "a": 1,
+     "q": "Pop 6",
+     "t": "6 aux moutons."
+    },
+    {
+     "a": 1,
+     "q": "Pop 10",
+     "t": "4 au bois."
+    },
+    {
+     "a": 1,
+     "q": "Pop 11",
+     "t": "Attire le sanglier.",
+     "cle": 1
+    },
+    {
+     "a": 1,
+     "q": "Pop 14 à 17",
+     "t": "5 aux baies, et le 2e sanglier vers 15."
+    },
+    {
+     "a": 1,
+     "q": "Pop 21",
+     "t": "4 au bois."
+    },
+    {
+     "a": 1,
+     "q": "Pop 23",
+     "t": "2 à l’or, [Métier à tisser|loom], féodal. Répartition : 13, 8 et 2.",
+     "cle": 1
+    },
+    {
+     "a": 1,
+     "q": "Pendant le passage",
+     "t": "[Maison|house] et [Caserne|barracks], tout de suite : le passage est très court."
+    },
+    {
+     "a": 2,
+     "q": "En arrivant",
+     "t": "[Camp de tir|archery-range], [Forge|blacksmith], [Empennage|fletching]."
+    },
+    {
+     "a": 2,
+     "q": "Pop 29",
+     "t": "6 à l’or, [archers|archer] sans arrêt. Ajoute les technologies d’économie dès que tu peux.",
+     "cle": 1
+    }
+   ],
+   "propre": 1
+  },
+  {
+   "id": "coumans-deux-forums",
+   "nom": "Deux Forums au féodal des Coumans",
+   "cat": "eco",
+   "but": "La seule civ qui peut doubler sa production de villageois dès le féodal.",
+   "civs": [
+    "coumans"
+   ],
+   "src": "la",
+   "url": "https://aoe2ladder.com/build-orders/cuman-feudal-boom",
+   "date": "",
+   "niv": "Intermédiaire",
+   "e": [
+    {
+     "a": 1,
+     "q": "Pop 3 à 6",
+     "t": "Deux [maisons|house], 6 aux moutons."
+    },
+    {
+     "a": 1,
+     "q": "Pop 7 à 9",
+     "t": "[Camp de bûcherons|lumber-camp], 3 au bois."
+    },
+    {
+     "a": 1,
+     "q": "Pop 10",
+     "t": "Attire le sanglier.",
+     "cle": 1
+    },
+    {
+     "a": 1,
+     "q": "Pop 11 à 15",
+     "t": "Maison et [Moulin|mill] près des baies, 3 dessus. 2e sanglier vers 14."
+    },
+    {
+     "a": 1,
+     "q": "Pop 17",
+     "t": "2 à la viande."
+    },
+    {
+     "a": 1,
+     "q": "Pop 19",
+     "t": "1 au bois, puis féodal. Commence à murer. Répartition : 15 et 4.",
+     "cle": 1
+    },
+    {
+     "a": 2,
+     "q": "En arrivant",
+     "t": "Le 2e [Forum|town-center] dès que tu as le bois. [Hache|double-bit-axe] et [Harnais|horse-collar].",
+     "cle": 1
+    },
+    {
+     "a": 2,
+     "q": "Ensuite",
+     "t": "Des villageois des deux côtés, et adapte le reste à l’adversaire."
+    }
+   ],
+   "contre": "Une attaque immédiate au féodal. Sans murs, ce plan perd tout seul.",
+   "propre": 1
+  },
+  {
+   "id": "azteques-siege-moines",
+   "nom": "Siège et moines des Aztèques",
+   "cat": "chateaux",
+   "but": "La poussée au monastère et à l’atelier de siège, dès l’arrivée aux châteaux.",
+   "civs": [
+    "azteques"
+   ],
+   "src": "la",
+   "url": "https://aoe2ladder.com/build-orders/aztec-siege-monk-rush-smush",
+   "date": "",
+   "niv": "Intermédiaire",
+   "e": [
+    {
+     "a": 1,
+     "q": "Pop 3 à 6",
+     "t": "Deux [maisons|house], 6 aux moutons."
+    },
+    {
+     "a": 1,
+     "q": "Pop 7 à 10",
+     "t": "[Camp de bûcherons|lumber-camp], 4 au bois."
+    },
+    {
+     "a": 1,
+     "q": "Pop 11",
+     "t": "Attire le sanglier.",
+     "cle": 1
+    },
+    {
+     "a": 1,
+     "q": "Pop 12 à 16",
+     "t": "Maison et [Moulin|mill] près des baies, 4 dessus. 2e sanglier vers 15."
+    },
+    {
+     "a": 1,
+     "q": "Pop 19 à 22",
+     "t": "3 au bois, puis 3 [fermes|farm] autour du Forum."
+    },
+    {
+     "a": 1,
+     "q": "Pop 24",
+     "t": "2 à l’or, [Métier à tisser|loom], féodal. Répartition : 15, 7 et 2.",
+     "cle": 1
+    },
+    {
+     "a": 2,
+     "q": "En arrivant",
+     "t": "[Marché|market] et [Forge|blacksmith], [Hache|double-bit-axe], puis clique. Vends de la pierre si l’or manque.",
+     "cle": 1
+    },
+    {
+     "a": 3,
+     "q": "Pop 32",
+     "t": "8 de plus à l’or. [Monastère|monastery] et [Atelier de siège|siege-workshop].",
+     "cle": 1
+    },
+    {
+     "a": 3,
+     "q": "Ensuite",
+     "t": "[Moines|monk] et [Mangonneaux|mangonel] ensemble, puis des [Aigles|eagle-warrior] pour les protéger."
+    }
+   ],
+   "contre": "Des éclaireurs ou de la cavalerie légère sur les moines, avant que le siège ne soit en place.",
+   "propre": 1
+  },
+  {
+   "id": "vietnamiens-archers",
+   "nom": "Archers rapides des Vietnamiens",
+   "cat": "rush",
+   "but": "Les technologies de bois ne coûtent pas de bois : les archers sortent plus tôt.",
+   "civs": [
+    "vietnamiens"
+   ],
+   "src": "la",
+   "url": "https://aoe2ladder.com/build-orders/vietnamese-fast-archers",
+   "date": "",
+   "niv": "Intermédiaire",
+   "e": [
+    {
+     "a": 1,
+     "q": "Pop 6",
+     "t": "6 aux moutons, deux [maisons|house]."
+    },
+    {
+     "a": 1,
+     "q": "Pop 9",
+     "t": "3 au bois."
+    },
+    {
+     "a": 1,
+     "q": "Pop 10",
+     "t": "Attire le sanglier.",
+     "cle": 1
+    },
+    {
+     "a": 1,
+     "q": "Pop 13",
+     "t": "3 aux baies."
+    },
+    {
+     "a": 1,
+     "q": "Pop 14 à 17",
+     "t": "2e sanglier, 3 aux moutons."
+    },
+    {
+     "a": 1,
+     "q": "Pop 19",
+     "t": "2 au bois, [Métier à tisser|loom], féodal. 3 passent au bois et 3 à l’or, puis [Caserne|barracks]. Répartition : 8, 8 et 3.",
+     "cle": 1
+    },
+    {
+     "a": 2,
+     "q": "Pop 24",
+     "t": "5 à l’or, [Camp de tir|archery-range], [Hache|double-bit-axe], [Harnais|horse-collar], [Forge|blacksmith]. [Archers|archer].",
+     "cle": 1
+    },
+    {
+     "a": 2,
+     "q": "Pop 28",
+     "t": "4 au bois, [Empennage|fletching]."
+    },
+    {
+     "a": 2,
+     "q": "Pop 38",
+     "t": "10 [fermes|farm], [Brouette|wheelbarrow], puis âge des châteaux."
+    }
+   ],
+   "propre": 1
+  },
+  {
+   "id": "bourguignons-cavaliers",
+   "nom": "Éclaireurs puis cavaliers des Bourguignons",
+   "cat": "rush",
+   "but": "La hache dès l’âge sombre, puis des cavaliers à l’âge des châteaux.",
+   "civs": [
+    "bourguignons"
+   ],
+   "src": "la",
+   "url": "https://aoe2ladder.com/build-orders/burgundian-fast-scouts-into-cavalier",
+   "date": "",
+   "niv": "Intermédiaire",
+   "e": [
+    {
+     "a": 1,
+     "q": "Pop 3 à 7",
+     "t": "Deux [maisons|house], 7 aux moutons."
+    },
+    {
+     "a": 1,
+     "q": "Pop 9",
+     "t": "[Camp de bûcherons|lumber-camp], 2 au bois, et [Hache|double-bit-axe] tout de suite. Attire le sanglier.",
+     "cle": 1
+    },
+    {
+     "a": 1,
+     "q": "Pop 12 à 16",
+     "t": "Maison et [Moulin|mill] près des baies, 4 dessus. 2e sanglier vers 15."
+    },
+    {
+     "a": 1,
+     "q": "Pop 18",
+     "t": "Féodal, 5 villageois passent au bois, [Caserne|barracks]. Répartition : 11 et 7.",
+     "cle": 1
+    },
+    {
+     "a": 2,
+     "q": "En arrivant",
+     "t": "[Écurie|stable], 3 [éclaireurs|scout-cavalry]."
+    },
+    {
+     "a": 2,
+     "q": "Pop 20 à 25",
+     "t": "2 au bois avec un autre camp, puis 5 à la nourriture."
+    },
+    {
+     "a": 2,
+     "q": "Pop 31",
+     "t": "6 à l’or."
+    },
+    {
+     "a": 2,
+     "q": "Pop 33",
+     "t": "[Forge|blacksmith], [Harnais|horse-collar], [Labourage lourd|heavy-plow], 2e écurie, puis âge des châteaux.",
+     "cle": 1
+    },
+    {
+     "a": 3,
+     "q": "Pop 38",
+     "t": "[Chevaliers|knight] en masse, 9 à l’or, [Barde chaînée|chain-barding-armor], [Élevage|husbandry], puis [Cavalier|cavalier].",
+     "cle": 1
+    }
+   ],
+   "propre": 1
+  },
+  {
+   "id": "lituaniens-eclaireurs",
+   "nom": "Éclaireurs très rapides des Lituaniens",
+   "cat": "rush",
+   "but": "La nourriture offerte permet de cliquer à 17 de population.",
+   "civs": [
+    "lituaniens"
+   ],
+   "src": "la",
+   "url": "https://aoe2ladder.com/build-orders/lithuanian-fast-scouts",
+   "date": "",
+   "niv": "Intermédiaire",
+   "e": [
+    {
+     "a": 1,
+     "q": "Pop 6",
+     "t": "6 aux moutons."
+    },
+    {
+     "a": 1,
+     "q": "Pop 9",
+     "t": "3 au bois."
+    },
+    {
+     "a": 1,
+     "q": "Pop 10",
+     "t": "Attire le sanglier.",
+     "cle": 1
+    },
+    {
+     "a": 1,
+     "q": "Pop 11 à 15",
+     "t": "1 aux baies, 4 aux moutons, 2e sanglier."
+    },
+    {
+     "a": 1,
+     "q": "Pop 17",
+     "t": "2 aux baies, [Métier à tisser|loom], féodal. 4 passent au bois, [maison|house] et [Caserne|barracks]. Répartition : 10 et 7.",
+     "cle": 1
+    },
+    {
+     "a": 2,
+     "q": "En arrivant",
+     "t": "[Écurie|stable], [Hache|double-bit-axe], 5 [éclaireurs|scout-cavalry].",
+     "cle": 1
+    },
+    {
+     "a": 2,
+     "q": "Pop 20",
+     "t": "3 au bois, [Harnais|horse-collar]."
+    },
+    {
+     "a": 2,
+     "q": "Pop 28",
+     "t": "8 [fermes|farm]."
+    },
+    {
+     "a": 2,
+     "q": "Pop 33",
+     "t": "5 à l’or, [Brouette|wheelbarrow], puis âge des châteaux."
+    }
+   ],
+   "propre": 1
+  },
+  {
+   "id": "berberes-miliciens-archers",
+   "nom": "Miliciens puis archers des Berbères",
+   "cat": "rush",
+   "but": "Gêner dès l’âge sombre, enchaîner sur les archers, finir aux chevaliers à prix réduit.",
+   "civs": [
+    "berberes"
+   ],
+   "src": "la",
+   "url": "https://aoe2ladder.com/build-orders/drush-into-feudal-archers",
+   "date": "",
+   "niv": "Avancé",
+   "e": [
+    {
+     "a": 1,
+     "q": "Pop 3 à 6",
+     "t": "Deux [maisons|house], 6 aux moutons."
+    },
+    {
+     "a": 1,
+     "q": "Pop 10",
+     "t": "4 au bois."
+    },
+    {
+     "a": 1,
+     "q": "Pop 11 à 14",
+     "t": "Sanglier, puis 3 aux baies avec [Moulin|mill]."
+    },
+    {
+     "a": 1,
+     "q": "Pop 15",
+     "t": "2e sanglier et [Caserne|barracks].",
+     "cle": 1
+    },
+    {
+     "a": 1,
+     "q": "Pop 16",
+     "t": "1 à l’or le temps de payer 3 [Miliciens|militia], puis il va au bois. Envoie-les chez l’autre.",
+     "cle": 1
+    },
+    {
+     "a": 1,
+     "q": "Pop 22",
+     "t": "5 à la viande."
+    },
+    {
+     "a": 1,
+     "q": "Pop 23",
+     "t": "1 au bois, [Métier à tisser|loom], féodal. Répartition : 10, 9 et 4."
+    },
+    {
+     "a": 2,
+     "q": "En arrivant",
+     "t": "[Homme d’armes|man-at-arms]."
+    },
+    {
+     "a": 2,
+     "q": "Pop 27",
+     "t": "4 à l’or, [Camp de tir|archery-range], [Hache|double-bit-axe], [archers|archer], [Forge|blacksmith], [Empennage|fletching].",
+     "cle": 1
+    },
+    {
+     "a": 2,
+     "q": "Pop 35",
+     "t": "8 [fermes|farm], puis âge des châteaux et [Chevaliers|knight]."
+    }
+   ],
+   "propre": 1
+  }
+ ]
+}

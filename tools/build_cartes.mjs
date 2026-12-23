@@ -1,4 +1,4 @@
-// Dessine la carte de chaque page Histoire à partir des lieux de data/histoire/cles/<slug>.json (AoE IV) , data/aom/histoire/cles/<panthéon>.json (Mythology) et data/aoe1/histoire/cles/<civ>.json (AoE I).
+// Dessine la carte de chaque page Histoire à partir des lieux de data/histoire/cles/<slug>.json (AoE IV) , data/aom/histoire/cles/<panthéon>.json (Mythology), data/aoe1/histoire/cles/<civ>.json (AoE I) et data/aoe2/histoire/cles/<civ>.json (AoE II).
 // Usage : node tools/build_cartes.mjs <dossier>
 // <dossier> contient les tracés Natural Earth (domaine public), à prendre dans github.com/nvkelso/natural-earth-vector/geojson :
 //   ne_10m_land, ne_50m_land, ne_50m_lakes, ne_50m_rivers_lake_centerlines (.geojson)
@@ -32,7 +32,7 @@ const aire = r => Math.abs(r.reduce((s, p, i) => { const q = r[(i + 1) % r.lengt
 const alleger = (pts, d) => pts.filter((p, i, a) => { if (!i || i === a.length - 1) { p.ok = 1; a.last = p; return true; } if (Math.hypot(p[0] - a.last[0], p[1] - a.last[1]) < d) return false; a.last = p; return true; });
 const trace = (pts, fin) => 'M' + pts.map(p => p[0].toFixed(1) + ' ' + p[1].toFixed(1)).join('L') + fin;
 
-for (const rep of ['../data/histoire/cles/', '../data/aom/histoire/cles/', '../data/aoe1/histoire/cles/'].map(d => new URL(d, import.meta.url)))
+for (const rep of ['../data/histoire/cles/', '../data/aom/histoire/cles/', '../data/aoe1/histoire/cles/', '../data/aoe2/histoire/cles/'].map(d => new URL(d, import.meta.url)))
 for (const f of fs.readdirSync(rep).filter(f => f.endsWith('.json'))) {
   const url = new URL(f, rep), g = JSON.parse(fs.readFileSync(url, 'utf8'));
   const lo = g.lieux.map(l => l.lon), la = g.lieux.map(l => l.lat);

@@ -1,0 +1,156 @@
+{
+ "essentiel": "Un petit royaume chrétien du **Caucase** qui, pendant un siècle, domine sa région. Deux règnes suffisent à le raconter : **David le Reconstructeur** et sa descendante, la reine **Tamar**.",
+ "avant": "Deux royaumes géorgiens, sous l’influence de Byzance d’un côté et des Arabes de l’autre.",
+ "pendant": "L’unité, le choc turc, puis un âge d’or qui va de 1121 à 1220.",
+ "apres": "Trois royaumes affaiblis, disputés par les Ottomans et les Perses, puis annexés par la Russie à partir de 1801.",
+ "dates": [
+  {
+   "d": "1008",
+   "t": "Bagrat III unit le pays",
+   "x": "Il cumule deux héritages.",
+   "suite": "La Géorgie existe pour la première fois comme un tout."
+  },
+  {
+   "d": "1089",
+   "t": "David IV devient roi",
+   "x": "Le royaume est ruiné et occupé.",
+   "suite": "Trente ans de reconquête commencent."
+  },
+  {
+   "d": "1121",
+   "t": "Bataille de Didgori",
+   "x": "David bat une grande coalition musulmane.",
+   "suite": "Les Géorgiens l’appellent la victoire miraculeuse."
+  },
+  {
+   "d": "1122",
+   "t": "Prise de Tbilissi",
+   "x": "La ville redevient capitale.",
+   "suite": "Elle l’est toujours."
+  },
+  {
+   "d": "1184",
+   "t": "Tamar règne seule",
+   "x": "Elle s’impose à une noblesse réticente.",
+   "suite": "Le sommet du royaume."
+  },
+  {
+   "d": "1220",
+   "t": "Première défaite face aux Mongols",
+   "x": "Une simple avant-garde bat l’armée royale.",
+   "suite": "L’âge d’or se ferme."
+  },
+  {
+   "d": "Vers 1490",
+   "t": "Le royaume éclate",
+   "x": "Trois rois se partagent le pays.",
+   "suite": "Il ne sera plus uni avant le XIXe siècle, sous les Russes."
+  }
+ ],
+ "cles": [
+  {
+   "q": "Pourquoi installer des Coumans ?",
+   "r": "David n’avait pas confiance dans ses nobles. Des cavaliers qui lui devaient tout étaient une armée à lui seul."
+  },
+  {
+   "q": "Pourquoi appeler Tamar « roi » ?",
+   "r": "Le titre désignait la fonction. Elle ne régnait pas en épouse, mais en souveraine de plein droit."
+  },
+  {
+   "q": "Géorgie et saint Georges, un lien ?",
+   "r": "Le saint y est très populaire, mais le nom vient plus probablement du persan. Les Géorgiens, eux, appellent leur pays Sakartvelo."
+  }
+ ],
+ "personnages": [
+  {
+   "n": "Bagrat III",
+   "d": "roi de 1008 à 1014",
+   "r": "Le premier roi de toute la Géorgie."
+  },
+  {
+   "n": "David IV",
+   "d": "roi de 1089 à 1125",
+   "r": "Le Reconstructeur."
+  },
+  {
+   "n": "Tamar",
+   "d": "reine de 1184 à 1213",
+   "r": "L’âge d’or."
+  },
+  {
+   "n": "Chota Roustavéli",
+   "d": "vers 1200",
+   "r": "Le poète national."
+  },
+  {
+   "n": "Georges V",
+   "d": "roi de 1314 à 1346 environ",
+   "r": "Le dernier grand redressement."
+  }
+ ],
+ "lieux": [
+  {
+   "n": "Tbilissi",
+   "lon": 44.79,
+   "lat": 41.72,
+   "r": "La capitale reprise en 1122"
+  },
+  {
+   "n": "Koutaïssi",
+   "lon": 42.7,
+   "lat": 42.27,
+   "r": "La première capitale du royaume uni"
+  },
+  {
+   "n": "Didgori",
+   "lon": 44.51,
+   "lat": 41.77,
+   "r": "La victoire de 1121"
+  },
+  {
+   "n": "Mtskheta",
+   "lon": 44.72,
+   "lat": 41.84,
+   "r": "Le cœur religieux"
+  },
+  {
+   "n": "Vardzia",
+   "lon": 43.28,
+   "lat": 41.38,
+   "r": "La ville creusée dans la falaise"
+  }
+ ],
+ "ailleurs": [
+  {
+   "d": "1071",
+   "x": "Les Turcs battent Byzance à Manzikert.",
+   "civ": "turcs"
+  },
+  {
+   "d": "1204",
+   "x": "Tamar aide à fonder l’empire de Trébizonde, sur les restes de Byzance.",
+   "civ": "byzantins"
+  },
+  {
+   "d": "1064",
+   "x": "Ani, la capitale arménienne, tombe.",
+   "civ": "armeniens"
+  }
+ ],
+ "retenir": "Cent ans de grandeur entre deux invasions : **David IV** ouvre la période à Didgori, les Mongols la referment. Au milieu, une femme avec un titre de **roi**.",
+ "reste": "Les tours de Svanétie, la ville troglodyte de Vardzia et un alphabet unique au monde. Tamar est toujours l’un des prénoms les plus donnés.",
+ "carte": {
+  "l": 480,
+  "h": 336,
+  "terre": "M0.0 336.0L0.0 245.9L5.3 242.4L7.8 243.5L9.9 243.7L12.0 243.1L14.2 241.7L16.9 239.3L17.9 239.0L20.1 238.8L21.2 238.4L22.0 237.8L26.3 232.0L31.3 228.2L33.2 228.1L36.2 229.2L38.1 228.9L40.8 227.0L41.9 226.5L43.4 226.3L45.1 225.7L46.7 224.9L48.0 223.9L50.8 220.9L52.3 219.8L54.1 219.4L56.0 219.2L57.3 218.8L64.0 213.2L65.8 212.6L67.4 211.7L70.6 211.1L71.6 210.8L72.9 209.7L74.0 208.0L74.7 206.0L75.0 203.9L79.9 199.6L80.9 197.8L85.6 189.3L87.7 186.5L92.0 183.6L93.2 180.7L96.5 175.2L96.7 174.1L96.8 172.5L97.3 171.6L98.4 170.0L99.0 168.3L99.0 160.5L98.1 154.1L98.0 151.9L97.7 150.6L94.8 145.5L92.6 141.7L91.9 141.1L91.1 140.3L90.8 138.4L90.6 135.2L90.1 130.8L86.3 117.7L85.5 116.4L83.6 114.5L83.1 112.2L79.4 89.7L78.2 85.9L76.3 82.7L74.0 80.2L71.1 78.5L65.6 77.5L64.4 76.9L63.3 75.8L61.6 74.9L59.8 74.2L58.3 74.0L56.0 75.1L55.1 75.3L51.1 69.9L49.5 64.0L46.5 58.9L45.3 56.2L43.5 56.2L40.7 57.5L38.9 56.9L36.8 53.6L35.5 52.9L33.8 49.5L28.1 47.1L20.9 46.1L17.6 46.3L15.3 46.9L13.6 46.7L12.2 45.3L11.2 44.8L9.9 43.5L8.6 42.7L6.3 42.3L0.6 39.6L0.0 0.0L480.0 0.0L480.0 336.0Z",
+  "lacs": "M329.0 293.8L327.8 291.1L329.0 287.3L328.8 284.5L330.8 284.2L336.6 286.5L347.1 294.2L352.0 296.3L356.5 297.2L361.0 301.4L368.2 308.2L372.8 312.6L375.3 316.4L376.7 319.9L376.9 322.5L376.4 324.5L373.2 326.7L368.6 328.3L364.2 328.2L357.6 328.7L352.1 328.9L349.5 327.5L347.6 324.2L345.4 314.8L342.9 306.2L340.7 304.5L338.7 302.1L336.6 298.9L332.6 296.1L329.0 293.8L329.0 293.8Z",
+  "fleuves": "",
+  "points": [
+   { "x": 316.7, "y": 181.9, "vx": 314.8, "vy": 178.1, "nom": [ 12, 4, "start" ] },
+   { "x": 165.3, "y": 125.3, "nom": [ 12, 4, "start" ] },
+   { "x": 293, "y": 174.4, "nom": [ -12, 4, "end" ] },
+   { "x": 309.6, "y": 161.6, "vx": 309.7, "vy": 166.6, "nom": [ 12, 4, "start" ] },
+   { "x": 206.8, "y": 210.7, "nom": [ 12, 4, "start" ] }
+  ]
+ }
+}
