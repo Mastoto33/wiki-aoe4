@@ -8,6 +8,20 @@ Cette variante de la civilisation française, disponible avec l'extension Knight
 L'Ordre du Temple ne dispose d'aucune unité à poudre : fidèle à son serment de vie d'épée et d'acier, il compense par des technologies de mêlée avancées et des trébuchets déployés depuis ses forteresses.
 :::
 
+## Deux siècles entre l'Orient et l'Occident
+
+### Les moines-soldats au combat
+
+Reconnus par l'Église en 1129, les Templiers deviennent l'armée permanente des États croisés, avec leurs rivaux Hospitaliers. Les croisés d'Europe viennent puis repartent ; eux restent. Leur discipline impressionne : interdiction de charger sans ordre, de fuir tant que la bannière noire et blanche est debout, de payer une rançon importante pour un frère capturé. En **1187**, à **Hattin**, Saladin fait exécuter ceux qu'il capture, car il les considère comme trop dangereux pour être échangés.
+
+### La machine qui paie la guerre
+
+Une forteresse en Orient avale des fortunes. Pour les financer, l'ordre possède des centaines de **commanderies** en Europe : des fermes, des moulins, des vignes, des maisons en ville, dont une partie des revenus part chaque année en Terre sainte. À force de transporter et de garder de l'argent, il devient le coffre-fort de nobles et de rois.
+
+### 1291 : une armée sans guerre
+
+Quand les Mamelouks prennent **Acre** en 1291, l'ordre se replie à Chypre. Il est toujours riche, toujours armé, mais il a perdu sa raison d'être. On parle de le fusionner avec les Hospitaliers, Jacques de Molay refuse. Les Hospitaliers se trouvent une nouvelle mission en conquérant Rhodes. Les Templiers, non : ils sont vulnérables quand Philippe le Bel attaque.
+
 ## Le mythe templier
 
 ### Des rites d'initiation entourés de secret

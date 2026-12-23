@@ -130,7 +130,7 @@ async function viewCiv(slug, tab = 'apercu') {
 
   const tabsHtml = `<nav class="tabs">${tabs.map(([k, l]) => `<a href="#/civ/${slug}${k === 'apercu' ? '' : '/' + k}" class="${tab === k || (k === 'unites' && isDb) ? 'on' : ''}">${l}</a>`).join('')}</nav>`;
   if (isDb) return head + tabsHtml + dbBlock(slug, tab, '#/civ/' + slug).replace('<nav class="tabs" style="margin-top:8px">', '<nav class="tabs sub">');
-  if (tab === 'histoire' && hist) return head + tabsHtml + mdHist(hist, c);
+  if (tab === 'histoire' && hist) return head + tabsHtml + pageHistoire(hist, c, await guideHist(slug));
   if (!f) return head + tabsHtml + viewCivLight(c, db);
 
   const aside = `<aside class="aside">

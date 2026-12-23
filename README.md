@@ -4,7 +4,8 @@ Le compagnon de partie tiré du **Wiki AoE4** : une web app installable pour avo
 
 ## Ce que fait l'app
 
-- **Civilisations** : les 25 civs (14 principales, 11 variantes), filtrables par origine, difficulté officielle et extension. Chaque civ a une fiche complète : forces et faiblesses, unités clés, mécaniques uniques, landmarks, stratégie par âge, matchups, pro tips, histoire avec frise des âges.
+- **Civilisations** : les 25 civs (14 principales, 11 variantes), filtrables par origine, difficulté officielle et extension. Chaque civ a une fiche complète : forces et faiblesses, unités clés, mécaniques uniques, landmarks, stratégie par âge, matchups, pro tips, histoire.
+- **Histoire** (un onglet par civ) : l'essentiel en une minute, carte des lieux, dates clés avec leurs conséquences, événements au même moment chez les autres civs, clés de compréhension, personnages, récit et landmarks, traces actuelles.
 - **Build orders** : 3 ou 4 builds *pas à pas* par civ (étapes, population, villageois par ressource, icônes des unités), filtrables par objectif. Chaque build possède une adresse partageable (`#/bo/<civ>/build/<id>`) et un mode entraînement avec une étape à la fois, le chronomètre indépendant et les raccourcis clavier ←/→. Une partie est recalée sur les builds les mieux notés d'aoe4guides, source affichée.
 - **Préparer un matchup** (3 onglets) : plan de jeu « je joue X contre Y » (verdict, plan adverse, menace, quoi jouer, build conseillé) ; contres d'unités, qui bat qui à un âge donné, calculé depuis les stats officielles (modèle simplifié : sans forge, technos ni micro) ; les deux civs côte à côte.
 - **Comparateur d'unités** : deux unités côte à côte, duel à ressources égales.
@@ -27,12 +28,13 @@ Vue PC : barre latérale groupée par pilier, fiche + colonne « en bref » à d
 index.html            squelette (barre latérale, barre d'onglets mobile, icônes SVG)
 styles.css            styles, thème clair et sombre
 js/*.js               scripts sans dépendance, chargés dans l'ordre par index.html :
-                      core (utilitaires, données) · contenu (Markdown, mécaniques) · db · icones
+                      core (utilitaires, données) · contenu (Markdown, mécaniques) · histoire (onglet Histoire) · db · icones
                       nav (menu, recherche) · vues · profil · combat · meta · savoir · piliers · encyclo · entrainement · app (routeur)
 data/civs.json        liste des civs (métadonnées, période, difficulté, extension, identifiant AoE4 World a4w)
 data/quiz.json        quiz « quelle civ pour toi » : questions, traits, profil de chaque civ
 data/fiches/*.json    fiches complètes (une par civ)
 data/histoire/*.md    histoire et focus historiques (Markdown simple, blocs :::frise et :::info)
+data/histoire/cles/   guide de lecture de chaque page Histoire (essentiel, dates, clés, personnages, lieux) ; champ « carte » dessiné par tools/build_cartes.mjs
 data/savoir/          glossaire, focus mécaniques (focus.json + *.md), repères de la chronologie
 data/index.json       index de la recherche, généré par tools/build_index.mjs
 data/db/*.json        base de données du jeu, générée par tools/build_db.py depuis aoe4world/data
@@ -41,6 +43,7 @@ data/matchups.json    fiche « Quoi jouer contre qui ? »
 data/guides.json      section « Bien jouer »
 data/meta.json        patch en cours, notes et stratégies du moment
 tools/build_index.mjs régénère data/index.json
+tools/build_cartes.mjs redessine les cartes de l'onglet Histoire après un changement de lieu
 tools/check.mjs       vérifie les données (node tools/check.mjs)
 tools/smoke.mjs       tests de fumée : ouvre toutes les pages, PC et mobile (voir plus bas)
 sw.js                 hors ligne
