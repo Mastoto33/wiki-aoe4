@@ -1,0 +1,161 @@
+{
+ "patch": {
+  "nom": "19.18883",
+  "date": "2026-12-02",
+  "url": "https://www.ageofempires.com/news/age-of-mythology-retold-update-19-18883/",
+  "general": [
+   "Murs et Tours de guet encaissent mieux le tranchant : 50 → 55 % d'armure. Les murs voient un peu plus loin.",
+   "Archère amazone (Déméter) revue : plus lente, un peu moins de portée, dégâts mieux répartis et bonus contre les bâtiments.",
+   "Le bétail voit plus loin (3 → 5), et la Guilde économique atlante sert enfin de dépôt.",
+   "La forme villageoise du Lycaon coûte 2 de population."
+  ]
+ },
+ "source": {
+  "nom": "aomstats.io",
+  "url": "https://aomstats.io/"
+ },
+ "maj": "2026-12-23",
+ "du": "2026-10-22",
+ "au": "2026-12-23",
+ "parties": 112056,
+ "stats": [
+  {
+   "d": "huitzilopochtli",
+   "wr": 52.9,
+   "pr": 3.0,
+   "n": 6348
+  },
+  {
+   "d": "amaterasu",
+   "wr": 52.7,
+   "pr": 4.5,
+   "n": 9542
+  },
+  {
+   "d": "shennong",
+   "wr": 52.3,
+   "pr": 2.5,
+   "n": 5343
+  },
+  {
+   "d": "poseidon",
+   "wr": 52.2,
+   "pr": 7.8,
+   "n": 16516
+  },
+  {
+   "d": "gaia",
+   "wr": 51.9,
+   "pr": 6.7,
+   "n": 14110
+  },
+  {
+   "d": "tsukuyomi",
+   "wr": 51.9,
+   "pr": 3.8,
+   "n": 7953
+  },
+  {
+   "d": "loki",
+   "wr": 51.3,
+   "pr": 6.3,
+   "n": 13391
+  },
+  {
+   "d": "fuxi",
+   "wr": 51.2,
+   "pr": 1.6,
+   "n": 3439
+  },
+  {
+   "d": "odin",
+   "wr": 51.1,
+   "pr": 5.2,
+   "n": 11062
+  },
+  {
+   "d": "thor",
+   "wr": 50.9,
+   "pr": 6.1,
+   "n": 12857
+  },
+  {
+   "d": "kronos",
+   "wr": 50.7,
+   "pr": 3.9,
+   "n": 8291
+  },
+  {
+   "d": "freyr",
+   "wr": 50.3,
+   "pr": 4.3,
+   "n": 8979
+  },
+  {
+   "d": "oranos",
+   "wr": 50.3,
+   "pr": 2.9,
+   "n": 6173
+  },
+  {
+   "d": "demeter",
+   "wr": 49.8,
+   "pr": 2.3,
+   "n": 4949
+  },
+  {
+   "d": "tezcatlipoca",
+   "wr": 49.5,
+   "pr": 2.3,
+   "n": 4950
+  },
+  {
+   "d": "susanoo",
+   "wr": 49.1,
+   "pr": 2.1,
+   "n": 4458
+  },
+  {
+   "d": "nuwa",
+   "wr": 48.3,
+   "pr": 1.8,
+   "n": 3706
+  },
+  {
+   "d": "hades",
+   "wr": 48.2,
+   "pr": 10.2,
+   "n": 21494
+  },
+  {
+   "d": "isis",
+   "wr": 47.9,
+   "pr": 4.2,
+   "n": 8807
+  },
+  {
+   "d": "quetzalcoatl",
+   "wr": 47.9,
+   "pr": 2.3,
+   "n": 4758
+  },
+  {
+   "d": "zeus",
+   "wr": 47.3,
+   "pr": 9.1,
+   "n": 19165
+  },
+  {
+   "d": "set",
+   "wr": 46.8,
+   "pr": 3.2,
+   "n": 6848
+  },
+  {
+   "d": "ra",
+   "wr": 45.5,
+   "pr": 3.8,
+   "n": 8025
+  }
+ ]
+}

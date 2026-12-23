@@ -3,19 +3,20 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Codex AoE IV</title>
-<meta name="claude:search" content="Compagnon de partie pour Age of Empires IV : fiches des civilisations, build orders pas à pas, matchups, tableau des contres, base de données des unités et conseils pour progresser. Style sobre et clair façon wiki Notion, avec les drapeaux des civilisations. Équivalent d'un wiki ou d'un guide de stratégie AoE4.">
-<meta name="description" content="Compagnon Age of Empires IV : fiches des civilisations, build orders pas à pas, matchups et conseils.">
+<title>Hub Age of Empires</title>
+<meta name="claude:search" content="Hub de guides pour Age of Empires IV et Age of Mythology Retold. Pour AoE IV : fiches des civilisations, build orders pas à pas, matchups, tableau des contres, base de données des unités et conseils pour progresser. Style sobre et clair façon wiki Notion, avec les drapeaux des civilisations. Équivalent d'un wiki ou d'un guide de stratégie AoE4.">
+<meta name="description" content="Choisis ton jeu : Age of Empires IV ou Age of Mythology: Retold. Civilisations, dieux, build orders, encyclopédie et conseils.">
 <meta name="theme-color" content="#FFFFFF">
 <link rel="manifest" href="site.webmanifest">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="mobile-web-app-capable" content="yes">
-<meta name="apple-mobile-web-app-title" content="Codex AoE IV">
+<meta name="apple-mobile-web-app-title" content="Hub AoE">
 <meta name="apple-mobile-web-app-status-bar-style" content="default">
 <link rel="stylesheet" href="styles.css">
 <link rel="stylesheet" href="progression.css">
+<link rel="stylesheet" href="hub.css">
 </head>
 <body>
 <svg width="0" height="0" style="position:absolute" aria-hidden="true">
@@ -64,6 +65,7 @@
 <header class="topbar">
   <a class="brand" href="#/"><svg class="logo" viewBox="0 0 64 64" aria-hidden="true"><use href="#i-logo"/></svg><b>Codex</b></a>
   <div class="search" data-search><input type="search" placeholder="Rechercher…" aria-label="Rechercher une civ, une unité, un landmark, un build…" autocomplete="off"></div>
+  <a class="tbtheme tbjeu" href="#/jeux" aria-label="Changer de jeu" title="Changer de jeu"><svg aria-hidden="true"><use href="#i-more"/></svg></a>
   <a class="tbtheme tbme" href="#/profil" aria-label="Ma progression" title="Ma progression"><svg aria-hidden="true"><use href="#i-user"/></svg></a>
   <button class="tbtheme" data-theme-toggle aria-label="Changer de thème (clair ou sombre)"><svg aria-hidden="true"><use href="#i-theme"/></svg></button>
 </header>
@@ -84,6 +86,8 @@
 <script src="js/piliers.js"></script>
 <script src="js/encyclo.js"></script>
 <script src="js/entrainement.js"></script>
+<script src="js/aom.js"></script>
+<script src="js/jeux.js"></script>
 <script src="js/app.js"></script>
 </body>
 </html>

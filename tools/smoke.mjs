@@ -12,6 +12,7 @@ try { ({ chromium } = require('playwright')); } catch {
 
 const BASE = process.env.BASE || 'http://localhost:8000/';
 const civs = JSON.parse(fs.readFileSync(new URL('../data/civs.json', import.meta.url))).civs.map(c => c.slug);
+const AOM = JSON.parse(fs.readFileSync(new URL('../data/aom/base.json', import.meta.url)));
 const ROUTES = [
   '', 'civs', 'bo', 'bo/agressif', 'matchups', 'matchups/japonais/francais', 'matchups/_/sengoku',
   'contres', 'contres/francais/anglais/2', 'comparer', 'comparer/civs', 'db', 'guide',
@@ -22,6 +23,12 @@ const ROUTES = [
   'recherche', 'recherche/lancier', 'recherche/notre%20dame', 'recherche/zzzz', 'db/francais/unites/spearman',
   ...civs.flatMap(s => [`civ/${s}`, `bo/${s}`]),
   ...['bo', 'landmarks', 'matchups', 'unites', 'batiments', 'technos', 'histoire'].map(t => `civ/japonais/${t}`),
+  /* hub et Mythology */
+  'jeux', 'aom', 'aom/dieux', 'aom/dieux/grecs', 'aom/mineurs', 'aom/mineur/athena', 'aom/pouvoirs', 'aom/bo', 'aom/bo/poseidon', 'aom/db', 'aom/comparer', 'aom/comparer/hoplite/turma',
+  'aom/bases', 'aom/pantheons', 'aom/apprendre', 'aom/outils', 'aom/encyclopedie', 'aom/plus', 'aom/sources', 'aom/recherche/hoplite', 'aom/page-inconnue', 'aom/constructor',
+  'aom/e/hoplite', 'aom/e/temple-greek', 'aom/e/pickaxe', 'aom/e/bolt', 'aom/e/obsidian-mirror', 'aom/e/way-of-the-sun-bushido', 'aom/e/inconnu',
+  ...AOM.pantheons.flatMap(p => ['unites', 'batiments', 'technos'].map(t => `aom/db/${p.id}/${t}`)),
+  ...Object.keys(AOM.dieux).map(g => `aom/dieu/${g}`), ...['mineurs', 'unites', 'batiments', 'technos', 'bo'].map(t => `aom/dieu/zeus/${t}`),
 ];
 const VIEWPORTS = [['PC', { viewport: { width: 1440, height: 900 } }], ['mobile', { viewport: { width: 390, height: 844 }, isMobile: true, hasTouch: true }]];
 
@@ -48,7 +55,7 @@ for (const [name, opts] of VIEWPORTS) {
     if (wide) fails.push(`${name} #/${r} : débordement horizontal`);
   }
   /* bouton Retour sur une page ouverte directement (lien partagé, appli installée) */
-  for (const [from, to] of [['bo/japonais', '#/bo'], ['bo/japonais/eco', '#/bo/japonais'], ['civ/japonais/bo', '#/civs'], ['savoir/glossaire', '#/encyclopedie'], ['contres/francais/anglais/2', '#/outils'], ['db/francais', '#/db'], ['e/unites/spearman', '#/encyclopedie']]) {
+  for (const [from, to] of [['bo/japonais', '#/bo'], ['bo/japonais/eco', '#/bo/japonais'], ['civ/japonais/bo', '#/civs'], ['savoir/glossaire', '#/encyclopedie'], ['contres/francais/anglais/2', '#/outils'], ['db/francais', '#/db'], ['e/unites/spearman', '#/encyclopedie'], ['aom/dieu/zeus', '#/aom/dieux'], ['aom/bo/hades/hades-deux-forums', '#/aom/bo/hades'], ['aom/e/hoplite', '#/aom/encyclopedie']]) {
     errs = [];
     const p2 = await ctx.newPage();
     p2.on('pageerror', e => errs.push(e.message));
@@ -59,6 +66,27 @@ for (const [name, opts] of VIEWPORTS) {
     const h = new URL(p2.url()).hash;
     if (errs.length || h !== to) fails.push(`${name} Retour depuis #/${from} : arrivé sur ${h} (attendu ${to}) ${errs.join(' ; ')}`);
     await p2.close();
+  }
+  // Hub : l'adresse nue propose les jeux, chaque jeu a son menu, sa recherche et sa mémoire.
+  {
+    const p3 = await ctx.newPage(); errs = []; p3.on('pageerror', e => errs.push(e.message));
+    await p3.goto(BASE);
+    await p3.waitForSelector('[data-jeu-carte="iv"]');
+    if (await p3.locator('.side:visible,.tabbar:visible').count()) fails.push(name + ' hub : menu visible avant le choix du jeu');
+    await p3.locator('[data-jeu-carte="aom"]').click();
+    await p3.waitForSelector('#view h1:has-text("Codex Mythology")');
+    const s3 = p3.locator('[data-search] input:visible');
+    await s3.fill('minotor'); await p3.waitForSelector('.results .hit');
+    if (!(await p3.locator('.results .hit').first().innerText()).includes('Minotaure')) fails.push(name + ' Mythology : recherche avec faute');
+    await s3.press('Escape');
+    await p3.goto(BASE + '#/aom/dieu/zeus'); await p3.locator('[data-aom-pin="zeus"]').click();
+    await p3.goto(BASE + '#/aom'); await p3.waitForSelector('.mchead[href="#/aom/dieu/zeus"]');
+    if (await p3.evaluate(() => localStorage.getItem('codex.maCiv'))) fails.push(name + ' Mythology touche au profil AoE IV');
+    await p3.goto(BASE + '#/jeux'); await p3.locator('[data-jeu-carte="iv"]').click();
+    await p3.waitForSelector('#view h1:has-text("Codex AoE IV")');
+    if (await p3.locator('.tabbar a[href^="#/aom"],.side a[href^="#/aom"]').count()) fails.push(name + ' menu AoE IV mélangé avec Mythology');
+    if (errs.length) fails.push(name + ' hub : ' + errs.join(' ; '));
+    await p3.close();
   }
   // Le lien du build exact survit au rechargement ; le mode entraînement conserve les données.
   await page.goto(BASE + '#/bo/francais/build/deux-forums');
@@ -135,5 +163,5 @@ for (const [name, opts] of VIEWPORTS) {
 }
 await browser.close();
 const n = ROUTES.length * VIEWPORTS.length;
-console.log(fails.length ? `ÉCHEC (${fails.length}) :\n` + fails.join('\n') : `OK : ${n} pages et 14 retours testés, aucune erreur`);
+console.log(fails.length ? `ÉCHEC (${fails.length}) :\n` + fails.join('\n') : `OK : ${n} pages et 20 retours testés, aucune erreur`);
 process.exit(fails.length ? 1 : 0);

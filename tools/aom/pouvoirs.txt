@@ -1,0 +1,98 @@
+1948|Déconstruction|Démonte un bâtiment ennemi. L'adversaire récupère ses ressources mais perd le bâtiment.
+1949|Onde de choc|Projette les ennemis dans les airs et les étourdit quelques secondes.
+1950|Forêt de Gaïa|Fait pousser une forêt dont le bois se récolte plus vite.
+1951|Carnivora|Fait surgir une plante géante qui attrape et dévore humains et navires.
+1952|Bravoure|Transforme une de tes unités humaines en héros et la soigne entièrement.
+1953|Repaire d'araignées|Pose des œufs d'araignées. Une fois écloses et enterrées, elles dévorent les soldats ennemis qui passent. Les œufs peuvent être détruits avant.
+1954|Traître|Convertit une unité ennemie.
+1955|Chaos|Rend un groupe d'ennemis hostile à tout le monde pendant un temps.
+1956|Arbre des Hespérides|Crée un arbre qui donne des Dryades et peut en former d'autres.
+1957|Vortex|Téléporte toutes tes unités militaires à l'endroit visé.
+1958|Porte du Tartare|Ouvre une porte vers les Enfers : ses créatures attaquent tout le monde. Détruit les bâtiments alentour à sa pose.
+1959|Implosion|Dégâts énormes aux unités et bâtiments proches, plus forts s'il y a beaucoup d'ennemis.
+1960|Pacte de sang|Donne une puissance immense à une unité pendant un court moment. À la fin, elle meurt et te rapporte de la faveur.
+1961|Vent arrière|Accélère un groupe d'unités alliées pendant un court moment.
+1962|Miroir d'obsidienne|Copie en secret le pouvoir de l'Âge archaïque d'un autre joueur.
+1963|Berceuse|Endort un groupe d'ennemis. Le moindre dégât les réveille.
+1964|Infestation|Crée un nid qui produit régulièrement des Scorpions à tes ordres.
+1965|Floraison d'agave|Fait pousser un agave sacré : récolte-le pour la nourriture, ou laisse-le soigner tes unités.
+1966|Monstre de la terre|Invoque Tlaltecuhtli, qui jaillit du sol pour avaler des groupes d'unités, puis recrache les survivants.
+1967|Pluie d'étoiles|Bombarde la zone d'étoiles filantes. Des Tzitzimitl sortent parfois des cratères pour toi.
+1968|Purge|Marque une unité militaire ennemie : après un délai, tous les ennemis proches du même type sont détruits, jusqu'à 1 400 ressources de valeur.
+1969|Terre corrompue|Corrompt une zone : les ennemis qui y tombent renaissent en abominations à ton service.
+1970|Volcan|Fait surgir un volcan qui rase les bâtiments, puis bombarde les alentours de roche en fusion.
+1973|Source des pêchers en fleurs|Crée une source dont les ressources grossissent avec le temps. Récolte très rapide, mais le stock cesse de grossir dès le premier coup de pioche.
+1974|Création|Crée des Paysans d'argile qui durent environ deux minutes. Plus nombreux aux âges suivants.
+1975|Graines prospères|Sur 2 fermes : récolte plus rapide, villageois soignés, unités alliées invisibles dessus.
+1976|Armes de foudre|Tes soldats, héros et navires ont une chance d'étourdir à chaque attaque.
+1977|Mur de terre|Dresse des murs de terre autour de la zone.
+1978|Disparition|Rend un groupe d'alliés invisible un court moment. Attaquer les révèle.
+1979|Protection de la forêt|Protège les alentours d'un bâtiment allié : ennemis immobilisés, alliés soignés.
+1980|Sécheresse|Fragilise bâtiments et unités ennemis de la zone et y bloque constructions et réparations.
+1981|Bêtes Fei|Invoque des bêtes venimeuses qui propagent une infection.
+1982|Grand déluge|Trace un couloir de crue qui emporte les unités et anéantit les bâtiments.
+1983|Prairie ardente|Met le feu à tout ce qui se trouve dans la zone.
+1984|Courroux de Yinglong|Invoque Yinglong, le dragon chinois de la pluie et de la foudre.
+1995|Pluie|Tes villageois récoltent plus vite aux fermes, et tes bateaux de pêche pêchent plus vite.
+1996|Prospérité|Tes villageois et caravanes rapportent plus vite de l'or.
+1997|Vision|Révèle une région de la carte pendant un temps.
+1998|Éclipse|La nuit tombe : tes unités mythiques sont renforcées et tes monuments donnent plus vite de la faveur.
+1999|Sables mouvants|Téléporte tes unités ou celles d'un allié vers un autre endroit.
+2000|Fléau des serpents|Des serpents surgissent du sol ou de la mer et protègent la zone.
+2001|Nuée de sauterelles|Trace un couloir de sauterelles qui attaque unités et bâtiments et dévore fermes, bétail et baies.
+2002|Ancêtres|Réveille des soldats ou des navires ancestraux pour un court combat.
+2003|Citadelle|Transforme un Forum en Citadelle défensive, qui forme et recherche plus vite.
+2004|Fils d'Osiris|Transforme ton Pharaon en demi-dieu qui lance des éclairs et dynamise bien plus fort.
+2005|Météore|Bombarde la zone de rochers en feu. Fort contre les bâtiments, moyen contre les unités.
+2006|Tornade|Cyclone qui aspire bâtiments et unités. Reste loin de sa trajectoire.
+2007|Éclair|Foudroie une unité militaire, n'importe laquelle.
+2008|Sentinelle|Entoure un Forum, un Centre de village ou une Forteresse de gardiens de pierre.
+2009|Leurre|Une pierre qui attire les animaux et fait apparaître des poulets. Plus de nourriture aux âges suivants, et elle sert de dépôt.
+2010|Restauration|Soigne les unités et répare bâtiments, siège et navires, à toi ou à tes alliés.
+2011|Cessez-le-feu|Plus personne ne peut se battre pendant un court moment, et les fortifications se construisent plus lentement.
+2012|Peste|Les bâtiments ennemis de la zone ne tirent plus et produisent plus lentement.
+2013|Invasion des Enfers|Sacrifie tous tes Forums et Centres de village pour ressusciter tes unités militaires et mythiques tombées. Les colonies restent inutilisables un moment.
+2014|Bronze|Couvre de bronze soldats, unités mythiques et navires : ils encaissent bien mieux.
+2015|Malédiction|Change plusieurs soldats ennemis en cochons.
+2016|Passage souterrain|Crée deux entrées reliées entre elles, par lesquelles les unités circulent.
+2017|Orage|Tempête de foudre dont la puissance augmente avec le temps. Forte contre les groupes.
+2018|Tremblement de terre|Détruit les bâtiments ennemis, surtout à l'épicentre.
+2019|Flétrissure|Fait dépérir baies, fermes et arbres et rend le terrain stérile un court moment.
+2020|Prairie d'Arcadie|Unités et bâtiments présents dans la zone ne peuvent plus attaquer.
+2021|Foyer commun|Un foyer qui accélère la récolte des villageois et convertit des unités ennemies.
+2022|Bouclier solaire|Rend une unité presque invulnérable pendant un temps.
+2023|Kusanagi|L'épée de Susanoo tombe du ciel, blesse les ennemis proches et les projette dans les airs.
+2024|Nouvelle lune|Donne gratuitement toutes les technologies disponibles dans un bâtiment, et accélère un moment la formation des unités militaires.
+2025|Sanctuaire de la chasse|Transforme un Sanctuaire : il fait apparaître des cerfs à chasser et des loups alliés.
+2026|Goshinboku|Un arbre sacré qui ressuscite tes unités mythiques tombées au combat.
+2027|Marécage|Crée un marais où des Kappas noient les soldats ennemis.
+2028|Shogun|Transforme un Daimyo en Shogun surpuissant, qui invoque des Samouraïs en combattant.
+2029|Rafale punitive|Un vent immense projette les unités militaires à l'autre bout de la carte.
+2030|Salve de tonnerre|Des anneaux de foudre en expansion blessent et étourdissent les ennemis.
+2031|Porte sacrée|Un grand torii qui réduit le coût de tes pouvoirs et permet de les relancer une fois gratuitement.
+2032|Typhon du dragon|Watatsumi traverse la zone en dragon puis éclate en typhon.
+2033|Taillade divine|Un coup de katana géant fend la terre : dégâts massifs, survivants étourdis.
+2042|Mine naine|Crée une mine d'or, plus riche et plus rapide à exploiter aux âges suivants.
+2043|Espion|Tu vois en secret tout ce que voit une unité ennemie.
+2044|Grande chasse|Multiplie un groupe d'animaux sauvages. S'il n'y en a pas, en fait apparaître quelques-uns. Plus fort à chaque âge.
+2045|Gullinbursti|Le sanglier d'or de Freyr défend la zone d'un Forum. Plus fort à chaque âge.
+2046|Feu de forêt|Embrase une forêt et blesse unités et bâtiments proches.
+2047|Source de guérison|Une source indestructible qui soigne les unités proches, mais que l'ennemi peut capturer.
+2048|Sape|Trace un couloir où murs et tours s'effondrent, et où les autres bâtiments souffrent beaucoup.
+2049|Bastion d'Asgard|Pose les fondations d'un Fort de colline spectral. Construction plus rapide aux âges suivants.
+2050|Givre|Gèle les ennemis sur place : ils ne bougent plus, mais sont très durs à tuer.
+2051|Armes enflammées|Les armes de tes soldats et navires s'enflamment : attaque augmentée un court moment.
+2052|Bois mouvants|Les arbres s'animent et attaquent. Forts contre les bâtiments, corrects contre les unités.
+2053|Tempête|Une grêle violente qui blesse et ralentit fortement attaques et déplacements.
+2054|Ragnarök|Transforme pour toujours tous tes Récolteurs et Nains en Héros du Ragnarök.
+2055|Fimbulvetr|Des meutes de loups attaquent les Forums ennemis.
+2056|Nidhogg|Invoque le grand dragon nordique.
+2057|Brasier|Fenrir charge en enflammant tout sur son passage, puis explose dans un brasier.
+2065|Pilier de Tlalocan|Un pilier tombe du ciel, écrase les fortifications, puis reste défendre la zone jusqu'à sa destruction.
+2066|Abondance|Un coffre qui te verse des ressources en continu tant que tu le contrôles.
+2067|Voie du Soleil (Bushido)|À chaque palier de Bushido : +1 or par seconde en continu, et les améliorations du Corps de garde, du Dojo et de l'Écurie gratuites.
+2068|Voie de la Lune (Bushido)|À chaque palier de Bushido : +4 % d'attaque pour la cavalerie et les Shinobis, et les améliorations du Corps de garde, du Dojo et de l'Écurie gratuites.
+2069|Voie de la Tempête (Bushido)|À chaque palier de Bushido : une récompense immédiate en faveur (15, 60, 75, 100, 150 puis 250), et les améliorations du Corps de garde, du Dojo et de l'Écurie gratuites.
+2070|Yin et Yang (bénédiction)|Deux bonus qui alternent toutes les 4 minutes. Yin : Paysans et Kuafus récoltent 10 % plus vite. Yang : soldats humains et siège +10 % de dégâts.
+2071|Auspice de la Créatrice (bénédiction)|Plus tu gagnes de faveur, moins les Paysans coûtent cher et plus les bâtiments ont de PV.
+2072|Don des bêtes (bénédiction)|En gagnant de la faveur, tu reçois gratuitement au Temple des unités mythiques de l'âge suivant.
