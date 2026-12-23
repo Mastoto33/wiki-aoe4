@@ -31,6 +31,16 @@ for (const c of civs) {
   if (!fs.existsSync(new URL(`../data/db/${c.slug}.json`, import.meta.url))) errs.push(`${c.slug} : base de données absente (python3 tools/build_db.py)`);
   if (!fs.existsSync(new URL(`../img/db/${c.slug}.webp`, import.meta.url))) errs.push(`${c.slug} : sprite absent`);
   if (c.histoire && !fs.existsSync(new URL(`../data/histoire/${c.slug}.md`, import.meta.url))) errs.push(`${c.slug} : histoire absente`);
+  const cles = `data/histoire/cles/${c.slug}.json`;
+  if (c.histoire && !fs.existsSync(new URL('../' + cles, import.meta.url))) errs.push(`${cles} absent`);
+  else if (c.histoire) {
+    const g = read(cles);
+    if (!sw.includes(cles)) errs.push(`${cles} absent de sw.js`);
+    for (const k of ['essentiel', 'avant', 'pendant', 'apres', 'reste']) if (!g[k]) errs.push(`${cles} : champ ${k} vide`);
+    for (const [k, min] of [['dates', 6], ['cles', 3], ['personnages', 4], ['lieux', 4], ['ailleurs', 2]]) if (!(g[k]?.length >= min)) errs.push(`${cles} : ${k}, au moins ${min} attendus`);
+    for (const a of g.ailleurs) if (!slugs.has(a.civ) || a.civ === c.slug) errs.push(`${cles} : lien « ailleurs » invalide (${a.civ})`);
+    if (g.carte?.points.length !== g.lieux.length) errs.push(`${cles} : carte à redessiner (node tools/build_cartes.mjs)`);
+  }
   const per = /^(\d{3,4})-(\d{3,4})$/.exec(c.periode || '');
   if (!per || +per[1] >= +per[2]) errs.push(`${c.slug} : période invalide « ${c.periode} » (attendu AAAA-AAAA)`);
   if (c.base && byslug[c.base] && byslug[c.base].periode === c.periode) errs.push(`${c.slug} : même période que ${c.base}, à vérifier (une variante couvre en général un épisode plus court)`);

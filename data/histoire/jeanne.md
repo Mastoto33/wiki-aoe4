@@ -16,10 +16,10 @@ Vingt-cinq ans après son exécution, la famille de Jeanne obtient du pape Calix
 
 ### De l'Histoire au culte national : le chemin vers la sainteté
 
-Il faudra attendre le XIXe siècle pour que le culte de Jeanne d'Arc prenne une ampleur nationale, porté notamment par des auteurs anglais qui, ironiquement, contribuent à relancer l'intérêt pour sa figure. Après la séparation de l'Église et de l'État en 1905, la Troisième République se montre favorable à la demande de canonisation portée par l'épiscopat français. Jeanne est **béatifiée en 1909** par le pape Pie X, puis **canonisée le 16 mai 1920** par le pape Benoît XV, devenant cinq siècles après sa mort une sainte de l'Église catholique et, deux ans plus tard, l'une des saintes patronnes de la France.
+Il faudra attendre le XIXe siècle pour que le culte de Jeanne d'Arc prenne une ampleur nationale, porté par les historiens autant que par l'Église. En 1869, l'évêque d'Orléans, Félix Dupanloup, demande sa canonisation au pape. La Troisième République, qui voit en elle une héroïne du peuple, regarde la démarche avec bienveillance. Jeanne est **béatifiée en 1909** par le pape Pie X, puis **canonisée le 16 mai 1920** par le pape Benoît XV, devenant cinq siècles après sa mort une sainte de l'Église catholique et, deux ans plus tard, l'une des saintes patronnes de la France.
 
 :::info Le saviez-vous ?
-Jeanne d'Arc est l'une des figures historiques les plus représentées artistiquement, juste derrière Jésus-Christ selon certains historiens de l'art : un témoignage de la place qu'elle occupe dans l'imaginaire collectif occidental, bien au-delà de la France.
+Personne ne sait à quoi elle ressemblait. Le seul dessin fait de son vivant est un croquis en marge d'un registre du parlement de Paris, en mai 1429, par un greffier qui ne l'avait jamais vue.
 :::
 
 ## Focus historique approfondi

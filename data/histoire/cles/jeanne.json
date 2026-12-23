@@ -1,0 +1,198 @@
+{
+ "essentiel": "En 1429, la France est coupée en trois : les Anglais à Paris et en Normandie, leurs alliés bourguignons à l’est, et un dauphin sans sacre au sud de la Loire. Une paysanne de 17 ans arrive en disant que Dieu l’envoie. En **quatre mois**, Orléans est sauvée et le roi couronné. Elle est prise un an plus tard et brûlée à 19 ans. Elle n’a pas gagné la guerre, mais elle a changé qui y croyait.",
+ "avant": "Le roi Charles VI est fou, les princes s’entretuent, et Azincourt (1415) a ouvert la porte aux Anglais. En 1420, le traité de Troyes déshérite le dauphin.",
+ "pendant": "Deux ans d’action publique, de Vaucouleurs à Rouen.",
+ "apres": "Charles VII fait la paix avec la Bourgogne en 1435, reprend Paris en 1436 et gagne la guerre en 1453.",
+ "dates": [
+  {
+   "d": "Vers 1412",
+   "t": "Naissance à Domrémy",
+   "x": "Un village fidèle au dauphin, à la limite des terres bourguignonnes.",
+   "suite": "Elle grandit avec la guerre à sa porte."
+  },
+  {
+   "d": "1420",
+   "t": "Traité de Troyes",
+   "x": "Henri V d’Angleterre devient héritier de France.",
+   "suite": "Le dauphin Charles est officiellement hors-jeu."
+  },
+  {
+   "d": "Février-mars 1429",
+   "t": "De Vaucouleurs à Chinon",
+   "x": "Elle convainc un capitaine, puis le dauphin.",
+   "suite": "Des théologiens l’examinent à Poitiers avant qu’on lui confie quoi que ce soit."
+  },
+  {
+   "d": "8 mai 1429",
+   "t": "Orléans délivrée",
+   "x": "Les Anglais lèvent le siège, neuf jours après son arrivée.",
+   "suite": "Un signe de Dieu, pour les deux camps."
+  },
+  {
+   "d": "17 juillet 1429",
+   "t": "Sacre à Reims",
+   "x": "Charles VII est couronné en terrain ennemi.",
+   "suite": "Le traité de Troyes ne vaut plus grand-chose."
+  },
+  {
+   "d": "23 mai 1430",
+   "t": "Prise à Compiègne",
+   "x": "Les Bourguignons la capturent, puis la vendent aux Anglais.",
+   "suite": "Charles VII ne fait pas grand-chose pour la récupérer."
+  },
+  {
+   "d": "30 mai 1431",
+   "t": "Bûcher de Rouen",
+   "x": "Condamnée comme hérétique et relapse.",
+   "suite": "Le but est de salir le sacre : un roi fait par une sorcière."
+  },
+  {
+   "d": "1456",
+   "t": "Procès annulé",
+   "x": "Le premier jugement est déclaré nul.",
+   "suite": "Elle est lavée, et le roi avec elle."
+  }
+ ],
+ "cles": [
+  {
+   "q": "Armagnacs, Bourguignons, c’est quoi cette histoire ?",
+   "r": "Une guerre civile entre Français. Deux clans de princes se disputent le pouvoir autour d’un roi malade. Après l’assassinat du duc de Bourgogne en 1419, son fils s’allie aux Anglais. Jeanne combat donc aussi des Français."
+  },
+  {
+   "q": "Commandait-elle vraiment l’armée ?",
+   "r": "Pas au sens strict. Des capitaines comme Dunois et La Hire dirigent. Elle porte sa bannière, pousse à attaquer, remonte le moral et impose sa présence aux conseils. Elle disait préférer sa bannière à son épée."
+  },
+  {
+   "q": "Pourquoi l’a-t-on crue ?",
+   "r": "L’époque prend les prophètes au sérieux, et une prophétie annonçait qu’une vierge sauverait le royaume. Le dauphin, lui, n’a plus grand-chose à perdre. Et elle arrive avec un objectif simple : Orléans, puis Reims."
+  },
+  {
+   "q": "De quoi l’accuse-t-on ?",
+   "r": "D’obéir à ses voix plutôt qu’à l’Église, et de porter l’habit d’homme. Le tribunal, présidé par l’évêque Pierre Cauchon, est favorable aux Anglais. Ses réponses, notées au procès, montrent une fille de 19 ans qui tient tête à des dizaines de clercs."
+  }
+ ],
+ "personnages": [
+  {
+   "n": "Jeanne d’Arc",
+   "d": "vers 1412-1431",
+   "r": "« Jeanne la Pucelle », comme elle s’appelait elle-même."
+  },
+  {
+   "n": "Charles VII",
+   "d": "1403-1461",
+   "r": "Le dauphin hésitant, puis « le Victorieux »."
+  },
+  {
+   "n": "Dunois",
+   "d": "1402-1468",
+   "r": "Le « Bâtard d’Orléans », défenseur de la ville."
+  },
+  {
+   "n": "La Hire",
+   "d": "vers 1390-1443",
+   "r": "Capitaine gascon au langage fleuri. On donne son nom au valet de cœur."
+  },
+  {
+   "n": "Jean de Bedford",
+   "d": "1389-1435",
+   "r": "Régent anglais en France, son grand adversaire."
+  },
+  {
+   "n": "Pierre Cauchon",
+   "d": "1371-1442",
+   "r": "L’évêque qui la juge."
+  }
+ ],
+ "lieux": [
+  {
+   "n": "Domrémy",
+   "lon": 5.67,
+   "lat": 48.44,
+   "r": "Naissance"
+  },
+  {
+   "n": "Vaucouleurs",
+   "lon": 5.67,
+   "lat": 48.6,
+   "r": "Départ"
+  },
+  {
+   "n": "Chinon",
+   "lon": 0.24,
+   "lat": 47.17,
+   "r": "Rencontre du dauphin"
+  },
+  {
+   "n": "Orléans",
+   "lon": 1.91,
+   "lat": 47.9,
+   "r": "Siège levé"
+  },
+  {
+   "n": "Patay",
+   "lon": 1.7,
+   "lat": 48.05,
+   "r": "Victoire du 18 juin 1429"
+  },
+  {
+   "n": "Reims",
+   "lon": 4.03,
+   "lat": 49.25,
+   "r": "Sacre"
+  },
+  {
+   "n": "Compiègne",
+   "lon": 2.83,
+   "lat": 49.42,
+   "r": "Capture"
+  },
+  {
+   "n": "Rouen",
+   "lon": 1.1,
+   "lat": 49.44,
+   "r": "Procès et bûcher"
+  },
+  {
+   "n": "Bourges",
+   "lon": 2.4,
+   "lat": 47.08,
+   "r": "Capitale du dauphin"
+  }
+ ],
+ "ailleurs": [
+  {
+   "d": "1415",
+   "x": "Azincourt, la catastrophe qui a tout déclenché.",
+   "civ": "lancastre"
+  },
+  {
+   "d": "1429",
+   "x": "Des archers et des hommes d’armes écossais combattent avec elle.",
+   "civ": "ecossais"
+  },
+  {
+   "d": "1453",
+   "x": "Vingt-deux ans après sa mort, la guerre se termine à Castillon.",
+   "civ": "francais"
+  }
+ ],
+ "reste": "La maison de Domrémy se visite, tout comme la tour de Rouen où on l’a menacée de torture. Orléans la fête chaque année au mois de mai. Canonisée en 1920, elle a été revendiquée par la gauche comme par la droite. Les minutes de ses procès font d’elle l’une des personnes ordinaires les mieux connues du Moyen Âge.",
+ "carte": {
+  "l": 480,
+  "h": 336,
+  "terre": "M480.0 0.0L480.0 336.0L0.0 336.0L0.0 62.2L9.5 62.8L12.3 63.6L13.9 63.8L16.2 62.5L17.7 62.9L20.5 64.1L24.9 64.1L26.0 64.5L27.9 65.8L31.1 66.5L37.1 70.1L38.7 68.6L49.0 66.2L51.1 65.2L52.0 64.8L53.7 63.3L55.2 62.9L57.3 60.1L61.5 57.1L69.5 55.3L77.4 53.6L80.4 52.1L81.6 51.0L82.7 49.6L78.1 52.4L72.8 53.1L67.6 52.4L63.0 50.9L61.7 50.9L60.6 50.8L59.1 50.3L57.8 49.6L57.3 48.6L56.2 47.5L56.0 45.6L59.5 39.0L62.1 30.6L63.0 29.5L66.2 26.9L67.6 26.3L75.9 22.6L76.6 21.7L84.6 17.0L86.8 16.3L89.3 14.7L94.3 12.9L99.8 13.0L126.1 4.7L127.6 3.5L129.2 3.0L131.7 0.2L132.0 0.0Z",
+  "lacs": "M468.1 336.0L472.2 334.2L476.6 336.0Z",
+  "fleuves": "M352.0 233.5L344.1 218.0L342.2 211.0L343.5 207.3L342.9 203.4L339.1 197.0L332.9 185.1L327.4 179.0L320.4 174.8L312.9 165.7L304.8 151.9L297.7 143.4L291.7 140.0L278.7 142.5L259.0 150.7L245.3 155.2L237.9 156.0L231.3 153.7L222.9 145.7L215.6 141.8L210.9 137.1L206.3 130.5L204.8 125.8L206.5 123.0L206.5 119.5L204.8 115.1L201.5 112.9L197.9 111.2L196.2 108.9L194.9 105.8L192.8 105.4L190.0 106.2L188.2 103.9L187.8 102.0L186.1 101.0L182.9 101.3L179.5 100.7L177.4 97.3L173.1 96.4L166.4 97.9L161.0 97.8L158.2 95.3L157.7 92.4L155.6 91.2L152.4 92.0L146.8 88.9L140.4 81.6L137.7 76.7L135.1 75.9L132.9 76.6L130.7 75.8L130.3 73.5L129.6 69.9L127.1 67.5L121.0 67.0L118.6 65.4L117.8 62.9L116.5 60.4L113.3 60.7L110.6 59.6L108.5 56.2L105.7 57.1L104.1 56.0L101.3 51.8L97.1 50.8L92.8 52.8L88.5 53.4L82.7 49.6L79.2 51.5M248.2 290.4L244.3 274.6L237.5 261.4L236.0 254.1L237.6 248.3L235.4 241.1L229.4 232.4L218.2 222.6L202.0 211.8L188.3 205.3L177.1 203.1L169.1 203.3L164.2 205.8L153.9 215.6L138.3 232.6L125.2 243.5L114.4 248.2L103.3 251.0L91.7 251.9L78.5 256.3L64.4 265.5L56.0 268.0L48.7 265.1L37.3 254.0L24.4 250.3L4.4 253.3M248.2 290.4L253.6 291.2L258.8 293.6L263.9 303.7L274.2 305.4L282.9 313.9L289.2 323.7L290.8 331.4",
+  "points": [
+   { "x": 413.5, "y": 153.5, "nom": [ 12, 4, "start" ] },
+   { "x": 413.5, "y": 132.5, "nom": [ -12, 4, "end" ] },
+   { "x": 66.5, "y": 272.7, "nom": [ 12, 4, "start" ] },
+   { "x": 173.7, "y": 203.1, "nom": [ 12, 4, "start" ] },
+   { "x": 159.4, "y": 187.7, "nom": [ -12, 4, "end" ] },
+   { "x": 308.8, "y": 73, "nom": [ 12, 4, "start" ] },
+   { "x": 232.1, "y": 56.7, "nom": [ 12, 4, "start" ] },
+   { "x": 121.5, "y": 54.8, "nom": [ 12, 4, "start" ] },
+   { "x": 204.6, "y": 281.3, "nom": [ 12, 4, "start" ] }
+  ]
+ }
+}

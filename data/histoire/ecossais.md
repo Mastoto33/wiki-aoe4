@@ -1,5 +1,12 @@
 ## Les Écossais : tenir le terrain, encaisser, et frapper depuis la forêt
 
+:::frise La frise des Âges : d'un royaume fragile à une couronne reconnue
+Âge I | Âge des Ténèbres | Du IXᵉ au XIᵉ siècle, Pictes, Scots, Bretons et Angles se fondent peu à peu dans un même royaume, Alba.
+Âge II | Âge Féodal | Aux XIIᵉ et XIIIᵉ siècles, David Iᵉʳ et ses successeurs fondent des bourgs et des abbayes et installent des nobles d'origine normande, dont les Bruce.
+Âge III | Âge des Châteaux | Les guerres d'indépendance, de 1296 à 1357 : Stirling, Falkirk, Bannockburn.
+Âge IV | Âge Impérial | Les Stuart, de 1371 à l'union des couronnes en 1603 : une cour de la Renaissance, des canons, et le désastre de Flodden.
+:::
+
 ### La naissance d'un royaume (IXᵉ-XIᵉ siècles)
 
 Le royaume d'Écosse médiéval émerge de la fusion de plusieurs peuples : les **Pictes** au nord et à l'est, les **Scots** gaéliques venus d'Irlande et installés dans l'ouest (Dalriada), les Bretons du Strathclyde et les Angles du sud-est. La tradition retient **Kenneth MacAlpin** (r. v. 843-858) comme l'unificateur des royaumes picte et scot, posant les bases du royaume d'Alba qui deviendra l'Écosse. Cette fusion explique la dualité Highlands/Lowlands qui structure toute la civilisation : des Hautes-Terres gaéliques, montagneuses et claniques, et des Basses-Terres plus proches de l'Angleterre.
@@ -37,7 +44,7 @@ Le schiltron vainqueur à Stirling s'est révélé catastrophique à **Falkirk (
 
 - **Homme d'armes primitif** : les hommes des clans, rustiques mais avancés pour leur époque.
 - **Ghillie** : à l'origine un serviteur qui assistait à la chasse et à la pêche, souvent guide forestier, d'où son rôle d'éclaireur.
-- **Piquier** : la pique (4 à 6 m) n'est pas la lance (1 à 3 m). Les schiltrons ont tant marqué l'armée anglaise qu'elle a développé l'arc long en réponse. À Bannockburn, Bruce les fait combattre genou à terre au premier rang, loin de l'image du film *Braveheart*.
+- **Piquier** : la pique (4 à 6 m) n'est pas la lance (1 à 3 m). Face aux schiltrons, les Anglais apprennent à faire tirer leurs archers avant de charger, comme à Falkirk. À Bannockburn, Bruce les fait combattre genou à terre au premier rang, loin de l'image du film *Braveheart*.
 - **Cateran** : pillards et voleurs de bétail des Highlands, bande armée au service d'un chef de clan.
 - **Archer des Highlands** : une tradition d'archerie en tirailleurs dispersés, adaptée au relief, plutôt qu'en lignes massées.
 - **Gallowglass** : soldats lourds à la hache ou à la claymore. Du gaélique *gallóglach*, « guerrier étranger » : ces mercenaires écossais ont servi les seigneurs irlandais du XIIIᵉ au XVIᵉ siècle contre l'avancée anglo-normande.
@@ -47,11 +54,11 @@ Le schiltron vainqueur à Stirling s'est révélé catastrophique à **Falkirk (
 
 ### Les landmarks et leur histoire
 
-- **Pierre du Destin (Âge II)** : bloc de grès qui, selon la légende, aurait servi d'oreiller à Jacob. Les rois d'Écosse s'y tenaient avant leur couronnement à Scone. Édouard Iᵉʳ la vole en **1296** pour Westminster ; des étudiants écossais la dérobent en 1950, et elle est prêtée au château d'Édimbourg depuis 1996, sous réserve de retour à Westminster pour chaque couronnement.
+- **Pierre du Destin (Âge II)** : bloc de grès qui, selon la légende, aurait servi d'oreiller à Jacob. Les rois d'Écosse s'y tenaient avant leur couronnement à Scone. Édouard Iᵉʳ la vole en **1296** pour Westminster ; des étudiants écossais la dérobent en 1950, elle revient officiellement en Écosse en 1996, au château d'Édimbourg, puis au musée de Perth depuis mars 2024. Elle retourne à Westminster pour chaque couronnement, comme en 2023.
 - **Abbaye d'Iona (Âge II)** : fondée par **saint Colomba** pour diffuser le christianisme chez les Celtes, détruite par les Vikings puis reconstruite, une résilience que traduit la mobilité de sa relique.
-- **Porte de Snowdoun (Âge III)** : ancien surnom du **château de Stirling**, centre du pouvoir de Robert Bruce, où il rassembla l'armée qui chassa les Anglais.
+- **Porte de Snowdoun (Âge III)** : ancien surnom du **château de Stirling**, verrou du passage entre Lowlands et Highlands. Les Anglais le tiennent en 1314, et c'est pour le secourir qu'Édouard II marche sur Bannockburn. Bruce fait ensuite détruire ses défenses pour qu'il ne serve plus à l'ennemi.
 - **Tour de Skye (Âge III)** : l'île de Skye, difficile d'accès aujourd'hui encore, faisait d'une simple tour une forteresse redoutable.
-- **Dhùn Èideann (Âge IV)** : nom gaélique d'Édimbourg et de son château quasi imprenable. Les canons « **Sept Sœurs** », coulés vers 1500 pour **Jacques IV**, ont défendu la Half Moon Battery pendant plus de deux siècles, avec une portée dominante sur la ville, d'où le bonus de portée.
+- **Dhùn Èideann (Âge IV)** : nom gaélique d'Édimbourg et de son château, perché sur un rocher volcanique, souvent assiégé et plusieurs fois pris. Les canons « **Sept Sœurs** », coulés vers 1500 pour **Jacques IV**, sont associés à la Half Moon Battery, construite après le siège de 1571-1573, qui domine la ville : d'où le bonus de portée.
 - **Belvédère des Trois Lochs (Âge IV)** : inspiré des hauteurs près des lochs où les clans se réunissaient pour mobiliser vite leurs troupes.
 
 ### Technologies spéciales
@@ -69,6 +76,6 @@ Le schiltron vainqueur à Stirling s'est révélé catastrophique à **Falkirk (
 
 ### Culture écossaise
 
-- **Le tartan** : à l'origine, le nombre de couleurs distinguait les classes sociales (deux pour un agriculteur, jusqu'à sept pour un roi). Les clans l'adoptent ensuite comme emblème, selon les teintures locales. Après la rébellion jacobite, le **Dress Act 1746** l'interdit pendant 36 ans, jusqu'en **1782**.
+- **Le tartan** : au départ, les motifs dépendent surtout des tisserands et des teintures de la région. L'idée d'un tartan officiel par clan est bien plus récente : elle est lancée en 1815 par la Highland Society de Londres. Après la rébellion jacobite, le **Dress Act 1746** l'interdit pendant 36 ans, jusqu'en **1782**.
 - **Le bocle** : petit bouclier rond de 15 à 45 cm, tenu à bout de bras pour parer les coups, voire frapper.
-- **La cornemuse** : née au Moyen-Orient et diffusée en Europe par Rome, elle devient un symbole écossais dès le XIVᵉ siècle. Les « war pipes » motivaient les troupes et effrayaient l'ennemi, une tradition militaire maintenue jusqu'aux guerres mondiales.
+- **La cornemuse** : l'instrument existe dans toute l'Europe médiévale et ses origines sont discutées, mais l'Écosse en fait un symbole. Les « war pipes » motivaient les troupes et effrayaient l'ennemi, une tradition militaire maintenue jusqu'aux guerres mondiales.

@@ -1,6 +1,6 @@
 ## De la fragmentation mongole à Koulikovo (1259-1380)
 
-La **Horde d'Or** émerge en **1259** de la fragmentation de l'Empire mongol. **Batu Khan** l'établit sur les terres conquises d'Europe orientale, des steppes russes jusqu'aux abords de l'Europe centrale. Contrairement à ses racines nomades, elle se construit autour de la **conquête et du maintien de territoires** : une évolution majeure par rapport au modèle mongol classique. Son emprise s'affaiblit après la défaite face aux Rus' à **Koulikovo**, en **1380**.
+**Batu Khan**, petit-fils de Gengis Khan, s'installe sur la Volga vers **1242**, au retour de ses campagnes en Europe. Son domaine reste une part de l'Empire mongol jusqu'à la mort du grand khan Möngke en **1259** : l'empire se fragmente, et la **Horde d'Or** devient un État à part entière. Elle s'étend sur les terres conquises d'Europe orientale, des steppes russes jusqu'aux abords de l'Europe centrale. Contrairement à ses racines nomades, elle se construit autour de la **conquête et du maintien de territoires** : une évolution majeure par rapport au modèle mongol classique. La défaite face aux Rus' à **Koulikovo**, en **1380**, entame son prestige. Elle se relève pourtant et brûle Moscou dès 1382 : le coup fatal viendra de Timur.
 
 Cette variante transforme l'identité nomade des Mongols en puissance d'occupation : au lieu de se déplacer sans cesse, la Horde projette son influence depuis des avant-postes fortifiés.
 

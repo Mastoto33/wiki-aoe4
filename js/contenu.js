@@ -110,6 +110,8 @@ function mdHist(src, c) {
     if (l.startsWith('## ')) { cur = { t: l.slice(3).trim(), lines: [] }; secs.push(cur); }
     else { if (!cur) { cur = { t: '', lines: [] }; secs.push(cur); } cur.lines.push(l); }
   }
+  /* sections toutes prêtes autour du récit : voir js/histoire.js */
+  secs.unshift(...(c.avant || [])); secs.push(...(c.apres || []));
   const blocks = lines => { // -> [{k:'p'|'h3'|'info'|'frise'|'ul'|'pull', ...}]
     const out = []; let i = 0;
     while (i < lines.length) {
@@ -130,8 +132,10 @@ function mdHist(src, c) {
     : b.k === 'ul' ? `<ul>${b.it.map(x => `<li>${inline(x)}</li>`).join('')}</ul>`
     : b.k === 'info' ? `<aside class="hsav"><span>${icon('bulb')}</span><div><b>${esc(b.t || 'Le saviez-vous ?')}</b><p>${inline(b.x)}</p></div></aside>`
     : b.k === 'frise' ? `<div class="htl">${b.t ? `<h4>${esc(b.t)}</h4>` : ''}<ol>${b.it.map(x => { const gi = gameIcon(c.slug, x.b); return `<li class="${AGEC(x.a)}"><span class="node">${gi || icon(/Merveille/i.test(x.a) ? 'starf' : /^\d/.test(x.a) ? 'clock' : 'castle')}</span><div class="tc"><div class="th"><em>${esc(x.a)}</em><b>${esc(x.b)}</b></div><p>${inline(x.x)}</p></div></li>`; }).join('')}</ol></div>` : '';
-  const toc = []; let n = 0, firstP = true;
+  const toc = []; let n = 0, firstP = !c.avant;
+  const tete = (id, t) => `<section class="hsec" id="${id}"><div class="hs-h"><span class="hn">${String(n).padStart(2, '0')}</span><h2>${inline(t)}</h2></div>`;
   const body = secs.map(sec => {
+    if (sec.html) { n++; toc.push(['h-' + n, sec.t]); return tete('h-' + n, sec.t) + sec.html + '</section>'; }
     const bl = blocks(sec.lines);
     // regroupe h3 + contenu en cartes
     const parts = []; let card = null;
@@ -151,20 +155,21 @@ function mdHist(src, c) {
     flush();
     if (!sec.t) return html;
     n++; const id = 'h-' + n; toc.push([id, sec.t]);
-    return `<section class="hsec" id="${id}"><div class="hs-h"><span class="hn">${String(n).padStart(2, '0')}</span><h2>${inline(sec.t)}</h2></div>${html}</section>`;
+    return tete(id, sec.t) + html + '</section>';
   }).join('');
   const dates = (src.match(/\b(1[0-6]\d\d|[5-9]\d\d)\b/g) || []).map(Number);
   const per = (c.periode || '').split('-').map(Number);
   const lo = Math.min(per[0] || 9999, ...dates), hi = Math.max(per[1] || 0, ...dates);
   const marks = [...new Set(dates)].sort((a, b) => a - b);
+  const boutons = () => toc.map(([id, t], i) => `<button data-goto="${id}"><span>${String(i + 1).padStart(2, '0')}</span>${esc(t.replace(/\*\*/g, ''))}</button>`).join('');
   const pos = y => ((y - 500) / (1700 - 500) * 100).toFixed(2) + '%';
   return `<div class="hist">
-    <div class="hmain">${body}</div>
+    <div class="hmain">${c.avant ? `<details class="htocm"><summary>Sommaire</summary><div class="htoc">${boutons()}</div></details>` : ''}${body}</div>
     <aside class="haside">
       <div class="card"><h3>Repères</h3>
         <dl><dt>Période dans le jeu</dt><dd>${esc(c.periode || '')}</dd><dt>Origine</dt><dd>${esc(c.origine || '')}</dd>${c.base ? `<dt>Variante de</dt><dd><a href="#/civ/${c.base}/histoire">${esc(D.bySlug[c.base]?.nom || '')}</a></dd>` : ''}</dl>
         <div class="hband" title="Dates citées dans le récit, sur l'échelle 500-1700"><span class="hb-r" style="left:${pos(lo)};width:calc(${pos(hi)} - ${pos(lo)})"></span>${marks.map(y => `<i style="left:${pos(y)}" title="${y}"></i>`).join('')}<small style="left:0">500</small><small style="left:50%">1100</small><small style="right:0">1700</small></div>
       </div>
-      ${toc.length > 1 ? `<div class="card htoc"><h3>Sommaire</h3>${toc.map(([id, t], i) => `<button data-goto="${id}"><span>${String(i + 1).padStart(2, '0')}</span>${esc(t.replace(/\*\*/g, ''))}</button>`).join('')}</div>` : ''}
+      ${toc.length > 1 ? `<div class="card htoc"><h3>Sommaire</h3>${boutons()}</div>` : ''}
     </aside></div>`;
 }

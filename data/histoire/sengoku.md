@@ -30,9 +30,9 @@ Nobunaga amorce la réunification, Hideyoshi la poursuit, puis **Tokugawa Ieyasu
 
 Sous Nobunaga, la cérémonie du thé devient un outil de pouvoir, le **chanoyu seido** : ustensiles prestigieux, invitations contrôlées, titres de maître de thé distribués. Son maître de thé, **Sen no Rikyū**, devient un conseiller politique de premier plan, d'abord pour Nobunaga puis pour Hideyoshi, qui lui ordonne pourtant le seppuku en 1591.
 
-### Les onna-musha, des guerrières bien réelles
+### Les onna-musha, entre récits et archéologie
 
-Plusieurs femmes prennent part aux combats : **Myōrin**, qui inspire la résistance face à 3 000 soldats Shimazu, ou **Kaihime**, qui combat le clan Toyotomi. Des fouilles sur d'anciens champs de bataille ont retrouvé des restes de femmes armées. Elles privilégiaient la **naginata**, arme d'hast à lame courbe qui tient à distance un cavalier.
+Les récits gardent le nom de plusieurs combattantes : **Myōrin**, qui organise la résistance face à 3 000 soldats Shimazu, ou **Kaihime**, qui défend un château contre les Toyotomi en 1590. Ces portraits sont en partie romancés. Mais sur un champ de bataille de 1580, à Senbon Matsubara, 35 des 105 corps étudiés seraient des femmes. Elles privilégiaient la **naginata**, arme d'hast à lame courbe qui tient à distance un cavalier.
 
 :::info Le saviez-vous ?
 L'entrée rampante (*nijiriguchi*) de la salle de thé, si basse qu'elle oblige les plus grands seigneurs à s'incliner, suspendait symboliquement la hiérarchie : samouraïs et marchands s'y retrouvaient d'égal à égal.

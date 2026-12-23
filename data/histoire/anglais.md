@@ -8,7 +8,7 @@ En **1066**, **Guillaume le Conquérant**, duc de Normandie, bat le roi anglo-sa
 
 ### Plantagenêt et Magna Carta : le roi sous la loi
 
-**Henri II Plantagenêt** règne sur un ensemble qui va de l'Écosse aux Pyrénées et pose les bases de la **Common Law**. En **1215**, les barons forcent **Jean sans Terre** à signer la **Magna Carta** : pour la première fois, un texte affirme que même le roi doit respecter la loi. L'embryon d'un Parlement en sort.
+**Henri II Plantagenêt** règne sur un ensemble qui va de l'Écosse aux Pyrénées et pose les bases de la **Common Law**. En **1215**, les barons forcent **Jean sans Terre** à accepter la **Magna Carta** : pour la première fois, un texte affirme que même le roi doit respecter la loi. L'embryon d'un Parlement en sort.
 
 ### La guerre de Cent Ans : le longbow, arme identitaire
 
@@ -36,7 +36,7 @@ Après 1066, le roi est propriétaire théorique de toute la terre ; les barons 
 
 ### 1348 : la Peste noire
 
-La peste débarque à Melcombe, dans le Dorset. En deux ans, elle tue entre un tiers et la moitié des Anglais, même **Jeanne**, la fille d'Édouard III. Paradoxe : la main-d'œuvre devenue rare négocie de meilleurs salaires, le servage décline, et la **Révolte des paysans** éclate en 1381.
+La peste débarque à Melcombe, dans le Dorset. En deux ans, elle tue entre un tiers et la moitié des Anglais, et n'épargne pas la famille royale : **Jeanne**, fille d'Édouard III en route pour se marier en Castille, en meurt près de Bordeaux. Paradoxe : la main-d'œuvre devenue rare négocie de meilleurs salaires, le servage décline, et la **Révolte des paysans** éclate en 1381.
 
 ### Londres, capitale en construction
 
