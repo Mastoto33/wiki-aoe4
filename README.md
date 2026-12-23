@@ -33,6 +33,7 @@ Le compagnon de partie tiré du **Wiki AoE4** : une web app installable pour avo
 - **Apprendre** : un parcours débutant et un parcours intermédiaire (6 leçons chacun, un exercice mesurable par leçon, progression cochée et gardée dans le navigateur), données dans `data/apprendre/parcours.json`.
 - **Bien jouer** et **Savoir** : réflexes macro, timings, erreurs fréquentes, triangle des unités ; glossaire, focus sur les mécaniques historiques, chronologie, index des landmarks.
 - **Accueil et méta** : patch en cours, taux de victoire en direct (API publique AoE4 World), stratégies du moment.
+- **Analyse d'une partie** (`#/profil/partie/<id>`) : détail d'une partie du compte lié (joueurs, civs, niveaux, points) et bouton « Analyser cette partie », pour les victoires comme pour les défaites. Voir plus bas ce que l'analyse sait et ne sait pas.
 - **Mon profil** : 1 à 3 civs préférées, compte AoE4 World lié (classement, analyse des dernières parties), quiz « quelle civ pour toi ».
 - **Recherche universelle** (touche `/` sur PC) : civs, unités, bâtiments, technologies, landmarks, build orders, glossaire et pages, avec une page de résultats complète (`#/recherche/<texte>`). Thème clair ou sombre, installable. Hors ligne : les fiches, histoires et pages Apprendre sont disponibles une fois l'app ouverte ; le bouton « Tout télécharger pour le hors ligne » (Mon profil) ajoute la base de données, les icônes et les illustrations des 25 civs (≈ 12 Mo). Données et images sont servies depuis le cache (instantané), le code depuis le réseau avec 3 s maximum.
 
@@ -108,6 +109,12 @@ _Age of Empires IV © Microsoft Corporation. Les drapeaux (img/flags, repris d'[
 - Navigation : accès direct aux contres et à la comparaison des civilisations, état actif distinct. L'accueil garde le dernier build exact dans le stockage local (`codex.lastBuild`), sans toucher aux favoris et sans reprendre le chronomètre. Le choix initial de civilisation est replié. La mise à jour des statistiques ne reconstruit plus l'accueil.
 - Entraînement : chronomètre mis en évidence sur les petits écrans ; un garde-fou empêche une ancienne navigation asynchrone d'écraser la plus récente. Service worker v19.
 - Vérification locale : `node tools/check-training.mjs` (77 builds) et `node tools/check-search.mjs` (index de 1176 entrées), puis `node --check` sur les scripts. Pour le navigateur, lancer `python3 -m http.server 8000`, installer Playwright et Chromium puis `node tools/smoke.mjs`. Un Chromium système peut être indiqué avec `CHROMIUM=/chemin/chromium`. Le Chromium local n'a pas démarré dans l'environnement de travail ; ne pas considérer la validation visuelle de cette branche comme acquise avant l'exécution des tests.
+
+### Analyse d'une partie
+- `js/partie.js` croise l'API publique d'AoE4 World : écart de MMR (formule Elo), taux de victoire du matchup, de la civ sur la carte et durée médiane, dans la tranche de niveau du joueur (ignorés sous 50 parties ou dans la marge d'erreur), plus l'historique récent du joueur.
+- L'API ne fournit ni temps de passage d'âge, ni économie, ni pertes : la page de résumé d'AoE4 World n'est pas ouverte aux clients automatiques et le Codex ne cherche pas à la lire. Le joueur peut recopier ces chiffres dans un formulaire facultatif, gardé localement sous `codex.chiffres.<profile_id>`.
+- Un constat est « mesuré » ou « piste à confirmer » : ne jamais présenter une déduction comme une cause certaine.
+- Test : `node tools/check-partie.mjs` (règles d'analyse, sans navigateur).
 
 ### Ma progression (accompagnement léger)
 - Le menu « Préparer une partie » regroupe les builds, matchups, contres et comparateurs. Le glossaire est rattaché à l’encyclopédie. Les anciennes URLs restent valides.

@@ -3,8 +3,8 @@
    - données et images (data/, img/) : le cache d'abord (instantané, et hors ligne), mise à jour en arrière-plan.
    Chaque publication monte V : l'ancien cache est supprimé, les données sont donc rechargées à neuf.
    Le bouton « Tout télécharger » (Mon profil) demande simplement chaque fichier : ce service worker les garde. */
-const V = 'codex-v28';
-const CORE = ['./', 'index.html', 'styles.css', 'histoire.css', 'progression.css', 'hub.css', 'js/core.js', 'js/contenu.js', 'js/histoire.js', 'js/db.js', 'js/icones.js', 'js/nav.js', 'js/vues.js', 'js/profil.js', 'js/combat.js', 'js/meta.js', 'js/savoir.js', 'js/piliers.js', 'js/encyclo.js', 'js/entrainement.js', 'js/aom.js', 'js/jeux.js', 'js/app.js', 'site.webmanifest', 'favicon.svg', 'icon-192.png', 'apple-touch-icon.png',
+const V = 'codex-v29';
+const CORE = ['./', 'index.html', 'styles.css', 'histoire.css', 'progression.css', 'partie.css', 'hub.css', 'js/core.js', 'js/contenu.js', 'js/histoire.js', 'js/db.js', 'js/icones.js', 'js/nav.js', 'js/vues.js', 'js/profil.js', 'js/combat.js', 'js/meta.js', 'js/partie.js', 'js/savoir.js', 'js/piliers.js', 'js/encyclo.js', 'js/entrainement.js', 'js/aom.js', 'js/jeux.js', 'js/app.js', 'site.webmanifest', 'favicon.svg', 'icon-192.png', 'apple-touch-icon.png',
   'data/aom/base.json', 'data/aom/db.json', 'data/aom/meta.json', 'data/aom/bo.json', 'data/aom/histoire/grecs.md', 'data/aom/histoire/egyptiens.md', 'data/aom/histoire/nordiques.md', 'data/aom/histoire/atlantes.md', 'data/aom/histoire/chinois.md', 'data/aom/histoire/japonais.md', 'data/aom/histoire/azteques.md', 'data/aom/histoire/cles/grecs.json', 'data/aom/histoire/cles/egyptiens.json', 'data/aom/histoire/cles/nordiques.json', 'data/aom/histoire/cles/atlantes.json', 'data/aom/histoire/cles/chinois.json', 'data/aom/histoire/cles/japonais.json', 'data/aom/histoire/cles/azteques.json', 'img/covers/francais.webp', 'img/aom/art-zeus.webp',
   'data/civs.json', 'data/matchups.json', 'data/guides.json', 'data/meta.json',
   'img/flags/francais.png', 'img/flags/japonais.png', 'img/flags/ecossais.png',

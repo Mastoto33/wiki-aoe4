@@ -159,6 +159,31 @@ for (const [name, opts] of VIEWPORTS) {
   await form.locator('button[name="clear"]').click();
   if (await form.locator('[value="contres"]').isChecked() || await form.locator('textarea').inputValue()!=='') fails.push(name+' débrief non effacé');
   if (await page.evaluate(()=>Object.keys(JSON.parse(localStorage.getItem('codex.debrief.12345')||'{}')).length)) fails.push(name+' débrief subsiste');
+  // Détail et analyse d'une partie : défaite (chiffres recopiés compris), victoire, résultat inconnu, partie absente.
+  await page.locator('a[href="#/profil/partie/900/analyse"]').click();
+  await page.waitForSelector('.pt-verdict.l');
+  if (!(await page.locator('.pt-prio').count())) fails.push(name+' analyse : priorité absente sur une défaite');
+  await page.locator('.pt-ch summary').click();
+  await page.locator('[name="a2.me"]').fill('7:30');
+  await page.locator('[name="a2.opp"]').fill('99:00');
+  await page.locator('[data-chiffres] button').click();
+  if (!(await page.locator('[data-chiffres-status]').innerText()).startsWith('À corriger')) fails.push(name+' analyse : temps impossible accepté');
+  await page.locator('[name="a2.opp"]').fill('5:00');
+  await page.locator('[data-chiffres] button').click();
+  if (!(await page.locator('.pt-verdict').innerText()).includes('retard à l’Âge II')) fails.push(name+' analyse : chiffres non pris en compte');
+  if (await page.evaluate(()=>document.documentElement.scrollWidth>innerWidth+1)) fails.push(name+' analyse déborde');
+  await page.reload();
+  await page.waitForSelector('.pt-verdict.l');
+  if (await page.locator('[name="a2.me"]').inputValue()!=='7:30') fails.push(name+' analyse : chiffres non conservés');
+  await page.goto(BASE+'#/profil/partie/904');
+  await page.locator('[data-analyser]').click();
+  await page.waitForSelector('.pt-verdict.w');
+  if (await page.locator('.pt-prio').count()) fails.push(name+' analyse : priorité affichée sur une victoire');
+  for (const [id, sel] of [['905','.pt-t'],['906','[data-analyser]'],['999','h1:has-text("introuvable")']]) {
+    await page.goto(BASE+'#/profil/partie/'+id);
+    await page.waitForSelector('#view '+sel);
+  }
+  await page.locator('[data-back]').first().click();
   if (errs.length) fails.push(name+' erreurs progression : '+errs.join('; '));
   await ctx.close();
 }

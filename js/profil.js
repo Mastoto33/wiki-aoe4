@@ -161,7 +161,7 @@ function deleteDebrief(button) {
 async function loadPlayer() {
   const box = $('[data-player]'); const pl = store.get('joueur'); if (!box || !pl) return;
   try {
-    const [p, g] = await Promise.all([a4w('/players/' + pl.id), a4w(`/players/${pl.id}/games?per_page=50`).catch(() => null)]);
+    const [p, g] = await Promise.all([a4w('/players/' + pl.id), lastGames(pl.id).then(games => ({ games })).catch(() => null)]);
     if (!box.isConnected || String(store.get('joueur')?.id) !== String(pl.id)) return;
     store.set('joueur', { id: p.profile_id, name: p.name });
     const modes = MODES.map(([k, l]) => [k, l, p.modes?.[k]]).filter(x => x[2]?.games_count);
@@ -181,7 +181,7 @@ async function loadPlayer() {
       return `<article class="game-review"><div class="gm ${win ? 'w' : me.result === 'loss' ? 'l' : ''}"><span class="res">${win ? 'Victoire' : me.result === 'loss' ? 'Défaite' : 'Inconnu'}</span>
         <span class="vs2">${mc ? badge(mc, 'sm') : ''}<small>vs</small>${solo && oc ? badge(oc, 'sm') : ''}<b>${esc(opp.map(o => o.name).join(', ') || '?')}</b></span>
         <span class="muted">${esc(gm.map || 'Carte inconnue')} · ${gm.duration ? Math.round(gm.duration / 60) + ' min' : 'Durée inconnue'} · ${gm.kind === 'rm_1v1' ? 'Classé 1v1' : gm.kind?.startsWith('qm') ? 'Rapide' : esc(gm.kind || '')}</span></div>
-        <div class="game-links">${mu ? `<a href="${mu}">Voir le matchup →</a>` : ''}${external ? `<a href="${external}" target="_blank" rel="noopener">Détails AoE4 World ↗</a>` : ''}</div>
+        <div class="game-links">${external && x.known && gm.duration >= 180 ? `<a class="btn sm primary" href="${partieUrl(game, true)}">Analyser</a>` : ''}${external ? `<a href="${partieUrl(game)}">Détails de la partie →</a>` : ''}${mu ? `<a href="${mu}">Voir le matchup →</a>` : ''}${external ? `<a href="${external}" target="_blank" rel="noopener">AoE4 World ↗</a>` : ''}</div>
         ${debriefForm(x,p.profile_id)}</article>`;
     });
     box.innerHTML = `<div class="phead">${p.avatars?.medium ? `<img src="${esc(p.avatars.medium)}" alt="">` : ''}<div><h3>${esc(p.name)}</h3>

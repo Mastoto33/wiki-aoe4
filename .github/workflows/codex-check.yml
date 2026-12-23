@@ -23,6 +23,7 @@ jobs:
           node tools/check.mjs
           node tools/check-training.mjs
           node tools/check-search.mjs
+          node tools/check-partie.mjs
           node tools/check-aom.mjs
       - name: Installer le navigateur
         run: |
