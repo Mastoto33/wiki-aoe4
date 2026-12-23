@@ -4,7 +4,7 @@
 #   aoe3-de-skill : github.com/ikaros-ch/aoe3-de-skill (MIT, licence dans tools/aoe3/) : tableaux tirés des fichiers du jeu
 #   Natural Earth : mêmes fichiers que tools/build_cartes.mjs ; sans lui, les illustrations de civ existantes sont gardées
 # Les noms français et les textes sont écrits pour ce site : tools/aoe3/{unites,batiments,technos,passages}.txt et civs.json.
-# Aucune image du jeu : les pictogrammes et les drapeaux sont dessinés par js/aoe3.js.
+# Aucune image du jeu, sauf la couverture du hub : les pictogrammes et les drapeaux sont dessinés par js/aoe3.js.
 import json, re, sys
 from collections import Counter, defaultdict
 from pathlib import Path
@@ -247,7 +247,7 @@ OBJ['factory'].update(a=4, env=1)  # elle n'arrive que par un chariot de la mét
 print('envois non traduits :', dict(manque.most_common(40)))
 assert len(civs) == 24
 OUT.mkdir(parents=True, exist_ok=True); IMG.mkdir(parents=True, exist_ok=True)
-if len(sys.argv) > 2: atlas.illustrations(Path(sys.argv[2]), IMG, CIVS, (-20, 35, 40))
+if len(sys.argv) > 2: atlas.illustrations(Path(sys.argv[2]), IMG, CIVS)
 dump = lambda p, x: p.write_text(json.dumps(x, ensure_ascii=False, separators=(',', ':')) + '\n', encoding='utf-8')
 dump(OUT / 'base.json', {'maj': MAJ, 'civs': civs}); dump(OUT / 'db.json', {'o': OBJ})
 print(Counter(o['k'] for o in OBJ.values()), len(civs), 'civilisations')

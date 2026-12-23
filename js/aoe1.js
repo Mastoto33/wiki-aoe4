@@ -356,7 +356,7 @@ function ao1Sources() {
     ${li(M, 'Points forts, points faibles et plan par âge', 'Rédigés pour ce site à partir des bonus et de l’arbre. Un joueur expert peut ne pas être d’accord.')}
     ${li(M, 'Build orders', `${n(() => true)} plans : ${n(b => b.jeu === 'ror')} écrits pour Return of Rome, ${n(b => b.jeu === 'de')} pour la Definitive Edition, ${n(b => b.jeu === 'og')} pour le jeu d’origine. Tous ont plus d’un an, ou pas de date.`)}
     ${li(M, 'Histoire', 'Récits écrits pour ce site. Les principales dates ont été recoupées avec Wikipédia, pas chaque détail. Les dates anciennes sont souvent discutées, c’est signalé quand ça compte.')}
-    ${li(S, 'Cartes et illustrations', 'Dessinées pour ce site, tracés Natural Earth. Icônes et emblèmes : © Microsoft.')}
+    ${li(S, 'Cartes et illustrations', 'Dessinées pour ce site, tracés Natural Earth. Icônes, emblèmes et image de l’écran de choix : © Microsoft.')}
     ${li(N, 'Taux de victoire et classement des civs', 'Aucune statistique publique fiable trouvée. Le classement de l’accueil est l’avis d’un seul auteur, daté.')}
     ${li(N, 'Matchups civ contre civ', 'Rien d’assez solide, donc pas de page. Le comparateur montre les écarts bruts.')}
     ${sans.length ? li(N, 'Civs sans build publié', `${sans.map(c => esc(C1(c).nom)).join(', ')}.`) : ''}

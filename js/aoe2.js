@@ -382,7 +382,7 @@ function ao2Sources() {
     ${li(M, 'Points forts, points faibles et plan par âge', 'Rédigés pour ce site à partir des bonus et de l’arbre. Un joueur expert peut ne pas être d’accord.')}
     ${li(M, 'Build orders', `${O2.bo.bo.length} plans tirés de guides publiés, résumés et traduits. La plupart de leurs pages ne donnent pas de date : le jeu a pu bouger depuis, l’ordre des villageois reste valable dans l’esprit.`)}
     ${li(M, 'Histoire', 'Récits écrits pour ce site. Les principales dates ont été recoupées avec Wikipédia, pas chaque détail. Les points discutés par les historiens sont signalés quand ça compte.')}
-    ${li(S, 'Cartes et illustrations', 'Dessinées pour ce site, tracés Natural Earth. Icônes et emblèmes : © Microsoft.')}
+    ${li(S, 'Cartes et illustrations', 'Dessinées pour ce site, tracés Natural Earth. Icônes, emblèmes et image de l’écran de choix : © Microsoft.')}
     ${li(N, 'Mode Chronicles', 'Ses civs de l’Antiquité et ses batailles ne sont pas couvertes.')}
     ${sans.length ? li(N, 'Civs sans build propre', `${sans.map(c => esc(C2(c).nom)).join(', ')}. Leur page propose des plans généraux adaptés à leur style.`) : ''}
   </table></div>`;
