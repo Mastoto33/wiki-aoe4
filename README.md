@@ -5,9 +5,10 @@ L'adresse nue ouvre l'écran « À quoi tu joues ? ». Chaque jeu garde ensuite 
 - **Age of Empires IV** : `#/…` (toutes les adresses existantes sont inchangées) ;
 - **Age of Mythology: Retold** : `#/aom/…` ;
 - **Age of Empires I** (version Return of Rome, dans AoE II: DE) : `#/aoe1/…` ;
-- Age of Empires II et III : annoncés, pas encore de contenu.
+- **Age of Empires II: Definitive Edition** (56 civs, hors mode Chronicles) : `#/aoe2/…` ;
+- Age of Empires III : annoncé, pas encore de contenu.
 
-Le registre des jeux est dans `js/jeux.js` (menu, recherche, pied de page de chaque jeu), la partie Mythology dans `js/aom.js`, la partie AoE I dans `js/aoe1.js`, leurs styles dans `hub.css`. Les réglages d'AoE IV (`codex.*` dans le navigateur) ne sont pas touchés ; Mythology utilise `codex.aom.dieux`, AoE I `codex.aoe1.civs`, et `codex.jeu` retient le dernier jeu ouvert.
+Le registre des jeux est dans `js/jeux.js` (menu, recherche, pied de page de chaque jeu), la partie Mythology dans `js/aom.js`, la partie AoE I dans `js/aoe1.js`, la partie AoE II dans `js/aoe2.js`, leurs styles dans `hub.css`. Les réglages d'AoE IV (`codex.*` dans le navigateur) ne sont pas touchés ; Mythology utilise `codex.aom.dieux`, AoE I `codex.aoe1.civs`, AoE II `codex.aoe2.civs`, et `codex.jeu` retient le dernier jeu ouvert.
 
 ### Données Mythology
 
@@ -25,6 +26,16 @@ Le registre des jeux est dans `js/jeux.js` (menu, recherche, pied de page de cha
 - `data/aoe1/bo.json` : builds tirés de guides publiés, avec auteur, lien et date. Aucun taux de victoire : il n'existe pas de relevé fiable pour ce mode.
 - `data/aoe1/histoire/<civ>.md` et `data/aoe1/histoire/cles/<civ>.json` : récit et guide de lecture, au même format que les civs du IV (cartes par `tools/build_cartes.mjs`).
 - `node tools/check-aoe1.mjs` vérifie le tout.
+
+### Données Age of Empires II
+
+- `data/aoe2/base.json`, `data/aoe2/db.json`, `img/aoe2/` : générés par `python3 -I tools/build_aoe2.py <copie de github.com/SiegeEngineers/aoe2techtree> [dossier Natural Earth]` (licence MIT, jointe dans `tools/aoe2/`), mise à jour 188329 du 27 octobre 2026. Quelques textes officiels français faux ou obscurs y sont réécrits (voir `DESC`).
+- `tools/aoe2/civs.json` : textes des 56 civs (style, forces, faiblesses, plan de jeu), écrits à la main.
+- `data/aoe2/bo.json` : 28 builds résumés et traduits de guides publiés, avec auteur et lien. Les pages d'origine ne sont pas datées, le site l'affiche.
+- `data/aoe2/meta.json` : taux de victoire et duels relevés à la main sur AoE2Ladder. À refaire de temps en temps ; les duels sont partiels.
+- `data/aoe2/histoire/<civ>.md` et `data/aoe2/histoire/cles/<civ>.json` : même format que les autres jeux, avec en plus `retenir`.
+- `tools/atlas.py` : illustrations « carte ancienne » communes à AoE I et AoE II.
+- `node tools/check-aoe2.mjs` vérifie le tout.
 
 ## Codex AoE IV
 

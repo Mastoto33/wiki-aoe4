@@ -1,0 +1,150 @@
+{
+ "essentiel": "Un peuple chrétien très ancien qui a eu **deux royaumes** : le premier dans ses montagnes, autour d’Ani, le second au bord de la Méditerranée, en Cilicie. Entre les deux, une invasion et un exil.",
+ "avant": "Un haut plateau que se partagent Byzantins, Perses puis Arabes.",
+ "pendant": "Le royaume d’Ani brille un siècle et demi, puis une partie du peuple recommence plus au sud, avec les croisés pour voisins.",
+ "apres": "L’Arménie n’aura plus d’État pendant plus de cinq siècles, mais garde sa langue, son Église et ses marchands dans tout l’Orient.",
+ "dates": [
+  {
+   "d": "Vers 301",
+   "t": "Le royaume devient chrétien",
+   "x": "Le roi Tiridate IV se convertit.",
+   "suite": "La tradition en fait le premier État chrétien du monde. La date exacte est discutée."
+  },
+  {
+   "d": "885",
+   "t": "Achot Ier est couronné",
+   "x": "Calife et empereur le reconnaissent tous les deux.",
+   "suite": "Le royaume bagratide commence."
+  },
+  {
+   "d": "1045",
+   "t": "Byzance annexe Ani",
+   "x": "Le dernier roi est attiré à Constantinople et doit céder sa ville.",
+   "suite": "Le verrou saute au moment où les Turcs arrivent."
+  },
+  {
+   "d": "1064",
+   "t": "Les Seldjoukides prennent Ani",
+   "x": "Le sultan Alp Arslan pille la ville.",
+   "suite": "L’exil vers la Cilicie s’accélère."
+  },
+  {
+   "d": "1198",
+   "t": "Léon II devient roi",
+   "x": "Il reçoit sa couronne à Tarse.",
+   "suite": "La Cilicie entre dans le club des royaumes reconnus par le pape."
+  },
+  {
+   "d": "1375",
+   "t": "Chute de Sis",
+   "x": "Les Mamelouks prennent la dernière capitale.",
+   "suite": "Fin du dernier royaume arménien du Moyen Âge."
+  }
+ ],
+ "cles": [
+  {
+   "q": "Pourquoi deux Arménies ?",
+   "r": "Parce que l’invasion turque a poussé des familles nobles et leurs gens à partir. Elles se sont installées dans une région que Byzance leur avait déjà confiée."
+  },
+  {
+   "q": "Pourquoi s’allier aux Mongols ?",
+   "r": "Le royaume était trop petit pour leur résister, et eux aussi combattaient ses ennemis musulmans. Le calcul a tenu environ quarante ans."
+  },
+  {
+   "q": "Étaient-ils catholiques ou orthodoxes ?",
+   "r": "Ni l’un ni l’autre : l’Église arménienne est indépendante. Les rapprochements avec Rome ont d’ailleurs divisé la Cilicie."
+  }
+ ],
+ "personnages": [
+  {
+   "n": "Achot Ier",
+   "d": "roi de 885 à 890",
+   "r": "Fondateur du royaume bagratide."
+  },
+  {
+   "n": "Trdat",
+   "d": "architecte, vers l’an 1000",
+   "r": "Cathédrale d’Ani et coupole de Sainte-Sophie."
+  },
+  {
+   "n": "Léon II",
+   "d": "roi de 1198 à 1219",
+   "r": "Transforme une principauté de montagne en royaume. Certains livres le comptent Léon Ier."
+  },
+  {
+   "n": "Héthoum Ier",
+   "d": "roi de 1226 à 1269",
+   "r": "Va lui-même jusqu’à Karakorum négocier avec le Grand Khan."
+  },
+  {
+   "n": "Léon VI",
+   "d": "roi de 1374 à 1375",
+   "r": "Dernier roi, mort à Paris en 1393."
+  }
+ ],
+ "lieux": [
+  {
+   "n": "Ani",
+   "lon": 43.57,
+   "lat": 40.51,
+   "r": "La capitale aux mille et une églises"
+  },
+  {
+   "n": "Sis",
+   "lon": 35.81,
+   "lat": 37.45,
+   "r": "Dernière capitale de Cilicie"
+  },
+  {
+   "n": "Ayas",
+   "lon": 35.79,
+   "lat": 36.77,
+   "r": "Le port des marchands italiens"
+  },
+  {
+   "n": "Tarse",
+   "lon": 34.9,
+   "lat": 36.92,
+   "r": "Le couronnement de 1198"
+  },
+  {
+   "n": "Etchmiadzin",
+   "lon": 44.29,
+   "lat": 40.16,
+   "r": "Le centre de l’Église arménienne"
+  }
+ ],
+ "ailleurs": [
+  {
+   "d": "1071",
+   "x": "Les Seldjoukides écrasent Byzance à Manzikert, en pleine Arménie.",
+   "civ": "turcs"
+  },
+  {
+   "d": "1204",
+   "x": "Les croisés prennent Constantinople.",
+   "civ": "byzantins"
+  },
+  {
+   "d": "1260",
+   "x": "Les Mamelouks arrêtent les Mongols à Aïn Djalout.",
+   "civ": "sarrasins"
+  }
+ ],
+ "retenir": "Une double histoire : un royaume de pierre dans la montagne, puis un royaume de ports et de croisés. Retiens **Ani** et la **Cilicie**.",
+ "reste": "L’alphabet de 405 et l’Église arménienne, toujours vivants. Les ruines d’Ani se visitent en Turquie, juste devant la frontière fermée avec l’Arménie.",
+ "carte": {
+  "l": 480,
+  "h": 267,
+  "terre": "M100.4 266.7L101.5 264.3L103.6 260.7L104.0 259.5L102.9 256.1L100.3 251.6L99.3 250.1L98.9 248.6L97.8 247.4L96.9 245.7L98.0 243.4L98.6 242.7L99.7 242.4L100.1 241.2L101.1 240.5L101.8 238.8L102.7 238.0L104.2 237.5L106.3 235.0L111.0 231.8L112.0 231.3L112.4 230.4L112.8 229.5L113.0 228.1L112.6 227.2L112.5 223.4L112.0 221.8L109.8 218.5L108.5 217.2L107.1 216.2L105.6 215.8L104.3 216.3L103.0 217.5L100.9 220.2L99.7 220.8L98.1 222.6L96.1 223.4L93.0 223.6L91.6 224.1L90.8 225.4L90.1 224.7L89.2 226.1L89.1 227.4L89.6 226.6L90.6 226.1L91.6 225.1L92.3 226.1L93.5 225.5L91.7 226.8L90.7 227.6L90.1 228.7L92.3 226.9L93.4 226.4L92.0 227.9L91.5 229.1L91.1 230.0L91.0 231.2L89.8 231.9L88.2 232.1L86.6 230.9L85.4 231.2L87.2 232.3L85.7 231.9L84.0 231.7L82.8 232.3L82.1 233.1L80.4 234.2L79.3 233.2L78.4 232.8L68.9 226.9L67.8 226.5L66.6 225.7L65.3 225.3L64.1 225.5L63.3 224.5L61.7 222.8L58.7 221.1L57.4 220.8L55.7 221.2L53.3 222.4L52.1 222.6L50.6 223.4L50.0 224.5L48.6 225.4L45.3 228.5L41.3 231.1L40.1 232.1L36.9 236.4L36.4 237.6L35.2 238.3L33.9 239.7L32.6 240.5L32.5 241.7L32.7 243.3L32.6 244.5L31.9 245.2L30.7 245.4L29.7 245.8L29.3 246.8L28.8 247.9L28.4 249.2L28.2 250.1L27.9 248.9L27.7 247.6L27.1 246.4L26.3 245.9L25.3 245.3L24.3 245.7L23.6 246.9L22.6 247.5L22.1 249.3L20.0 250.1L18.6 251.6L18.2 253.4L16.9 252.0L16.4 251.1L15.4 251.4L14.5 252.3L13.7 253.4L12.9 254.2L11.7 253.3L10.1 252.9L8.5 252.9L7.2 253.6L5.2 253.3L3.7 254.0L1.2 254.1L0.1 254.4L0.0 0.0L112.3 0.0L113.8 2.5L116.3 4.0L117.3 4.2L117.7 5.3L118.1 6.1L119.2 6.7L119.7 7.4L120.8 7.7L121.8 8.2L122.8 8.0L124.3 7.1L126.3 5.4L126.8 4.5L127.3 3.6L127.8 2.2L128.7 1.8L130.1 2.1L133.4 2.1L136.3 2.9L141.9 5.6L143.0 6.6L143.7 8.1L143.7 10.2L144.6 11.4L146.8 12.4L152.4 12.7L153.7 13.0L154.6 13.8L155.8 14.3L157.3 14.5L158.2 15.6L160.4 16.5L161.4 17.7L163.7 17.8L165.0 17.5L166.1 15.7L166.5 14.9L167.1 14.1L167.7 13.5L168.7 13.8L170.1 14.2L171.0 14.0L171.9 13.9L172.0 16.9L172.6 17.7L174.6 18.6L175.5 19.5L176.1 20.6L177.6 20.0L179.4 20.2L183.9 21.7L186.1 22.1L187.6 22.6L190.1 22.2L192.5 23.7L194.7 23.3L196.1 23.7L197.1 23.8L200.3 23.3L202.3 21.6L204.0 20.9L205.3 22.0L206.6 22.0L207.6 21.4L208.4 21.0L209.2 20.1L210.3 19.4L213.0 18.9L214.2 18.0L219.2 17.7L222.2 17.0L223.5 16.0L225.2 16.0L227.1 17.2L228.5 17.1L229.6 16.5L230.8 16.2L232.8 15.0L233.8 14.4L236.2 14.9L237.7 16.7L239.9 18.6L241.3 19.4L242.8 19.6L244.3 19.0L246.1 19.7L247.3 19.6L249.9 21.5L251.3 21.9L254.3 20.7L255.2 20.6L257.4 22.6L258.4 23.3L260.0 23.6L261.7 23.0L263.9 22.3L264.8 21.8L266.5 21.3L272.7 17.3L274.0 17.9L275.1 18.0L276.2 17.7L277.3 17.0L278.8 15.8L280.4 15.5L281.5 15.0L283.7 12.1L286.3 10.2L287.3 10.2L288.9 10.7L289.9 10.6L291.3 9.6L292.7 9.3L293.6 9.0L294.4 8.6L296.6 6.6L297.4 6.0L298.3 5.8L299.3 5.8L303.5 2.7L304.5 2.4L305.3 2.0L307.0 1.7L308.2 1.0L308.8 0.1L480.0 0.0L480.0 266.7Z",
+  "lacs": "M468.2 176.6L471.2 178.5L471.3 180.4L471.5 184.5L475.4 191.7L474.4 195.9L469.6 197.7L468.1 198.4L466.2 202.1L463.3 205.8L460.0 205.1L456.9 201.3L454.2 191.2L452.8 182.6L452.7 179.3L452.0 175.5L446.4 169.6L446.2 164.7L449.0 162.0L450.2 158.9L449.6 157.2L446.6 157.4L443.7 157.2L444.1 154.9L447.1 151.4L456.6 151.4L460.4 155.8L461.5 160.6L460.0 167.4L459.5 173.5L461.3 176.0L463.7 176.0ZM9.3 123.1L11.8 125.1L14.6 125.7L17.4 129.9L15.3 136.3L12.2 139.0L8.0 137.2L4.4 134.7L1.0 132.0L0.0 130.4L0.0 122.7L3.1 117.6L3.7 113.2L3.6 109.9L5.3 110.2L8.0 113.3L9.2 116.4L8.7 119.0L9.3 123.1L9.3 123.1ZM367.6 147.5L365.1 145.4L364.7 143.6L363.6 141.2L362.6 140.9L359.8 142.1L356.1 142.2L352.4 141.0L350.6 140.6L343.7 140.1L344.1 137.7L346.7 134.8L347.6 133.2L347.6 130.8L350.2 128.3L357.6 126.5L362.2 125.9L365.5 125.9L371.0 125.2L374.1 123.4L374.0 122.3L372.7 121.7L371.3 121.7L370.8 120.0L373.7 118.5L378.7 117.8L384.4 116.6L389.0 117.1L390.9 118.6L387.9 120.9L382.4 123.9L379.0 125.0L375.9 129.7L375.0 135.1L378.8 137.8L379.9 140.6L376.8 144.5L373.5 147.9L371.3 148.4L367.6 147.5L367.6 147.5ZM442.8 43.1L442.1 41.8L442.7 39.9L442.6 38.5L443.7 38.3L446.7 39.5L452.2 43.3L454.8 44.4L457.2 44.8L459.6 46.9L463.3 50.3L465.8 52.6L467.1 54.5L467.8 56.2L467.9 57.5L467.6 58.5L466.0 59.6L463.6 60.4L461.2 60.4L457.8 60.6L454.9 60.7L453.5 60.0L452.5 58.4L451.4 53.6L450.1 49.3L448.9 48.5L447.8 47.3L446.7 45.7L444.7 44.3L442.8 43.1L442.8 43.1Z",
+  "fleuves": "M193.8 265.0L189.3 262.7L185.3 259.4L183.0 256.8L182.5 254.9L183.5 252.4L185.9 249.2L187.1 246.7L187.0 243.9M208.9 125.0L210.6 122.0L207.8 112.2M214.5 264.6L226.2 266.1M181.0 220.2L182.2 224.7L183.9 227.0L186.6 228.4L188.7 230.6L190.3 233.5L190.0 237.2L187.0 243.9M241.8 144.1L255.9 147.4L256.1 149.4L257.8 151.2L260.9 153.4L261.9 155.5L261.0 157.6L261.7 159.0L264.1 159.7L265.1 163.0L264.7 168.8L271.3 172.2L291.6 173.7L298.6 175.8L306.3 176.4L316.9 176.3L322.9 178.1L324.4 181.9L324.9 185.5L324.4 189.1L326.0 191.0L329.6 191.3L333.9 193.2L338.9 196.8L342.2 201.2L344.6 209.2M208.9 125.0L200.9 127.2L197.0 129.8L194.4 133.6L193.4 136.2L197.1 139.7L203.0 142.5L207.1 143.6L209.4 143.2L211.9 144.3L214.6 146.9L217.5 148.1L220.5 147.8L222.0 149.4L222.0 153.0L223.2 155.0L225.8 155.3L227.0 156.7L226.6 159.2L224.0 162.5L219.2 166.6L216.8 169.6L216.8 171.4L216.0 172.8L214.8 176.4L211.7 177.9L211.6 180.2L206.4 181.9L202.9 183.7L200.1 186.7L196.6 188.5L192.4 189.0L189.5 190.1L187.8 191.6L185.2 192.0L181.5 191.2L178.8 191.8L177.0 193.8L174.6 198.2L174.3 201.8L174.9 206.7L176.2 209.3L178.2 209.7L179.7 212.4L181.0 220.2M309.9 59.2L305.1 67.1L292.2 70.6L284.2 71.4L276.6 70.5L270.1 70.7L264.7 71.8L261.6 72.9L261.6 76.4L263.9 79.4L264.3 82.6L262.8 85.9L261.4 87.9L259.8 88.7L252.9 87.4L240.7 84.0L233.2 83.1L230.5 84.8L225.0 86.2L216.7 87.4L207.9 90.2L198.4 94.6L196.1 99.5L200.9 105.0L204.2 107.8L205.9 108.0L207.1 109.1L207.8 112.2M344.6 209.2L346.7 212.7L347.9 213.8L349.5 215.1L349.7 218.2L351.4 220.3L357.2 222.6L358.9 224.0L359.0 225.8L362.6 226.3L364.0 227.1L363.7 229.3L360.9 231.1L359.4 234.4L362.1 237.3L369.1 239.9L374.3 244.3L377.7 250.5L379.9 256.7L381.0 263.0",
+  "points": [
+   { "x": 389.4, "y": 43.3, "nom": [ -12, 4, "end" ] },
+   { "x": 97.7, "y": 190.6, "nom": [ 12, 4, "start" ] },
+   { "x": 97, "y": 223.3, "nom": [ 12, 4, "start" ] },
+   { "x": 63.6, "y": 216.1, "nom": [ -12, 4, "end" ] },
+   { "x": 416.5, "y": 60.2, "nom": [ -12, 4, "end" ] }
+  ]
+ }
+}

@@ -1,0 +1,161 @@
+{
+ "essentiel": "Le peuple derrière la légende de l’**Eldorado**. En vrai, ce n’était pas une ville en or mais une **cérémonie**, chez des marchands de sel organisés autour de deux chefs rivaux.",
+ "avant": "Des villages agricoles installés depuis longtemps sur les plateaux de Colombie.",
+ "pendant": "Deux confédérations se renforcent, commercent et se font la guerre.",
+ "apres": "Bogota devient la capitale d’une vice-royauté. La langue muisca s’éteint au XVIIIe siècle.",
+ "dates": [
+  {
+   "d": "Vers 800",
+   "t": "La culture muisca se met en place",
+   "x": "Villages, terrasses et mines de sel.",
+   "suite": "Un peuple distinct sur les hauts plateaux."
+  },
+  {
+   "d": "Vers 1450",
+   "t": "Le premier Zipa connu",
+   "x": "Meicuchuca règne à Bacatá.",
+   "suite": "Les traditions orales commencent à donner des noms."
+  },
+  {
+   "d": "Vers 1490",
+   "t": "Bataille de Chocontá",
+   "x": "Zipa et Zaque meurent tous les deux.",
+   "suite": "La rivalité continue avec leurs héritiers."
+  },
+  {
+   "d": "1537",
+   "t": "Arrivée des Espagnols",
+   "x": "Quesada remonte le fleuve Magdalena.",
+   "suite": "La conquête prend quelques mois."
+  },
+  {
+   "d": "1537",
+   "t": "L’incendie du temple du Soleil",
+   "x": "Des soldats y mettent le feu en cherchant de l’or.",
+   "suite": "Le grand sanctuaire disparaît."
+  },
+  {
+   "d": "1538",
+   "t": "Fondation de Bogota",
+   "x": "Trois expéditions espagnoles s’y croisent.",
+   "suite": "La capitale actuelle de la Colombie."
+  },
+  {
+   "d": "1540",
+   "t": "Exécution du dernier Zaque",
+   "x": "Aquiminzaque est décapité à Tunja.",
+   "suite": "Fin du pouvoir muisca."
+  }
+ ],
+ "cles": [
+  {
+   "q": "L’Eldorado a-t-il existé ?",
+   "r": "La cérémonie, probablement. La cité, non. On a pourtant essayé plusieurs fois de vider le lac Guatavita, et on y a trouvé quelques objets en or."
+  },
+  {
+   "q": "D’où venait leur or, alors ?",
+   "r": "Des régions chaudes en contrebas, en échange de sel, de tissus et d’émeraudes. Pour eux, l’or servait aux offrandes, pas à payer."
+  },
+  {
+   "q": "Pourquoi en parle-t-on si peu ?",
+   "r": "Ils bâtissaient en bois et en terre. Pas de pyramides de pierre, donc peu de ruines spectaculaires."
+  }
+ ],
+ "personnages": [
+  {
+   "n": "Meicuchuca",
+   "d": "vers 1450-1470",
+   "r": "Le premier Zipa connu."
+  },
+  {
+   "n": "Saguamanchica",
+   "d": "vers 1470-1490",
+   "r": "Le Zipa conquérant, tué à Chocontá."
+  },
+  {
+   "n": "Nemequene",
+   "d": "vers 1490-1514",
+   "r": "Zipa auteur d’un code de lois."
+  },
+  {
+   "n": "Tisquesusa",
+   "d": "mort en 1537",
+   "r": "Le Zipa face aux Espagnols."
+  },
+  {
+   "n": "Aquiminzaque",
+   "d": "mort en 1540",
+   "r": "Le dernier Zaque."
+  },
+  {
+   "n": "Gonzalo Jiménez de Quesada",
+   "d": "1509-1579",
+   "r": "Le conquérant, avocat de formation."
+  }
+ ],
+ "lieux": [
+  {
+   "n": "Bacatá",
+   "lon": -74.2,
+   "lat": 4.73,
+   "r": "Le centre du Zipa, près de Bogota"
+  },
+  {
+   "n": "Hunza",
+   "lon": -73.36,
+   "lat": 5.54,
+   "r": "Le centre du Zaque, Tunja"
+  },
+  {
+   "n": "Sogamoso",
+   "lon": -72.93,
+   "lat": 5.71,
+   "r": "Le temple du Soleil"
+  },
+  {
+   "n": "Lac Guatavita",
+   "lon": -73.77,
+   "lat": 4.98,
+   "r": "La cérémonie de l’homme doré"
+  },
+  {
+   "n": "Zipaquirá",
+   "lon": -74,
+   "lat": 5.03,
+   "r": "Les mines de sel"
+  }
+ ],
+ "ailleurs": [
+  {
+   "d": "1532",
+   "x": "L’empire inca tombe, plus au sud.",
+   "civ": "incas"
+  },
+  {
+   "d": "1521",
+   "x": "Fin de l’empire aztèque.",
+   "civ": "azteques"
+  },
+  {
+   "d": "1535",
+   "x": "L’Espagne nomme son premier vice-roi au Mexique.",
+   "civ": "espagnols"
+  }
+ ],
+ "retenir": "Un peuple de **marchands de sel** dont on n’a retenu que l’or. Quand quelqu’un dit Eldorado, pense à un homme sur un radeau, pas à une ville.",
+ "reste": "Le musée de l’Or de Bogota, la cathédrale de sel de Zipaquirá et des noms de villes : Bogota, Chía, Tunja.",
+ "carte": {
+  "l": 480,
+  "h": 336,
+  "terre": "M480.0 0.0L480.0 336.0L0.0 336.0L0.0 0.0Z",
+  "lacs": "",
+  "fleuves": "M105.6 305.0L116.4 281.5L120.0 266.5L119.7 258.8L115.4 258.5L116.1 244.6L124.7 203.7L126.2 171.0L129.3 153.8L134.5 141.3L136.6 130.1L135.6 120.0L137.2 109.5L141.4 98.5L143.4 87.8L143.1 77.5L147.7 67.7L157.0 58.3L161.6 48.5L161.5 38.2L168.1 29.1L181.4 21.2L193.3 11.7L203.9 0.7M210.6 220.8L207.2 226.7L206.4 233.2L207.2 242.2L209.3 250.1L214.5 260.3L223.1 266.6L225.3 271.5L223.9 277.2L239.4 283.0L271.8 288.9L290.7 289.2L296.3 283.8L301.0 275.5L305.0 264.5L309.7 258.0L318.1 255.1L343.8 253.3L354.0 251.0L357.1 247.5L362.8 244.8L371.1 242.8L378.6 243.1L385.1 245.6L393.3 242.6L403.0 233.9L422.0 223.9L450.4 212.5L468.6 204.1L476.6 198.6",
+  "points": [
+   { "x": 179.3, "y": 215, "nom": [ 12, 4, "start" ] },
+   { "x": 259.6, "y": 137.3, "nom": [ 12, 4, "start" ] },
+   { "x": 300.7, "y": 121, "nom": [ 12, 4, "start" ] },
+   { "x": 220.4, "y": 191.1, "nom": [ 12, 4, "start" ] },
+   { "x": 198.5, "y": 186.3, "nom": [ -12, 4, "end" ] }
+  ]
+ }
+}

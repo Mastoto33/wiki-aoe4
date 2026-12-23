@@ -1,0 +1,150 @@
+{
+ "essentiel": "L’empire africain **le plus riche de son temps**. Il ne produit pas tout l’or, il tient les **routes**. Son empereur en a tellement donné au Caire qu’il en a fait chuter le cours.",
+ "avant": "L’empire du Ghana dominait déjà ce commerce, puis s’est affaibli.",
+ "pendant": "Soundiata fonde, Mansa Moussa montre l’empire au monde, puis les provinces se détachent.",
+ "apres": "Le Songhaï prend la suite, jusqu’à une armée marocaine équipée de mousquets, en 1591.",
+ "dates": [
+  {
+   "d": "Vers 1235",
+   "t": "Bataille de Kirina",
+   "x": "Soundiata bat le royaume de Sosso.",
+   "suite": "L’empire du Mali naît."
+  },
+  {
+   "d": "1312",
+   "t": "Mansa Moussa au pouvoir",
+   "x": "Son prédécesseur serait parti explorer l’Atlantique.",
+   "suite": "Vingt-cinq ans de grandeur."
+  },
+  {
+   "d": "1324",
+   "t": "Pèlerinage à La Mecque",
+   "x": "La caravane passe par Le Caire.",
+   "suite": "Le Mali apparaît sur les cartes d’Europe."
+  },
+  {
+   "d": "1327",
+   "t": "Mosquée Djingareyber",
+   "x": "Bâtie en terre à Tombouctou.",
+   "suite": "Elle est toujours debout."
+  },
+  {
+   "d": "1352",
+   "t": "Visite d’Ibn Battuta",
+   "x": "Le voyageur marocain y reste plusieurs mois.",
+   "suite": "Il admire la sécurité des routes."
+  },
+  {
+   "d": "1433",
+   "t": "Les Touaregs prennent Tombouctou",
+   "x": "L’empire ne peut plus la défendre.",
+   "suite": "Le nord est perdu."
+  }
+ ],
+ "cles": [
+  {
+   "q": "Mansa Moussa était-il l’homme le plus riche de l’Histoire ?",
+   "r": "On le lit partout, mais c’est impossible à calculer. Disons que son or a impressionné tous ceux qui l’ont vu passer."
+  },
+  {
+   "q": "Que faisait-on à Tombouctou ?",
+   "r": "Du commerce et des études. Des familles y gardent encore des dizaines de milliers de manuscrits de droit, d’astronomie et de médecine."
+  },
+  {
+   "q": "Peut-on croire les griots ?",
+   "r": "Leur récit mêle faits et merveilleux. Il se recoupe pourtant avec les auteurs arabes sur l’essentiel."
+  }
+ ],
+ "personnages": [
+  {
+   "n": "Soundiata Keïta",
+   "d": "mort vers 1255",
+   "r": "Le fondateur."
+  },
+  {
+   "n": "Mansa Oulé",
+   "d": "au pouvoir après 1255",
+   "r": "Fils de Soundiata, l’un des premiers mansas pèlerins."
+  },
+  {
+   "n": "Mansa Moussa",
+   "d": "au pouvoir de 1312 à 1337 environ",
+   "r": "Le pèlerin aux tonnes d’or."
+  },
+  {
+   "n": "Es-Saheli",
+   "d": "mort en 1346",
+   "r": "Poète et architecte andalou."
+  },
+  {
+   "n": "Ibn Battuta",
+   "d": "1304-1368 environ",
+   "r": "Le témoin voyageur."
+  }
+ ],
+ "lieux": [
+  {
+   "n": "Niani",
+   "lon": -8.38,
+   "lat": 11.38,
+   "r": "Capitale probable, l’endroit est discuté"
+  },
+  {
+   "n": "Tombouctou",
+   "lon": -3.01,
+   "lat": 16.77,
+   "r": "Savoir et commerce"
+  },
+  {
+   "n": "Djenné",
+   "lon": -4.56,
+   "lat": 13.91,
+   "r": "La grande cité de terre"
+  },
+  {
+   "n": "Gao",
+   "lon": -0.04,
+   "lat": 16.27,
+   "r": "La future capitale songhaï"
+  },
+  {
+   "n": "Oualata",
+   "lon": -7.03,
+   "lat": 17.3,
+   "r": "La porte du désert"
+  }
+ ],
+ "ailleurs": [
+  {
+   "d": "1269",
+   "x": "Les Mérinides remplacent les Almohades au Maroc.",
+   "civ": "berberes"
+  },
+  {
+   "d": "1324",
+   "x": "Moussa est reçu par le sultan mamelouk du Caire.",
+   "civ": "sarrasins"
+  },
+  {
+   "d": "1375",
+   "x": "L’Atlas catalan montre Mansa Moussa.",
+   "civ": "espagnols"
+  }
+ ],
+ "retenir": "De l’**or** au sud, du **sel** au nord, et le Mali au milieu. Le reste, mosquées et manuscrits compris, a été payé par cette position.",
+ "reste": "Les mosquées de terre de Tombouctou et de Djenné, réparées par les habitants, et les griots, qui jouent encore l’histoire de Soundiata à la kora.",
+ "carte": {
+  "l": 480,
+  "h": 352,
+  "terre": "M480.0 0.0L480.0 351.7L0.0 351.7L0.0 0.0Z",
+  "lacs": "",
+  "fleuves": "M249.8 134.7L241.8 131.1L238.4 128.6L236.0 124.9M195.4 315.7L198.7 316.3L201.3 315.0L204.1 312.0L207.0 310.2L211.7 309.4L218.6 304.0L221.9 302.9L223.7 304.2L226.1 303.7L229.0 301.3L232.7 299.6L237.2 298.4L243.6 291.3L252.2 278.2L256.5 270.4L256.7 267.9L258.0 265.1L260.5 262.1L263.0 260.5L265.5 260.5L267.1 257.2L267.9 250.6L269.6 246.8L272.2 245.8L274.0 246.6L275.2 249.1L277.0 249.9L279.5 248.9L280.7 250.1L280.7 253.3L282.4 256.2L285.9 258.8L290.2 260.7L295.5 261.8L297.6 263.3L296.5 265.0L297.0 267.8L299.0 271.4L298.7 273.8L296.0 274.8L295.6 277.2L297.4 281.2L297.4 284.1L295.4 286.0L296.2 287.7L299.6 289.3L300.1 295.2L297.6 305.6L297.2 311.1L299.0 311.9L299.5 314.5L298.4 321.4L295.1 333.6L294.8 339.5L296.4 343.2L298.1 345.6L300.0 346.5L298.7 349.6L298.8 351.3M330.0 190.2L331.2 204.6L329.0 209.6L329.1 213.7L330.9 218.4L330.6 223.3L328.3 228.3L327.8 231.4L329.1 232.5L334.0 232.7L342.5 231.9L349.3 233.0L354.2 235.8L358.5 236.7L362.0 235.7L364.8 236.0L366.7 237.8L368.1 241.5L368.9 247.1L369.9 249.6L371.8 249.3L372.4 250.8L372.0 263.5L373.9 271.4L378.4 279.1L381.9 283.9L384.4 285.5L385.5 288.8L385.2 293.8L387.5 297.4L392.4 299.7L395.6 301.9L397.0 304.1L397.3 305.6L397.7 309.0L401.0 313.3L402.4 318.2L401.9 323.7L402.3 327.5L403.6 329.6L403.8 331.2L402.9 334.0L403.9 337.5L392.4 341.6L388.5 341.6L388.4 338.8L387.5 337.5L385.8 337.4L383.6 339.0L380.9 342.4L378.5 343.6L376.4 342.6L374.7 342.6L373.6 343.7L373.0 346.0L373.0 349.4M0.6 338.1L3.4 336.5L9.4 335.8L14.6 331.3L19.0 323.1L22.8 318.9L26.0 318.8L28.9 317.5L31.5 315.0L32.4 311.3L31.3 306.3L33.5 303.4L38.9 302.6L43.6 299.7L47.5 294.6L52.1 290.3L57.3 286.7L61.3 282.2L64.1 276.7L67.7 271.8L72.2 267.4L75.5 261.7L77.4 254.5L81.1 250.7L86.5 250.3L93.7 245.4L102.8 236.2L110.1 229.8L118.6 224.6L124.1 220.2L130.9 218.6L140.9 218.3L148.7 216.5L154.2 213.2L158.1 209.4L160.3 205.0L163.4 203.3L168.4 203.0L173.3 201.8L181.4 195.6L188.2 192.4L193.7 192.0L197.5 190.3L199.6 187.3L206.7 183.9L218.8 180.4L225.7 179.1L228.3 178.7L231.3 177.0L240.4 166.6L243.9 157.0L247.1 152.0L251.1 148.6L252.2 143.8L249.8 134.7L252.5 133.6L255.1 131.6L256.5 129.7L256.6 128.2L255.1 127.1L252.0 126.6L252.1 125.0L257.5 120.7L254.8 119.0L256.8 117.6L259.5 117.1L261.0 115.0L261.2 111.3L262.3 108.9L264.3 107.9L265.9 106.0L267.1 103.1L269.9 101.3M236.0 124.9L234.6 119.9L235.5 117.2L238.2 115.0L240.1 112.4L241.1 109.2L243.1 108.0L246.1 108.9L250.5 106.6L256.3 101.3L262.0 98.4L267.7 97.9L271.4 96.3M269.9 101.3L271.4 96.3M271.4 96.3L273.3 93.4L275.2 91.9L277.1 91.7L278.1 88.6L280.1 86.5L281.8 85.5M281.8 85.5L283.2 90.2L283.3 92.3L281.3 94.3L279.8 94.7L278.4 96.2L277.3 98.9L274.5 100.6L269.9 101.3M281.8 85.5L284.1 84.2L286.7 81.0L287.8 76.8L290.0 74.9L293.4 75.2L302.1 73.2L316.1 68.7L325.2 66.8L329.2 67.2L331.7 66.9L332.6 65.6L337.9 63.4L347.7 60.2L356.9 58.1L365.3 57.2L370.9 57.6L373.7 59.3L377.3 59.8L381.9 59.3L385.6 60.0L388.3 61.8L392.7 62.4L398.8 61.6L403.5 65.2L406.8 73.2L409.6 78.1L411.9 80.0L414.4 84.7L418.3 95.9L424.2 104.1L429.1 108.9L435.0 113.2L438.1 117.3L438.5 121.5L441.3 124.7L446.6 127.1L449.4 129.1L449.8 130.8L448.9 134.7L446.7 140.7L446.0 145.0L446.7 147.6L448.7 149.3L452.0 150.2L454.3 153.1L455.9 157.9L459.0 163.2L463.7 168.9L469.3 174.0L475.8 178.5",
+  "points": [
+   { "x": 63.5, "y": 305.1, "nom": [ 12, 4, "start" ] },
+   { "x": 290.8, "y": 69.7, "nom": [ 12, 4, "start" ] },
+   { "x": 225.2, "y": 194.6, "nom": [ 12, 4, "start" ] },
+   { "x": 416.5, "y": 91.6, "nom": [ 12, 4, "start" ] },
+   { "x": 120.7, "y": 46.6, "nom": [ 12, 4, "start" ] }
+  ]
+ }
+}

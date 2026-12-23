@@ -1,0 +1,174 @@
+{
+ "essentiel": "Des petits royaumes du nord qui reprennent la péninsule en **quatre siècles**, puis tout s’accélère : en **1492**, Grenade tombe et l’Amérique s’ouvre. Cent ans plus tard, l’Espagne est la première puissance du monde, et elle est ruinée.",
+ "avant": "Une péninsule surtout musulmane, avec quelques royaumes chrétiens dans les montagnes.",
+ "pendant": "La reconquête, l’union de deux couronnes, puis un empire mondial.",
+ "apres": "L’Espagne garde l’Amérique jusqu’au XIXe siècle, mais perd la première place en Europe.",
+ "dates": [
+  {
+   "d": "1085",
+   "t": "Prise de Tolède",
+   "x": "L’ancienne capitale des Wisigoths.",
+   "suite": "Un énorme symbole."
+  },
+  {
+   "d": "1212",
+   "t": "Las Navas de Tolosa",
+   "x": "Trois rois battent les Almohades.",
+   "suite": "Le sud s’ouvre."
+  },
+  {
+   "d": "1230",
+   "t": "Castille et León réunis",
+   "x": "Ferdinand III hérite des deux.",
+   "suite": "La plus grande puissance de la péninsule."
+  },
+  {
+   "d": "1469",
+   "t": "Mariage d’Isabelle et Ferdinand",
+   "x": "En secret, contre l’avis du roi.",
+   "suite": "Les deux couronnes se rapprochent."
+  },
+  {
+   "d": "1492",
+   "t": "Grenade, l’expulsion et Colomb",
+   "x": "Trois tournants la même année.",
+   "suite": "On en fait souvent la fin du Moyen Âge."
+  },
+  {
+   "d": "1521",
+   "t": "Chute de Tenochtitlan",
+   "x": "Cortés prend l’empire aztèque.",
+   "suite": "L’Espagne règne sur le Mexique."
+  },
+  {
+   "d": "1571",
+   "t": "Bataille de Lépante",
+   "x": "Une flotte chrétienne bat les Ottomans.",
+   "suite": "Cervantès y perd l’usage d’une main."
+  },
+  {
+   "d": "1588",
+   "t": "L’Invincible Armada",
+   "x": "La tempête et les Anglais la dispersent.",
+   "suite": "La première grande limite."
+  }
+ ],
+ "cles": [
+  {
+   "q": "Le mot Reconquista est-il juste ?",
+   "r": "Il est pratique, mais il donne l’image d’une guerre continue. Il y a eu de longues paix, des alliances croisées et des princes musulmans qui payaient tribut."
+  },
+  {
+   "q": "Pourquoi tant de morts en Amérique ?",
+   "r": "D’abord la variole et la rougeole, inconnues sur place. Ensuite le travail forcé, les guerres et la famine."
+  },
+  {
+   "q": "Comment être ruiné avec autant d’argent ?",
+   "r": "Il repartait aussitôt payer les armées et les banquiers. En plus, trop d’argent en circulation faisait monter les prix."
+  }
+ ],
+ "personnages": [
+  {
+   "n": "Le Cid",
+   "d": "vers 1043-1099",
+   "r": "Chef de guerre, héros du grand poème espagnol."
+  },
+  {
+   "n": "Ferdinand III",
+   "d": "roi de 1217 à 1252",
+   "r": "Le conquérant de Séville."
+  },
+  {
+   "n": "Isabelle de Castille",
+   "d": "reine de 1474 à 1504",
+   "r": "Elle finance Colomb."
+  },
+  {
+   "n": "Hernán Cortés",
+   "d": "1485-1547",
+   "r": "Le conquérant du Mexique."
+  },
+  {
+   "n": "Charles Quint",
+   "d": "roi de 1516 à 1556",
+   "r": "Empereur et maître de deux mondes."
+  },
+  {
+   "n": "Philippe II",
+   "d": "roi de 1556 à 1598",
+   "r": "Le roi qui gouverne par écrit."
+  }
+ ],
+ "lieux": [
+  {
+   "n": "Tolède",
+   "lon": -4.02,
+   "lat": 39.86,
+   "r": "La prise de 1085"
+  },
+  {
+   "n": "Las Navas de Tolosa",
+   "lon": -3.58,
+   "lat": 38.28,
+   "r": "La victoire de 1212"
+  },
+  {
+   "n": "Séville",
+   "lon": -5.99,
+   "lat": 37.39,
+   "r": "Prise en 1248, puis port des Indes"
+  },
+  {
+   "n": "Grenade",
+   "lon": -3.59,
+   "lat": 37.18,
+   "r": "Le dernier émirat"
+  },
+  {
+   "n": "Palos",
+   "lon": -6.89,
+   "lat": 37.23,
+   "r": "Le départ de Colomb"
+  },
+  {
+   "n": "Valence",
+   "lon": -0.38,
+   "lat": 39.47,
+   "r": "La ville du Cid"
+  }
+ ],
+ "ailleurs": [
+  {
+   "d": "1147",
+   "x": "Les Almohades arrivent en Espagne.",
+   "civ": "berberes"
+  },
+  {
+   "d": "1532",
+   "x": "Pizarro capture Atahualpa.",
+   "civ": "incas"
+  },
+  {
+   "d": "1580",
+   "x": "Philippe II devient aussi roi de Portugal.",
+   "civ": "portugais"
+  }
+ ],
+ "retenir": "Une date résume tout : **1492**. Avant, une frontière qui descend lentement vers le sud. Après, un empire trop grand pour ses finances.",
+ "reste": "L’espagnol, langue maternelle de près de 500 millions de personnes, l’Alhambra de Grenade, et les archives des Indes à Séville.",
+ "carte": {
+  "l": 480,
+  "h": 267,
+  "terre": "M480.0 0.0L480.0 266.7L480.0 0.0L462.1 0.0L461.3 2.5L459.9 3.9L456.1 11.0L455.4 11.8L454.0 12.9L453.3 13.7L451.4 16.2L448.2 18.9L444.9 25.3L443.4 26.9L440.7 28.6L439.3 30.6L437.1 35.2L435.5 37.6L432.1 41.3L426.5 50.5L426.1 52.9L425.7 54.1L425.2 54.9L423.9 56.3L423.1 57.4L422.5 58.6L422.2 59.8L421.8 60.6L420.1 63.1L419.5 64.3L419.1 66.8L419.3 70.2L419.7 73.2L420.7 77.8L424.1 85.1L424.7 86.3L425.4 87.5L423.9 88.6L424.3 89.8L424.8 92.3L425.7 94.6L427.1 97.1L428.5 99.9L430.5 103.5L431.3 104.5L433.4 106.1L435.4 108.2L436.5 109.1L438.0 109.5L440.5 109.7L443.1 110.5L445.4 111.8L447.1 113.7L446.3 114.2L447.4 115.0L448.9 116.1L449.8 116.8L449.8 117.9L448.4 118.5L447.5 118.8L446.7 119.2L445.9 119.9L445.3 121.4L443.9 121.9L442.8 122.8L441.6 123.6L441.0 124.7L441.4 125.6L440.3 125.4L438.9 125.9L437.9 126.1L436.3 126.1L434.7 127.0L434.1 128.1L434.1 129.1L434.2 130.1L433.8 131.1L433.0 132.0L429.9 132.3L427.5 132.8L426.1 133.4L424.4 134.6L419.2 136.8L418.4 137.4L417.6 138.5L415.6 140.7L415.1 141.7L414.8 143.1L414.6 144.1L412.9 144.2L411.6 145.0L411.4 146.0L409.4 145.9L408.9 148.7L409.7 155.0L409.1 155.8L408.2 156.1L406.2 155.9L405.0 156.2L404.0 157.0L403.3 158.1L402.7 159.3L402.3 160.2L402.1 161.3L401.9 164.3L401.7 168.8L401.6 170.1L399.7 171.3L398.6 172.4L398.1 173.3L395.9 178.8L395.8 180.0L396.1 182.8L394.4 181.6L393.0 185.3L392.3 185.9L391.1 186.3L390.7 187.2L390.8 188.5L392.6 191.8L394.9 193.6L396.2 194.2L397.2 194.4L397.7 193.5L398.7 194.1L398.8 195.7L398.1 196.4L397.1 197.1L396.2 196.8L394.2 197.7L393.3 197.9L391.7 198.7L389.7 198.7L388.2 199.2L386.9 200.1L384.3 198.7L382.5 198.4L379.1 198.3L378.1 198.4L377.2 198.7L376.4 199.9L377.1 201.8L375.4 201.4L373.8 201.0L373.2 199.6L372.0 199.4L370.4 198.7L368.9 199.4L367.1 200.0L365.3 199.7L363.7 200.6L362.8 201.1L360.4 203.6L359.5 204.1L358.4 204.4L357.3 205.2L356.4 208.2L355.9 209.0L354.9 208.6L353.4 209.9L352.1 210.3L349.3 211.5L348.1 212.3L347.5 213.6L346.5 213.5L345.7 215.3L345.0 216.7L343.4 219.1L340.2 222.4L338.8 224.3L337.8 227.1L337.4 229.5L336.8 231.4L336.5 233.4L334.9 237.6L333.7 239.5L333.8 241.0L334.1 242.1L333.8 243.1L332.2 243.4L331.1 244.2L329.2 245.6L328.5 246.5L327.9 249.3L327.3 250.2L326.4 250.8L325.6 251.8L325.1 253.7L324.3 254.6L323.2 254.9L322.6 256.3L321.8 256.9L320.7 257.4L319.6 257.5L317.6 256.9L316.1 255.3L314.8 253.4L313.3 251.8L311.4 250.6L310.3 250.1L309.0 250.0L308.0 250.2L306.3 251.1L305.2 251.4L303.2 250.6L298.2 251.2L297.4 251.7L296.3 254.4L295.2 257.5L293.8 259.0L292.9 259.8L291.5 260.4L289.7 260.7L288.7 260.3L287.6 260.8L286.2 259.8L285.1 258.9L284.1 258.5L283.2 259.3L282.1 259.1L280.6 257.1L279.1 256.0L278.0 255.9L275.1 256.9L270.3 256.0L265.9 256.4L262.1 255.6L256.6 256.3L255.8 256.9L255.0 257.7L253.9 258.5L251.9 259.8L248.5 259.7L246.5 258.0L245.4 258.2L242.6 257.6L241.8 256.5L240.1 256.6L238.3 256.7L237.6 257.5L234.8 257.8L230.9 256.5L229.0 255.8L226.2 256.4L222.3 257.6L217.1 256.1L215.9 256.4L214.2 257.7L209.5 258.4L208.0 258.6L198.4 257.8L197.4 258.1L196.7 258.7L195.2 261.4L194.2 262.8L193.6 263.8L193.4 265.0L192.4 266.7L97.6 266.7L96.4 265.5L92.2 265.0L91.2 264.7L90.4 263.8L89.7 261.1L89.1 259.7L88.4 258.4L88.0 257.1L88.3 255.9L89.3 254.8L90.3 254.2L92.3 253.5L93.0 252.9L93.6 251.3L93.1 248.4L93.4 246.7L95.3 245.1L99.7 245.4L101.2 243.4L100.2 244.1L98.8 244.7L97.4 244.7L96.4 243.8L94.1 244.7L93.1 245.5L92.7 247.0L93.0 251.1L90.7 252.0L89.2 249.9L87.5 245.3L86.2 243.1L84.7 241.5L71.4 231.6L70.0 230.8L68.7 230.5L67.8 230.1L65.5 228.2L64.4 227.7L63.4 227.1L62.4 225.6L62.0 223.8L62.4 222.9L64.9 219.4L65.6 218.2L62.8 221.4L61.3 222.5L59.6 222.5L60.8 224.8L61.4 226.0L60.7 226.8L56.0 224.4L54.2 223.8L52.1 223.1L50.7 223.8L52.2 224.0L39.8 224.7L39.0 225.1L37.9 226.1L36.9 226.2L36.0 225.8L35.1 225.3L35.5 226.2L35.5 227.2L34.6 226.5L33.4 226.2L32.2 226.2L31.0 226.3L29.8 226.8L27.6 228.3L26.7 228.7L23.6 230.8L14.9 237.1L13.1 238.7L11.5 238.4L10.4 238.1L7.0 238.1L6.1 237.7L5.6 238.5L4.3 238.0L4.5 239.0L3.4 237.7L1.4 236.1L0.0 235.2L0.0 0.0ZM5.8 240.0L8.6 240.4L9.6 240.0L10.9 238.6L11.3 239.6L9.9 240.7L8.6 241.0L7.1 241.0L5.8 240.5ZM397.3 186.8L396.9 188.4L396.9 190.0L397.7 192.6L396.6 191.3L396.3 189.2L396.4 187.0L396.2 185.0L396.8 185.7L397.1 186.4Z",
+  "lacs": "",
+  "fleuves": "M112.0 41.0L119.9 44.1L130.4 44.8L154.3 43.8M112.0 41.0L94.1 47.2L82.9 48.4L72.4 46.7L63.2 47.6L51.2 52.8M276.5 11.7L269.0 20.0L262.2 24.7L253.8 27.4L243.8 28.1L234.4 31.1L225.6 36.3L217.0 39.0L208.7 39.1L203.0 41.9L197.0 40.0L186.2 34.4L179.2 32.1L176.0 33.0L172.0 36.3L167.2 41.8L162.1 44.4L154.2 43.8M51.2 52.8L32.9 52.9L22.1 56.1L12.7 62.6L4.3 66.0",
+  "points": [
+   { "x": 219.1, "y": 40.5, "nom": [ 12, 4, "start" ] },
+   { "x": 243, "y": 150, "nom": [ 12, 4, "start" ] },
+   { "x": 112.3, "y": 211.6, "nom": [ 12, 4, "start" ] },
+   { "x": 242.5, "y": 226.2, "nom": [ 12, 4, "start" ] },
+   { "x": 63.6, "y": 222.8, "nom": [ -12, 4, "end" ] },
+   { "x": 416.5, "y": 67.5, "nom": [ 12, 4, "start" ] }
+  ]
+ }
+}

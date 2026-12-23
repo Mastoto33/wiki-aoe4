@@ -1,0 +1,150 @@
+{
+ "essentiel": "Un royaume tchèque prospère au milieu de l’Empire germanique. Au XVe siècle, la mort d’un prédicateur y déclenche une révolte, et des **paysans en chariots** battent cinq croisades un siècle avant Luther.",
+ "avant": "Des tribus slaves entre l’Empire franc et la Pologne.",
+ "pendant": "Un royaume enrichi par l’argent, brillant sous Charles IV, puis coupé en deux par la guerre de religion.",
+ "apres": "Un compromis permet aux deux religions de vivre côte à côte. En 1526, la couronne passe aux Habsbourg d’Autriche.",
+ "dates": [
+  {
+   "d": "Vers 870",
+   "t": "Prague devient un centre",
+   "x": "Le duc Borivoj est baptisé et bâtit une église sur la colline.",
+   "suite": "La dynastie des Premyslides s’installe pour quatre siècles."
+  },
+  {
+   "d": "1212",
+   "t": "Un titre royal durable",
+   "x": "L’empereur Frédéric II confirme les droits des rois de Bohême.",
+   "suite": "La Bohême est à part dans l’Empire."
+  },
+  {
+   "d": "1348",
+   "t": "L’université de Prague",
+   "x": "Charles IV la fonde.",
+   "suite": "Prague attire maîtres et étudiants de toute la région."
+  },
+  {
+   "d": "1415",
+   "t": "Jan Hus est brûlé",
+   "x": "Le concile de Constance le condamne pour hérésie.",
+   "suite": "Il devient un martyr national."
+  },
+  {
+   "d": "1420",
+   "t": "Victoire de Vítkov",
+   "x": "Žižka repousse la première croisade devant Prague.",
+   "suite": "La révolte tient."
+  },
+  {
+   "d": "1434",
+   "t": "Bataille de Lipany",
+   "x": "Les hussites modérés battent les radicaux.",
+   "suite": "La paix redevient possible."
+  }
+ ],
+ "cles": [
+  {
+   "q": "Que voulaient les hussites ?",
+   "r": "Communier avec le pain et le vin, entendre prêcher en tchèque, et une Église moins riche. Les plus radicaux, à Tábor, voulaient même tout mettre en commun."
+  },
+  {
+   "q": "Pourquoi les chariots marchaient-ils ?",
+   "r": "Un cheval ne charge pas un mur. Les chevaliers s’arrêtent, se font tirer dessus de près, puis les fantassins sortent."
+  },
+  {
+   "q": "Bohême et tchèque, c’est pareil ?",
+   "r": "La Bohême est la grande région de l’ouest, autour de Prague. Avec la Moravie, à l’est, elle forme l’essentiel de la Tchéquie."
+  }
+ ],
+ "personnages": [
+  {
+   "n": "Venceslas",
+   "d": "duc, mort en 935",
+   "r": "Assassiné par son frère, devenu saint patron du pays."
+  },
+  {
+   "n": "Charles IV",
+   "d": "roi de 1346 à 1378",
+   "r": "Empereur et bâtisseur de Prague."
+  },
+  {
+   "n": "Jan Hus",
+   "d": "vers 1370-1415",
+   "r": "Le prédicateur dont la mort lance la révolte."
+  },
+  {
+   "n": "Jan Žižka",
+   "d": "vers 1360-1424",
+   "r": "Chef de guerre jamais battu, même aveugle."
+  },
+  {
+   "n": "Georges de Podiebrady",
+   "d": "roi de 1458 à 1471",
+   "r": "Roi hussite qui propose une union des princes d’Europe pour garantir la paix."
+  }
+ ],
+ "lieux": [
+  {
+   "n": "Prague",
+   "lon": 14.42,
+   "lat": 50.09,
+   "r": "La capitale"
+  },
+  {
+   "n": "Kutná Hora",
+   "lon": 15.27,
+   "lat": 49.95,
+   "r": "Les mines d’argent"
+  },
+  {
+   "n": "Tábor",
+   "lon": 14.66,
+   "lat": 49.41,
+   "r": "La ville des radicaux"
+  },
+  {
+   "n": "Constance",
+   "lon": 9.18,
+   "lat": 47.66,
+   "r": "Le bûcher de 1415"
+  },
+  {
+   "n": "Lipany",
+   "lon": 14.95,
+   "lat": 50.01,
+   "r": "La défaite de 1434"
+  }
+ ],
+ "ailleurs": [
+  {
+   "d": "1410",
+   "x": "Les Teutoniques sont battus à Grunwald, où combattent aussi des Tchèques.",
+   "civ": "teutons"
+  },
+  {
+   "d": "1415",
+   "x": "Bataille d’Azincourt, la même année que la mort de Hus.",
+   "civ": "britanniques"
+  },
+  {
+   "d": "1444",
+   "x": "La croisade contre les Turcs échoue à Varna.",
+   "civ": "magyars"
+  }
+ ],
+ "retenir": "Un siècle avant Luther, la Bohême a eu sa réforme et sa guerre. Retiens **Hus** pour la cause et **Žižka** pour la manière.",
+ "reste": "Le pont Charles et l’université de Prague. La statue de Jan Hus domine la place de la Vieille-Ville, et le 6 juillet, jour de sa mort, est férié en Tchéquie.",
+ "carte": {
+  "l": 480,
+  "h": 308,
+  "terre": "M480.0 0.0L480.0 308.4L0.0 308.4L0.0 0.0Z",
+  "lacs": "M95.4 273.0L94.7 274.1L92.8 274.8L85.2 274.4L79.3 274.1L67.6 266.7L63.7 260.3L59.7 251.4L60.7 250.5L66.5 254.8L74.7 259.8L82.9 264.4L90.4 269.5L95.4 273.0L95.4 273.0ZM60.5 260.3L46.2 261.6L50.1 259.0L52.0 257.5L51.7 255.1L53.0 253.2L58.5 256.3Z",
+  "fleuves": "M60.5 260.3L46.2 261.6M63.7 260.3L85.2 274.4M7.9 227.2L23.5 237.4L35.5 236.9L43.6 233.4L51.9 226.7L60.7 223.7L70.2 224.5L77.5 221.1L82.6 213.5L87.2 209.8L91.4 210.1L98.5 205.8L108.7 197.1L118.4 191.4L127.8 188.7L133.4 185.8L135.1 182.6L141.4 177.8L152.3 171.4L170.5 166.5L208.6 161.3L213.4 154.6L218.3 151.5L224.9 149.8L228.4 146.9L228.9 140.8L241.0 141.6L247.9 143.9L256.3 149.9M479.7 202.4L470.9 197.9L460.7 198.8L450.7 197.9L441.0 195.1L434.0 194.0L429.9 194.6L425.8 198.6L421.7 206.1L416.2 211.1L409.3 213.8L402.9 213.9L396.9 211.3L390.9 211.3L385.0 213.9L376.7 212.0L366.0 205.6L357.0 202.4L349.5 202.3L345.0 200.3L343.6 196.2L335.4 190.6L313.1 180.0L303.2 178.2L296.5 175.2L289.6 170.4L285.2 165.4L283.3 160.3L279.6 157.7L274.3 157.7L267.8 155.6L256.3 149.2M364.2 306.4L372.3 301.0L378.8 299.6L386.4 300.6L392.7 297.8L397.7 291.3L404.4 286.7L409.2 284.2L412.9 284.0L418.4 284.7L420.9 288.8L421.3 291.6L419.6 293.0L419.1 297.2L419.9 304.1M436.5 1.0L438.6 4.3L441.8 6.4L443.4 9.1L443.5 12.4L446.2 16.3L450.9 20.3L452.0 22.3L452.3 26.2L449.8 31.1L448.3 37.7L448.2 45.6L440.1 50.5L424.0 52.3L414.5 52.0L410.0 48.4L405.9 41.6L399.0 39.3L388.0 39.1L379.4 35.5L370.3 24.9L365.4 16.5L362.1 14.5L358.9 16.2L356.8 15.1L355.7 11.2L353.2 9.2L349.2 9.3L346.5 7.9L345.2 5.1L345.2 3.1L346.5 2.0L346.8 0.6M81.2 304.2L83.7 295.6L88.4 284.9L89.4 278.3L85.2 274.4M60.5 260.3L63.7 260.3M46.2 261.6L35.7 258.9L31.1 261.1L28.7 267.0L23.1 268.7L14.1 265.9L6.6 265.9L0.6 268.7M8.5 146.2L19.3 124.3L23.3 114.1L24.0 108.2L23.5 104.8L21.7 103.8L19.6 98.7L17.2 89.3L17.7 82.4L20.1 79.0L20.5 75.6L18.4 71.4L15.9 62.9L12.8 56.8L9.2 53.0L2.6 52.7",
+  "points": [
+   { "x": 367.2, "y": 47.1, "nom": [ -12, 4, "end" ] },
+   { "x": 417.3, "y": 59.7, "nom": [ 0, 21, "middle" ] },
+   { "x": 381.1, "y": 107.1, "nom": [ 12, 4, "start" ] },
+   { "x": 63.6, "y": 261.3, "nom": [ 12, 4, "start" ] },
+   { "x": 397.1, "y": 54, "nom": [ 0, -13, "middle" ] }
+  ]
+ }
+}

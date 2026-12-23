@@ -1,0 +1,156 @@
+{
+ "essentiel": "Le **dernier pays païen d’Europe**. Coincé entre chevaliers allemands et Mongols, il devient l’un des plus grands États du continent, puis s’unit à la Pologne par un **mariage**.",
+ "avant": "Des tribus baltes, dans des forêts et des marais, avec leurs dieux du tonnerre et leurs bois sacrés.",
+ "pendant": "Résister à la croisade au nord, grandir vers l’est, puis se marier avec la Pologne.",
+ "apres": "Deux siècles de république commune, puis le partage entre Russie, Prusse et Autriche.",
+ "dates": [
+  {
+   "d": "1236",
+   "t": "Bataille de Saule",
+   "x": "Les Porte-Glaive sont anéantis.",
+   "suite": "Les survivants rejoignent les Teutoniques."
+  },
+  {
+   "d": "1253",
+   "t": "Mindaugas couronné",
+   "x": "Le premier et le seul roi de Lituanie.",
+   "suite": "Le pays est reconnu en Europe."
+  },
+  {
+   "d": "1323",
+   "t": "Vilnius est citée",
+   "x": "Gediminas invite artisans et marchands par lettre.",
+   "suite": "La ville devient la capitale."
+  },
+  {
+   "d": "Vers 1362",
+   "t": "Bataille des Eaux-Bleues",
+   "x": "Algirdas bat des chefs tatars.",
+   "suite": "Kiev passe à la Lituanie."
+  },
+  {
+   "d": "1385",
+   "t": "Union de Krewo",
+   "x": "Jogaila promet de se convertir.",
+   "suite": "Les deux pays ont le même souverain."
+  },
+  {
+   "d": "1410",
+   "t": "Bataille de Grunwald",
+   "x": "Les Teutoniques perdent leur grand maître.",
+   "suite": "L’ordre ne s’en relèvera pas."
+  },
+  {
+   "d": "1569",
+   "t": "Union de Lublin",
+   "x": "Une seule diète, un seul roi élu.",
+   "suite": "La République des Deux Nations."
+  }
+ ],
+ "cles": [
+  {
+   "q": "Pourquoi rester païen si longtemps ?",
+   "r": "Par conviction, mais aussi par calcul : promettre le baptême servait de monnaie d’échange, tantôt avec Rome, tantôt avec les orthodoxes."
+  },
+  {
+   "q": "Comment gouvernaient-ils des millions de Slaves ?",
+   "r": "En changeant le moins possible. On gardait les lois locales, l’Église orthodoxe et même le slave comme langue écrite officielle."
+  },
+  {
+   "q": "Qui a gagné Grunwald, les Polonais ou les Lituaniens ?",
+   "r": "Les deux, avec des Tatars, des Ruthènes et des Tchèques. Chacun raconte la bataille à sa façon."
+  }
+ ],
+ "personnages": [
+  {
+   "n": "Mindaugas",
+   "d": "roi de 1253 à 1263",
+   "r": "L’unificateur."
+  },
+  {
+   "n": "Gediminas",
+   "d": "grand-duc de 1316 à 1341",
+   "r": "Le fondateur de Vilnius."
+  },
+  {
+   "n": "Algirdas",
+   "d": "grand-duc de 1345 à 1377",
+   "r": "L’expansion vers l’est."
+  },
+  {
+   "n": "Jogaila",
+   "d": "grand-duc puis roi de Pologne de 1386 à 1434",
+   "r": "Le mari d’Edwige."
+  },
+  {
+   "n": "Vytautas",
+   "d": "grand-duc de 1392 à 1430",
+   "r": "Le plus grand souverain du pays."
+  }
+ ],
+ "lieux": [
+  {
+   "n": "Vilnius",
+   "lon": 25.28,
+   "lat": 54.69,
+   "r": "La capitale"
+  },
+  {
+   "n": "Trakai",
+   "lon": 24.93,
+   "lat": 54.65,
+   "r": "Le château de Vytautas sur le lac"
+  },
+  {
+   "n": "Saule",
+   "lon": 23.32,
+   "lat": 55.93,
+   "r": "La victoire de 1236, vers Šiauliai"
+  },
+  {
+   "n": "Grunwald",
+   "lon": 20.1,
+   "lat": 53.48,
+   "r": "La victoire de 1410"
+  },
+  {
+   "n": "Kernavė",
+   "lon": 24.85,
+   "lat": 54.88,
+   "r": "Les cinq forts de colline"
+  }
+ ],
+ "ailleurs": [
+  {
+   "d": "1410",
+   "x": "Le grand maître teutonique meurt à Grunwald.",
+   "civ": "teutons"
+  },
+  {
+   "d": "1386",
+   "x": "Jogaila épouse Edwige et devient roi de Pologne.",
+   "civ": "polonais"
+  },
+  {
+   "d": "1380",
+   "x": "Moscou bat les Tatars à Koulikovo, Jogaila arrive trop tard.",
+   "civ": "slaves"
+  }
+ ],
+ "retenir": "Dernier païen, puis géant de l’Est, puis moitié d’une république. Tout tourne autour de deux dates : **1385** et **1410**.",
+ "reste": "Le château de Trakai, la tour de Gediminas à Vilnius, et le lituanien, l’une des langues d’Europe les plus proches de leurs ancêtres.",
+ "carte": {
+  "l": 480,
+  "h": 336,
+  "terre": "M480.0 0.0L480.0 336.0L0.0 336.0L0.0 156.8L0.7 157.4L2.6 158.1L21.6 169.4L25.0 173.9L25.6 175.0L26.1 176.5L26.2 177.8L25.2 178.3L24.7 177.2L23.3 175.8L22.7 174.0L21.8 172.8L19.1 168.4L16.7 167.7L15.6 166.6L14.1 166.1L10.8 163.8L7.5 162.2L7.0 161.5L5.2 160.1L4.0 160.1L2.9 163.4L2.8 165.4L4.4 166.4L5.4 167.9L6.2 169.7L5.9 171.0L6.6 172.4L6.3 174.2L6.9 175.0L7.9 174.8L8.9 173.6L8.5 175.2L9.0 176.5L9.7 177.6L11.1 181.9L11.5 182.8L11.3 185.0L11.3 188.8L11.7 192.4L12.5 194.0L13.3 194.3L15.0 195.7L15.9 196.0L17.6 196.3L18.4 196.8L18.7 197.7L19.6 199.0L29.0 202.1L31.1 202.2L32.8 201.3L33.9 202.1L35.4 202.6L56.2 199.4L60.8 197.2L63.0 196.7L64.8 195.8L68.2 192.3L69.1 191.8L70.1 191.4L76.0 185.2L81.5 178.3L84.3 172.7L85.0 172.1L85.3 171.2L85.2 170.1L85.6 169.0L86.1 168.2L86.9 166.6L88.4 163.0L88.7 161.5L88.5 159.2L88.1 157.3L86.7 152.4L86.5 151.5L86.4 150.3L87.2 147.7L87.5 146.0L88.4 144.3L89.5 143.1L90.6 142.7L92.0 144.4L95.0 144.1L98.8 144.3L102.2 143.7L111.1 144.8L113.4 144.3L117.6 142.0L126.0 135.0L135.6 122.8L142.1 112.5L146.2 105.4L148.6 99.7L150.8 91.9L151.4 83.8L151.8 82.2L151.8 80.8L151.3 78.9L151.4 72.9L151.0 70.3L152.8 72.5L153.6 76.7L153.7 85.1L153.5 86.3L153.0 87.9L152.9 89.1L152.9 92.7L152.3 94.3L151.4 95.8L151.1 97.3L152.2 98.6L151.4 100.3L150.3 102.1L149.5 104.2L149.1 106.2L148.4 108.1L145.6 111.7L145.7 113.5L143.6 115.2L143.1 116.1L141.4 117.3L141.0 118.7L140.2 119.3L139.8 120.7L138.5 122.3L137.1 125.1L136.5 125.9L133.7 128.7L128.9 134.8L121.7 141.4L120.7 141.9L120.2 143.1L120.8 144.3L121.7 145.4L122.8 145.5L133.2 144.7L135.5 145.4L138.5 148.2L144.5 149.3L148.4 148.9L149.4 147.9L150.5 149.0L151.6 148.8L152.2 148.0L156.8 146.7L159.0 145.5L159.8 143.4L159.4 141.5L158.4 138.4L157.1 126.7L156.9 125.6L156.4 123.5L156.3 121.1L156.7 119.7L157.4 119.1L158.3 120.0L159.4 120.4L160.6 120.0L161.3 118.5L161.4 117.3L161.4 116.3L161.2 115.3L160.9 113.1L161.3 112.0L162.4 111.2L161.9 109.3L161.5 108.3L160.7 107.4L160.5 106.4L160.5 104.2L156.7 107.2L156.4 106.2L158.7 101.3L160.0 99.6L160.0 97.2L159.4 93.3L158.7 90.5L158.4 89.4L157.3 88.1L157.1 87.2L157.1 86.0L157.2 84.5L157.1 83.5L155.0 78.1L154.6 76.4L154.4 74.6L154.1 73.6L151.8 69.7L150.7 68.8L150.1 65.8L149.6 63.9L148.7 55.8L148.7 51.6L148.9 50.5L149.4 49.2L149.5 48.3L149.5 40.1L149.2 36.7L148.6 32.7L147.9 29.5L145.4 23.5L144.8 21.4L144.5 19.3L145.2 16.9L145.3 15.8L145.3 14.7L144.6 10.1L144.5 8.2L144.6 6.3L145.1 4.9L145.8 3.6L146.4 1.9L146.6 0.9L148.3 0.0L148.3 1.0L148.7 2.6L148.0 4.5L149.2 6.2L150.2 6.3L150.7 5.0L150.1 3.0L150.0 1.3L150.0 0.0Z",
+  "lacs": "M77.7 194.0L75.1 189.4L84.1 179.1L87.5 173.6L88.5 170.2L90.1 167.5L92.7 168.3L95.5 171.1L102.3 170.0L113.3 170.2L96.5 179.8L86.9 186.0L78.0 193.6ZM75.1 189.4L77.7 194.0L76.3 196.1L71.8 199.8L67.8 202.2L62.0 206.8L54.6 210.0L49.2 205.9L50.8 203.2L63.2 199.1L69.5 194.7Z",
+  "fleuves": "M479.9 53.4L468.5 52.6L458.0 55.2L450.7 53.4L446.6 47.1L443.8 39.9L442.5 32.0L439.9 26.6L436.2 23.5L433.8 18.3L432.8 10.9L427.2 3.6M5.5 294.9L15.7 289.0L20.9 281.8L21.2 273.3L23.0 267.0L26.2 263.0L28.2 257.1L28.9 249.3L28.3 240.8L26.4 231.6L27.2 223.3L30.7 216.0L32.5 209.6L34.0 202.2",
+  "points": [
+   { "x": 384.3, "y": 169.3, "nom": [ 12, 4, "start" ] },
+   { "x": 363.7, "y": 173.4, "nom": [ -12, 4, "end" ] },
+   { "x": 275, "y": 50.4, "nom": [ 12, 4, "start" ] },
+   { "x": 96.4, "y": 285.6, "nom": [ 12, 4, "start" ] },
+   { "x": 359.8, "y": 151.2, "nom": [ 12, 4, "start" ] }
+  ]
+ }
+}

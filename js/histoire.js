@@ -39,6 +39,7 @@ function sectionsHist(g, lien = a => [`#/civ/${a.civ}/histoire`, nomCourt(D.bySl
     ],
     apres: [
       { t: 'Ce qu’il en reste aujourd’hui', html: `<p>${inline(g.reste)}</p>` },
+      ...(g.retenir ? [{ t: 'À retenir', html: `<p>${inline(g.retenir)}</p>` }] : []), // AoE II et III
     ],
   };
 }

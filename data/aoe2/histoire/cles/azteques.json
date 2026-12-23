@@ -1,0 +1,150 @@
+{
+ "essentiel": "Un peuple arrivé pauvre sur une île de marécage, qui bâtit en **deux siècles** l’une des plus grandes villes du monde. Il tombe en deux ans, sous les coups des Espagnols, mais surtout de **voisins qui le détestaient** et d’une épidémie.",
+ "avant": "Des cités rivales autour d’un grand lac, sur les restes de civilisations plus anciennes comme Teotihuacan.",
+ "pendant": "Des mercenaires deviennent les maîtres du centre du Mexique, enrichis par le tribut.",
+ "apres": "Mexico est bâtie sur les ruines de Tenochtitlan. Le nahuatl, leur langue, est encore parlé par plus d’un million de personnes.",
+ "dates": [
+  {
+   "d": "Vers 1325",
+   "t": "Fondation de Tenochtitlan",
+   "x": "Les Mexicas s’installent sur une île du lac Texcoco.",
+   "suite": "La future Mexico est née. La date vient de la tradition."
+  },
+  {
+   "d": "1428",
+   "t": "La Triple Alliance",
+   "x": "Tenochtitlan, Texcoco et Tlacopan battent Azcapotzalco.",
+   "suite": "L’empire commence."
+  },
+  {
+   "d": "1440",
+   "t": "Moctezuma Ier au pouvoir",
+   "x": "Il lance les grandes conquêtes vers le golfe et le sud.",
+   "suite": "Le tribut enrichit la capitale."
+  },
+  {
+   "d": "1487",
+   "t": "Le Grand Temple est agrandi",
+   "x": "L’inauguration donne lieu à des sacrifices massifs.",
+   "suite": "Le nombre de victimes, repris de chroniques coloniales, est très discuté."
+  },
+  {
+   "d": "1519",
+   "t": "Cortés entre dans la ville",
+   "x": "Moctezuma II le reçoit.",
+   "suite": "L’empereur est vite prisonnier dans son propre palais."
+  },
+  {
+   "d": "1521",
+   "t": "Chute de Tenochtitlan",
+   "x": "Espagnols et alliés prennent la ville rue par rue.",
+   "suite": "Fin de l’empire et début de la Nouvelle-Espagne."
+  }
+ ],
+ "cles": [
+  {
+   "q": "Pourquoi des sacrifices humains ?",
+   "r": "Pour eux, les dieux s’étaient sacrifiés pour créer le monde, et il fallait rendre cette énergie pour que le soleil continue. C’était aussi une façon d’effrayer les voisins."
+  },
+  {
+   "q": "Comment si peu d’Espagnols ont-ils gagné ?",
+   "r": "Ils n’étaient pas seuls : la grande majorité de l’armée était composée de peuples de la région. La variole a fait le reste."
+  },
+  {
+   "q": "Moctezuma a-t-il pris Cortés pour un dieu ?",
+   "r": "Probablement pas. Cette histoire apparaît après la conquête et beaucoup d’historiens la rejettent."
+  }
+ ],
+ "personnages": [
+  {
+   "n": "Itzcoatl",
+   "d": "au pouvoir de 1428 à 1440",
+   "r": "Le vrai fondateur de l’empire."
+  },
+  {
+   "n": "Moctezuma Ier",
+   "d": "au pouvoir de 1440 à 1469",
+   "r": "Le grand conquérant."
+  },
+  {
+   "n": "Ahuitzotl",
+   "d": "au pouvoir de 1486 à 1502",
+   "r": "Porte l’empire jusqu’au Guatemala actuel."
+  },
+  {
+   "n": "Moctezuma II",
+   "d": "au pouvoir de 1502 à 1520",
+   "r": "Celui qui reçoit Cortés."
+  },
+  {
+   "n": "Cuauhtémoc",
+   "d": "au pouvoir de 1520 à 1521",
+   "r": "Dernier souverain, défend la ville jusqu’au bout."
+  }
+ ],
+ "lieux": [
+  {
+   "n": "Tenochtitlan",
+   "lon": -99.13,
+   "lat": 19.43,
+   "r": "La capitale, sous Mexico"
+  },
+  {
+   "n": "Texcoco",
+   "lon": -98.88,
+   "lat": 19.51,
+   "r": "L’alliée lettrée"
+  },
+  {
+   "n": "Tlaxcala",
+   "lon": -98.24,
+   "lat": 19.32,
+   "r": "L’ennemie jurée, alliée de Cortés"
+  },
+  {
+   "n": "Cholula",
+   "lon": -98.3,
+   "lat": 19.06,
+   "r": "Le massacre de 1519"
+  },
+  {
+   "n": "Veracruz",
+   "lon": -96.13,
+   "lat": 19.17,
+   "r": "Là où débarque Cortés"
+  }
+ ],
+ "ailleurs": [
+  {
+   "d": "1453",
+   "x": "Constantinople tombe.",
+   "civ": "turcs"
+  },
+  {
+   "d": "1492",
+   "x": "Grenade tombe et Colomb traverse l’Atlantique.",
+   "civ": "espagnols"
+  },
+  {
+   "d": "1438",
+   "x": "Pachacutec lance l’expansion inca.",
+   "civ": "incas"
+  }
+ ],
+ "retenir": "Un empire de **tribut**, pas d’administration. C’est ce qui le rend riche vite, et ce qui le fait tomber vite : ses sujets n’attendaient qu’une occasion.",
+ "reste": "Le Grand Temple, retrouvé en 1978 en plein centre de Mexico. Et des mots : chocolat, tomate, avocat, cacahuète viennent du nahuatl.",
+ "carte": {
+  "l": 480,
+  "h": 336,
+  "terre": "M480.0 336.0L0.0 336.0L0.0 0.0L267.5 0.0L272.8 10.3L279.2 21.6L280.1 24.8L281.0 26.5L280.0 27.2L279.1 28.4L283.4 37.2L294.0 50.0L297.1 52.7L300.7 54.7L302.5 56.2L303.8 60.0L305.2 61.7L307.6 64.0L313.9 71.5L319.4 76.2L321.2 78.1L322.3 80.9L323.2 81.8L324.2 82.7L325.7 83.4L326.4 84.2L329.6 89.7L335.6 96.8L341.5 106.1L346.4 112.0L347.8 114.9L351.0 124.1L352.0 132.6L355.1 143.8L356.1 145.5L359.1 149.1L359.6 150.9L358.6 153.2L358.8 154.6L360.1 157.7L360.7 161.4L361.4 163.4L362.5 165.2L364.6 166.4L372.1 172.9L373.4 173.7L375.7 172.7L376.6 174.0L376.9 176.3L377.5 178.1L378.4 179.4L379.7 184.3L380.7 186.1L382.1 187.8L384.0 189.1L386.1 189.5L388.5 189.5L389.8 189.8L390.4 190.9L391.7 197.7L393.0 201.2L394.6 204.2L396.4 206.7L399.7 209.8L401.8 211.4L403.6 212.0L405.1 212.2L407.1 212.8L409.0 213.6L410.1 214.6L410.1 217.8L407.8 216.6L403.6 213.3L398.6 211.8L395.4 208.6L393.3 208.0L391.4 209.1L393.5 210.9L396.7 212.4L398.4 212.9L399.2 214.7L401.2 216.5L405.2 219.2L403.6 219.8L401.2 218.8L399.8 218.5L398.8 219.1L399.2 220.5L400.2 221.9L401.1 222.5L402.6 222.5L403.6 222.2L405.7 221.2L406.3 220.0L407.3 219.9L417.7 222.8L419.7 223.1L421.4 224.1L423.4 226.0L425.3 227.1L426.8 225.8L423.2 223.4L417.2 221.3L412.3 218.7L411.9 214.6L418.1 219.3L425.4 222.1L433.4 223.5L445.3 223.8L453.4 223.2L459.4 223.3L461.1 223.7L462.6 224.5L465.8 227.3L473.7 232.6L474.8 234.0L475.3 236.0L476.1 237.2L478.1 238.0L480.0 238.3Z",
+  "lacs": "",
+  "fleuves": "",
+  "points": [
+   { "x": 104.1, "y": 154.1, "nom": [ -12, 4, "end" ] },
+   { "x": 126.7, "y": 146.4, "nom": [ 12, 4, "start" ] },
+   { "x": 184.7, "y": 164.7, "nom": [ 12, 4, "start" ] },
+   { "x": 179.3, "y": 189.6, "nom": [ 12, 4, "start" ] },
+   { "x": 376, "y": 179.1, "nom": [ 12, 4, "start" ] }
+  ]
+ }
+}

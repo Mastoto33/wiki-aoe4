@@ -1,0 +1,150 @@
+{
+ "essentiel": "Un delta très riche, longtemps **bouddhiste** sous les Pala, puis **musulman** et indépendant sous ses sultans. Entre les deux, une chose ne change pas : le Bengale obéit mal à Delhi.",
+ "avant": "Un pays de fleuves, morcelé depuis la fin des grands empires indiens.",
+ "pendant": "Quatre siècles de rois bouddhistes, une conquête turque, puis deux siècles de sultans indépendants.",
+ "apres": "Province moghole, puis première base des Britanniques en Inde après 1757. Aujourd’hui, le Bangladesh et l’État indien du Bengale-Occidental.",
+ "dates": [
+  {
+   "d": "Vers 750",
+   "t": "Gopala est choisi roi",
+   "x": "Les chefs locaux veulent sortir du chaos.",
+   "suite": "La dynastie Pala commence."
+  },
+  {
+   "d": "Vers 800",
+   "t": "Dharmapala domine le nord",
+   "x": "Il installe son candidat à Kannauj, la capitale convoitée.",
+   "suite": "Le Bengale compte dans les affaires de toute l’Inde."
+  },
+  {
+   "d": "Vers 1165",
+   "t": "Fin des Pala",
+   "x": "La dynastie hindoue des Sena les a déjà remplacés presque partout.",
+   "suite": "Le bouddhisme perd ses protecteurs."
+  },
+  {
+   "d": "1204",
+   "t": "Raid de Bakhtiyar Khalji",
+   "x": "Ce chef turc surprend le roi Sena avec peu de cavaliers.",
+   "suite": "L’islam s’installe au pouvoir au Bengale."
+  },
+  {
+   "d": "1352",
+   "t": "Ilyas Shah unifie le Bengale",
+   "x": "Il se proclame sultan et résiste à Delhi.",
+   "suite": "Deux siècles d’indépendance."
+  },
+  {
+   "d": "1576",
+   "t": "Bataille de Rajmahal",
+   "x": "Les Moghols battent le dernier sultan.",
+   "suite": "Le Bengale devient une province de l’empire."
+  }
+ ],
+ "cles": [
+  {
+   "q": "Pourquoi des bouddhistes en Inde ?",
+   "r": "Le bouddhisme y est né, puis a reculé face à l’hindouisme. Le Bengale des Pala est l’un de ses derniers grands foyers."
+  },
+  {
+   "q": "Qui a détruit Nalanda ?",
+   "r": "On accuse d’habitude Bakhtiyar Khalji, vers 1200. Les sources sont minces, et l’université déclinait déjà. Elle a encore eu quelques élèves après."
+  },
+  {
+   "q": "Pourquoi le Bengale était-il si riche ?",
+   "r": "Trois récoltes de riz possibles, des tissus recherchés partout et des fleuves pour tout transporter."
+  }
+ ],
+ "personnages": [
+  {
+   "n": "Gopala",
+   "d": "vers 750-770",
+   "r": "Le roi choisi par ses pairs."
+  },
+  {
+   "n": "Dharmapala",
+   "d": "vers 770-810",
+   "r": "Conquérant et bâtisseur de monastères."
+  },
+  {
+   "n": "Atisha",
+   "d": "982-1054",
+   "r": "Moine bengali vénéré au Tibet."
+  },
+  {
+   "n": "Ilyas Shah",
+   "d": "sultan de 1342 à 1358",
+   "r": "Le fondateur du Bengale indépendant."
+  },
+  {
+   "n": "Daoud Khan",
+   "d": "sultan de 1572 à 1576",
+   "r": "Le dernier, vaincu par les Moghols."
+  }
+ ],
+ "lieux": [
+  {
+   "n": "Gaur",
+   "lon": 88.13,
+   "lat": 24.87,
+   "r": "Capitale des sultans"
+  },
+  {
+   "n": "Somapura",
+   "lon": 88.98,
+   "lat": 25.03,
+   "r": "Le grand monastère, à Paharpur"
+  },
+  {
+   "n": "Nalanda",
+   "lon": 85.44,
+   "lat": 25.14,
+   "r": "L’université bouddhiste"
+  },
+  {
+   "n": "Sonargaon",
+   "lon": 90.6,
+   "lat": 23.65,
+   "r": "Le port du delta"
+  },
+  {
+   "n": "Rajmahal",
+   "lon": 87.84,
+   "lat": 25.05,
+   "r": "La défaite de 1576"
+  }
+ ],
+ "ailleurs": [
+  {
+   "d": "1206",
+   "x": "Le sultanat de Delhi est fondé.",
+   "civ": "hindoustanis"
+  },
+  {
+   "d": "Vers 860",
+   "x": "Srivijaya fait bâtir un monastère à Nalanda.",
+   "civ": "malais"
+  },
+  {
+   "d": "1405",
+   "x": "Les grandes flottes chinoises de Zheng He prennent la mer.",
+   "civ": "chinois"
+  }
+ ],
+ "retenir": "Un pays d’eau, de riz et de moines, qui change de religion mais jamais de caractère : **riche, lettré et loin de Delhi**.",
+ "reste": "Le monastère de Somapura, classé par l’Unesco, et le bengali, l’une des langues les plus parlées du monde.",
+ "carte": {
+  "l": 480,
+  "h": 267,
+  "terre": "M0.0 266.7L0.0 0.0L480.0 -0.0L480.0 260.1L479.1 259.7L477.9 258.6L477.0 257.2L476.4 256.0L475.5 256.0L475.0 254.3L475.2 253.3L475.8 252.4L476.2 250.2L477.3 247.1L477.4 245.3L476.6 246.7L475.5 250.6L474.8 251.4L473.3 251.9L472.3 253.1L472.0 254.8L472.2 256.6L471.2 255.8L470.2 255.3L469.0 255.1L467.5 255.0L469.0 256.0L468.5 257.4L467.3 257.7L463.7 257.7L465.0 258.2L466.1 258.7L466.4 260.2L465.5 260.8L464.4 261.1L463.3 261.2L461.1 260.7L460.5 259.3L459.6 258.8L458.6 258.7L456.3 258.6L457.1 259.9L457.0 261.3L455.4 261.2L459.4 262.8L461.2 263.6L461.9 265.1L461.7 266.1L447.5 266.7L446.4 264.9L445.7 262.6L444.1 262.2L445.1 263.3L446.0 265.4L446.4 266.7L437.5 266.7L436.9 265.4L435.9 264.1L435.4 261.9L432.6 261.8L431.5 258.6L430.3 257.9L429.4 256.2L428.4 254.8L428.1 253.5L427.2 251.4L426.7 248.9L426.2 247.6L425.6 246.4L425.1 245.2L424.9 243.5L424.5 242.6L419.2 235.2L418.5 233.3L418.3 231.6L419.1 227.0L419.2 223.9L419.6 222.3L420.4 220.8L420.9 219.4L420.7 218.0L420.0 215.6L419.9 214.6L420.7 213.9L418.4 214.0L417.2 212.4L416.6 210.1L416.4 208.7L416.5 204.3L417.1 202.6L418.7 201.5L422.7 201.6L424.3 200.7L424.4 197.9L424.1 196.9L423.0 196.4L421.8 196.4L422.2 197.4L423.5 198.4L423.0 200.0L421.8 199.3L419.7 200.0L418.0 200.5L417.0 201.2L415.7 198.0L415.9 195.9L417.0 194.1L418.7 193.3L417.8 193.3L416.2 192.7L413.7 193.8L414.0 194.8L412.9 195.8L411.8 195.9L410.6 195.8L409.7 195.4L408.0 194.3L408.6 195.5L409.5 196.3L410.7 196.7L411.8 196.9L414.3 197.0L415.0 204.3L414.3 205.6L413.7 206.7L413.3 208.0L413.2 209.2L410.9 208.2L397.5 205.6L394.9 204.6L392.6 203.0L393.1 204.7L402.0 210.1L403.1 211.0L403.7 212.0L404.1 212.9L404.7 213.6L406.9 214.1L408.8 215.1L409.9 215.4L414.4 215.9L416.9 219.5L417.2 220.8L417.5 223.4L416.7 222.3L416.0 221.6L416.4 223.1L416.7 227.5L416.4 229.3L414.6 232.0L413.3 232.2L413.5 230.8L414.1 229.8L412.9 230.8L412.1 231.6L411.2 232.1L409.9 232.4L407.3 232.3L406.5 232.7L406.1 233.9L406.5 236.0L407.5 238.4L408.7 240.6L410.1 242.5L410.1 243.7L410.8 244.4L412.1 245.4L412.0 246.6L411.0 247.1L410.0 247.0L409.0 246.7L408.0 246.8L406.7 248.5L406.1 251.0L405.3 253.1L403.3 253.5L404.4 254.5L404.2 255.5L403.2 255.9L402.4 255.0L400.9 256.0L401.9 256.8L403.9 257.4L405.2 258.1L405.8 256.8L407.0 257.0L408.2 258.0L408.9 259.1L409.4 262.2L410.2 264.7L410.4 266.7ZM413.5 266.7L413.3 265.2L413.5 262.5L415.0 256.4L415.5 255.5L416.2 255.0L417.4 254.5L418.6 254.2L419.9 254.1L420.6 256.3L421.4 259.0L422.2 261.1L423.4 263.5L424.4 265.3L425.4 266.6L425.5 266.7ZM411.3 213.9L410.0 214.5L408.7 214.1L407.5 213.2L405.3 210.9L404.6 209.9L406.6 209.2L409.1 210.1L412.3 211.8L414.9 213.8L415.5 215.4L413.0 213.6L411.7 213.1ZM419.6 249.4L420.8 251.0L421.8 252.5L420.7 252.7L418.4 252.2L415.9 252.1L413.9 254.0L412.8 254.4L411.8 255.4L411.7 257.3L412.0 258.5L411.1 259.8L410.4 258.9L409.5 258.1L409.1 256.6L406.6 255.6L407.2 254.7L407.1 251.9L407.1 250.6L407.3 249.2L407.8 248.2L408.7 247.8L411.1 248.3L412.2 248.1L412.7 247.1L415.9 247.0L416.9 247.3L418.3 248.8ZM410.3 232.9L410.7 234.2L409.6 235.2L408.1 237.2L407.0 234.5L406.6 233.4L409.2 233.4L409.8 233.2ZM421.1 241.6L419.3 241.7L420.2 242.8L421.1 244.2L418.9 244.0L417.8 243.2L417.0 241.7L415.7 241.0L414.6 241.6L412.0 241.8L410.2 239.9L411.5 237.5L413.8 235.7L415.5 235.5L417.0 236.7L419.6 240.0L421.1 241.2Z",
+  "lacs": "",
+  "fleuves": "M357.6 138.2L355.9 152.8L355.5 165.8L357.9 173.6L366.4 184.0L375.0 191.5L380.5 195.0L393.7 203.6M357.6 138.2L362.3 150.1L370.2 156.8L383.3 165.2L390.1 172.8L390.4 179.8L392.1 182.9L395.4 182.1L399.7 184.9L408.0 194.3L413.8 197.8M438.2 1.5L427.4 1.1M381.5 7.9L367.9 20.2L359.1 36.6L354.8 51.1L355.0 63.5L353.6 75.2L349.5 85.9L348.9 91.8L349.4 95.8L356.9 114.2L358.3 132.1L357.6 138.2M268.7 239.1L265.0 248.0L262.3 258.0L262.1 265.9M268.7 239.1L274.1 240.0L279.5 240.0L285.3 241.6L290.4 244.5L294.8 248.7L296.3 252.9L294.9 257.0L296.4 260.6L300.9 263.7M380.5 195.0L382.0 212.5L384.1 219.2L387.8 222.6L391.1 224.7L392.1 227.7L393.6 229.4L395.9 231.5L396.1 234.0L397.0 236.9L400.2 241.0L400.1 247.4L402.4 255.0L405.2 256.7M314.5 163.6L322.0 177.4L327.7 183.1L333.1 186.0L337.6 190.0L341.2 195.2L342.6 198.7L341.8 200.6L343.1 201.8L346.3 202.3L348.0 204.8L347.9 209.3L349.1 212.8L350.3 215.5L350.6 219.1L352.2 221.4L355.6 223.7L356.2 228.1L359.4 236.6L370.4 250.1L375.9 261.7M314.5 163.6L320.7 168.1L326.2 168.2L333.0 170.4L341.0 174.7L348.3 176.3L358.3 174.4M265.8 133.8L273.5 143.4L275.1 147.3L274.7 150.6L276.5 153.3L280.7 155.6L282.6 158.5L282.1 162.1L285.8 165.4L293.7 168.4L297.8 173.8L298.0 181.6L295.9 188.1L291.5 193.2L290.9 198.2L294.1 203.3L297.0 205.0L299.1 206.3L300.6 208.8L302.0 210.8L306.3 213.1L307.1 218.3L308.9 224.1L313.1 229.6L314.8 235.1L313.9 240.4L314.8 246.2L317.6 252.4L321.3 257.0L325.4 260.1L325.6 262.2M265.8 133.8L272.7 137.0L282.6 138.5L288.1 142.4L289.4 148.5L291.3 152.2L293.8 153.4L297.3 153.2L302.0 151.4L307.7 154.8L314.5 163.6M233.1 101.0L234.5 113.0L239.9 122.3L250.6 133.8L254.9 145.4L252.9 157.1L252.7 167.2L254.2 175.7L253.4 182.6L251.2 185.5L253.3 190.3L257.2 194.0L259.4 197.3L262.2 198.3L263.3 203.5L262.7 213.1L264.3 218.9L268.0 221.1L270.6 224.1L271.9 228.1L270.0 236.0L268.7 239.1M233.1 101.0L235.0 106.4L238.6 113.3L244.0 121.7L248.6 126.5L254.0 128.4L258.3 127.0L261.7 128.9L265.8 133.8M2.0 34.5L8.4 34.7L13.7 32.4L21.6 31.8L32.2 32.7L41.6 36.6L49.8 43.5L56.6 47.0L61.6 47.7L64.6 47.5L67.7 47.0L71.4 47.1L75.7 50.8L81.1 52.3L87.2 50.8L93.6 53.2L100.4 59.6L108.5 63.6L118.0 65.1L127.2 62.3L136.0 55.1L140.9 54.3L141.8 59.9L144.0 64.2L147.5 67.2L152.6 66.9L159.4 63.4L167.8 63.9L178.1 68.3L185.2 67.8L189.1 62.3L194.2 59.2L200.6 58.3L205.6 60.4L209.3 65.4L214.3 68.6L220.4 70.1L223.5 73.4L223.6 78.6L226.6 83.1L232.5 86.9L234.7 91.2L233.1 96.0L233.1 101.0",
+  "points": [
+   { "x": 247.5, "y": 97.7, "nom": [ 12, 4, "start" ] },
+   { "x": 305.7, "y": 85.6, "nom": [ 12, 4, "start" ] },
+   { "x": 63.5, "y": 77.4, "nom": [ 12, 4, "start" ] },
+   { "x": 416.5, "y": 189.3, "nom": [ -12, 4, "end" ] },
+   { "x": 227.7, "y": 84.2, "nom": [ -12, 4, "end" ] }
+  ]
+ }
+}
