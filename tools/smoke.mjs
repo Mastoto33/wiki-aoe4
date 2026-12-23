@@ -22,7 +22,8 @@ const ROUTES = [
   'bo/francais/build/deux-forums', 'bo/francais/build/deux-forums/entrainement', 'bo/francais/build/inconnu',
   'recherche', 'recherche/lancier', 'recherche/notre%20dame', 'recherche/zzzz', 'db/francais/unites/spearman',
   ...civs.flatMap(s => [`civ/${s}`, `bo/${s}`]),
-  ...['bo', 'landmarks', 'matchups', 'unites', 'batiments', 'technos', 'histoire'].map(t => `civ/japonais/${t}`),
+  ...civs.map(s => `civ/${s}/histoire`),
+  ...['bo', 'landmarks', 'matchups', 'unites', 'batiments', 'technos'].map(t => `civ/japonais/${t}`),
   /* hub et Mythology */
   'jeux', 'aom', 'aom/dieux', 'aom/dieux/grecs', 'aom/mineurs', 'aom/mineur/athena', 'aom/pouvoirs', 'aom/bo', 'aom/bo/poseidon', 'aom/db', 'aom/comparer', 'aom/comparer/hoplite/turma',
   'aom/bases', 'aom/pantheons', 'aom/histoire', ...AOM.pantheons.map(p => `aom/histoire/${p.id}`), 'aom/apprendre', 'aom/outils', 'aom/encyclopedie', 'aom/plus', 'aom/sources', 'aom/recherche/hoplite', 'aom/page-inconnue', 'aom/constructor',

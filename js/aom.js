@@ -128,7 +128,7 @@ async function aomHistoire(pan) {
   const ages = [2, 3, 4].map(a => `<div class="sec-title"><h2>${AOM_AGES[a]}</h2><span class="muted" style="font-size:13px">dieux mineurs</span></div><div class="bolist">${min.filter(m => A.base.mineurs[m].age === a).map(m => mineurAcc(H, m)).join('')}</div>`).join('');
   return aHead(P.dieux[0], 'Histoire et mythes', esc(P.nom), esc(H.titre.split(' : ')[1].replace(/^./, c => c.toUpperCase()))) +
     `<div class="filters">${A.base.pantheons.map(p => `<a class="chip ${p.id === pan ? 'on' : ''}" href="#/aom/histoire/${p.id}">${p.nom}</a>`).join('')}</div>
-    <p style="margin:14px 0 16px"><button class="btn sm" data-goto="dieux-ages">Aller aux dieux, âge par âge</button></p>${mdHist(refMd(H.txt), g ? sectionsHist(g, a => [`#/aom/histoire/${a.pan}`, A.panth[a.pan].nom]) : {}, rep)}
+    <p style="margin:14px 0 16px"><button class="btn sm" data-goto="dieux-ages">Aller aux dieux, âge par âge</button></p>${mdHist((g ? '## D’où viennent ces récits\n' : '') + refMd(H.txt), g ? sectionsHist(g, a => [`#/aom/histoire/${a.pan}`, A.panth[a.pan].nom]) : {}, rep)}
     <div class="sec-title" id="dieux-ages"><h2>${AOM_AGES[1]}</h2><span class="muted" style="font-size:13px">dieux majeurs</span></div><div class="bolist">${P.dieux.map(g => mytheAcc(H, g, `${esc(G_(g).nom)} <small>${esc(G_(g).titre)}</small>`, gico(g), '#/aom/dieu/' + g)).join('')}</div>${ages}`;
 }
 async function dieuHistoire(g) {

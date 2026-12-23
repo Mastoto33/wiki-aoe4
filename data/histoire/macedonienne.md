@@ -30,11 +30,11 @@ Basile II offre la main de sa sœur Anna Porphyrogénète au prince Vladimir Ier
 
 ### Un châtiment resté dans les mémoires
 
-Après sa victoire décisive, Basile II aurait fait aveugler tous les prisonniers bulgares, en laissant un œil à un homme sur cent pour guider les autres jusqu'à leur roi : une cruauté calculée pour briser toute résistance.
+Après Kleidion, Basile II aurait fait aveugler ses prisonniers bulgares (14 000 ou 15 000 selon les chroniqueurs, un chiffre jugé exagéré), en laissant un œil à un homme sur cent pour guider les autres jusqu'à leur roi : une cruauté calculée pour briser toute résistance.
 
 ### Michel Psellos, témoin de l'ère macédonienne
 
-Dans sa *Chronographie*, l'historien **Michel Psellos** laisse un portrait précieux de la personnalité austère de Basile II, l'un des rares témoignages directs sur ce souverain.
+Dans sa *Chronographie*, l'historien **Michel Psellos** laisse un portrait précieux de la personnalité austère de Basile II. Attention : né vers 1018, il était enfant à la mort de l'empereur et écrit d'après des témoins plus âgés.
 
 ### Une dynastie qui s'achève dans la décadence
 

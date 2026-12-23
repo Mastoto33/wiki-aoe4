@@ -12,14 +12,14 @@ Le blason reprend la bannière jaune ayyubide frappée de l'Aigle de Saladin. La
 
 ### La bataille de Hattin
 
-Le 4 juillet 1187, dans les collines de Galilée, l'armée du royaume de Jérusalem (environ 20 000 hommes menés par Guy de Lusignan) affronte les 30 000 cavaliers de **Saladin**. Piégés loin de tout point d'eau, épuisés par la chaleur et la soif, les croisés sont presque tous tués ou capturés, Guy de Lusignan compris. La voie est ouverte : Jérusalem tombe le 2 octobre 1187, après près d'un siècle de domination croisée.
+Le 4 juillet 1187, dans les collines de Galilée, l'armée du royaume de Jérusalem (environ 20 000 hommes menés par Guy de Lusignan) affronte celle de **Saladin**, plus nombreuse (les estimations vont de 20 000 à 40 000 hommes, dont environ 12 000 cavaliers réguliers). Piégés loin de tout point d'eau, épuisés par la chaleur et la soif, les croisés sont presque tous tués ou capturés, Guy de Lusignan compris. La voie est ouverte : Jérusalem tombe le 2 octobre 1187, après près d'un siècle de domination croisée.
 
 ### La riposte européenne : la Troisième Croisade
 
 Le pape Grégoire VIII appelle à une nouvelle croisade, qui mobilise **Richard Cœur de Lion**, **Philippe II Auguste** et **Frédéric Barberousse**. Richard reprend une partie du littoral et affronte Saladin dans des sièges et des négociations restés légendaires, mais Jérusalem reste musulmane ; elle ne repassera brièvement aux chrétiens que lors de la sixième croisade.
 
 :::info Le saviez-vous ?
-Malgré leur rivalité acharnée, Richard Cœur de Lion et Saladin se vouaient un respect mutuel resté célèbre dans les chroniques des deux camps, et qui a nourri l'image romantique de ces deux adversaires admiratifs l'un de l'autre.
+Malgré leur rivalité acharnée, Richard Cœur de Lion et Saladin échangeaient messages et cadeaux, sans doute sans jamais se rencontrer. Leur respect mutuel, resté célèbre dans les chroniques, a nourri l'image romantique de ces deux adversaires admiratifs l'un de l'autre.
 :::
 
 ## Focus historique approfondi

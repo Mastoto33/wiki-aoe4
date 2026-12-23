@@ -8,14 +8,14 @@ Cette variante du Saint-Empire, disponible avec l'extension *The Sultans Ascend*
 
 ### Nicopolis, le désastre qui précède la fondation
 
-En 1396, Sigismond subit l'un des plus grands désastres militaires de la chrétienté médiévale : la **bataille de Nicopolis**. Lors de cette croisade censée repousser l'avancée ottomane dans les Balkans, le chevalier français Jean de Nevers, ignorant les mises en garde de Sigismond, charge précipitamment les troupes turques. Environ 12 000 croisés périssent, et seuls quelques chefs, dont Sigismond, s'échappent. Cette expérience le convainc d'unir durablement les grandes maisons nobles de la région face aux Ottomans.
+En 1396, Sigismond subit l'un des plus grands désastres militaires de la chrétienté médiévale : la **bataille de Nicopolis**. Lors de cette croisade censée repousser l'avancée ottomane dans les Balkans, Jean de Nevers, futur duc de Bourgogne, et les chevaliers français, ignorant les mises en garde de Sigismond, chargent précipitamment les troupes turques. Les pertes sont énormes, de nombreux prisonniers sont exécutés, et Sigismond s'échappe par le Danube. Cette expérience le convainc d'unir durablement les grandes maisons nobles de la région face aux Ottomans.
 
 ### De « Dracul » à « Dracula »
 
 Parmi les membres les plus célèbres figure **Vlad II**, voïvode de Valachie, qui lutte sans relâche contre les Ottomans. Son adhésion vers 1431 lui vaut le surnom de **Vlad Dracul**, « Vlad le Dragon ». Son fils hérite du patronyme sous la forme « Dracula », littéralement « fils du Dragon ». Un ordre chevaleresque plutôt discret a ainsi donné son nom à l'un des personnages les plus connus de la culture populaire.
 
 :::info Le saviez-vous ?
-Le dragon de l'ordre, enroulé et se mordant la queue, reprend un symbolisme bien plus ancien de naissance, mort et résurrection, christianisé pour l'occasion. Loin d'être une référence occulte, l'emblème servait surtout à rallier la noblesse chrétienne contre la menace ottomane.
+Le dragon de l'ordre, la queue enroulée autour du cou, reprend un symbolisme bien plus ancien de naissance, mort et résurrection, christianisé pour l'occasion. Loin d'être une référence occulte, l'emblème servait surtout à rallier la noblesse chrétienne contre la menace ottomane.
 :::
 
 ## Focus historique approfondi
