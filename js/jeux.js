@@ -1,6 +1,6 @@
 /* Hub Age of Empires — Choix du jeu : registre des jeux, écran d'arrivée, bouton « Changer de jeu ».
-   L'adresse nue ouvre le choix du jeu ; #/… reste le Codex AoE IV (tous ses anciens liens), #/aom/… est Mythology.
-   Pour ajouter un jeu : une entrée dans JEUX, avec son menu, ses vues et son index de recherche.
+   L'adresse nue ouvre le choix du jeu ; #/… reste le Codex AoE IV (tous ses anciens liens), #/aom/… est Mythology, #/aoe1/… est AoE I.
+   Pour ajouter un jeu : une entrée dans JEUX, avec son menu, son routeur et son index de recherche.
    Scripts classiques chargés dans l'ordre par index.html : ils partagent la portée globale. */
 'use strict';
 /* blason maison (aucun logo officiel) */
@@ -23,16 +23,25 @@ const JEUX = {
     fond: 'img/aom/art-zeus.webp', resume: 'Dieux majeurs et mineurs, pouvoirs divins, unités mythiques et build orders sourcés.', chiffres: () => '23 dieux majeurs, 7 panthéons', neuf: true,
     cherche: 'Rechercher un dieu, une unité, un pouvoir, une techno…',
     nav: () => AOM_NAV, tabs: () => AOM_TABS, key: aomNavKey, pillar: AOM_PILLAR, liens: () => AOM_LIENS,
-    index: () => aomIndex(), parent: p => aomParent(p),
+    index: () => aomIndex(), parent: p => aomParent(p), vue: p => aomRoute(p), titreDe: p => aomTitre(p), mine: () => aomMine(),
     quoi: 'Un dieu, une unité, un pouvoir, une technologie…',
     aide: 'Cherche dans les 23 dieux majeurs, les dieux mineurs, les unités, bâtiments, technologies, pouvoirs divins et build orders.',
     legal: LEGAL('Age of Mythology: Retold'),
+  },
+  aoe1: {
+    nom: 'Age of Empires I', court: 'AoE I', blason: 'I', titre: 'Codex AoE I', sous: 'Compagnon de partie', mini: 'Codex', home: '#/aoe1', pre: 'aoe1/',
+    fond: 'img/aoe1/art-hub.webp', resume: 'L’Antiquité, de Sumer à Rome : civilisations, build orders sourcés, contres et histoire. Version Return of Rome.', chiffres: () => '17 civilisations', neuf: true,
+    cherche: 'Rechercher une civ, une unité, une techno, un build…',
+    nav: () => AO1_NAV, tabs: () => AO1_TABS, key: ao1NavKey, pillar: AO1_PILLAR, liens: () => AO1_LIENS,
+    index: () => ao1Index(), parent: p => ao1Parent(p), vue: p => ao1Route(p), titreDe: p => ao1Titre(p), mine: () => ao1Mine(),
+    quoi: 'Une civ, une unité, un bâtiment, une technologie…',
+    aide: 'Cherche dans les 17 civs, leur histoire, les unités, bâtiments, technologies et build orders.',
+    legal: LEGAL('Age of Empires et Age of Empires II: Definitive Edition'),
   },
 };
 const JEUX_BIENTOT = [
   { nom: 'Age of Empires II', blason: 'II', note: 'Definitive Edition' },
   { nom: 'Age of Empires III', blason: 'III', note: 'Definitive Edition' },
-  { nom: 'Age of Empires', blason: 'I', note: 'Definitive Edition' },
 ];
 
 /* jeu affiché, d'après l'adresse */
@@ -40,7 +49,7 @@ const hashParts = () => location.hash.replace(/^#\/?/, '').split('/').map(p => {
 function jeuDe() {
   if (!location.hash || location.hash === '#') return 'hub';
   const r = hashParts()[0];
-  return r === 'jeux' ? 'hub' : r === 'aom' ? 'aom' : 'iv';
+  return r === 'jeux' ? 'hub' : r === 'aom' || r === 'aoe1' ? r : 'iv';
 }
 const jeuCourant = () => JEUX[jeuDe()] || JEUX.iv;
 const rechercheUrl = q => `#/${jeuCourant().pre}recherche/${encodeURIComponent(q)}`;

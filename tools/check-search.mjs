@@ -6,7 +6,7 @@ const data = JSON.parse(read('data/index.json'));
 const civs = JSON.parse(read('data/civs.json')).civs;
 const sandbox = vm.createContext({console, data, civs, document:{addEventListener(){}}, location:{hash:'#/'}, fetch:async()=>({ok:true,json:async()=>data})});
 const run = code => vm.runInContext(code,sandbox);
-for (const p of ['js/core.js','js/nav.js','js/entrainement.js','js/vues.js','js/aom.js','js/jeux.js']) run(read(p));
+for (const p of ['js/core.js','js/nav.js','js/entrainement.js','js/vues.js','js/aom.js','js/aoe1.js','js/jeux.js']) run(read(p));
 run("D.civs=civs; D.bySlug=Object.fromEntries(civs.map(c=>[c.slug,c])); function favs(){return [];} function tile(h,i,t,d){return h;} function eUrl(t,id,c){return '#/e/'+t+'/'+id+'/'+c;}");
 for (const [q, expected] of [['lancier','Lancier'],['lansier','Lancier'],['lancire','Lancier'],['francais','Français'],['saint empire','Saint-Empire romain germanique']]) {
   const hits = await run('runQuery('+JSON.stringify(q)+')');

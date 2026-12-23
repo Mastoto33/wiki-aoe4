@@ -1,0 +1,1148 @@
+{
+ "maj": "2026-12-23",
+ "jeux": {
+  "ror": "Return of Rome",
+  "de": "Definitive Edition",
+  "og": "jeu d’origine (1997)"
+ },
+ "sources": {
+  "gh": {
+   "auteur": "eartahhj",
+   "site": "Gaming House"
+  },
+  "nc": {
+   "auteur": "NathanC",
+   "site": "Age of Empires Heaven"
+  },
+  "lb": {
+   "auteur": "Lord_Boats",
+   "site": "Age of Empires Heaven"
+  },
+  "wl": {
+   "auteur": "WarLust",
+   "site": "Age of Empires Heaven"
+  },
+  "sh": {
+   "auteur": "The_Sheriff_",
+   "site": "Age of Empires Heaven"
+  }
+ },
+ "cats": [
+  [
+   "eco",
+   "Économie",
+   "Arriver vite et bien au bronze"
+  ],
+  [
+   "outil",
+   "Âge de l’outil",
+   "Presser avant que l’autre soit prêt"
+  ],
+  [
+   "bronze",
+   "Âge du bronze",
+   "Le moment où ta civ se révèle"
+  ],
+  [
+   "fer",
+   "Âge du fer",
+   "L’armée de fin de partie"
+  ],
+  [
+   "eau",
+   "Sur l’eau",
+   "Ports, pêche et navires"
+  ]
+ ],
+ "bo": [
+  {
+   "id": "bronze-carte-fermee",
+   "nom": "Bronze rapide, carte fermée",
+   "cat": "eco",
+   "but": "Le départ de base sur Highland, Hill Country ou Inland : 21 à 24 villageois, puis bronze avec 24 à 26.",
+   "civs": [],
+   "src": "gh",
+   "url": "https://www.gaminghouse.community/en/guides-tutorials-1003/aoe-how-to-fast-bronze-guides-build-orders-21",
+   "date": "2020-12-29",
+   "maj": "2025-01-15",
+   "jeu": "de",
+   "e": [
+    {
+     "a": 1,
+     "q": "Vill. 1 et 2",
+     "t": "Ils bâtissent une [Maison|house]. Passé la moitié, l’un des deux peut partir explorer, puis les deux vont aux baies."
+    },
+    {
+     "a": 1,
+     "q": "Vill. 3",
+     "t": "Il explore, revient aux baies et bâtit le [Grenier|granary]."
+    },
+    {
+     "a": 1,
+     "q": "Vill. 4 et 5",
+     "t": "Aux baies. Ajoute un 6e si elles sont loin."
+    },
+    {
+     "a": 1,
+     "q": "Vill. 6 et 7",
+     "t": "Le 6e fait une [Maison|house], puis les deux explorent pour trouver du gibier."
+    },
+    {
+     "a": 1,
+     "q": "Vill. 8 à 13",
+     "t": "Au bois, jusqu’au [Puits de stockage|storage-pit] (120 de bois). Le 10e fait une [Maison|house].",
+     "cle": 1
+    },
+    {
+     "a": 1,
+     "q": "Vill. 14 à 21",
+     "t": "À la nourriture. Vise 5 au bois et 14 à la nourriture. Maisons au 16e et au 20e."
+    },
+    {
+     "a": 1,
+     "q": "Vill. 22 à 24",
+     "t": "Au bois, puis arrête les villageois. Garde au moins 4 au bois et 14 à la nourriture pour lancer l’[Âge de l’outil|tool-age]."
+    },
+    {
+     "a": 1,
+     "q": "Pendant le passage",
+     "t": "Une [Caserne|barracks] et une maison. Glisse vers 40 % au bois et 60 % à la nourriture. Deux ou trois villageois à la pierre si tu veux des murs ou des [frondeurs|slinger]."
+    },
+    {
+     "a": 2,
+     "q": "À l’outil",
+     "t": "[Marché|market], puis [Écurie|stable] ou [Camp de tir|archery-range] selon ta civ. Ces deux bâtiments ouvrent le bronze.",
+     "cle": 1
+    },
+    {
+     "a": 2,
+     "q": "Ensuite",
+     "t": "Deux villageois de plus, des [Fermes|farm] si la nourriture manque, et lance l’[Âge du bronze|bronze-age]."
+    }
+   ],
+   "pas": 1,
+   "att": "Écrit pour la Definitive Edition. Return of Rome reprend les mêmes bâtiments et les mêmes coûts d’âge, mais les temps peuvent différer un peu."
+  },
+  {
+   "id": "bronze-carte-ouverte",
+   "nom": "Bronze rapide, carte ouverte",
+   "cat": "eco",
+   "but": "Continental ou Oasis : moins de villageois (18 à 22) et un mur, parce que les rushs arrivent vite.",
+   "civs": [],
+   "src": "gh",
+   "url": "https://www.gaminghouse.community/en/guides-tutorials-1003/aoe-how-to-fast-bronze-guides-build-orders-21",
+   "date": "2020-12-29",
+   "maj": "2025-01-15",
+   "jeu": "de",
+   "e": [
+    {
+     "a": 1,
+     "q": "Vill. 1 à 7",
+     "t": "Comme sur carte fermée : maison, baies, [Grenier|granary], puis deux explorateurs."
+    },
+    {
+     "a": 1,
+     "q": "Vill. 8 à 13",
+     "t": "Au bois jusqu’au [Puits de stockage|storage-pit]. Près d’un étang, un puits qui touche le poisson et le bois est très rentable."
+    },
+    {
+     "a": 1,
+     "q": "Sans eau",
+     "t": "Cherche des deuxièmes baies, des gazelles ou un éléphant, surtout sur Oasis.",
+     "cle": 1
+    },
+    {
+     "a": 1,
+     "q": "Vill. 14 à 21",
+     "t": "Nourriture. Vise 5 au bois et 14 à la nourriture. Maisons au 16e et au 20e."
+    },
+    {
+     "a": 1,
+     "q": "Vill. 22 à 24",
+     "t": "Au bois. Arrête à 25 au plus, ou 27 avec les Shang."
+    },
+    {
+     "a": 1,
+     "q": "Pendant le passage",
+     "t": "[Caserne|barracks] et maisons, qui servent aussi à fermer la base. Environ 40 % au bois."
+    },
+    {
+     "a": 2,
+     "q": "Dès l’outil",
+     "t": "Recherche la [Muraille basse|small-wall-recherche] au grenier et mets un ou deux villageois à la pierre.",
+     "cle": 1
+    },
+    {
+     "a": 2,
+     "q": "Ensuite",
+     "t": "[Marché|market], puis [Écurie|stable] ou [Camp de tir|archery-range]. Deux villageois de plus."
+    },
+    {
+     "a": 2,
+     "q": "Bronze",
+     "t": "Possible avec 20 à 24 villageois. Les fermes attendent en général le bronze, sauf sur Oasis."
+    }
+   ],
+   "pas": 1,
+   "att": "Écrit pour la Definitive Edition. Sur ce type de carte, le guide prévient que les joueurs placés sur les côtés sont les plus exposés."
+  },
+  {
+   "id": "bronze-carte-eau",
+   "nom": "Bronze rapide, carte d’eau",
+   "cat": "eau",
+   "but": "Méditerranée ou îles : 28 de population au minimum, plutôt 40, dont une bonne part de bateaux de pêche.",
+   "civs": [
+    "minoens",
+    "yamato",
+    "hittites"
+   ],
+   "src": "gh",
+   "url": "https://www.gaminghouse.community/en/guides-tutorials-1003/aoe-how-to-fast-bronze-guides-build-orders-21",
+   "date": "2020-12-29",
+   "maj": "2025-01-15",
+   "jeu": "de",
+   "e": [
+    {
+     "a": 1,
+     "q": "Vill. 1 à 7",
+     "t": "Maison, puis nourriture. Si le poisson de rive est bon, un [Puits de stockage|storage-pit] à côté remplace le grenier."
+    },
+    {
+     "a": 1,
+     "q": "Vill. 8 à 13",
+     "t": "Au bois jusqu’au puits de stockage, maison au 10e."
+    },
+    {
+     "a": 1,
+     "q": "À 100 de bois",
+     "t": "Un [Port|dock] dans un coin protégé.",
+     "cle": 1
+    },
+    {
+     "a": 1,
+     "q": "Vill. 14 à 21",
+     "t": "5 au bois et 14 à la nourriture. Maisons au 14e et au 18e."
+    },
+    {
+     "a": 1,
+     "q": "Pêche",
+     "t": "Au moins 4 [bateaux de pêche|fishing-boat], et des maisons au fur et à mesure.",
+     "cle": 1
+    },
+    {
+     "a": 1,
+     "q": "Avant l’outil",
+     "t": "Il faut 10 au bois et 14 à la nourriture. Avec 9 ou 10 au bois, ajoute un deuxième port, puis un troisième autour du passage."
+    },
+    {
+     "a": 2,
+     "q": "À l’outil",
+     "t": "[Caserne|barracks], [Marché|market], puis [Écurie|stable] ou [Camp de tir|archery-range]."
+    },
+    {
+     "a": 2,
+     "q": "Tenir l’eau",
+     "t": "Des [navires éclaireurs|scout-ship] presque toujours. Garde-les en vie : ils deviendront des [galères de guerre|war-galley].",
+     "cle": 1
+    },
+    {
+     "a": 2,
+     "q": "Bronze",
+     "t": "Vers 40 de population. Attaquer sur l’eau dès l’outil demande un autre départ, avec plus de bois et un bronze plus tardif."
+    }
+   ],
+   "pas": 1,
+   "att": "Écrit pour la Definitive Edition. Les civs proposées sont celles dont les bonus touchent l’eau, le guide n’en impose aucune."
+  },
+  {
+   "id": "bronze-nathanc",
+   "nom": "Bronze puis fer, version classique",
+   "cat": "eco",
+   "but": "Le plan historique complet : 23 villageois environ, bronze vers 14:35, fer vers 21:37.",
+   "civs": [],
+   "src": "nc",
+   "url": "https://aoe.heavengames.com/theacademy/multiplayerstrategies/the-fast-bronze-strategy/",
+   "date": null,
+   "jeu": "og",
+   "e": [
+    {
+     "a": 1,
+     "q": "Départ",
+     "t": "Au moins 6 villageois aux baies. Monte à 21 ou 27 selon la carte, 23 dans l’exemple du guide."
+    },
+    {
+     "a": 1,
+     "q": "Âge de l’outil",
+     "t": "Le passage dure 2 minutes : prépare les bâtiments suivants pendant ce temps.",
+     "cle": 1
+    },
+    {
+     "a": 2,
+     "q": "À l’outil",
+     "t": "[Marché|market] et [Écurie|stable], environ 3 villageois à l’or."
+    },
+    {
+     "a": 3,
+     "q": "Bronze, vers 14:35",
+     "t": "Au Marché, prends le bois, l’or, puis la [Roue|wheel].",
+     "cle": 1
+    },
+    {
+     "a": 3,
+     "q": "Harceler",
+     "t": "2 [Cavaliers|cavalry] et l’[Éclaireur|scout] pour gêner l’économie d’en face."
+    },
+    {
+     "a": 3,
+     "q": "Vers le fer",
+     "t": "[Siège du gouvernement|government-center] et [Académie|academy] ouvrent l’âge suivant."
+    },
+    {
+     "a": 4,
+     "q": "Fer, vers 21:37",
+     "t": "À toi de choisir l’armée selon ta civ."
+    }
+   ],
+   "pas": 1,
+   "att": "Guide sans date, écrit pour le jeu d’origine. Garde l’ordre des étapes, pas les minutes."
+  },
+  {
+   "id": "rush-haches",
+   "nom": "Rush de fantassins à hache",
+   "cat": "outil",
+   "but": "La pression la plus simple : de l’infanterie payée uniquement en nourriture.",
+   "civs": [
+    "choson"
+   ],
+   "src": "gh",
+   "url": "https://www.gaminghouse.community/en/guides-tutorials-1003/aoe2-ror-strategies-tool-age-158",
+   "date": "2023-05-09",
+   "maj": "2025-01-15",
+   "jeu": "ror",
+   "e": [
+    {
+     "a": 1,
+     "q": "Âge de pierre",
+     "t": "Une ou deux [Casernes|barracks] et quelques [fantassins à massue|clubman] pour commencer."
+    },
+    {
+     "a": 1,
+     "q": "Avant 7:30",
+     "t": "Lance l’[Âge de l’outil|tool-age].",
+     "cle": 1
+    },
+    {
+     "a": 2,
+     "q": "À l’outil",
+     "t": "Passe au [Fantassin à hache|axeman], puis prends l’[Outillage|toolworking] et l’[armure d’infanterie|leather-armor-for-infantry]."
+    },
+    {
+     "a": 2,
+     "q": "Continuer",
+     "t": "Une 3e ou 4e caserne, ou un [Camp de tir|archery-range] pour varier."
+    }
+   ],
+   "contre": "Les archers, et surtout un mur fini avant ton arrivée : si tu es lent, le plan ne sert plus à rien."
+  },
+  {
+   "id": "rush-eclaireurs",
+   "nom": "Rush d’éclaireurs",
+   "cat": "outil",
+   "but": "Tuer des villageois isolés grâce à la vitesse.",
+   "civs": [
+    "yamato"
+   ],
+   "src": "gh",
+   "url": "https://www.gaminghouse.community/en/guides-tutorials-1003/aoe2-ror-strategies-tool-age-158",
+   "date": "2023-05-09",
+   "maj": "2025-01-15",
+   "jeu": "ror",
+   "e": [
+    {
+     "a": 1,
+     "q": "Âge de pierre",
+     "t": "Une [Caserne|barracks], obligatoire pour l’écurie."
+    },
+    {
+     "a": 1,
+     "q": "Avant 7:30",
+     "t": "Lance l’[Âge de l’outil|tool-age].",
+     "cle": 1
+    },
+    {
+     "a": 2,
+     "q": "À l’outil",
+     "t": "Une [Écurie|stable] et des [éclaireurs|scout] en continu."
+    },
+    {
+     "a": 2,
+     "q": "Renforcer",
+     "t": "[Outillage|toolworking] et [armure de cavalerie|leather-armor-for-cavalry] au puits de stockage."
+    }
+   ],
+   "contre": "Un mur, ou quelques fantassins à hache gardés près des villageois. Ils ont un bonus contre les unités montées."
+  },
+  {
+   "id": "rush-frondeurs",
+   "nom": "Rush de frondeurs",
+   "cat": "outil",
+   "but": "Répondre à un joueur d’archers, tours comprises.",
+   "civs": [
+    "lac-viet",
+    "romains"
+   ],
+   "src": "gh",
+   "url": "https://www.gaminghouse.community/en/guides-tutorials-1003/aoe2-ror-strategies-tool-age-158",
+   "date": "2023-05-09",
+   "maj": "2025-01-15",
+   "jeu": "ror",
+   "e": [
+    {
+     "a": 1,
+     "q": "Pendant le passage",
+     "t": "Une [Caserne|barracks] monte pendant que l’âge se lance, avant 7:30."
+    },
+    {
+     "a": 1,
+     "q": "Pierre",
+     "t": "Un ou deux villageois à la pierre par caserne.",
+     "cle": 1
+    },
+    {
+     "a": 2,
+     "q": "À l’outil",
+     "t": "Des [frondeurs|slinger], puis le [Minage de la pierre|stone-mining] au Marché : il leur donne aussi attaque et portée."
+    },
+    {
+     "a": 2,
+     "q": "Option",
+     "t": "L’[armure d’infanterie|leather-armor-for-infantry]."
+    }
+   ],
+   "contre": "Les éclaireurs et les fantassins à hache : le frondeur ne fait presque rien au contact.",
+   "att": "Le guide ne cite pas de civ dans cette partie. Les Lac Viet sont cités ailleurs par le même auteur pour leur rush rapide, et les Romains par le guide de WarLust."
+  },
+  {
+   "id": "rush-archers",
+   "nom": "Rush d’archers",
+   "cat": "outil",
+   "but": "Tuer des villageois par-dessus un mur.",
+   "civs": [
+    "hittites",
+    "assyriens",
+    "pheniciens"
+   ],
+   "src": "gh",
+   "url": "https://www.gaminghouse.community/en/guides-tutorials-1003/aoe2-ror-strategies-tool-age-158",
+   "date": "2023-05-09",
+   "maj": "2025-01-15",
+   "jeu": "ror",
+   "e": [
+    {
+     "a": 1,
+     "q": "Avant 7:30",
+     "t": "Lance l’[Âge de l’outil|tool-age], avec une [Caserne|barracks] déjà posée.",
+     "cle": 1
+    },
+    {
+     "a": 2,
+     "q": "À l’outil",
+     "t": "Un ou deux [Camps de tir|archery-range], puis des [archers|bowman] en continu."
+    },
+    {
+     "a": 2,
+     "q": "Option",
+     "t": "La [Menuiserie|woodworking] au Marché : plus de bois et 1 de portée en plus."
+    },
+    {
+     "a": 2,
+     "q": "Sur place",
+     "t": "Reste à distance et vise les villageois. C’est le meilleur choix contre un joueur muré."
+    }
+   ],
+   "contre": "Les frondeurs, qui ont un gros bonus contre les archers."
+  },
+  {
+   "id": "haches-frondeurs",
+   "nom": "Haches et frondeurs, tout ou rien",
+   "cat": "outil",
+   "but": "Deux casernes, dont une chez l’adversaire. Si ça rate, tu es loin derrière.",
+   "civs": [
+    "choson",
+    "lac-viet"
+   ],
+   "src": "gh",
+   "url": "https://www.gaminghouse.community/en/guides-tutorials-1003/aoe2-ror-strategies-tool-age-158",
+   "date": "2023-05-09",
+   "maj": "2025-01-15",
+   "jeu": "ror",
+   "e": [
+    {
+     "a": 1,
+     "q": "Âge de pierre",
+     "t": "Deux [Casernes|barracks] au moins et des [fantassins à massue|clubman] tout de suite."
+    },
+    {
+     "a": 1,
+     "q": "En route",
+     "t": "Des villageois partent bâtir une caserne dans la base adverse.",
+     "cle": 1
+    },
+    {
+     "a": 2,
+     "q": "À l’outil",
+     "t": "Des [fantassins à hache|axeman], puis des [frondeurs|slinger]. Les uns bloquent les éclaireurs, les autres les archers."
+    },
+    {
+     "a": 2,
+     "q": "Renforcer",
+     "t": "Attaque et armure au puits de stockage, [Minage de la pierre|stone-mining] au Marché."
+    }
+   ],
+   "contre": "Se murer, tenir, puis sortir de la cavalerie ou des épéistes au bronze.",
+   "att": "Les civs proposées sont une déduction à partir de leurs bonus, le guide n’en cite pas."
+  },
+  {
+   "id": "rush-navires",
+   "nom": "Rush de navires éclaireurs",
+   "cat": "eau",
+   "but": "Prendre l’eau dès l’outil et couper la pêche adverse.",
+   "civs": [
+    "yamato",
+    "hittites",
+    "minoens"
+   ],
+   "src": "gh",
+   "url": "https://www.gaminghouse.community/en/guides-tutorials-1003/aoe2-ror-strategies-tool-age-158",
+   "date": "2023-05-09",
+   "maj": "2025-01-15",
+   "jeu": "ror",
+   "e": [
+    {
+     "a": 1,
+     "q": "Âge de pierre",
+     "t": "2 ou 3 [Ports|dock], avec 5 ou 6 villageois au bois pour chacun.",
+     "cle": 1
+    },
+    {
+     "a": 2,
+     "q": "À l’outil",
+     "t": "Des [navires éclaireurs|scout-ship] en masse, sans pause."
+    },
+    {
+     "a": 2,
+     "q": "Au plus tôt",
+     "t": "[Menuiserie|woodworking] au Marché : plus de bois et plus de portée."
+    }
+   ],
+   "contre": "Débarquer une petite armée avec un transport pendant que l’autre joue l’eau."
+  },
+  {
+   "id": "archers-pheniciens",
+   "nom": "Rush d’archers phénicien",
+   "cat": "outil",
+   "but": "Le bois bonus des Phéniciens au service de deux camps de tir avancés.",
+   "civs": [
+    "pheniciens"
+   ],
+   "src": "lb",
+   "url": "https://aoe.heavengames.com/theacademy/multiplayerstrategies/the-phoenician-tool-archer-rush-in-aoe/",
+   "date": null,
+   "jeu": "og",
+   "e": [
+    {
+     "a": 1,
+     "q": "Vill. 6",
+     "t": "Il part en éclaireur pour trouver l’adversaire."
+    },
+    {
+     "a": 1,
+     "q": "18 villageois",
+     "t": "7 à la nourriture, 1 à l’or, tous les autres au bois. Une variante plus agressive s’arrête à 16.",
+     "cle": 1
+    },
+    {
+     "a": 1,
+     "q": "Pendant le passage",
+     "t": "La [Caserne|barracks]."
+    },
+    {
+     "a": 2,
+     "q": "À l’outil",
+     "t": "Deux [Camps de tir|archery-range] près de la base adverse.",
+     "cle": 1
+    },
+    {
+     "a": 2,
+     "q": "Renforcer",
+     "t": "L’[armure d’archers|leather-armor-for-archers], puis le [Marché|market]."
+    },
+    {
+     "a": 2,
+     "q": "Vers 12 ou 13 min",
+     "t": "Attaque avec 3 ou 4 [archers|bowman] et renforce sans arrêt."
+    },
+    {
+     "a": 3,
+     "q": "Bronze",
+     "t": "Entre 18 et 20 minutes, ou 14 à 15 si un allié t’envoie des ressources."
+    }
+   ],
+   "pas": 1,
+   "att": "Guide sans date, écrit pour le jeu d’origine. Les minutes sont indicatives."
+  },
+  {
+   "id": "romains-tours",
+   "nom": "Pression romaine, tours et frondeurs",
+   "cat": "outil",
+   "but": "Profiter des tours à prix cassé, puis enchaîner jusqu’au siège du fer.",
+   "civs": [
+    "romains"
+   ],
+   "src": "wl",
+   "url": "https://aoe.heavengames.com/theacademy/multiplayerstrategies/roman-strategy-guide/",
+   "date": null,
+   "jeu": "og",
+   "e": [
+    {
+     "a": 1,
+     "q": "Départ",
+     "t": "6 villageois aux baies, le 7e et le 8e explorent, les suivants au bois."
+    },
+    {
+     "a": 1,
+     "q": "18 villageois",
+     "t": "Dont 14 à la nourriture, puis l’[Âge de l’outil|tool-age].",
+     "cle": 1
+    },
+    {
+     "a": 2,
+     "q": "À l’outil",
+     "t": "4 villageois à la pierre. [Tours de guet|watch-tower] près des ressources adverses, avec des [fantassins à massue|clubman] et des [frondeurs|slinger].",
+     "cle": 1
+    },
+    {
+     "a": 3,
+     "q": "Bronze",
+     "t": "Des [chars|chariot] pour la mobilité."
+    },
+    {
+     "a": 4,
+     "q": "Fer",
+     "t": "[Char à faux|scythe-chariot], [Catapulte|catapult] et [Hélépole|helepolis]."
+    }
+   ],
+   "pas": 1,
+   "att": "Guide sans date, écrit pour le jeu d’origine. Dans Return of Rome, les tours romaines coûtent 40 % de moins."
+  },
+  {
+   "id": "archers-sur-char",
+   "nom": "Rush d’archers sur char",
+   "cat": "bronze",
+   "but": "Rapide, sans or, et presque impossible à convertir.",
+   "civs": [
+    "hittites",
+    "assyriens",
+    "egyptiens"
+   ],
+   "src": "gh",
+   "url": "https://www.gaminghouse.community/en/guides-tutorials-1003/aoe2-ror-strategies-bronze-age-159",
+   "date": "2023-05-11",
+   "maj": "2025-01-15",
+   "jeu": "ror",
+   "e": [
+    {
+     "a": 2,
+     "q": "Vers 11 ou 12 min",
+     "t": "Lance l’[Âge du bronze|bronze-age].",
+     "cle": 1
+    },
+    {
+     "a": 3,
+     "q": "Au bronze",
+     "t": "La [Roue|wheel], obligatoire pour les chars, puis les technologies de bois au Marché."
+    },
+    {
+     "a": 3,
+     "q": "Armée",
+     "t": "Des [archers sur char|chariot-archer] en continu."
+    },
+    {
+     "a": 3,
+     "q": "Renforcer",
+     "t": "La [Noblesse|nobility] pour la vie, sauf chez les Assyriens qui ne l’ont pas. L’armure d’archers si besoin."
+    }
+   ],
+   "contre": "Les archers composites, la cavalerie et les chameliers. Des tours tiennent la base."
+  },
+  {
+   "id": "archers-composites",
+   "nom": "Rush d’archers composites",
+   "cat": "bronze",
+   "but": "Une masse d’archers à longue portée, protégée par sa propre portée.",
+   "civs": [
+    "minoens",
+    "shang",
+    "babyloniens"
+   ],
+   "src": "gh",
+   "url": "https://www.gaminghouse.community/en/guides-tutorials-1003/aoe2-ror-strategies-bronze-age-159",
+   "date": "2023-05-11",
+   "maj": "2025-01-15",
+   "jeu": "ror",
+   "e": [
+    {
+     "a": 2,
+     "q": "Vers 12 min",
+     "t": "Lance l’[Âge du bronze|bronze-age].",
+     "cle": 1
+    },
+    {
+     "a": 3,
+     "q": "Au bronze",
+     "t": "Au moins 3 [Camps de tir|archery-range], et des maisons d’avance."
+    },
+    {
+     "a": 3,
+     "q": "Or",
+     "t": "Au moins 2 villageois à l’or par camp de tir.",
+     "cle": 1
+    },
+    {
+     "a": 3,
+     "q": "Améliorer",
+     "t": "[Archer amélioré|improved-bowman], puis [Archer composite|composite-bowman]. Les technologies de bois ajoutent aussi de la portée."
+    },
+    {
+     "a": 4,
+     "q": "Plus tard",
+     "t": "[Alchimie|alchemy] et [Balistique|ballistics], conseillées pour les Minoens."
+    }
+   ],
+   "contre": "Catapultes et tours contre une grosse masse, cavalerie contre un petit groupe, éléphants à l’âge du fer."
+  },
+  {
+   "id": "epeistes",
+   "nom": "Rush d’épéistes",
+   "cat": "bronze",
+   "but": "Beaucoup d’infanterie bon marché, depuis au moins trois casernes.",
+   "civs": [
+    "romains",
+    "choson"
+   ],
+   "src": "gh",
+   "url": "https://www.gaminghouse.community/en/guides-tutorials-1003/aoe2-ror-strategies-bronze-age-159",
+   "date": "2023-05-11",
+   "maj": "2025-01-15",
+   "jeu": "ror",
+   "e": [
+    {
+     "a": 2,
+     "q": "Avant",
+     "t": "Ferme ta base avec un mur."
+    },
+    {
+     "a": 2,
+     "q": "Vers 12 ou 13 min",
+     "t": "Lance l’[Âge du bronze|bronze-age].",
+     "cle": 1
+    },
+    {
+     "a": 3,
+     "q": "Au bronze",
+     "t": "Au moins 3 [Casernes|barracks], des [épées courtes|short-swordsman] tout de suite, puis l’[épée large|broad-swordsman]."
+    },
+    {
+     "a": 3,
+     "q": "Au-delà de 30 épéistes",
+     "t": "La [Logistique|logistics] : ils ne comptent plus que pour une demi-place de population.",
+     "cle": 1
+    }
+   ],
+   "contre": "La cavalerie, qui a un bonus contre l’infanterie de caserne, et une masse d’archers composites."
+  },
+  {
+   "id": "cavalerie",
+   "nom": "Rush de cavalerie",
+   "cat": "bronze",
+   "but": "Deux écuries et de l’or pour punir l’infanterie et les archers.",
+   "civs": [
+    "yamato",
+    "shang"
+   ],
+   "src": "gh",
+   "url": "https://www.gaminghouse.community/en/guides-tutorials-1003/aoe2-ror-strategies-bronze-age-159",
+   "date": "2023-05-11",
+   "maj": "2025-01-15",
+   "jeu": "ror",
+   "e": [
+    {
+     "a": 2,
+     "q": "Vers 12 ou 13 min",
+     "t": "Lance l’[Âge du bronze|bronze-age].",
+     "cle": 1
+    },
+    {
+     "a": 3,
+     "q": "Au bronze",
+     "t": "Deux [Écuries|stable] et 5 villageois à l’or pour chacune. Il faut aussi beaucoup de nourriture."
+    },
+    {
+     "a": 3,
+     "q": "Armée",
+     "t": "Des [cavaliers|cavalry], puis la [Noblesse|nobility]."
+    }
+   ],
+   "contre": "Les hoplites et les chameliers. Évite les chameliers, sauf si tu as nettement plus d’améliorations.",
+   "att": "Le guide cite Yamato. Les Shang sont ajoutés ici à cause de leur bonus d’attaque de cavalerie."
+  },
+  {
+   "id": "hoplites",
+   "nom": "Rush d’hoplites",
+   "cat": "bronze",
+   "but": "Des académies posées près de l’adversaire, parce que l’hoplite marche lentement.",
+   "civs": [
+    "grecs",
+    "macedoniens",
+    "carthaginois"
+   ],
+   "src": "gh",
+   "url": "https://www.gaminghouse.community/en/guides-tutorials-1003/aoe2-ror-strategies-bronze-age-159",
+   "date": "2023-05-11",
+   "maj": "2025-01-15",
+   "jeu": "ror",
+   "e": [
+    {
+     "a": 2,
+     "q": "Vers 12 ou 13 min",
+     "t": "Lance l’[Âge du bronze|bronze-age] et envoie deux villageois vers l’avant.",
+     "cle": 1
+    },
+    {
+     "a": 3,
+     "q": "Au bronze",
+     "t": "Deux [Académies|academy] au moins, près de la base adverse.",
+     "cle": 1
+    },
+    {
+     "a": 3,
+     "q": "Renforcer",
+     "t": "Attaque et armures d’infanterie, puis le [Bouclier de bronze|bronze-shield] contre les archers."
+    },
+    {
+     "a": 4,
+     "q": "Au fer",
+     "t": "L’[Aristocratie|aristocracy] : 25 % de vitesse en plus."
+    }
+   ],
+   "contre": "Les prêtres, sauf contre les Macédoniens, et tout ce qui tire en reculant."
+  },
+  {
+   "id": "pretres-archers",
+   "nom": "Prêtres et archers",
+   "cat": "bronze",
+   "but": "Convertir ce qui s’approche, tirer sur le reste.",
+   "civs": [
+    "babyloniens",
+    "egyptiens"
+   ],
+   "src": "gh",
+   "url": "https://www.gaminghouse.community/en/guides-tutorials-1003/aoe2-ror-strategies-bronze-age-159",
+   "date": "2023-05-11",
+   "maj": "2025-01-15",
+   "jeu": "ror",
+   "e": [
+    {
+     "a": 2,
+     "q": "Vers 12 ou 13 min",
+     "t": "Lance l’[Âge du bronze|bronze-age].",
+     "cle": 1
+    },
+    {
+     "a": 3,
+     "q": "Au bronze",
+     "t": "Deux [Temples|temple], avec 4 ou 5 villageois à l’or pour chacun."
+    },
+    {
+     "a": 3,
+     "q": "Ligne de tir",
+     "t": "Des [archers composites|composite-bowman] ou des [archers sur char|chariot-archer], la [Roue|wheel] étant obligatoire pour les chars."
+    },
+    {
+     "a": 3,
+     "q": "Protéger",
+     "t": "Tours, murs, ou quelques épéistes collés aux [prêtres|priest]."
+    }
+   ],
+   "contre": "Une masse d’épéistes ou d’archers. Les Macédoniens résistent quatre fois mieux à la conversion."
+  },
+  {
+   "id": "perses-chasse",
+   "nom": "Plan perse, de la chasse aux éléphants",
+   "cat": "bronze",
+   "but": "Le guide complet de la civ : chasse, chameaux, cavalerie, puis éléphants et prêtres.",
+   "civs": [
+    "perses"
+   ],
+   "src": "sh",
+   "url": "https://aoe.heavengames.com/theacademy/multiplayerstrategies/persian-guide-by-the_sheriff_/",
+   "date": null,
+   "jeu": "og",
+   "e": [
+    {
+     "a": 1,
+     "q": "Départ",
+     "t": "5 villageois aux baies, les suivants à la chasse."
+    },
+    {
+     "a": 1,
+     "q": "20 à 24 villageois",
+     "t": "Puis l’[Âge de l’outil|tool-age].",
+     "cle": 1
+    },
+    {
+     "a": 2,
+     "q": "À l’outil",
+     "t": "[Écurie|stable] et [Marché|market]."
+    },
+    {
+     "a": 3,
+     "q": "Bronze",
+     "t": "Des [chameliers|camel-rider], puis de la [cavalerie|cavalry]. Monte à 35 ou 40 villageois."
+    },
+    {
+     "a": 4,
+     "q": "Fer",
+     "t": "Des [éléphants de guerre|war-elephant] accompagnés de [prêtres|priest].",
+     "cle": 1
+    }
+   ],
+   "pas": 1,
+   "att": "Guide sans date, écrit pour le jeu d’origine. L’enchaînement reste valable avec les bonus actuels."
+  },
+  {
+   "id": "legionnaires",
+   "nom": "Légionnaires",
+   "cat": "fer",
+   "but": "La marée d’infanterie, à une demi-place de population chacun.",
+   "civs": [
+    "choson",
+    "romains"
+   ],
+   "src": "gh",
+   "url": "https://www.gaminghouse.community/en/guides-tutorials-1003/aoe2-ror-strategies-iron-age-160",
+   "date": "2023-05-11",
+   "maj": "2025-01-17",
+   "jeu": "ror",
+   "e": [
+    {
+     "a": 3,
+     "q": "Première voie",
+     "t": "Bronze rapide vers 25 de population, 2 ou 3 [Casernes|barracks] et des épéistes qui montent en grade."
+    },
+    {
+     "a": 3,
+     "q": "Deuxième voie",
+     "t": "Fer rapide avec 35 à 45 villageois, et un [Temple|temple] pour le [Fanatisme|fanaticism], qui ouvre le [Légionnaire|legionary]."
+    },
+    {
+     "a": 3,
+     "q": "Troisième voie",
+     "t": "Économie d’abord, jusqu’à plus de 100 de population, sur carte fermée."
+    },
+    {
+     "a": 4,
+     "q": "Au fer",
+     "t": "[Logistique|logistics], attaque et armures avant tout le reste.",
+     "cle": 1
+    }
+   ]
+  },
+  {
+   "id": "archers-cavalerie-lourde",
+   "nom": "Archers de cavalerie lourde",
+   "cat": "fer",
+   "but": "La masse mobile qui tire et s’en va.",
+   "civs": [
+    "yamato",
+    "hittites"
+   ],
+   "src": "gh",
+   "url": "https://www.gaminghouse.community/en/guides-tutorials-1003/aoe2-ror-strategies-iron-age-160",
+   "date": "2023-05-11",
+   "maj": "2025-01-17",
+   "jeu": "ror",
+   "e": [
+    {
+     "a": 4,
+     "q": "Avant",
+     "t": "Environ 60 villageois. L’auteur déconseille le fer rapide pour ce plan."
+    },
+    {
+     "a": 4,
+     "q": "Production",
+     "t": "10 [Camps de tir|archery-range], puis 20 à 30.",
+     "cle": 1
+    },
+    {
+     "a": 4,
+     "q": "Priorités",
+     "t": "Armure d’archers tôt, technologies de bois, [Noblesse|nobility], [Alchimie|alchemy], [Balistique|ballistics]."
+    },
+    {
+     "a": 4,
+     "q": "Armée",
+     "t": "[Archer de cavalerie|horse-archer], puis [Archer de cavalerie lourde|heavy-horse-archer]."
+    }
+   ]
+  },
+  {
+   "id": "centurions",
+   "nom": "Centurions",
+   "cat": "fer",
+   "but": "La meilleure infanterie du jeu, lente et terrible au contact.",
+   "civs": [
+    "grecs",
+    "macedoniens",
+    "carthaginois"
+   ],
+   "src": "gh",
+   "url": "https://www.gaminghouse.community/en/guides-tutorials-1003/aoe2-ror-strategies-iron-age-160",
+   "date": "2023-05-11",
+   "maj": "2025-01-17",
+   "jeu": "ror",
+   "e": [
+    {
+     "a": 3,
+     "q": "Avant",
+     "t": "Bronze rapide ou pression, mais pas de fer rapide."
+    },
+    {
+     "a": 4,
+     "q": "Production",
+     "t": "Une dizaine d’[Académies|academy], près de l’adversaire. Commence les [Phalangites|phalangite] dès l’arrivée au fer.",
+     "cle": 1
+    },
+    {
+     "a": 4,
+     "q": "Priorités",
+     "t": "L’[Aristocratie|aristocracy], nécessaire au [Centurion|centurion], puis attaque et armures."
+    },
+    {
+     "a": 4,
+     "q": "Contre le siège",
+     "t": "Des [catapultes|catapult] ou des chars à faux si l’autre aligne beaucoup de balistes."
+    }
+   ],
+   "contre": "Les prêtres et les hélépoles.",
+   "att": "Carthage n’a pas la Catapulte : prends la Hélépole ou le Lanceur de pierre."
+  },
+  {
+   "id": "chars-a-faux",
+   "nom": "Chars à faux",
+   "cat": "fer",
+   "but": "Des dégâts de zone à grande vitesse, sans un seul lingot par unité.",
+   "civs": [
+    "egyptiens",
+    "sumeriens",
+    "romains"
+   ],
+   "src": "gh",
+   "url": "https://www.gaminghouse.community/en/guides-tutorials-1003/aoe2-ror-strategies-iron-age-160",
+   "date": "2023-05-11",
+   "maj": "2025-01-17",
+   "jeu": "ror",
+   "e": [
+    {
+     "a": 4,
+     "q": "Avant",
+     "t": "Pas de fer rapide : l’amélioration est chère et longue."
+    },
+    {
+     "a": 4,
+     "q": "Améliorer",
+     "t": "[Noblesse|nobility], puis [Char à faux|scythe-chariot] à l’écurie.",
+     "cle": 1
+    },
+    {
+     "a": 4,
+     "q": "Usage",
+     "t": "Efficaces contre les centurions, les hélépoles et les chameliers, grâce à la vitesse et aux dégâts de zone."
+    }
+   ],
+   "att": "Le guide cite l’Égypte. Sumériens et Romains sont ajoutés ici parce qu’ils ont l’unité et l’amélioration."
+  },
+  {
+   "id": "elephants",
+   "nom": "Éléphants bardés",
+   "cat": "fer",
+   "but": "Le rouleau compresseur, à sortir en grand nombre.",
+   "civs": [
+    "pheniciens",
+    "perses",
+    "carthaginois"
+   ],
+   "src": "gh",
+   "url": "https://www.gaminghouse.community/en/guides-tutorials-1003/aoe2-ror-strategies-iron-age-160",
+   "date": "2023-05-11",
+   "maj": "2025-01-17",
+   "jeu": "ror",
+   "e": [
+    {
+     "a": 3,
+     "q": "Avant",
+     "t": "Bronze rapide avec des [chameliers|camel-rider] ou des archers sur char pour gagner du temps."
+    },
+    {
+     "a": 4,
+     "q": "Fer",
+     "t": "Avec 60 à 80 de population, puis l’[Éléphant bardé|armored-elephant].",
+     "cle": 1
+    },
+    {
+     "a": 4,
+     "q": "Usage",
+     "t": "En masse. Un par un, ils se font convertir ou cribler."
+    }
+   ],
+   "contre": "Les prêtres, les balistes et les centurions."
+  },
+  {
+   "id": "siege-complet",
+   "nom": "Siège complet",
+   "cat": "fer",
+   "but": "Catapultes et balistes devant tout le monde, avec une escorte.",
+   "civs": [
+    "sumeriens",
+    "hittites",
+    "macedoniens",
+    "assyriens"
+   ],
+   "src": "gh",
+   "url": "https://www.gaminghouse.community/en/guides-tutorials-1003/aoe2-ror-strategies-iron-age-160",
+   "date": "2023-05-11",
+   "maj": "2025-01-17",
+   "jeu": "ror",
+   "e": [
+    {
+     "a": 4,
+     "q": "Composition",
+     "t": "Surtout des [catapultes|catapult], avec des balistes si ta civ en a. Les plus fortes portées du jeu sont ici.",
+     "cle": 1
+    },
+    {
+     "a": 4,
+     "q": "Priorités",
+     "t": "L’[Ingénierie|engineering] pour la portée et la [Balistique|ballistics]."
+    },
+    {
+     "a": 4,
+     "q": "Escorte",
+     "t": "[Phalangites|phalangite], épées longues ou [archers de cavalerie|horse-archer], selon ta civ."
+    }
+   ],
+   "contre": "La cavalerie qui arrive au contact, et le siège d’en face.",
+   "att": "Chaque civ a un trou : pas de Baliste chez les Hittites et les Sumériens, pas d’Ingénierie chez les Macédoniens, pas de Phalangite chez les Assyriens."
+  }
+ ]
+}
