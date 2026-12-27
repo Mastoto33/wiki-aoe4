@@ -10,6 +10,16 @@
 .hub{max-width:1120px;margin:0 auto;padding-top:28px}
 .hubh{margin-bottom:26px}
 .hubh h1{font-size:40px;margin-bottom:8px}
+/* bandeau d'accueil des jeux */
+.homehead{height:clamp(250px,23vw,400px);margin-top:-28px;margin-bottom:22px;position:relative;display:flex;align-items:flex-end;background:#1d232a center 12%/cover}
+[data-jeu="iv"] .homehead{background-position-x:70%}
+.hero .card > .lead:first-child{margin-top:0}
+.homehead::before{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(12,14,18,.72),rgba(12,14,18,.25) 38%,transparent 60%),linear-gradient(180deg,transparent 45%,rgba(12,14,18,.6))}
+.homehead > div{position:relative;display:flex;align-items:center;gap:16px;padding:0 max(36px,calc((100% - 1180px) / 2 + 36px)) 24px;color:#fff;text-shadow:0 1px 6px rgba(0,0,0,.55)}
+.homehead .logo{width:64px;height:64px;flex:none;filter:drop-shadow(0 2px 6px rgba(0,0,0,.4))}
+.homehead h1{font-size:36px;color:#fff;margin:2px 0}
+.homehead .k{font-size:12px;letter-spacing:.1em;text-transform:uppercase;font-weight:600}
+.homehead span{font-size:14.5px}
 .jeux{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
 .jeu{display:flex;flex-direction:column;border:1px solid var(--line);border-radius:10px;overflow:hidden;text-decoration:none;color:var(--ink);background:var(--card);transition:box-shadow .15s}
 .jeu:hover{box-shadow:0 6px 22px rgba(15,15,15,.13)}
@@ -29,7 +39,7 @@
 .wr .flag.gd.sm{width:24px;height:24px}
 .ico.mg{width:60px;height:60px;border-radius:8px}.ico.mg.sm{width:34px;height:34px}.ico.mg.lg{width:96px;height:96px}
 .dbhead:has(> .artbg){overflow:hidden;isolation:isolate;background:#2b2a27}
-.cover i.artbg,.homecover i.artbg,.dbhead i.artbg{position:absolute;inset:50% 0 auto;aspect-ratio:900/1058;background-size:100% 100%}
+.cover i.artbg,.dbhead i.artbg{position:absolute;inset:50% 0 auto;aspect-ratio:900/1058;background-size:100% 100%}
 .dbhead i.artbg{z-index:-1}
 em.num{font-style:normal;font-weight:700;background:var(--mid-soft);padding:0 3px;border-radius:3px;white-space:nowrap}
 .gallery.aomg{grid-template-columns:repeat(auto-fill,minmax(210px,1fr))}
@@ -57,6 +67,7 @@ a.dbi,a.mc{text-decoration:none;color:var(--ink)}a.mc:hover{background:var(--pan
   .layout > div{min-width:0}.meca{grid-template-columns:minmax(0,1fr)}
   .step .when{padding-right:0}
   .hub{padding-top:6px}.hubh h1{font-size:30px}
+  .homehead{height:230px;margin-top:-16px;margin-bottom:16px}.homehead::before{background:linear-gradient(180deg,transparent 25%,rgba(12,14,18,.82))}.homehead > div{padding:0 16px 16px;gap:12px}.homehead .logo{width:48px;height:48px}.homehead h1{font-size:26px}.homehead span{font-size:13px}
   .jeux{grid-template-columns:1fr}.jeu-c{height:170px}
   .topbar .brand b{display:none}
   .flag.gd.lg{width:68px;height:68px}

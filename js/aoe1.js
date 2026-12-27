@@ -53,7 +53,7 @@ function ico1(id, cls = '') {
   return `<span class="ico ${cls}" style="background-image:url(img/aoe1/${O1_T[x.k][2]}.webp);background-size:${16 * s}px auto;background-position:-${x.i % 16 * s}px -${Math.floor(x.i / 16) * s}px"></span>`;
 }
 const cico = (c, cls = '') => `<img class="flag gd c1 ${cls}" src="img/aoe1/civ-${c}.webp" alt="" loading="lazy">`;
-const art1 = c => `img/aoe1/art-${c}.webp`;
+const art1 = c => c === 'hub' ? 'img/aoe1/entete.webp' : `img/aoe1/art-${c}.webp`;
 const cost1 = (c, t = true) => !c || !c.some(Boolean) ? '' : `<div class="costs">${O1_RES.map(([n, v], i) => c[i] ? `<span title="${n}"><i style="background:var(--${v})"></i>${fr1(c[i])}</span>` : '').join('')}${t && c[4] ? `<span class="muted">${icon('clock', 'h-ic')}${fr1(c[4])} s</span>` : ''}</div>`;
 const kind1 = x => x.k !== 'u' ? O1_T[x.k][0] : x.f.map(f => O1_FAM[f]).slice(0, 2).join(', ') || 'Unité';
 const dbi1 = (id, sub) => { const x = O1.o[id]; return `<a class="dbi" href="#/aoe1/e/${id}">${ico1(id)}<div><b>${esc(x.n)}</b><span>${sub ?? esc(x.k === 't' ? x.d : kind1(x))}</span></div></a>`; };
@@ -91,8 +91,8 @@ const picker1 = () => `<div class="fpick"><div class="fpg">${ao1Slugs().map(c =>
 const AO1_TOP = [['hittites', 'archers à +1 d’attaque, catapultes solides'], ['assyriens', 'cadence de tir des archers'], ['choson', 'rush de fantassins à hache, puis légionnaires'], ['yamato', 'cavalerie moins chère, eau'], ['carthaginois', 'hoplites et éléphants renforcés']];
 function ao1Home() {
   const c = mesCivs1()[0], X = c && C1(c);
-  return `<div class="homecover" aria-hidden="true"><i style="background-image:url(${art1(c || 'hub')})"></i></div>
-  <div class="hero"><div class="hl"><div class="card"><h1>Codex AoE I</h1>
+  return `${homeHead('aoe1')}
+  <div class="hero"><div class="hl"><div class="card">
       <p class="lead">Choisis ta civ, prépare ton ouverture et retrouve les informations du tout premier Age of Empires en quelques secondes.</p>
       <div class="home-actions"><a class="btn primary" href="#/aoe1/civs">${icon('civs')}Explorer les civs</a><a class="btn" href="#/aoe1/bo">Choisir un build order</a></div></div>
     <div class="quick hq">
@@ -356,7 +356,7 @@ function ao1Sources() {
     ${li(M, 'Points forts, points faibles et plan par âge', 'Rédigés pour ce site à partir des bonus et de l’arbre. Un joueur expert peut ne pas être d’accord.')}
     ${li(M, 'Build orders', `${n(() => true)} plans : ${n(b => b.jeu === 'ror')} écrits pour Return of Rome, ${n(b => b.jeu === 'de')} pour la Definitive Edition, ${n(b => b.jeu === 'og')} pour le jeu d’origine. Tous ont plus d’un an, ou pas de date.`)}
     ${li(M, 'Histoire', 'Récits écrits pour ce site. Les principales dates ont été recoupées avec Wikipédia, pas chaque détail. Les dates anciennes sont souvent discutées, c’est signalé quand ça compte.')}
-    ${li(S, 'Cartes et illustrations', 'Dessinées pour ce site, tracés Natural Earth. Icônes, emblèmes et image de l’écran de choix : © Microsoft.')}
+    ${li(S, 'Cartes et illustrations', 'Dessinées pour ce site, tracés Natural Earth. Icônes, emblèmes et illustrations de l’écran de choix et des bandeaux : © Microsoft.')}
     ${li(N, 'Taux de victoire et classement des civs', 'Aucune statistique publique fiable trouvée. Le classement de l’accueil est l’avis d’un seul auteur, daté.')}
     ${li(N, 'Matchups civ contre civ', 'Rien d’assez solide, donc pas de page. Le comparateur montre les écarts bruts.')}
     ${sans.length ? li(N, 'Civs sans build publié', `${sans.map(c => esc(C1(c).nom)).join(', ')}.`) : ''}

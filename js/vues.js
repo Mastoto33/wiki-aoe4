@@ -55,11 +55,10 @@ function viewHome() {
   const last = store.get('lastBuild');
   const recent = last && D.bySlug[last.civ] && typeof last.id === 'string' && typeof last.name === 'string' ? last : null;
   return `
-  <div class="homecover" aria-hidden="true"><i style="background-image:url(${cover(c ? c.slug : 'francais')})"></i></div>
+  ${homeHead('iv')}
   <div class="hero">
     <div class="hl">
     <div class="card">
-      <h1>Codex AoE IV</h1>
       <p class="lead">Prépare ta stratégie, entraîne tes ouvertures et retrouve les informations du jeu en quelques secondes.</p>
       <div class="home-actions">
         <a class="btn primary" href="#/bo${c ? '/' + c.slug : ''}">${icon('bo')}Choisir un build order</a>

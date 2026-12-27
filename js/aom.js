@@ -159,8 +159,8 @@ function godPicker() {
 }
 function aomHome() {
   const g = mesDieux()[0], G = g && G_(g), s = g && aStat(g);
-  return `<div class="homecover" aria-hidden="true">${artBg(g || 'zeus')}</div>
-  <div class="hero"><div class="hl"><div class="card"><h1>Codex Mythology</h1>
+  return `${homeHead('aom')}
+  <div class="hero"><div class="hl"><div class="card">
       <p class="lead">Choisis ton dieu, prépare ton ouverture et retrouve les informations d'Age of Mythology: Retold en quelques secondes.</p>
       <div class="home-actions"><a class="btn primary" href="#/aom/dieux">${icon('civs')}Explorer les dieux</a><a class="btn" href="#/aom/bo">Choisir un build order</a></div></div>
     <div class="quick hq">
