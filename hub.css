@@ -137,8 +137,41 @@ a.dbi,a.mc{text-decoration:none;color:var(--ink)}a.mc:hover{background:var(--pan
 .ico.i3 svg{width:64%;height:64%;fill:none;stroke:currentColor;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
 .ico.i3-infl,.ico.i3-inf{background:#3f6a96}.ico.i3-tir{background:#3d7a5c}.ico.i3-cavh,.ico.i3-cav{background:#9a4a35}.ico.i3-cavl,.ico.i3-ele{background:#a86a24}.ico.i3-choc{background:#8a3f63}
 .ico.i3-art{background:#4a4a55}.ico.i3-nav{background:#2d6f80}.ico.i3-eco,.ico.i3-bet{background:#6d7434}.ico.i3-heros{background:#8c6d1f}.ico.i3-soin{background:#6a5594}.ico.i3-arm{background:#35588a}.ico.i3-b{background:#7a5a43}.ico.i3-t{background:#50607a}
-.ca3{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:12px}
-.ca3 .card{display:flex;flex-direction:column;align-items:flex-start;gap:6px;padding:14px 16px}.ca3 h3,.ca3 p{margin:0}.ca3 p{font-size:14px}
+.ca3{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:12px}
+/* cartes de métropole : l'image, l'âge en chiffre romain, le texte */
+.crt3{position:relative;display:flex;gap:12px;border:1px solid #c9a24e;border-radius:9px;background:var(--card);padding:10px;box-shadow:0 1px 3px rgba(15,15,15,.08)}
+.crt3 .ci3{width:58px;height:74px;border-radius:6px;flex:none;box-shadow:inset 0 0 0 2px rgba(255,235,180,.45)}.crt3 .ci3 svg{width:34px;height:34px}
+.crt3 h3,.crt3 p{margin:0}.crt3 h3{font-size:15.5px;margin-bottom:3px}.crt3 p{font-size:13.5px;margin-top:5px}
+.crt3 .ag3{position:absolute;left:4px;top:4px;min-width:22px;height:22px;padding:0 4px;border-radius:11px;background:#2c2a35;color:#f3d27a;border:1px solid #c9a24e;font:700 11px/20px Georgia,serif;text-align:center}
+.crt3.mini{flex-direction:column;gap:6px;padding:6px;font-size:12.5px;line-height:1.3}.crt3.mini .ci3{width:100%;height:56px}
+.crt3 .inf3{position:absolute;right:5px;top:4px;width:22px;height:22px;border-radius:11px;background:#2f7a4c;color:#fff;font:700 15px/21px sans-serif;text-align:center}
+/* la ville et ses lieux cliquables */
+.cover:has(.vil3){height:auto}.cover:has(.vil3)::after{display:none}.cover:has(.vil3) + .civhead{margin-top:16px}.cover:has(.vil3) + .civhead{align-items:center}.cover:has(.vil3) + .civhead > *,.cover:has(.vil3) + .civhead:has(.flag.gd) > div:first-of-type{margin-top:0}
+.vil3{overflow-x:auto;overflow-y:hidden;scrollbar-width:none}.vil3-in{position:relative;aspect-ratio:1600/420;min-width:860px;background:#8aa5b8 center/100% 100%}
+.lieu3{position:absolute;top:var(--y);bottom:14%;width:13%;transform:translateX(-50%);display:flex;flex-direction:column;align-items:center;gap:4px;text-decoration:none;color:#fff;border-radius:10px}
+.lieu3 .l3i{width:30px;height:30px;border-radius:50%;background:#2c2a35;border:2px solid #d9b25a;display:grid;place-items:center;flex:none;transition:transform .15s;box-shadow:0 2px 6px rgba(0,0,0,.35)}
+.lieu3 svg{width:17px;height:17px;fill:none;stroke:#f6dfa0;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.lieu3 .l3t{position:absolute;top:calc(100% + 5px);display:flex;flex-direction:column;align-items:center;text-align:center;line-height:1.2;width:max-content;max-width:118%;text-shadow:0 1px 3px rgba(0,0,0,.75)}
+.lieu3 b{font-size:13px}.lieu3 small{font-size:11.5px;opacity:.92}
+.lieu3:hover .l3i,.lieu3:focus-visible .l3i{transform:scale(1.18);background:#4a3f2a}.lieu3.on .l3i{background:#d9b25a;border-color:#fff}.lieu3.on svg{stroke:#2c2a35}.lieu3.on b{color:#ffe6a3}
+/* le comptoir : page Civilisations */
+.vue3{display:inline-flex;border:1px solid var(--line);border-radius:8px;overflow:hidden;margin-bottom:12px}.vue3 button{font:inherit;font-size:14px;font-weight:600;padding:7px 14px;border:0;background:var(--card);color:var(--muted);cursor:pointer}.vue3 .on{background:var(--ink);color:var(--bg)}
+.cpt3{border:1px solid var(--line);border-radius:12px;overflow:hidden;background:var(--card);margin-top:16px}
+.cpt-v{position:relative}.cpt-n{position:absolute;left:16px;top:14px;display:flex;align-items:center;gap:12px;color:#fff;background:rgba(28,26,36,.78);border:1px solid #c9a24e;border-radius:12px;padding:8px 18px 8px 8px;pointer-events:none}
+.cpt-n h2{margin:0;font-size:21px;color:#fff}.cpt-n span{font-size:13.5px;color:#f3d27a}.cpt-n .flag.gd.lg{width:54px;height:54px;margin:0}
+.cpt-f{position:absolute;top:30%;width:40px;height:40px;border-radius:50%;border:1px solid #c9a24e;background:rgba(28,26,36,.78);color:#f3d27a;font-size:26px;line-height:1;cursor:pointer;padding:0 0 4px}.cpt-f.g{left:12px;top:42%}.cpt-f.d{right:12px}
+.cpt-b{display:flex;gap:20px;justify-content:space-between;align-items:center;padding:18px 20px}.cpt-b p{margin:8px 0 0}.cpt-b .meta,.cpt-a{display:flex;gap:8px;flex-wrap:wrap;align-items:center}.cpt-a{flex:none}
+.cpt-s{display:grid;grid-template-columns:repeat(12,1fr);gap:4px;padding:12px 14px 16px;border-top:1px solid var(--line)}
+.cpt-s button{font:inherit;font-size:11.5px;border:0;background:none;color:var(--muted);cursor:pointer;display:flex;flex-direction:column;align-items:center;gap:5px;padding:7px 2px;border-radius:9px;min-width:0}.cpt-s button:hover{background:var(--raise)}.cpt-s span{max-width:100%;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.cpt-s .flag.gd{width:42px;height:42px;margin:0}.cpt-s .on{color:var(--ink);font-weight:600;background:var(--raise)}.cpt-s .on .flag{outline:3px solid #c9a24e;outline-offset:2px;border-radius:50%}
+.gallery.c1g .gc.v3{background-size:auto 128%;background-position:52% 78%}
 .pa3{border-bottom:1px solid var(--line);padding:10px 0}.pa3 .tw{margin-top:10px}
-.en3{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}.en3 span{border:1px solid var(--line);border-radius:8px;padding:5px 10px;font-size:14px;background:var(--card)}
+.en3{display:grid;grid-template-columns:repeat(auto-fill,minmax(112px,1fr));gap:8px;margin-top:10px}
 .mu3{display:inline-block;margin:2px 4px 2px 0;padding:1px 7px;border-radius:5px;font-size:13px;white-space:nowrap}.mu3.p{background:var(--good-soft);color:var(--good-tx)}.mu3.m{background:var(--bad-soft);color:var(--bad-tx)}
+@media (max-width:900px){
+  .cpt-b{flex-direction:column;align-items:stretch;padding:14px}.cpt-a .btn{flex:1;text-align:center;justify-content:center}
+  .cpt-s{display:flex;overflow-x:auto;scrollbar-width:none;position:relative}.cpt-s button{flex:0 0 74px}
+  .cpt-n{left:10px;top:10px;padding:5px 12px 5px 6px;gap:8px}.cpt-n h2{font-size:17px}.cpt-n .flag.gd.lg{width:40px;height:40px}
+  .cpt-f{display:none}.lieu3{bottom:17%}
+  .en3{grid-template-columns:repeat(auto-fill,minmax(98px,1fr))}
+}

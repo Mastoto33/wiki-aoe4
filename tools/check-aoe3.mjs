@@ -8,7 +8,7 @@ if (slugs.length !== 24) ko(`${slugs.length} civs au lieu de 24`);
 for (const f of ['js/aoe3.js', 'data/aoe3/base.json', 'data/aoe3/db.json', 'data/aoe3/bo.json', 'data/aoe3/meta.json']) if (!sw.includes(`'${f}'`)) ko(`${f} absent de sw.js`);
 for (const s of slugs) {
   const c = civs[s];
-  for (const f of [`civ-${s}.svg`, `art-${s}.webp`]) if (!la(`img/aoe3/${f}`)) ko(`${s} : image ${f} absente`);
+  for (const f of [`civ-${s}.svg`, `ville-${s}.svg`, `art-${s}.webp`]) if (!la(`img/aoe3/${f}`)) ko(`${s} : image ${f} absente`);
   for (const k of ['nom', 'en', 'phrase', 'debut', 'periode']) if (!c[k]) ko(`${s} : champ ${k} vide`);
   if (!(c.bonus?.length >= 2) || !c.forces?.length || !c.faibles?.length || c.plan?.length !== 3) ko(`${s} : fiche incomplète`);
   if (c.cartes.length < 5 || c.envois.length < 20 || !c.pass.length) ko(`${s} : métropole incomplète`);

@@ -126,6 +126,17 @@ for (const [name, opts] of VIEWPORTS) {
     if (await p3.evaluate(() => localStorage.getItem('codex.maCiv') || (localStorage.getItem('codex.aoe1.civs') || '').includes('francs'))) fails.push(name + ' AoE II : civ épinglée mal rangée');
     await p3.goto(BASE + '#/jeux'); await p3.locator('[data-jeu-carte="aoe3"]').click();
     await p3.waitForSelector('#view h1:has-text("Codex AoE III")');
+    /* le comptoir : changer de métropole, passer en liste et revenir, entrer par un bâtiment */
+    await p3.goto(BASE + '#/aoe3/civs');
+    await p3.click('.cpt-s [data-aoe3-ville="japonais"]');
+    await p3.waitForSelector('.cpt-n h2:has-text("Japonais")');
+    await p3.click('[data-aoe3-vue="liste"]');
+    await p3.waitForSelector('.gallery .gcard');
+    await p3.click('[data-aoe3-vue="ville"]');
+    await p3.click('.lieu3[href="#/aoe3/civ/japonais"]');
+    await p3.waitForSelector('.lieu3.on[href="#/aoe3/civ/japonais"]');
+    await p3.goto(BASE + '#/aoe3');
+    await p3.waitForSelector('#view h1:has-text("Codex AoE III")');
     const s4 = p3.locator('[data-search] input:visible');
     await s4.fill('mousquetere'); await p3.waitForSelector('.results .hit');
     if (!(await p3.locator('.results .hit').first().innerText()).includes('Mousquetaire')) fails.push(name + ' AoE III : recherche avec faute');
