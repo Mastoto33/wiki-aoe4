@@ -88,6 +88,9 @@ const P3 = {
   or: '<ellipse cx="12" cy="6" rx="7" ry="3"/><path d="M5 6v5c0 1.7 3 3 7 3s7-1.3 7-3V6M5 11v5c0 1.7 3 3 7 3s7-1.3 7-3v-5"/>',
   mur: '<path d="M3 20V8h3v2h3V8h6v2h3V8h3v12zM3 14h18M9 14v6M15 14v6"/>',
   merveille: '<path d="M12 2l2 3h-4zM5 10c2 0 5-2 7-5 2 3 5 5 7 5M4 10h16M7 10v4M17 10v4M3 16c1-1 2-1 3-2h12c1 1 2 1 3 2M6 16v5M18 16v5M10 21v-4h4v4"/>',
+  bois: '<path d="M3 9h13M3 9a3 3 0 0 0 0 6h13M8 12h5M6 15v4h11"/><circle cx="17" cy="12" r="3"/><path d="M18.500 19h.01"/>',
+  chariot: '<path d="M3 5c4-2 9-2 12 0l1 9H4zM16 13l6-2"/><circle cx="7" cy="18" r="3"/><circle cx="14" cy="18" r="3"/>',
+  ballon: '<path d="M12 2c5 0 7 4 7 7 0 4-4 6-5 9h-4c-1-3-5-5-5-9 0-3 2-7 7-7zM12 2c-3 4-3 11 0 16M12 2c3 4 3 11 0 16M10 18v4h4v-4"/>',
   livre: '<path d="M12 6C9 4 6 4 3 5v14c3-1 6-1 9 1 3-2 6-2 9-1V5c-3-1-6-1-9 1zM12 6v14"/>',
   tente: '<path d="M12 3 3 21h18zM12 3l2-2M12 3l-2-2M12 13l-3 8h6z"/>',
   enclume: '<path d="M3 8h12c0 0 3 0 6-1-1 4-4 5-6 5v2c0 2 2 3 3 3v3H7v-3c1 0 3-1 3-3v-2C6 12 4 11 3 8z"/>',
@@ -110,6 +113,7 @@ function pic3(id) {
 }
 const ico3 = (id, cls = '') => { const x = O3.o[id]; return `<span class="ico i3 i3-${x.k === 'u' ? (x.f[0] || 'inf') : x.k} ${cls}"><svg viewBox="0 0 24 24" aria-hidden="true">${P3[pic3(id)]}</svg></span>`; };
 const cico3 = (c, cls = '') => `<img class="flag gd c1 ${cls}" src="img/aoe3/civ-${c}.svg" alt="" loading="lazy">`;
+const ville3 = c => `img/aoe3/ville-${c}.svg`;
 const art3 = c => c === 'hub' ? 'img/aoe3/entete.webp' : `img/aoe3/art-${c}.webp`;
 
 /* ---------- petits composants ---------- */
@@ -181,23 +185,52 @@ function ao3Home() {
   </div>`;
 }
 
+/* ---------- la ville : une image par civ (tools/aoe3/villes.mjs) et ses sept bâtiments cliquables ----------
+   [onglet, position en %, nom du lieu, contenu, pictogramme, repère au-dessus du bâtiment en %] */
+const LIEUX3 = [['bo', 9.4, 'Taverne', 'Build orders', 'etendard', 60], ['batiments', 23.4, 'Marché', 'Bâtiments', 'marche', 58], ['unites', 37.2, 'Académie militaire', 'Unités', 'epee', 46], ['apercu', 52.2, 'Palais', 'Aperçu', 'forum', 22], ['histoire', 66.9, 'Cathédrale', 'Histoire', 'livre', 32], ['technos', 79.7, 'Manufacture', 'Technologies', 'usine', 44], ['metropole', 91.8, 'Port', 'Cartes et envois', 'navire', 50]];
+const NOMS3 = {
+  apercu: { britanniques: 'Parlement', francais: 'Versailles', neerlandais: 'Hôtel de ville', allemands: 'Hôtel de ville', portugais: 'Tour de Belém', russes: 'Saint-Basile', ottomans: 'Topkapi', italiens: 'Saint-Pierre', maltais: 'Fort', danois: 'Château', polonais: 'Château royal', azteques: 'Grand Temple', haudenosaunee: 'Maison longue', lakotas: 'Grand tipi', incas: 'Temple du Soleil', chinois: 'Cité interdite', indiens: 'Taj Mahal', japonais: 'Château', ethiopiens: 'Château', 'etats-unis': 'Capitole', mexicains: 'Cathédrale' },
+  histoire: { ottomans: 'Mosquée', azteques: 'Temple', haudenosaunee: 'Arbre de la paix', lakotas: 'Feu du conseil', incas: 'Temple', chinois: 'Pagode', indiens: 'Temple', japonais: 'Sanctuaire', ethiopiens: 'Église', haoussas: 'Mosquée', 'etats-unis': 'Église', mexicains: 'Église' },
+  bo: { ottomans: 'Café', azteques: 'Halte', haudenosaunee: 'Halte', lakotas: 'Halte', incas: 'Halte', haoussas: 'Halte', ethiopiens: 'Halte', indiens: 'Caravansérail', chinois: 'Maison de thé', japonais: 'Maison de thé' },
+  unites: { azteques: 'Maison des guerriers', haudenosaunee: 'Camp des guerriers', lakotas: 'Camp des guerriers', incas: 'Maison des guerriers' },
+  technos: { azteques: 'Atelier', haudenosaunee: 'Atelier', lakotas: 'Atelier', incas: 'Atelier', haoussas: 'Forge' },
+  metropole: { haudenosaunee: 'Rive', lakotas: 'Rive' },
+};
+const vue3 = (c, tab = '') => `<div class="vil3"><div class="vil3-in" style="background-image:url(${ville3(c)})">${LIEUX3.map(([k, x, n, t, ic, y]) => `<a class="lieu3 ${k === tab ? 'on' : ''}" href="#/aoe3/civ/${c}${k === 'apercu' ? '' : '/' + k}" style="left:${x}%;--y:${y}%"><span class="l3i"><svg viewBox="0 0 24 24" aria-hidden="true">${P3[ic]}</svg></span><span class="l3t"><b>${NOMS3[k]?.[c] || n}</b><small>${t}</small></span></a>`).join('')}</div></div>`;
+/* sur mobile la ville défile de côté : on la cale sur le bâtiment ouvert */
+function centrer3() {
+  const v = $('.vil3'); if (!v || v.scrollWidth <= v.clientWidth) return;
+  const on = $('.lieu3.on', v); v.scrollLeft = (on ? on.offsetLeft : v.scrollWidth * .522) - v.clientWidth / 2;
+}
+
 /* ---------- civilisations ---------- */
 const O3_EUR = ['britanniques', 'francais', 'neerlandais', 'allemands', 'espagnols', 'portugais', 'russes', 'ottomans', 'suedois', 'italiens', 'maltais', 'danois', 'polonais'];
 const O3_STYLES = [['europe', 'Europe', c => O3_EUR.includes(c)], ['ameriques', 'Amériques', c => ['azteques', 'haudenosaunee', 'lakotas', 'incas', 'etats-unis', 'mexicains'].includes(c)], ['asie', 'Asie', c => ['chinois', 'indiens', 'japonais'].includes(c)], ['afrique', 'Afrique', c => ['ethiopiens', 'haoussas'].includes(c)],
   ['cav', 'Cavalerie', c => /cavalerie|dragons/i.test(C3(c).focus)], ['inf', 'Infanterie', c => /infanterie|janissaires/i.test(C3(c).focus)], ['art', 'Poudre et siège', c => /artillerie|siège|poudre|tireurs|tirailleurs/i.test(C3(c).focus)], ['eco', 'Économie', c => /économie|banques|finance|douane|influence|haciendas|immigration/i.test(C3(c).focus)]];
-const cCard3 = c => { const X = C3(c), n = ao3Bo(c).length; return `<a class="gcard" href="#/aoe3/civ/${c}"><div class="gc" style="background-image:url(${art3(c)})"><span class="dot ${cls3(wr3(c))}">${fr1(wr3(c))} %${n ? ` · ${n} plan${n > 1 ? 's' : ''}` : ''}</span>${cico3(c, 'gf1')}</div><div class="gb"><b>${esc(X.nom)}</b><p>${esc(X.focus)}</p></div></a>`; };
+const cCard3 = c => { const X = C3(c), n = ao3Bo(c).length; return `<a class="gcard" href="#/aoe3/civ/${c}"><div class="gc v3" style="background-image:url(${ville3(c)})"><span class="dot ${cls3(wr3(c))}">${fr1(wr3(c))} %${n ? ` · ${n} plan${n > 1 ? 's' : ''}` : ''}</span>${cico3(c, 'gf1')}</div><div class="gb"><b>${esc(X.nom)}</b><p>${esc(X.focus)}</p></div></a>`; };
 function ao3Civs(st) {
-  const S = O3_STYLES.find(x => x[0] === st), l = ao3Slugs().filter(c => !S || S[2](c));
+  const S = O3_STYLES.find(x => x[0] === st), l = ao3Slugs().filter(c => !S || S[2](c)), liste = store.get('aoe3.vue', 'ville') === 'liste';
   return `<h1 style="font-size:34px">Civilisations</h1><p class="lead">24 civs qui se jouent vraiment différemment : troupes propres, <b>métropole</b> qui envoie des renforts, et façon à elle de changer d’âge. Le pourcentage est le taux de victoire du moment.</p>
+  <div class="vue3" role="group" aria-label="Affichage"><button class="${liste ? '' : 'on'}" data-aoe3-vue="ville">Métropoles</button><button class="${liste ? 'on' : ''}" data-aoe3-vue="liste">Liste</button></div>
   <div class="filters"><a class="chip ${S ? '' : 'on'}" href="#/aoe3/civs">Toutes (${ao3Slugs().length})</a>${O3_STYLES.map(([k, n]) => `<a class="chip ${k === st ? 'on' : ''}" href="#/aoe3/civs/${k}">${n}</a>`).join('')}</div>
-  <div class="gallery aomg c1g">${l.map(cCard3).join('')}</div>`;
+  ${liste ? `<div class="gallery aomg c1g">${l.map(cCard3).join('')}</div>` : comptoir3(l)}`;
+}
+/* le comptoir : une métropole à la fois, comme l'écran du jeu, et les médaillons pour passer à une autre */
+function comptoir3(l) {
+  const v = store.get('aoe3.ville', null), c = l.includes(v) ? v : l.includes(mesCivs3()[0]) ? mesCivs3()[0] : l[0], X = C3(c), i = l.indexOf(c), n = ao3Bo(c).length;
+  const va = (d, t) => `<button class="cpt-f ${d < 0 ? 'g' : 'd'}" data-aoe3-ville="${l[(i + d + l.length) % l.length]}" aria-label="${t}">${d < 0 ? '‹' : '›'}</button>`;
+  return `<div class="cpt3" data-cpt3="${esc(l.join(' '))}">
+    <div class="cpt-v">${vue3(c)}<div class="cpt-n">${cico3(c, 'lg')}<div><h2>${esc(X.nom)}</h2><span>${esc(X.cap[0])}</span></div></div>${l.length > 1 ? va(-1, 'Métropole précédente') + va(1, 'Métropole suivante') : ''}</div>
+    <div class="cpt-b"><div><div class="meta"><span class="pill acc">${esc(X.focus)}</span>${tag3(wr3(c))}<span class="muted">${n ? `${n} build order${n > 1 ? 's' : ''}` : 'plan par âge, pas de build relevé'}</span></div><p>${esc(X.phrase)}</p></div>
+      <div class="cpt-a"><a class="btn primary" href="#/aoe3/civ/${c}">Entrer dans la métropole</a><a class="btn" href="#/aoe3/civ/${c}/metropole">Voir ses cartes</a></div></div>
+    <div class="cpt-s">${l.map(x => `<button class="${x === c ? 'on' : ''}" data-aoe3-ville="${x}" ${x === c ? 'aria-current="true"' : ''}>${cico3(x)}<span>${esc(C3(x).nom)}</span></button>`).join('')}</div></div>`;
 }
 const C3_TABS = [['apercu', 'Aperçu'], ['histoire', 'Histoire'], ['bo', 'Build orders'], ['metropole', 'Métropole'], ['unites', 'Unités'], ['batiments', 'Bâtiments'], ['technos', 'Technologies']];
 async function ao3Civ(c, tab = 'apercu') {
   const X = C3(c); if (!X) return ao3404();
   if (!C3_TABS.some(t => t[0] === tab)) tab = 'apercu';
   const mine = mesCivs3(), bos = ao3Bo(c);
-  const head = `<div class="cover"><i style="background-image:url(${art3(c)})"></i></div><div class="civhead">${cico3(c, 'lg')}<div><h1>${esc(X.nom)}</h1>
+  const head = `<div class="cover">${vue3(c, tab)}</div><div class="civhead">${cico3(c, 'lg')}<div><h1>${esc(X.nom)}</h1>
       <div class="meta">${enTag(X.en, X.nom)}<span class="pill acc">${esc(X.focus)}</span>${tag3(wr3(c))}</div></div>
     <div class="acts">${mine[0] === c ? `<span class="pill">${icon('star')}Ma civ principale</span><button class="btn sm" data-aoe3-pin="${c}">Retirer</button>` : mine.includes(c) ? `<button class="btn sm" data-aoe3-main="${c}">${icon('star')}Mettre en principale</button><button class="btn sm" data-aoe3-pin="${c}">Retirer</button>` : `<button class="btn sm" data-aoe3-pin="${c}">${icon('star')}Ajouter à mes civs</button>`}</div></div>
     <nav class="tabs">${C3_TABS.map(([k, l]) => `<a href="#/aoe3/civ/${c}${k === 'apercu' ? '' : '/' + k}" class="${k === tab ? 'on' : ''}">${l}${k === 'bo' ? ` (${bos.length})` : ''}</a>`).join('')}</nav>`;
@@ -232,7 +265,26 @@ async function ao3Civ(c, tab = 'apercu') {
 }
 
 /* ---------- métropole ---------- */
-const cartes3 = l => `<div class="ca3">${l.map(([a, n, en, t]) => `<div class="card"><span class="pill">${O3_AGES[a]}</span><h3>${esc(n)}</h3>${enTag(en, n)}<p>${esc(t)}</p></div>`).join('')}</div>`;
+/* pictogramme d'une carte, d'après ce qu'elle livre (on regarde le premier élément) ou ce qu'elle dit */
+const PIC_CARTE = [
+  [/pistolier|cavalier au fusil|cavaliers au fusil|cavaliers? à carabine/i, 'chevaltir', 'cavl'], [/chariot|travois|pousse-pousse|bâtisseur/i, 'chariot', 'b'], [/caravelle|galion|frégate|monitor|corsaires?$|baleinier|bateau|canoë|pirogue|galère|galéasse|chébec|sloop|brûlot|jonque|fuchuan|radeau|fune|bune|tekk|boutre|flûte|vapeur|cuirassés? ?(de bataille)?$|navire|flotte|\bports?\b/i, 'navire', 'nav'],
+  [/mortier|morutaru/i, 'mortier', 'art'], [/canons? |canon(s)?$|fauconneau|couleuvrine|artillerie|bombarde|orgues|gatling|lance-flammes|flèches enflammées|fusées|corbeau|bélier|mantelet/i, 'canon', 'art'], [/éléphant|howdah|mahout/i, 'elephant', 'ele'],
+  [/d’or|influence|banque|commerce|douane/i, 'or', 'heros'], [/de bois$|de bois,|scierie/i, 'bois', 'b'], [/nourriture|moulin|ferme|plantation|récolte|champ/i, 'champ', 'eco'], [/mouton|cochon|vache|bison|chien|bétail/i, 'bete', 'bet'], [/colon|villageois|coureurs des bois|travail/i, 'pioche', 'eco'],
+  [/hussard|cavali|cavaler|dragon|uhlan|cosaque|lanciers?$|lanciers jats|sipahi|chevaliers? (lifidi|hosp)|ruyter|carabin|cuirassier|delis|keshik|mandchou|steppe|écuyer|sowar|zamburak|chameau|méhariste|gascenya|hakka|salteador|chinaco|tashunke|kanya|pillard|météore|\bcheva(l|ux)\b/i, 'cheval', 'cav'],
+  [/mosquée|sanctuaire|temple/i, 'merveille', 't'], [/comptoir|marché/i, 'marche', 'b'], [/tipi/i, 'tente', 'b'], [/éclaireur/i, 'course', 'inf'], [/archer|chass(e|eur)$|chasse |arbal|frondeur|chu ko|huaraca|bolas|cranequinier/i, 'arc', 'tir'], [/chirurgien|prêtre|missionnaire|guérisseur|derviche|église|foi|soigne/i, 'croix', 'soin'], [/espion|muhbir/i, 'viseur', 'heros'], [/ballon/i, 'ballon', 'heros'], [/grenad|humbaraci|pétard/i, 'grenade', 'inf'], [/livres|école|université|académie|recherche/i, 'livre', 't'],
+  [/piquier|lancier|chevalier|hallebard|lansquenet|épéiste|samoura|rōnin|ninja|guerrier|rodelero|doppel|massue|rajput|gallowglass|coureurs|chevaliers?-|crâne|hospitalier|highlander|au contact|fléau/i, 'epee', 'choc'], [/fort|muraille|tour|avant-poste|bâtiment|château/i, 'tour', 'b'], [/manufacture|usine|forge|arsenal/i, 'usine', 'b']];
+/* une troupe connue de la base garde son pictogramme ; sinon on se fie aux mots */
+const sing3 = t => t.toLowerCase().replace(/[sx](?=[\s-]|$)/g, '');
+function picCarte3(t) {
+  O3.noms ||= new Map(Object.keys(O3.o).filter(id => O3.o[id].k === 'u').map(id => [sing3(O3.o[id].n), id]));
+  const id = O3.noms.get(sing3(t)); if (id) return [1, pic3(id), O3.o[id].f[0] || 'inf'];
+  return PIC_CARTE.find(([r]) => r.test(t)) || [0, 'mousquet', 'inf'];
+}
+const imCarte3 = ([, p, k]) => `<span class="ci3 ico i3 i3-${k}"><svg viewBox="0 0 24 24" aria-hidden="true">${P3[p]}</svg></span>`;
+const ROM3 = ['', 'I', 'II', 'III', 'IV', 'V'];
+const cartes3 = l => `<div class="ca3">${l.map(([a, n, en, t]) => { const i = picCarte3(n); return `<div class="crt3">${imCarte3(i[0] ? i : picCarte3(t))}<i class="ag3" title="${O3_AGES[a]}">${ROM3[a]}</i><div><h3>${esc(n)}</h3>${enTag(en, n)}<p>${esc(t)}</p></div></div>`; }).join('')}</div>`;
+/* envoi simple : « 3 hussards » ou « 700 de bois » */
+const envoi3 = ([a, t, inf]) => { const m = t.match(/^([\d   ]+)(.*)$/), un = (m ? m[2] : t).split(',')[0].trim(); return `<div class="crt3 mini">${imCarte3(picCarte3(un))}<i class="ag3" title="${O3_AGES[a]}">${ROM3[a]}</i>${inf ? '<i class="inf3" title="Réutilisable">∞</i>' : ''}<div>${m ? `<b>${esc(m[1].trim())}</b> ${esc(m[2])}` : esc(t)}</div></div>`; };
 function metro3(c) {
   const X = C3(c), merv = O3_MERV.filter(id => ao3A(c, id)), ages = [2, 3, 4, 5], vers = a => O3_AGES[a].replace('Âge', 'l’âge');
   const qui = ['ethiopiens', 'haoussas'].includes(c) ? ['Alliances', 'Tu t’allies à un peuple voisin, qui t’apporte ses troupes et ses technologies.'] : c === 'etats-unis' ? ['États fédérés', 'Tu fais entrer un État dans l’Union. Chacun donne un envoi et ouvre des cartes.'] : c === 'mexicains' ? ['États fédérés', 'Tu choisis un État du Mexique. Chacun donne un envoi et ouvre des cartes.'] : ['azteques', 'haudenosaunee', 'lakotas', 'incas'].includes(c) ? ['Conseil de la tribu', 'Un membre du conseil t’aide à chaque passage. Le même peut revenir.'] : ['Politiciens', 'Tu choisis un politicien, avec un bonus immédiat.'];
@@ -241,7 +293,7 @@ function metro3(c) {
     <div class="sec-title"><h2>${hic('up')}Changer d’âge : ${merv.length ? 'merveilles' : qui[0].toLowerCase()}</h2></div>
     ${merv.length ? `<p class="muted" style="margin-top:0">Pas de politicien : tes villageois construisent une merveille, et chacune garde un effet pour toute la partie.</p><div class="dbgrid">${merv.map(id => dbi3(id)).join('')}</div>` : `<p class="muted" style="margin-top:0">${qui[1]}</p>${ages.map((a, i) => { const l = X.pass.filter(p => p[0] === a); return l.length ? `<details class="chg pa3" ${i ? '' : 'open'}><summary><b>Vers ${vers(a)}</b> <span class="muted">${l.length} choix</span></summary><div class="tw"><table>${l.map(([, n, en, t]) => `<tr><td><b>${esc(n)}</b> ${enTag(en, n)}</td><td>${esc(t)}${t ? '.' : '<span class="muted">Effet non repris</span>'}</td></tr>`).join('')}</table></div></details>` : ''; }).join('')}`}
     <div class="sec-title"><h2>${hic('target')}Envois de troupes et de ressources</h2></div><p class="muted" style="margin-top:0">Toutes les cartes simples, celles qui livrent quelque chose sans autre effet. Le signe ∞ veut dire que tu peux la renvoyer autant que tu veux.</p>
-    ${ages.map(a => a - 1).map((a, i) => { const l = X.envois.filter(e => e[0] === a); return l.length ? `<details class="chg pa3" ${i ? '' : 'open'}><summary><b>${O3_AGES[a]}</b> <span class="muted">${l.length}</span></summary><div class="en3">${l.map(e => `<span>${esc(e[1])}${e[2] ? ' <b title="Réutilisable">∞</b>' : ''}</span>`).join('')}</div></details>` : ''; }).join('')}
+    ${ages.map(a => a - 1).map((a, i) => { const l = X.envois.filter(e => e[0] === a); return l.length ? `<details class="chg pa3" ${i ? '' : 'open'}><summary><b>${O3_AGES[a]}</b> <span class="muted">${l.length}</span></summary><div class="en3">${l.map(envoi3).join('')}</div></details>` : ''; }).join('')}
     <p class="src">Fichiers du jeu, version ${esc(O3.base.maj.base)}. Quelques envois de mercenaires sans nom français sûr sont laissés de côté. Certains apparaissent sous deux formes quand la carte change selon la partie.</p>`;
 }
 function ao3Metropole() {
@@ -442,7 +494,7 @@ function ao3Sources() {
     ${li(M, 'Points forts, points faibles, plan par âge et cartes conseillées', 'Rédigés pour ce site à partir des données. Un joueur expert peut ne pas être d’accord.')}
     ${li(M, 'Build orders', `${O3.bo.bo.length} plans tirés de guides de joueurs, résumés et traduits. Tous ont plus d’un an : l’ordre des étapes reste une bonne base, vérifie les cartes.`)}
     ${li(M, 'Histoire', 'Récits écrits pour ce site. Pour la plupart des civs, les grandes dates ont été recoupées avec Wikipédia, pas chaque détail. Les sujets sensibles, comme la conquête et l’esclavage, sont traités sans détour.')}
-    ${li(S, 'Cartes, illustrations, icônes et médaillons', 'Dessinés pour ce site, tracés Natural Earth. Les icônes montrent un type d’unité, pas l’icône du jeu. Les médaillons s’inspirent de drapeaux et d’emblèmes historiques, simplifiés. Seules l’image de l’écran de choix et celle des bandeaux viennent du jeu (© Microsoft).')}
+    ${li(S, 'Cartes, illustrations, icônes et médaillons', 'Dessinés pour ce site, tracés Natural Earth. Les icônes montrent un type d’unité, pas l’icône du jeu. Les médaillons s’inspirent de drapeaux et d’emblèmes historiques, simplifiés. Les métropoles aussi sont dessinées ici : de vrais monuments, mais une ville imaginée, qui mélange les époques. Seules l’image de l’écran de choix et celle des bandeaux viennent du jeu (© Microsoft).')}
     ${li(N, 'Matchups civ contre civ', 'Aucune source publique fiable trouvée. Le tableau des contres permet de comparer les troupes de deux civs.')}
     ${li(N, 'Améliorations de troupes, révolutions, maisons royales, guerriers natifs', 'Pas encore couverts.')}
     ${li(N, 'Civs sans build', `${sans.map(c => esc(C3(c).nom)).join(', ')}. Leur page donne un plan par âge, sans minutage.`)}
@@ -473,6 +525,16 @@ async function ao3Route([r = '', a, b, c, d]) {
 }
 const ao3Titre = ([r, a]) => { const n = r === 'civ' || r === 'histoire' ? C3(a)?.nom : r === 'bo' ? C3(a)?.nom || O3.bo?.bo.find(b => b.id === a)?.nom : r === 'e' && Object.hasOwn(O3.o, a || '') ? O3.o[a].n : ''; return (n ? n + ' · ' : '') + 'Codex AoE III'; };
 
+document.addEventListener('click', e => {
+  const t = e.target.closest('[data-aoe3-ville],[data-aoe3-vue]'); if (!t) return;
+  if (t.dataset.aoe3Vue) { store.set('aoe3.vue', t.dataset.aoe3Vue); return route(); }
+  /* on change de ville sans recharger la page : le défilement et le focus restent en place */
+  store.set('aoe3.ville', t.dataset.aoe3Ville);
+  const f = t.className, box = t.closest('.cpt3'), sc = $('.cpt-s', box).scrollLeft;
+  box.outerHTML = comptoir3(box.dataset.cpt3.split(' '));
+  const s = $('.cpt-s'), on = $('.on', s); s.scrollLeft = sc; if (on.offsetLeft < sc || on.offsetLeft + on.offsetWidth > sc + s.clientWidth) s.scrollLeft = on.offsetLeft - s.clientWidth / 2;
+  centrer3(); (f.includes('cpt-f') ? $('.' + f.trim().replace(/ /g, '.')) : on)?.focus({ preventScroll: true });
+});
 document.addEventListener('click', e => {
   const t = e.target.closest('[data-aoe3-pin],[data-aoe3-main]'); if (!t) return;
   const f = mesCivs3(), c = t.dataset.aoe3Pin || t.dataset.aoe3Main;

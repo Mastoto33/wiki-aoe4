@@ -42,7 +42,7 @@ Le registre des jeux est dans `js/jeux.js` (menu, recherche, pied de page de cha
 
 - `data/aoe3/base.json`, `data/aoe3/db.json`, `img/aoe3/art-*.webp` : générés par `python3 -I tools/build_aoe3.py <copie de github.com/ikaros-ch/aoe3-de-skill> [dossier Natural Earth]` (licence MIT, jointe dans `tools/aoe3/`), données du jeu 19.17293. Les statistiques modifiées par la mise à jour 19.18806 du 11 novembre 2026 sont reportées dans le script (`maj()`), pas toutes les cartes.
 - `tools/aoe3/*.txt` et `civs.json` : noms et textes français, **traduction maison** (le nom anglais officiel est affiché partout).
-- Aucune image du jeu, sauf la couverture : pictogrammes dessinés dans `js/aoe3.js`, médaillons des civs par `node tools/aoe3/drapeaux.mjs`.
+- Aucune image du jeu, sauf la couverture : pictogrammes dessinés dans `js/aoe3.js`, médaillons des civs par `node tools/aoe3/drapeaux.mjs`, villes (`img/aoe3/ville-<civ>.svg`) par `node tools/aoe3/villes.mjs`. Les sept bâtiments d'une ville sont toujours à la même place : si tu en déplaces un (`X`), déplace aussi son lien (`LIEUX3` dans `js/aoe3.js`).
 - `data/aoe3/bo.json` : 13 builds résumés et traduits de guides de joueurs, avec auteur et lien. Une civ sans source reste vide.
 - `data/aoe3/meta.json` : taux de victoire relevés à la main sur AoE Scout. Pas de duels : aucune source publique trouvée.
 - `data/aoe3/histoire/<civ>.md` et `data/aoe3/histoire/cles/<civ>.json` : même format que pour AoE II.
