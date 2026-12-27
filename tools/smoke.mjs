@@ -44,7 +44,7 @@ const ROUTES = [
   'aoe3/e/musketeer', 'aoe3/e/barracks', 'aoe3/e/gang-saw', 'aoe3/e/standard-army', 'aoe3/e/falconet', 'aoe3/e/bow-rider', 'aoe3/e/inconnu', ...['unites', 'batiments', 'technos'].map(t => `aoe3/db/${t}`),
   ...Object.keys(AO3.civs).flatMap(c => [`aoe3/civ/${c}`, `aoe3/civ/${c}/histoire`, `aoe3/civ/${c}/metropole`]), ...['unites', 'batiments', 'technos', 'bo'].map(t => `aoe3/civ/francais/${t}`), 'aoe3/civ/polonais/bo',
   /* AoE II */
-  'aoe2', 'aoe2/civs', 'aoe2/civs/arc', 'aoe2/bo', 'aoe2/bo/rush', 'aoe2/bo/francs', 'aoe2/bo/wei', 'aoe2/bo/eclaireurs-22', 'aoe2/contres', 'aoe2/contres/3', 'aoe2/contres/4/nombre', 'aoe2/contres/4/depense/toutes', 'aoe2/comparer', 'aoe2/comparer/knight/pikeman', 'aoe2/comparer/civs', 'aoe2/comparer/civs/francs/mayas',
+  'aoe2', 'aoe2/civs', 'aoe2/civs/arc', 'aoe2/civs/ameriques', 'aoe2/bo', 'aoe2/bo/rush', 'aoe2/bo/francs', 'aoe2/bo/wei', 'aoe2/bo/eclaireurs-22', 'aoe2/contres', 'aoe2/contres/3', 'aoe2/contres/4/nombre', 'aoe2/contres/4/depense/toutes', 'aoe2/comparer', 'aoe2/comparer/knight/pikeman', 'aoe2/comparer/civs', 'aoe2/comparer/civs/francs/mayas',
   'aoe2/meta', 'aoe2/bases', 'aoe2/histoire', 'aoe2/db', 'aoe2/apprendre', 'aoe2/outils', 'aoe2/encyclopedie', 'aoe2/plus', 'aoe2/sources', 'aoe2/recherche/chevalier', 'aoe2/page-inconnue', 'aoe2/constructor',
   'aoe2/e/knight', 'aoe2/e/castle', 'aoe2/e/bloodlines', 'aoe2/e/longbowman', 'aoe2/e/inconnu', ...['unites', 'batiments', 'technos'].map(t => `aoe2/db/${t}`),
   ...Object.keys(AO2.civs).flatMap(c => [`aoe2/civ/${c}`, `aoe2/civ/${c}/histoire`]), ...['matchups', 'unites', 'batiments', 'technos', 'bo'].map(t => `aoe2/civ/francs/${t}`), 'aoe2/civ/wei/matchups', 'aoe2/civ/wei/bo',
@@ -102,6 +102,13 @@ for (const [name, opts] of VIEWPORTS) {
     await p3.goto(BASE + '#/aom/dieu/zeus'); await p3.locator('[data-aom-pin="zeus"]').click();
     await p3.goto(BASE + '#/aom'); await p3.waitForSelector('.mchead[href="#/aom/dieu/zeus"]');
     if (await p3.evaluate(() => localStorage.getItem('codex.maCiv'))) fails.push(name + ' Mythology touche au profil AoE IV');
+    /* le logo : d'abord l'accueil du jeu, puis le choix des jeux */
+    for (const [page, home] of [['#/civs', '#/'], ['#/aom/dieux', '#/aom'], ['#/aoe1/civs', '#/aoe1'], ['#/aoe2/histoire/francs', '#/aoe2'], ['#/aoe3/civs', '#/aoe3']]) {
+      await p3.goto(BASE + page); await p3.locator(`.brand[href="${home}"]:visible`).waitFor();
+      await p3.locator('.brand:visible').click(); await p3.locator('.brand[href="#/jeux"]:visible').waitFor();
+      if (new URL(p3.url()).hash !== home) fails.push(`${name} logo depuis ${page} : arrivé sur ${p3.url()}`);
+      await p3.locator('.brand:visible').click(); await p3.waitForSelector('[data-jeu-carte="iv"]');
+    }
     await p3.goto(BASE + '#/jeux'); await p3.locator('[data-jeu-carte="iv"]').click();
     await p3.waitForSelector('#view h1:has-text("Codex AoE IV")');
     if (await p3.locator('.tabbar a[href^="#/aom"],.side a[href^="#/aom"]').count()) fails.push(name + ' menu AoE IV mélangé avec Mythology');
@@ -127,6 +134,15 @@ for (const [name, opts] of VIEWPORTS) {
     await p3.goto(BASE + '#/jeux'); await p3.locator('[data-jeu-carte="aoe3"]').click();
     await p3.waitForSelector('#view h1:has-text("Codex AoE III")');
     /* le comptoir : changer de métropole, passer en liste et revenir, entrer par un bâtiment */
+    /* les villages d'AoE II : changer de civ, passer en liste et revenir, entrer par un bâtiment */
+    await p3.goto(BASE + '#/aoe2/civs');
+    await p3.click('.cpt-s [data-aoe2-village="mongols"]');
+    await p3.waitForSelector('.hud-c h2:has-text("Mongols")');
+    await p3.click('[data-aoe2-vue="liste"]');
+    await p3.waitForSelector('.gallery .gcard');
+    await p3.click('[data-aoe2-vue="village"]');
+    await p3.click('.lieu2[href="#/aoe2/civ/mongols"]');
+    await p3.waitForSelector('.lieu2.on[href="#/aoe2/civ/mongols"]');
     await p3.goto(BASE + '#/aoe3/civs');
     await p3.click('.cpt-s [data-aoe3-ville="japonais"]');
     await p3.waitForSelector('.cpt-n h2:has-text("Japonais")');

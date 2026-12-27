@@ -73,7 +73,7 @@ async function route() {
     : html.includes('<div class="dbhead"') ? html.replace(/(<div class="dbhead"[^>]*>)/, '$1' + backBtn) : html.includes('<div class="hhero"') ? html.replace(/(<div class="hhero"[^>]*>)/, '$1' + backBtn) : `<div class="backbar">${backBtn}</div>` + html;
   view.innerHTML = html;
   mountBuildTraining();
-  if (jeu === 'aoe3') centrer3();
+  centrerVille();
   if (jeu !== 'iv') { document.title = jeu === 'hub' ? 'Hub Age of Empires' : JEUX[jeu].titreDe(parts); window.scrollTo(0, 0); return; }
   if (r === 'bo' && b === 'build') {
     const build = D.fiches[a]?.bo.find(x => x.id === parts[3]);

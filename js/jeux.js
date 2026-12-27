@@ -72,15 +72,22 @@ const rechercheUrl = q => `#/${jeuCourant().pre}recherche/${encodeURIComponent(q
 
 /* habille le cadre commun (blason, titre, recherche, pied de page) aux couleurs du jeu affiché */
 let jeuHabille = null;
+/* le logo : un clic ramène à l'accueil du jeu, un clic depuis cet accueil ramène au choix des jeux */
+function reglerLogo(J) {
+  if (!J) return;
+  const [r, a, b] = hashParts(), accueil = !(J === JEUX.iv && r !== 'iv' ? r : a || b);
+  $$('.brand').forEach(l => { l.href = accueil ? '#/jeux' : J.home; l.title = accueil ? 'Changer de jeu' : `Accueil ${J.titre}`; l.setAttribute('aria-label', accueil ? `${J.titre}, choisir un autre jeu` : `${J.titre}, accueil`); });
+}
 function habillerJeu() {
   const id = jeuDe();
   if (id !== 'hub') store.set('jeu', id);
+  reglerLogo(JEUX[id]);
   if (id === jeuHabille) return;
   jeuHabille = id;
   document.documentElement.dataset.jeu = id;
   const J = JEUX[id];
   if (J) {
-    $$('.brand').forEach(b => { b.href = J.home; $('svg', b).outerHTML = shield(J.blason); $('b', b).textContent = b.closest('.topbar') ? J.mini : J.titre; });
+    $$('.brand').forEach(b => { $('svg', b).outerHTML = shield(J.blason); $('b', b).textContent = b.closest('.topbar') ? J.mini : J.titre; });
     $$('[data-search] input').forEach(i => i.setAttribute('aria-label', J.cherche));
     $('.side .brand small').textContent = J.sous;
   }
@@ -90,6 +97,13 @@ const jeuLien = `<a class="jeusw" href="#/jeux">${icon('more')}<span>Changer de 
 
 /* bandeau de l'accueil de chaque jeu : son illustration, son blason, son nom */
 const homeHead = id => { const J = JEUX[id]; return `<header class="homehead" style="background-image:url(${J.entete})"><div>${shield(J.blason)}<div><div class="k">${esc(J.nom)}</div><h1>${J.titre}</h1><span>${J.devise} · ${J.chiffres()}</span></div></div></header>`; };
+
+/* villages d'AoE II et métropoles d'AoE III : sur mobile l'image défile de côté, on la cale sur le bâtiment ouvert */
+function centrerVille() {
+  const s = $('.cpt-s'), b = s && $('.on', s); if (b && s.scrollWidth > s.clientWidth && (b.offsetLeft < s.scrollLeft || b.offsetLeft + b.offsetWidth > s.scrollLeft + s.clientWidth)) s.scrollLeft = b.offsetLeft - s.clientWidth / 2;
+  const v = $('.vil3'); if (!v || v.scrollWidth <= v.clientWidth) return;
+  const on = $('.on', v); v.scrollLeft = (on ? on.offsetLeft : v.scrollWidth * .515) - v.clientWidth / 2;
+}
 
 /* ---------- écran d'arrivée ---------- */
 function viewHub() {
