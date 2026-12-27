@@ -197,11 +197,6 @@ const NOMS3 = {
   metropole: { haudenosaunee: 'Rive', lakotas: 'Rive' },
 };
 const vue3 = (c, tab = '') => `<div class="vil3"><div class="vil3-in" style="background-image:url(${ville3(c)})">${LIEUX3.map(([k, x, n, t, ic, y]) => `<a class="lieu3 ${k === tab ? 'on' : ''}" href="#/aoe3/civ/${c}${k === 'apercu' ? '' : '/' + k}" style="left:${x}%;--y:${y}%"><span class="l3i"><svg viewBox="0 0 24 24" aria-hidden="true">${P3[ic]}</svg></span><span class="l3t"><b>${NOMS3[k]?.[c] || n}</b><small>${t}</small></span></a>`).join('')}</div></div>`;
-/* sur mobile la ville défile de côté : on la cale sur le bâtiment ouvert */
-function centrer3() {
-  const v = $('.vil3'); if (!v || v.scrollWidth <= v.clientWidth) return;
-  const on = $('.lieu3.on', v); v.scrollLeft = (on ? on.offsetLeft : v.scrollWidth * .522) - v.clientWidth / 2;
-}
 
 /* ---------- civilisations ---------- */
 const O3_EUR = ['britanniques', 'francais', 'neerlandais', 'allemands', 'espagnols', 'portugais', 'russes', 'ottomans', 'suedois', 'italiens', 'maltais', 'danois', 'polonais'];
@@ -450,10 +445,10 @@ function ao3Histoire(c) {
   const lo = 1400, hi = 1930, rep = [1500, 1600, 1700, 1800, 1900], pos = y => ((y - lo) / (hi - lo) * 100).toFixed(2) + '%';
   const l = ao3Slugs().sort((a, b) => C3(a).per[0] - C3(b).per[0]);
   return head3('hub', 'Apprendre', 'Histoire des civs', 'Des caravelles portugaises à la fin des empires. Le jeu les fait se battre, l’Histoire pas toujours.') + `
+  <div class="sec-title"><h2>Choisis une civ</h2></div><div class="gallery aomg c1g">${l.map(x => `<a class="gcard" href="#/aoe3/civ/${x}/histoire"><div class="gc" style="background-image:url(${art3(x)})">${cico3(x, 'gf1')}</div><div class="gb"><b>${esc(C3(x).nom)}</b><p>${esc(C3(x).periode)}</p></div></a>`).join('')}</div>
   <div class="sec-title"><h2>Qui a vécu en même temps ?</h2></div><div class="card frise1"><div class="fr1h">${rep.map(y => `<span style="left:${pos(y)}">${y}</span>`).join('')}</div>
     ${l.map(x => { const [a, b] = C3(x).per; return `<a class="fr1" href="#/aoe3/civ/${x}/histoire"><b>${cico3(x, 'sm')}${esc(C3(x).nom)}</b><span class="frb">${rep.map(y => `<u style="left:${pos(y)}"></u>`).join('')}<i style="left:${pos(a)};width:${((b - a) / (hi - lo) * 100).toFixed(2)}%"></i></span><small>${a} à ${b}</small></a>`; }).join('')}</div>
-  <p class="src">Dates arrondies, celles de la période que le jeu représente. Chaque page dit d’où elles viennent.</p>
-  <div class="gallery aomg c1g" style="margin-top:20px">${l.map(x => `<a class="gcard" href="#/aoe3/civ/${x}/histoire"><div class="gc" style="background-image:url(${art3(x)})">${cico3(x, 'gf1')}</div><div class="gb"><b>${esc(C3(x).nom)}</b><p>${esc(C3(x).periode)}</p></div></a>`).join('')}</div>`;
+  <p class="src">Dates arrondies, celles de la période que le jeu représente. Chaque page dit d’où elles viennent.</p>`;
 }
 
 /* ---------- apprendre, outils, sources ---------- */
@@ -533,7 +528,7 @@ document.addEventListener('click', e => {
   const f = t.className, box = t.closest('.cpt3'), sc = $('.cpt-s', box).scrollLeft;
   box.outerHTML = comptoir3(box.dataset.cpt3.split(' '));
   const s = $('.cpt-s'), on = $('.on', s); s.scrollLeft = sc; if (on.offsetLeft < sc || on.offsetLeft + on.offsetWidth > sc + s.clientWidth) s.scrollLeft = on.offsetLeft - s.clientWidth / 2;
-  centrer3(); (f.includes('cpt-f') ? $('.' + f.trim().replace(/ /g, '.')) : on)?.focus({ preventScroll: true });
+  centrerVille(); (f.includes('cpt-f') ? $('.' + f.trim().replace(/ /g, '.')) : on)?.focus({ preventScroll: true });
 });
 document.addEventListener('click', e => {
   const t = e.target.closest('[data-aoe3-pin],[data-aoe3-main]'); if (!t) return;

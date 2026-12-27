@@ -303,10 +303,10 @@ function ao1Histoire(c) {
   const lo = -3500, hi = 750, pos = y => ((y - lo) / (hi - lo) * 100).toFixed(2) + '%';
   const l = ao1Slugs().sort((a, b) => C1(a).per[0] - C1(b).per[0]);
   return head1('hub', 'Apprendre', 'Histoire des civs', 'Près de quatre mille ans séparent Sumer du Yamato. Le jeu les fait se battre, l’Histoire non.') + `
+  <div class="sec-title"><h2>Choisis une civ</h2></div><div class="gallery aomg c1g">${l.map(x => `<a class="gcard" href="#/aoe1/civ/${x}/histoire"><div class="gc" style="background-image:url(${art1(x)})">${cico(x, 'gf1')}</div><div class="gb"><b>${esc(C1(x).nom)}</b><p>${esc(C1(x).periode)}</p></div></a>`).join('')}</div>
   <div class="sec-title"><h2>Qui a vécu en même temps ?</h2></div><div class="card frise1"><div class="fr1h">${[-3000, -2000, -1000, 0].map(y => `<span style="left:${pos(y)}">${y ? `${-y}<em> av. J.-C.</em>` : 'an 1'}</span>`).join('')}</div>
     ${l.map(x => { const [a, b] = C1(x).per; return `<a class="fr1" href="#/aoe1/civ/${x}/histoire"><b>${cico(x, 'sm')}${esc(C1(x).nom)}</b><span class="frb">${[-3000, -2000, -1000, 0].map(y => `<u style="left:${pos(y)}"></u>`).join('')}<i style="left:${pos(a)};width:${((b - a) / (hi - lo) * 100).toFixed(2)}%"></i></span><small>${b < 0 ? -a : an1(a)} à ${an1(b)}</small></a>`; }).join('')}</div>
-  <p class="src">Dates arrondies, celles de la période que le jeu représente. Beaucoup sont discutées : chaque page le précise.</p>
-  <div class="gallery aomg c1g" style="margin-top:20px">${l.map(x => `<a class="gcard" href="#/aoe1/civ/${x}/histoire"><div class="gc" style="background-image:url(${art1(x)})">${cico(x, 'gf1')}</div><div class="gb"><b>${esc(C1(x).nom)}</b><p>${esc(C1(x).periode)}</p></div></a>`).join('')}</div>`;
+  <p class="src">Dates arrondies, celles de la période que le jeu représente. Beaucoup sont discutées : chaque page le précise.</p>`;
 }
 
 /* ---------- apprendre, outils, sources ---------- */

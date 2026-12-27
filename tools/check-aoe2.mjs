@@ -9,6 +9,7 @@ for (const f of ['js/aoe2.js', 'data/aoe2/base.json', 'data/aoe2/db.json', 'data
 for (const s of slugs) {
   const c = civs[s];
   for (const f of [`civ-${s}`, `art-${s}`]) if (!la(`img/aoe2/${f}.webp`)) ko(`${s} : image ${f} absente`);
+  if (!la(`img/aoe2/village-${s}.svg`)) ko(`${s} : village absent (node tools/aoe2/villages.mjs ${s})`);
   for (const k of ['nom', 'en', 'phrase', 'equipe', 'periode']) if (!c[k]) ko(`${s} : champ ${k} vide`);
   if (!(c.plus?.length >= 3) || !c.forces?.length || !c.faibles?.length || c.plan?.length !== 3) ko(`${s} : fiche incomplète`);
   for (const id of [...c.non, ...c.plus.flatMap(p => p[1] || []), ...refs(JSON.stringify(c))]) if (!Object.hasOwn(db.o, id)) ko(`${s} : objet inconnu ${id}`);

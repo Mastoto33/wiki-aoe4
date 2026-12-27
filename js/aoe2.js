@@ -127,21 +127,44 @@ function ao2Home() {
   </div>`;
 }
 
+/* ---------- le village : une image par civ (tools/aoe2/villages.mjs) et ses sept bâtiments cliquables ----------
+   [onglet, position en %, nom du lieu, contenu, milieu du bâtiment en %, étiquette en %] */
+const LIEUX2 = [['bo', 10.6, 'Moulin', 'Build orders', 55, 71], ['unites', 25.5, 'Caserne', 'Unités', 38, 49], ['histoire', 37.9, 'Monastère', 'Histoire', 70, 81], ['apercu', 50.8, 'Forum', 'Aperçu', 47, 61], ['matchups', 65.8, 'Château', 'Matchups', 40, 53.5], ['technos', 78.9, 'Université', 'Technologies', 71, 80], ['batiments', 90.8, 'Chantier', 'Bâtiments', 42, 53]];
+const vue2 = (c, tab = '') => `<div class="vil3 vil2"><div class="vil3-in" style="background-image:url(img/aoe2/village-${c}.svg)">${LIEUX2.map(([k, x, n, t, y, e]) => `<a class="lieu2 ${k === tab ? 'on' : ''}" href="#/aoe2/civ/${c}${k === 'apercu' ? '' : '/' + k}" ${k === tab ? 'aria-current="page"' : ''} style="left:${x}%;--y:${y}%;--e:${e - y}%"><span><b>${n}</b><small>${t}</small></span></a>`).join('')}</div></div>`;
+/* mini-carte en losange, centrée sur la capitale : la carte du monde fait 5 px par degré */
+const mini2 = c => { const [n, lon, lat] = C2(c).cap, L = 200, k = L / (64 * 5); return `<figure class="mini2"><div style="background-size:${1800 * k}px ${900 * k}px;background-position:${(L / 2 - (lon + 180) * 5 * k).toFixed(1)}px ${(L / 4 - (90 - lat) * 5 * k).toFixed(1)}px"><i></i></div><figcaption>${esc(n)}</figcaption></figure>`; };
+
 /* ---------- civilisations ---------- */
 const O2_STYLES = [['arc', 'Archers', /^archers/i], ['inf', 'Infanterie', /infanterie/i], ['cav', 'Cavalerie', /cavalerie|chameaux/i], ['ele', 'Éléphants', /éléphants/i], ['siege', 'Siège', /siège/i], ['poudre', 'Poudre', /poudre/i], ['moine', 'Moines', /moines/i], ['def', 'Défense', /défense/i], ['eau', 'Mer', /mer$|mer et/i]];
 const cCard2 = c => { const X = C2(c), n = ao2Bo(c).length; return `<a class="gcard" href="#/aoe2/civ/${c}"><div class="gc" style="background-image:url(${art2(c)})"><span class="dot ${cls2(wr2(c))}">${fr1(wr2(c))} %${n ? ` · ${n} plan${n > 1 ? 's' : ''}` : ''}</span>${cico2(c, 'gf1')}</div><div class="gb"><b>${esc(X.nom)}</b><p>${esc(X.focus)}</p></div></a>`; };
+/* régions du monde, d'après la capitale */
+const O2_REGIONS = [['europe', 'Europe', (x, y) => x > -30 && y > 35.5 && x < 43 && !(x > 28.99 && y < 41.5)], ['orient', 'Moyen-Orient et Afrique', (x, y) => x > -30 && x < 60], ['asie', 'Asie', x => x >= 60], ['ameriques', 'Amériques', x => x < -30]];
+const region2 = c => O2_REGIONS.find(r => r[2](C2(c).cap[1], C2(c).cap[2]))[0];
 function ao2Civs(st) {
-  const S = O2_STYLES.find(x => x[0] === st), l = ao2Slugs().filter(c => !S || S[2].test(C2(c).focus));
+  const S = O2_STYLES.find(x => x[0] === st), R = O2_REGIONS.find(x => x[0] === st), l = ao2Slugs().filter(c => S ? S[2].test(C2(c).focus) : !R || region2(c) === st), liste = store.get('aoe2.vue', 'village') === 'liste';
   return `<h1 style="font-size:34px">Civilisations</h1><p class="lead">56 civs, un arbre technologique presque commun. Ce qui change : les bonus, une ou deux <b>unités uniques</b>, deux technologies uniques, et ce qui <b>manque</b> à chacune. Le pourcentage est le taux de victoire du moment.</p>
-  <div class="filters"><a class="chip ${S ? '' : 'on'}" href="#/aoe2/civs">Toutes (${ao2Slugs().length})</a>${O2_STYLES.map(([k, n]) => `<a class="chip ${k === st ? 'on' : ''}" href="#/aoe2/civs/${k}">${n}</a>`).join('')}</div>
-  <div class="gallery aomg c1g">${l.map(cCard2).join('')}</div>`;
+  <div class="vue3" role="group" aria-label="Affichage"><button class="${liste ? '' : 'on'}" data-aoe2-vue="village">Villages</button><button class="${liste ? 'on' : ''}" data-aoe2-vue="liste">Liste</button></div>
+  <div class="filters"><a class="chip ${S || R ? '' : 'on'}" href="#/aoe2/civs">Toutes (${ao2Slugs().length})</a>${[...O2_REGIONS, ...O2_STYLES].map(([k, n]) => `<a class="chip ${k === st ? 'on' : ''}" href="#/aoe2/civs/${k}">${n}</a>`).join('')}</div>
+  ${liste ? `<div class="gallery aomg c1g">${l.map(cCard2).join('')}</div>` : comptoir2(l)}`;
+}
+/* un village à la fois, sous lui un panneau comme l'interface du jeu (blason, unités uniques, mini-carte), puis les blasons pour en changer */
+function comptoir2(l) {
+  const v = store.get('aoe2.village', null), c = l.includes(v) ? v : l.includes(mesCivs2()[0]) ? mesCivs2()[0] : l.includes('francs') ? 'francs' : l[0], X = C2(c), i = l.indexOf(c), n = ao2Bo(c).length;
+  const va = (d, t) => `<button class="cpt-f ${d < 0 ? 'g' : 'd'}" data-aoe2-village="${l[(i + d + l.length) % l.length]}" aria-label="${t}">${d < 0 ? '‹' : '›'}</button>`;
+  return `<div class="cpt3 cpt2" data-cpt2="${esc(l.join(' '))}">
+    <div class="cpt-v">${vue2(c)}${l.length > 1 ? va(-1, 'Village précédent') + va(1, 'Village suivant') : ''}</div>
+    <div class="hud2"><div class="hud-c">${cico2(c, 'lg')}<div><h2>${esc(X.nom)}</h2><span>${esc(X.focus)}</span>${tag2(wr2(c))}</div></div>
+      <div class="hud-t"><p>${esc(X.phrase)}</p><div class="cpt-a"><a class="btn primary" href="#/aoe2/civ/${c}">Entrer dans le village</a><a class="btn" href="#/aoe2/${n ? `bo/${c}` : `civ/${c}/histoire`}">${n ? `${n} build order${n > 1 ? 's' : ''}` : 'Son histoire'}</a></div></div>
+      <div class="hud-u">${X.uniq.slice(0, 3).map(id => `<a href="#/aoe2/e/${id}">${ico2(id)}<span>${esc(O2.o[id].n)}</span></a>`).join('')}</div>
+      ${mini2(c)}</div>
+    <div class="cpt-s">${l.map(x => `<button class="${x === c ? 'on' : ''}" data-aoe2-village="${x}" ${x === c ? 'aria-current="true"' : ''}>${cico2(x)}<span>${esc(C2(x).nom)}</span></button>`).join('')}</div></div>`;
 }
 const C2_TABS = [['apercu', 'Aperçu'], ['histoire', 'Histoire'], ['bo', 'Build orders'], ['matchups', 'Matchups'], ['unites', 'Unités'], ['batiments', 'Bâtiments'], ['technos', 'Technologies']];
 async function ao2Civ(c, tab = 'apercu') {
   const X = C2(c); if (!X) return ao2404();
   if (!C2_TABS.some(t => t[0] === tab)) tab = 'apercu';
   const mine = mesCivs2(), bos = ao2Bo(c);
-  const head = `<div class="cover"><i style="background-image:url(${art2(c)})"></i></div><div class="civhead">${cico2(c, 'lg')}<div><h1>${esc(X.nom)}</h1>
+  const head = `<div class="cover">${vue2(c, tab)}</div><div class="civhead">${cico2(c, 'lg')}<div><h1>${esc(X.nom)}</h1>
       <div class="meta">${enTag(X.en, X.nom)}<span class="pill acc">${esc(X.focus)}</span>${tag2(wr2(c))}</div></div>
     <div class="acts">${mine[0] === c ? `<span class="pill">${icon('star')}Ma civ principale</span><button class="btn sm" data-aoe2-pin="${c}">Retirer</button>` : mine.includes(c) ? `<button class="btn sm" data-aoe2-main="${c}">${icon('star')}Mettre en principale</button><button class="btn sm" data-aoe2-pin="${c}">Retirer</button>` : `<button class="btn sm" data-aoe2-pin="${c}">${icon('star')}Ajouter à mes civs</button>`}</div></div>
     <nav class="tabs">${C2_TABS.map(([k, l]) => `<a href="#/aoe2/civ/${c}${k === 'apercu' ? '' : '/' + k}" class="${k === tab ? 'on' : ''}">${l}${k === 'bo' ? ` (${bos.length})` : ''}</a>`).join('')}</nav>`;
@@ -336,10 +359,10 @@ function ao2Histoire(c) {
   const lo = 150, hi = 1900, pos = y => ((y - lo) / (hi - lo) * 100).toFixed(2) + '%';
   const l = ao2Slugs().sort((a, b) => C2(a).per[0] - C2(b).per[0]);
   return head2('hub', 'Apprendre', 'Histoire des civs', 'De la chute de Rome à la guerre d’Arauco. Le jeu les fait se battre, l’Histoire pas toujours.') + `
+  <div class="sec-title"><h2>Choisis une civ</h2></div><div class="gallery aomg c1g">${l.map(x => `<a class="gcard" href="#/aoe2/civ/${x}/histoire"><div class="gc" style="background-image:url(${art2(x)})">${cico2(x, 'gf1')}</div><div class="gb"><b>${esc(C2(x).nom)}</b><p>${esc(C2(x).periode)}</p></div></a>`).join('')}</div>
   <div class="sec-title"><h2>Qui a vécu en même temps ?</h2></div><div class="card frise1"><div class="fr1h">${[500, 1000, 1500].map(y => `<span style="left:${pos(y)}">${y}</span>`).join('')}</div>
     ${l.map(x => { const [a, b] = C2(x).per; return `<a class="fr1" href="#/aoe2/civ/${x}/histoire"><b>${cico2(x, 'sm')}${esc(C2(x).nom)}</b><span class="frb">${[500, 1000, 1500].map(y => `<u style="left:${pos(y)}"></u>`).join('')}<i style="left:${pos(a)};width:${((b - a) / (hi - lo) * 100).toFixed(2)}%"></i></span><small>${a} à ${b}</small></a>`; }).join('')}</div>
-  <p class="src">Dates arrondies, celles de la période que le jeu représente. Beaucoup sont discutées : chaque page le précise.</p>
-  <div class="gallery aomg c1g" style="margin-top:20px">${l.map(x => `<a class="gcard" href="#/aoe2/civ/${x}/histoire"><div class="gc" style="background-image:url(${art2(x)})">${cico2(x, 'gf1')}</div><div class="gb"><b>${esc(C2(x).nom)}</b><p>${esc(C2(x).periode)}</p></div></a>`).join('')}</div>`;
+  <p class="src">Dates arrondies, celles de la période que le jeu représente. Beaucoup sont discutées : chaque page le précise.</p>`;
 }
 
 /* ---------- apprendre, outils, sources ---------- */
@@ -383,6 +406,7 @@ function ao2Sources() {
     ${li(M, 'Build orders', `${O2.bo.bo.length} plans tirés de guides publiés, résumés et traduits. La plupart de leurs pages ne donnent pas de date : le jeu a pu bouger depuis, l’ordre des villageois reste valable dans l’esprit.`)}
     ${li(M, 'Histoire', 'Récits écrits pour ce site. Les principales dates ont été recoupées avec Wikipédia, pas chaque détail. Les points discutés par les historiens sont signalés quand ça compte.')}
     ${li(S, 'Cartes et illustrations', 'Dessinées pour ce site, tracés Natural Earth. Icônes, emblèmes et illustrations de l’écran de choix et des bandeaux : © Microsoft.')}
+    ${li(M, 'Villages des civs', 'Dessins faits pour ce site, avec une architecture inspirée de chaque région et époque. Ce ne sont ni des images du jeu, ni des reconstitutions de vraies villes. La mini-carte montre la capitale.')}
     ${li(N, 'Mode Chronicles', 'Ses civs de l’Antiquité et ses batailles ne sont pas couvertes.')}
     ${sans.length ? li(N, 'Civs sans build propre', `${sans.map(c => esc(C2(c).nom)).join(', ')}. Leur page propose des plans généraux adaptés à leur style.`) : ''}
   </table></div>`;
@@ -411,6 +435,16 @@ async function ao2Route([r = '', a, b, c]) {
 }
 const ao2Titre = ([r, a]) => { const n = r === 'civ' || r === 'histoire' ? C2(a)?.nom : r === 'bo' ? C2(a)?.nom || O2.bo?.bo.find(b => b.id === a)?.nom : r === 'e' ? O2.o[a]?.n : ''; return (n ? n + ' · ' : '') + 'Codex AoE II'; };
 
+document.addEventListener('click', e => {
+  const t = e.target.closest('[data-aoe2-village],[data-aoe2-vue]'); if (!t) return;
+  if (t.dataset.aoe2Vue) { store.set('aoe2.vue', t.dataset.aoe2Vue); return route(); }
+  /* on change de village sans recharger la page : le défilement et le focus restent en place */
+  store.set('aoe2.village', t.dataset.aoe2Village);
+  const f = t.classList.contains('cpt-f') ? (t.classList.contains('g') ? '.cpt-f.g' : '.cpt-f.d') : '.cpt-s .on', box = t.closest('.cpt2'), sc = $('.cpt-s', box).scrollLeft;
+  box.outerHTML = comptoir2(box.dataset.cpt2.split(' '));
+  const s = $('.cpt-s'), on = $('.on', s); s.scrollLeft = sc; if (on.offsetLeft < sc || on.offsetLeft + on.offsetWidth > sc + s.clientWidth) s.scrollLeft = on.offsetLeft - s.clientWidth / 2;
+  centrerVille(); $(f)?.focus({ preventScroll: true });
+});
 document.addEventListener('click', e => {
   const t = e.target.closest('[data-aoe2-pin],[data-aoe2-main]'); if (!t) return;
   const f = mesCivs2(), c = t.dataset.aoe2Pin || t.dataset.aoe2Main;
