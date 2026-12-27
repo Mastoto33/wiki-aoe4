@@ -10,7 +10,7 @@ const LEGAL = jeu => `${jeu} © Microsoft Corporation. Ce site utilise des élé
 const JEUX = {
   iv: {
     nom: 'Age of Empires IV', court: 'AoE IV', blason: 'IV', titre: 'Codex AoE IV', sous: 'Compagnon de partie', mini: 'Codex', home: '#/', pre: '',
-    fond: 'img/covers/francais.webp', resume: 'Civilisations, build orders pas à pas, matchups, encyclopédie et suivi de tes parties.', chiffres: () => `${D.civs.length || 25} civilisations`,
+    fond: 'img/covers/francais.webp', entete: 'img/covers/entete.webp', devise: 'Civilisations, build orders et matchups', resume: 'Civilisations, build orders pas à pas, matchups, encyclopédie et suivi de tes parties.', chiffres: () => `${D.civs.length || 25} civilisations`,
     cherche: 'Rechercher une civ, une unité, un landmark, un build…',
     nav: () => NAV, tabs: () => TABS, key: navKey, pillar: PILLAR, liens: () => D.liens,
     index: () => loadIndex(), parent: () => parentOf(),
@@ -20,7 +20,7 @@ const JEUX = {
   },
   aom: {
     nom: 'Age of Mythology: Retold', court: 'Mythology', blason: 'M', titre: 'Codex Mythology', sous: 'Compagnon de partie', mini: 'Codex', home: '#/aom', pre: 'aom/',
-    fond: 'img/aom/art-zeus.webp', resume: 'Dieux majeurs et mineurs, pouvoirs divins, unités mythiques et build orders sourcés.', chiffres: () => '23 dieux majeurs, 7 panthéons', 
+    fond: 'img/aom/art-zeus.webp', entete: 'img/aom/entete.webp', devise: 'Dieux, panthéons et unités mythiques', resume: 'Dieux majeurs et mineurs, pouvoirs divins, unités mythiques et build orders sourcés.', chiffres: () => '23 dieux majeurs, 7 panthéons', 
     cherche: 'Rechercher un dieu, une unité, un pouvoir, une techno…',
     nav: () => AOM_NAV, tabs: () => AOM_TABS, key: aomNavKey, pillar: AOM_PILLAR, liens: () => AOM_LIENS,
     index: () => aomIndex(), parent: p => aomParent(p), vue: p => aomRoute(p), titreDe: p => aomTitre(p), mine: () => aomMine(),
@@ -30,7 +30,7 @@ const JEUX = {
   },
   aoe1: {
     nom: 'Age of Empires I', court: 'AoE I', blason: 'I', titre: 'Codex AoE I', sous: 'Compagnon de partie', mini: 'Codex', home: '#/aoe1', pre: 'aoe1/',
-    fond: 'img/aoe1/couverture.webp', resume: 'L’Antiquité, de Sumer à Rome : civilisations, build orders sourcés, contres et histoire. Version Return of Rome.', chiffres: () => '17 civilisations',
+    fond: 'img/aoe1/couverture.webp', entete: 'img/aoe1/entete.webp', devise: 'L’Antiquité, de Sumer à Rome', resume: 'L’Antiquité, de Sumer à Rome : civilisations, build orders sourcés, contres et histoire. Version Return of Rome.', chiffres: () => '17 civilisations',
     cherche: 'Rechercher une civ, une unité, une techno, un build…',
     nav: () => AO1_NAV, tabs: () => AO1_TABS, key: ao1NavKey, pillar: AO1_PILLAR, liens: () => AO1_LIENS,
     index: () => ao1Index(), parent: p => ao1Parent(p), vue: p => ao1Route(p), titreDe: p => ao1Titre(p), mine: () => ao1Mine(),
@@ -40,7 +40,7 @@ const JEUX = {
   },
   aoe2: {
     nom: 'Age of Empires II', court: 'AoE II', blason: 'II', titre: 'Codex AoE II', sous: 'Compagnon de partie', mini: 'Codex', home: '#/aoe2', pre: 'aoe2/',
-    fond: 'img/aoe2/couverture.webp', resume: 'Le Moyen Âge au complet : fiches de civ, build orders sourcés, matchups, contres et histoire. Definitive Edition.', chiffres: () => '56 civilisations',
+    fond: 'img/aoe2/couverture.webp', entete: 'img/aoe2/entete.webp', devise: 'Le Moyen Âge au complet', resume: 'Le Moyen Âge au complet : fiches de civ, build orders sourcés, matchups, contres et histoire. Definitive Edition.', chiffres: () => '56 civilisations',
     cherche: 'Rechercher une civ, une unité, une techno, un build…',
     nav: () => AO2_NAV, tabs: () => AO2_TABS, key: ao2NavKey, pillar: AO2_PILLAR, liens: () => AO2_LIENS,
     index: () => ao2Index(), parent: p => ao2Parent(p), vue: p => ao2Route(p), titreDe: p => ao2Titre(p), mine: () => ao2Mine(),
@@ -50,7 +50,7 @@ const JEUX = {
   },
   aoe3: {
     nom: 'Age of Empires III', court: 'AoE III', blason: 'III', titre: 'Codex AoE III', sous: 'Compagnon de partie', mini: 'Codex', home: '#/aoe3', pre: 'aoe3/',
-    fond: 'img/aoe3/couverture.webp', resume: 'De la Renaissance aux empires coloniaux : métropoles, cartes et envois, contres, build orders sourcés et histoire. Definitive Edition.', chiffres: () => '24 civilisations', neuf: true,
+    fond: 'img/aoe3/couverture.webp', entete: 'img/aoe3/entete.webp', devise: 'De la Renaissance aux empires coloniaux', resume: 'De la Renaissance aux empires coloniaux : métropoles, cartes et envois, contres, build orders sourcés et histoire. Definitive Edition.', chiffres: () => '24 civilisations', neuf: true,
     cherche: 'Rechercher une civ, une unité, une carte, un build…',
     nav: () => AO3_NAV, tabs: () => AO3_TABS, key: ao3NavKey, pillar: AO3_PILLAR, liens: () => AO3_LIENS,
     index: () => ao3Index(), parent: p => ao3Parent(p), vue: p => ao3Route(p), titreDe: p => ao3Titre(p), mine: () => ao3Mine(),
@@ -87,6 +87,9 @@ function habillerJeu() {
   renderFoot();
 }
 const jeuLien = `<a class="jeusw" href="#/jeux">${icon('more')}<span>Changer de jeu</span></a>`;
+
+/* bandeau de l'accueil de chaque jeu : son illustration, son blason, son nom */
+const homeHead = id => { const J = JEUX[id]; return `<header class="homehead" style="background-image:url(${J.entete})"><div>${shield(J.blason)}<div><div class="k">${esc(J.nom)}</div><h1>${J.titre}</h1><span>${J.devise} · ${J.chiffres()}</span></div></div></header>`; };
 
 /* ---------- écran d'arrivée ---------- */
 function viewHub() {

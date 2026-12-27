@@ -110,7 +110,7 @@ function pic3(id) {
 }
 const ico3 = (id, cls = '') => { const x = O3.o[id]; return `<span class="ico i3 i3-${x.k === 'u' ? (x.f[0] || 'inf') : x.k} ${cls}"><svg viewBox="0 0 24 24" aria-hidden="true">${P3[pic3(id)]}</svg></span>`; };
 const cico3 = (c, cls = '') => `<img class="flag gd c1 ${cls}" src="img/aoe3/civ-${c}.svg" alt="" loading="lazy">`;
-const art3 = c => `img/aoe3/art-${c}.webp`;
+const art3 = c => c === 'hub' ? 'img/aoe3/entete.webp' : `img/aoe3/art-${c}.webp`;
 
 /* ---------- petits composants ---------- */
 const cost3 = (x, t = true) => !x.c || !x.c.some(Boolean) ? '' : `<div class="costs">${O3_RES.map(([n, v], i) => x.c[i] ? `<span title="${n}"><i style="background:var(--${v})"></i>${x.c[i].toLocaleString('fr-FR')}</span>` : '').join('')}${t && x.tt ? `<span class="muted">${icon('clock', 'h-ic')}${fr1(x.tt)} s</span>` : ''}${t && x.pop ? `<span class="muted" title="Population">${x.pop} pop.</span>` : ''}</div>`;
@@ -153,8 +153,8 @@ const picker3 = () => `<div class="fpick"><div class="fpg">${ao3Slugs().map(c =>
 const O3_CATIC = { equi: 'scale', rush: 'helmet', ff: 'castle', eco: 'up' };
 function ao3Home() {
   const c = mesCivs3()[0], X = c && C3(c);
-  return `<div class="homecover" aria-hidden="true"><i style="background-image:url(${art3(c || 'hub')})"></i></div>
-  <div class="hero"><div class="hl"><div class="card"><h1>Codex AoE III</h1>
+  return `${homeHead('aoe3')}
+  <div class="hero"><div class="hl"><div class="card">
       <p class="lead">Choisis ta civ, prépare ta métropole et retrouve l’essentiel d’Age of Empires III: Definitive Edition en quelques secondes.</p>
       <div class="home-actions"><a class="btn primary" href="#/aoe3/civs">${icon('civs')}Explorer les civs</a><a class="btn" href="#/aoe3/bo">Choisir un build order</a></div></div>
     <div class="quick hq">
@@ -442,7 +442,7 @@ function ao3Sources() {
     ${li(M, 'Points forts, points faibles, plan par âge et cartes conseillées', 'Rédigés pour ce site à partir des données. Un joueur expert peut ne pas être d’accord.')}
     ${li(M, 'Build orders', `${O3.bo.bo.length} plans tirés de guides de joueurs, résumés et traduits. Tous ont plus d’un an : l’ordre des étapes reste une bonne base, vérifie les cartes.`)}
     ${li(M, 'Histoire', 'Récits écrits pour ce site. Pour la plupart des civs, les grandes dates ont été recoupées avec Wikipédia, pas chaque détail. Les sujets sensibles, comme la conquête et l’esclavage, sont traités sans détour.')}
-    ${li(S, 'Cartes, illustrations, icônes et médaillons', 'Dessinés pour ce site, tracés Natural Earth. Les icônes montrent un type d’unité, pas l’icône du jeu. Les médaillons s’inspirent de drapeaux et d’emblèmes historiques, simplifiés. Seule l’image de l’écran de choix vient du jeu (© Microsoft).')}
+    ${li(S, 'Cartes, illustrations, icônes et médaillons', 'Dessinés pour ce site, tracés Natural Earth. Les icônes montrent un type d’unité, pas l’icône du jeu. Les médaillons s’inspirent de drapeaux et d’emblèmes historiques, simplifiés. Seules l’image de l’écran de choix et celle des bandeaux viennent du jeu (© Microsoft).')}
     ${li(N, 'Matchups civ contre civ', 'Aucune source publique fiable trouvée. Le tableau des contres permet de comparer les troupes de deux civs.')}
     ${li(N, 'Améliorations de troupes, révolutions, maisons royales, guerriers natifs', 'Pas encore couverts.')}
     ${li(N, 'Civs sans build', `${sans.map(c => esc(C3(c).nom)).join(', ')}. Leur page donne un plan par âge, sans minutage.`)}

@@ -62,7 +62,7 @@ function ico2(id, cls = '') {
   return `<span class="ico ${cls}" style="background-image:url(img/aoe2/${O2_T[x.k][2]}.webp);background-size:${16 * s}px auto;background-position:-${x.i % 16 * s}px -${Math.floor(x.i / 16) * s}px"></span>`;
 }
 const cico2 = (c, cls = '') => `<img class="flag gd c1 ${cls}" src="img/aoe2/civ-${c}.webp" alt="" loading="lazy">`;
-const art2 = c => `img/aoe2/art-${c}.webp`;
+const art2 = c => c === 'hub' ? 'img/aoe2/entete.webp' : `img/aoe2/art-${c}.webp`;
 const cost2 = (c, t = true) => !c || !c.some(Boolean) ? '' : `<div class="costs">${O2_RES.map(([n, v], i) => c[i] ? `<span title="${n}"><i style="background:var(--${v})"></i>${fr1(c[i])}</span>` : '').join('')}${t && c[4] ? `<span class="muted">${icon('clock', 'h-ic')}${fr1(c[4])} s</span>` : ''}</div>`;
 const kind2 = x => (x.k !== 'u' ? O2_T[x.k][0] : x.f.map(f => O2_FAM[f]).slice(0, 2).join(', ') || 'Unité') + (x.q === 'u' ? ', unique' : x.q === 'r' ? ', régionale'.slice(0, x.k === 'b' ? -1 : undefined) : '');
 const dbi2 = (id, sub) => { const x = O2.o[id]; return `<a class="dbi" href="#/aoe2/e/${id}">${ico2(id)}<div><b>${esc(x.n)}</b><span>${sub ?? esc(x.k === 't' ? x.d : kind2(x))}</span></div></a>`; };
@@ -99,8 +99,8 @@ const V2 = r => r >= 2 ? ['pp', '++', 'très favorable'] : r >= 1.25 ? ['p', '+'
 const picker2 = () => `<div class="fpick"><div class="fpg">${ao2Slugs().map(c => `<button class="fp" data-aoe2-main="${c}" title="${esc(C2(c).nom)}">${cico2(c, 'fpf')}<span>${esc(C2(c).nom)}</span></button>`).join('')}</div></div>`;
 function ao2Home() {
   const c = mesCivs2()[0], X = c && C2(c);
-  return `<div class="homecover" aria-hidden="true"><i style="background-image:url(${art2(c || 'hub')})"></i></div>
-  <div class="hero"><div class="hl"><div class="card"><h1>Codex AoE II</h1>
+  return `${homeHead('aoe2')}
+  <div class="hero"><div class="hl"><div class="card">
       <p class="lead">Choisis ta civ, prépare ton ouverture et retrouve l’essentiel d’Age of Empires II: Definitive Edition en quelques secondes.</p>
       <div class="home-actions"><a class="btn primary" href="#/aoe2/civs">${icon('civs')}Explorer les civs</a><a class="btn" href="#/aoe2/bo">Choisir un build order</a></div></div>
     <div class="quick hq">
@@ -382,7 +382,7 @@ function ao2Sources() {
     ${li(M, 'Points forts, points faibles et plan par âge', 'Rédigés pour ce site à partir des bonus et de l’arbre. Un joueur expert peut ne pas être d’accord.')}
     ${li(M, 'Build orders', `${O2.bo.bo.length} plans tirés de guides publiés, résumés et traduits. La plupart de leurs pages ne donnent pas de date : le jeu a pu bouger depuis, l’ordre des villageois reste valable dans l’esprit.`)}
     ${li(M, 'Histoire', 'Récits écrits pour ce site. Les principales dates ont été recoupées avec Wikipédia, pas chaque détail. Les points discutés par les historiens sont signalés quand ça compte.')}
-    ${li(S, 'Cartes et illustrations', 'Dessinées pour ce site, tracés Natural Earth. Icônes, emblèmes et image de l’écran de choix : © Microsoft.')}
+    ${li(S, 'Cartes et illustrations', 'Dessinées pour ce site, tracés Natural Earth. Icônes, emblèmes et illustrations de l’écran de choix et des bandeaux : © Microsoft.')}
     ${li(N, 'Mode Chronicles', 'Ses civs de l’Antiquité et ses batailles ne sont pas couvertes.')}
     ${sans.length ? li(N, 'Civs sans build propre', `${sans.map(c => esc(C2(c).nom)).join(', ')}. Leur page propose des plans généraux adaptés à leur style.`) : ''}
   </table></div>`;

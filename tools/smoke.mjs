@@ -62,6 +62,7 @@ for (const [name, opts] of VIEWPORTS) {
   let errs = [];
   page.on('pageerror', e => errs.push(e.message));
   page.on('console', m => { if (m.type() === 'error' && !/net::ERR_FAILED|Failed to load resource/.test(m.text())) errs.push(m.text()); });
+  page.on('response', r => { if (r.status() >= 400 && r.url().startsWith(BASE)) errs.push(`fichier manquant ${r.url().slice(BASE.length)}`); });
   for (const r of ROUTES) {
     errs = [];
     await page.goto(BASE + '#/' + r);
