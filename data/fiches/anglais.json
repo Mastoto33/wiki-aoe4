@@ -202,7 +202,6 @@
         "rus",
         "templiers"
       ],
-      "eval": "-",
       "comment": "Lanciers et pieux devant les archers longs, combats près des tours, palissades tôt."
     },
     {
@@ -211,7 +210,6 @@
         "mongols",
         "horde-or"
       ],
-      "eval": "-",
       "comment": "Ne pas les poursuivre : défense en profondeur, tours sur les zones de récolte."
     },
     {
@@ -221,7 +219,6 @@
         "ordre-dragon",
         "japonais"
       ],
-      "eval": "=",
       "comment": "Les flèches rebondissent sur l'armure : arbalétriers, hommes d'armes et trébuchets en complément."
     },
     {
@@ -232,7 +229,6 @@
         "chinois",
         "abbassides"
       ],
-      "eval": "+",
       "comment": "Pression aux archers longs dès le Féodal, avant que leur machine soit lancée."
     },
     {
@@ -242,7 +238,6 @@
         "maliens",
         "ecossais"
       ],
-      "eval": "=",
       "comment": "Les archers longs sont efficaces contre l'infanterie sans armure ; surveiller les embuscades."
     },
     {
@@ -251,7 +246,6 @@
         "ottomans",
         "zhu-xi"
       ],
-      "eval": "=",
       "comment": "Ne pas laisser s'installer un duel de siège : trébuchets tôt, pression sur l'économie."
     },
     {
@@ -260,7 +254,6 @@
         "anglais",
         "lancastre"
       ],
-      "eval": "=",
       "comment": "Duel d'archers : la portée, les pieux et le Réseau de châteaux font la différence."
     }
   ],

@@ -195,7 +195,6 @@
         "rus",
         "templiers"
       ],
-      "eval": "+",
       "comment": "Chameliers et archers sur chameau : l'aura de -20 % retourne les combats de cavalerie."
     },
     {
@@ -204,7 +203,6 @@
         "mongols",
         "horde-or"
       ],
-      "eval": "-",
       "comment": "Leurs raids visent ta base concentrée et ton début lent : palissades tôt, chameaux pour reprendre la carte."
     },
     {
@@ -214,7 +212,6 @@
         "lancastre",
         "ecossais"
       ],
-      "eval": "=",
       "comment": "Ne pas attaquer de face : croissance, ghulams, puis trébuchets."
     },
     {
@@ -225,7 +222,6 @@
         "japonais",
         "vikings"
       ],
-      "eval": "=",
       "comment": "Archers avec Arcs composites puis arbalétriers ; les chameaux servent moins ici."
     },
     {
@@ -235,7 +231,6 @@
         "delhi",
         "chinois"
       ],
-      "eval": "-",
       "comment": "Sans bombarde, les sièges sont longs : trébuchets en nombre et pression économique."
     },
     {
@@ -244,7 +239,6 @@
         "abbassides",
         "ayyubides"
       ],
-      "eval": "=",
       "comment": "Les chameaux s'annulent : tout se joue sur l'infanterie et la vitesse de l'Âge d'or."
     }
   ],

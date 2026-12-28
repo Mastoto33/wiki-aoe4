@@ -190,7 +190,6 @@
         "anglais",
         "lancastre"
       ],
-      "eval": "-",
       "comment": "Les arcs longs punissent le schiltron immobile : varie les angles, Caterans sur leurs villageois."
     },
     {
@@ -201,7 +200,6 @@
         "rus",
         "templiers"
       ],
-      "eval": "=",
       "comment": "Maisons-tours et piquiers tiennent les premières charges ; protège le bétail."
     },
     {
@@ -210,7 +208,6 @@
         "mongols",
         "horde-or"
       ],
-      "eval": "-",
       "comment": "Vaches en garnison, maisons-tours sur les zones de récolte."
     },
     {
@@ -221,7 +218,6 @@
         "saint-empire",
         "japonais"
       ],
-      "eval": "=",
       "comment": "Partie longue : celui qui développe le mieux son éco prend l'avantage."
     },
     {
@@ -231,7 +227,6 @@
         "tughluq",
         "ottomans"
       ],
-      "eval": "-",
       "comment": "Ils finissent par percer les maisons-tours : ne reste pas passif."
     },
     {
@@ -240,7 +235,6 @@
         "byzantins",
         "ordre-dragon"
       ],
-      "eval": "+",
       "comment": "Ta défense tient la durée face à des unités chères à remplacer."
     },
     {
@@ -249,7 +243,6 @@
         "maliens",
         "vikings"
       ],
-      "eval": "=",
       "comment": "Ghillie et maisons-tours pour voir venir, forêts camouflantes pour répondre."
     }
   ],

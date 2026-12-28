@@ -200,7 +200,6 @@
         "lancastre",
         "ecossais"
       ],
-      "eval": "=",
       "comment": "Les chevaliers contournent les archers pour viser les villageois ; éviter les bases fortifiées de face."
     },
     {
@@ -210,7 +209,6 @@
         "jeanne",
         "templiers"
       ],
-      "eval": "-",
       "comment": "Ils ont aussi des chevaliers tôt avec une économie qui suit : lanciers en défense, faire payer chaque échange."
     },
     {
@@ -219,7 +217,6 @@
         "mongols",
         "horde-or"
       ],
-      "eval": "-",
       "comment": "Leurs raids visent cabanes et bûcherons : forteresses en bois sur les zones de récolte."
     },
     {
@@ -229,7 +226,6 @@
         "ordre-dragon",
         "vikings"
       ],
-      "eval": "+",
       "comment": "Chevaliers et archers de cavalerie harcèlent sans se faire rattraper."
     },
     {
@@ -239,7 +235,6 @@
         "zhu-xi",
         "delhi"
       ],
-      "eval": "=",
       "comment": "Rentabiliser la fenêtre de l'Âge II : sans dégâts tôt, leur fin de partie est supérieure."
     },
     {
@@ -249,7 +244,6 @@
         "ayyubides",
         "maliens"
       ],
-      "eval": "-",
       "comment": "Moins de cavalerie, plus d'infanterie, d'archers et de moines-guerriers."
     }
   ],

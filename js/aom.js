@@ -330,7 +330,7 @@ function aomComparer(a, b) {
   const vs = (u, v) => Math.max(1, ...(v.cl || []).map(c => bonusVs(u, c)));
   const phrase = (u, v) => { const m = vs(u, v); return m > 1 ? `<li><b>${esc(u.n)}</b> a un multiplicateur de <b>×${fr1(m)}</b> contre ${esc(v.n)}.</li>` : ''; };
   return `<h1 style="font-size:34px">Comparateur d'unités</h1><p class="lead">Deux unités côte à côte, avec leurs valeurs de base. La meilleure est en vert.</p>
-  <div class="picker"><label>Unité 1<select data-aomcmp="a">${opt(a)}</select></label><span class="vs">contre</span><label>Unité 2<select data-aomcmp="b">${opt(b)}</select></label></div>
+  <div class="picker"><label>Unité 1<select data-aomcmp="a">${opt(a)}</select></label>${boutonInverser(`#/aom/comparer/${b}/${a}`, 'les deux unités')}<label>Unité 2<select data-aomcmp="b">${opt(b)}</select></label></div>
   <div class="tw" style="margin-top:16px"><table class="cmpt"><tr><th></th>${[a, b].map(id => `<th><a class="mcell" href="#/aom/e/${id}">${aico(id)}<span><b>${esc(A.o[id].n)}</b><small>${aKind(A.o[id])}</small></span></a></th>`).join('')}</tr>
     <tr><td>Coût</td><td>${aCost(X.c, false)}</td><td>${aCost(Y.c, false)}</td></tr>${row('Formation (s)', u => u.c[4], -1)}${row('Population', u => u.pop || 0, -1)}${row('Points de vie', u => u.hp)}${row('Armure, tranchant (%)', u => u.ar[0])}${row('Armure, perforant (%)', u => u.ar[1])}${row('Armure, écrasement (%)', u => u.ar[2])}${row('Dégâts par seconde, attaque principale', dmg)}${row('Portée', u => main(u).r > 2 ? main(u).r : 0)}${row('Vitesse', u => u.sp || 0)}${row('Vue', u => u.los || 0, 1)}</table></div>
   ${phrase(X, Y) || phrase(Y, X) ? `<div class="callout" style="margin-top:14px"><ul style="margin:0;padding-left:18px">${phrase(X, Y)}${phrase(Y, X)}</ul></div>` : ''}
@@ -410,4 +410,4 @@ document.addEventListener('click', e => {
   route();
 });
 document.addEventListener('input', e => { if (e.target.matches('[data-aomq]')) { const [p, k] = e.target.dataset.aomq.split('|'); $('[data-aomlist]').innerHTML = aomDbRows(p, k, e.target.value); } });
-document.addEventListener('change', e => { if (e.target.matches('[data-aomcmp]')) location.hash = `#/aom/comparer/${$('[data-aomcmp="a"]').value}/${$('[data-aomcmp="b"]').value}`; });
+document.addEventListener('change', e => { if (e.target.matches('[data-aomcmp]')) remplacer(`#/aom/comparer/${$('[data-aomcmp="a"]').value}/${$('[data-aomcmp="b"]').value}`); });

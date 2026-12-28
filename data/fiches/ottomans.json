@@ -210,7 +210,6 @@
         "rus",
         "templiers"
       ],
-      "eval": "=",
       "comment": "Leur pression arrive avant que les écoles tournent : lanciers, puis janissaires."
     },
     {
@@ -219,7 +218,6 @@
         "mongols",
         "horde-or"
       ],
-      "eval": "-",
       "comment": "Aucun bonus économique pour compenser les raids : villageois protégés, sipahis pour répondre."
     },
     {
@@ -230,7 +228,6 @@
         "ecossais",
         "saint-empire"
       ],
-      "eval": "=",
       "comment": "Étaler l'armée face aux archers ; la grande bombarde finit par ouvrir les fortifications."
     },
     {
@@ -240,7 +237,6 @@
         "zhu-xi",
         "abbassides"
       ],
-      "eval": "=",
       "comment": "Course à la puissance ; attention aux chameaux abbassides contre les sipahis."
     },
     {
@@ -249,7 +245,6 @@
         "byzantins",
         "ordre-dragon"
       ],
-      "eval": "+",
       "comment": "Ton armée gratuite tient mieux la durée que leurs unités chères."
     },
     {
@@ -257,7 +252,6 @@
       "ex": [
         "vikings"
       ],
-      "eval": "-",
       "comment": "Économie gratuite et pression d'infanterie au Féodal, avant que tes écoles produisent assez : tenir, puis janissaires."
     },
     {
@@ -266,7 +260,6 @@
         "delhi",
         "tughluq"
       ],
-      "eval": "=",
       "comment": "Janissaires bien placés et grande bombarde ; jamais les éléphants au corps-à-corps."
     }
   ],

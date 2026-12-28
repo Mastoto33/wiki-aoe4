@@ -207,7 +207,6 @@
         "jeanne",
         "macedonienne"
       ],
-      "eval": "-",
       "comment": "Lanciers (Serpiers), manoirs près du forum, Château de Lancastre."
     },
     {
@@ -216,7 +215,6 @@
         "mongols",
         "horde-or"
       ],
-      "eval": "-",
       "comment": "Protéger les manoirs en priorité, yeomen pour répondre aux raids."
     },
     {
@@ -225,7 +223,6 @@
         "tughluq",
         "delhi"
       ],
-      "eval": "=",
       "comment": "Lanciers et yeomen en masse, ne pas se battre sous leurs défenses."
     },
     {
@@ -235,7 +232,6 @@
         "abbassides",
         "sengoku"
       ],
-      "eval": "=",
       "comment": "Course à l'économie : tes manoirs contre leur développement."
     },
     {
@@ -245,7 +241,6 @@
         "saint-empire",
         "ecossais"
       ],
-      "eval": "=",
       "comment": "Trébuchets (Loup de guerre) et patience."
     },
     {
@@ -254,7 +249,6 @@
         "maliens",
         "vikings"
       ],
-      "eval": "+",
       "comment": "Yeomen à longue portée et gardes du comte en première ligne."
     }
   ],

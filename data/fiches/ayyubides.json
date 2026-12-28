@@ -224,7 +224,6 @@
         "jeanne",
         "templiers"
       ],
-      "eval": "+",
       "comment": "Chameaux et lanciers : leur cavalerie perd 20 % de dégâts près de tes chameaux."
     },
     {
@@ -234,7 +233,6 @@
         "chinois",
         "byzantins"
       ],
-      "eval": "+",
       "comment": "Croissance puis siège construit sur place."
     },
     {
@@ -243,7 +241,6 @@
         "anglais",
         "lancastre"
       ],
-      "eval": "=",
       "comment": "Pilleurs du désert en mêlée sur les archers, derviches pour soigner."
     },
     {
@@ -252,7 +249,6 @@
         "tughluq",
         "delhi"
       ],
-      "eval": "-",
       "comment": "Lanciers avec Phalange, arbalétriers, éviter la mêlée de chameaux."
     },
     {
@@ -261,7 +257,6 @@
         "horde-or",
         "mongols"
       ],
-      "eval": "-",
       "comment": "Base regroupée, aile militaire tôt."
     },
     {
@@ -269,7 +264,6 @@
       "ex": [
         "sengoku"
       ],
-      "eval": "=",
       "comment": "Tireurs devant, ne pas engager les chameaux dans leur infanterie lourde."
     }
   ],

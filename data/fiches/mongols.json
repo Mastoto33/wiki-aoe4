@@ -211,7 +211,6 @@
         "lancastre",
         "ecossais"
       ],
-      "eval": "-",
       "comment": "Jamais de face contre une base fortifiée : villageois éloignés, puis trébuchets à traction."
     },
     {
@@ -222,7 +221,6 @@
         "rus",
         "templiers"
       ],
-      "eval": "=",
       "comment": "Les mangudaï fuient les chevaliers sans peine ; quelques lanciers près des pâturages et de l'Ovoo."
     },
     {
@@ -233,7 +231,6 @@
         "delhi",
         "abbassides"
       ],
-      "eval": "+",
       "comment": "Le terrain idéal : pression dès l'Âge I, ne pas les laisser atteindre leur fin de partie."
     },
     {
@@ -243,7 +240,6 @@
         "maliens",
         "saint-empire"
       ],
-      "eval": "-",
       "comment": "Plus de mangudaï et d'infanterie, éviter les combats au contact."
     },
     {
@@ -253,7 +249,6 @@
         "vikings",
         "byzantins"
       ],
-      "eval": "=",
       "comment": "Les mangudaï usent l'infanterie lente ; attention aux arbalétriers et archers en nombre."
     },
     {
@@ -262,7 +257,6 @@
         "mongols",
         "horde-or"
       ],
-      "eval": "=",
       "comment": "Viser l'Ovoo adverse et protéger le sien : qui perd sa pierre perd son rythme."
     }
   ],

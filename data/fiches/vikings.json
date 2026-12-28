@@ -202,7 +202,6 @@
         "delhi",
         "maliens"
       ],
-      "eval": "+",
       "comment": "Raids dès le Féodal : ils ont besoin de temps, et tes sagas avancent pendant que tu harcèles."
     },
     {
@@ -210,7 +209,6 @@
       "ex": [
         "zhu-xi"
       ],
-      "eval": "-",
       "comment": "Ton pire matchup actuel : ne t'engage pas dans leurs grenadiers, vise l'économie et ferme la partie avant l'Âge III."
     },
     {
@@ -220,7 +218,6 @@
         "lancastre",
         "ecossais"
       ],
-      "eval": "=",
       "comment": "Les archers punissent l'infanterie groupée : raids dispersés, villageois éloignés."
     },
     {
@@ -231,7 +228,6 @@
         "rus",
         "templiers"
       ],
-      "eval": "=",
       "comment": "Bondi en mur de boucliers contre les chevaliers ; Valdemar aide à stabiliser."
     },
     {
@@ -241,7 +237,6 @@
         "ordre-dragon",
         "japonais"
       ],
-      "eval": "-",
       "comment": "Hirdmen et siège plutôt que Berserks seuls."
     },
     {
@@ -250,7 +245,6 @@
         "mongols",
         "horde-or"
       ],
-      "eval": "-",
       "comment": "Défendre l'économie avant de sortir."
     },
     {
@@ -259,7 +253,6 @@
         "tughluq",
         "delhi"
       ],
-      "eval": "+",
       "comment": "Finir avant les éléphants lourds : les Tughluq sont un de tes meilleurs matchups actuels."
     }
   ],

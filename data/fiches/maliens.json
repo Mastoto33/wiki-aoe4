@@ -206,7 +206,6 @@
         "rus",
         "templiers"
       ],
-      "eval": "+",
       "comment": "Donsos en nombre, guerrières musofadi contre les chevaliers ; protéger la mine."
     },
     {
@@ -216,7 +215,6 @@
         "lancastre",
         "japonais"
       ],
-      "eval": "=",
       "comment": "Lanceurs de javelot en première réponse, sofas pour attraper les archers isolés."
     },
     {
@@ -226,7 +224,6 @@
         "ordre-dragon",
         "byzantins"
       ],
-      "eval": "=",
       "comment": "Guerrières musofadi en embuscade ; éviter le choc frontal."
     },
     {
@@ -234,7 +231,6 @@
       "ex": [
         "vikings"
       ],
-      "eval": "-",
       "comment": "L'un de leurs meilleurs matchups au patch 17.1 : leur infanterie résistante encaisse tes unités fragiles. Jouer l'embuscade et le contre précis."
     },
     {
@@ -243,7 +239,6 @@
         "mongols",
         "horde-or"
       ],
-      "eval": "-",
       "comment": "Leur cavalerie dépasse ton infanterie : donsos près de l'économie, postes à péage en vigie."
     },
     {
@@ -252,7 +247,6 @@
         "delhi",
         "tughluq"
       ],
-      "eval": "-",
       "comment": "Manque de dégâts bruts : donsos et artilleuses musofadi."
     },
     {
@@ -260,7 +254,6 @@
       "ex": [
         "ecossais"
       ],
-      "eval": "=",
       "comment": "Éclaireurs guerriers pour voir dans les forêts : tout se joue au repérage."
     }
   ],

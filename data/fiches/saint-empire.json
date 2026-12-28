@@ -196,7 +196,6 @@
         "rus",
         "templiers"
       ],
-      "eval": "-",
       "comment": "Leur cavalerie chasse les prélats et bloque les reliques : lanciers, palissades, pas d'Âge III sans défense."
     },
     {
@@ -205,7 +204,6 @@
         "mongols",
         "horde-or"
       ],
-      "eval": "=",
       "comment": "Tours près des zones de récolte, escorte pour chaque prélat."
     },
     {
@@ -215,7 +213,6 @@
         "lancastre",
         "ecossais"
       ],
-      "eval": "=",
       "comment": "Hommes d'armes blindés et béliers ; ne pas leur laisser les reliques."
     },
     {
@@ -225,7 +222,6 @@
         "chinois",
         "byzantins"
       ],
-      "eval": "-",
       "comment": "Dégâts de zone et javelots : étaler l'armée, ajouter siège et cavalerie."
     },
     {
@@ -234,7 +230,6 @@
         "abbassides",
         "delhi"
       ],
-      "eval": "+",
       "comment": "Croissance propre avec la Chapelle, puis reliques avant eux."
     },
     {
@@ -243,7 +238,6 @@
         "saint-empire",
         "ordre-dragon"
       ],
-      "eval": "=",
       "comment": "La course aux reliques décide souvent de la partie."
     }
   ],

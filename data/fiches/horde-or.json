@@ -184,7 +184,6 @@
         "chinois",
         "abbassides"
       ],
-      "eval": "+",
       "comment": "Cavalerie par lots dès le début, empêcher l'expansion."
     },
     {
@@ -194,7 +193,6 @@
         "anglais",
         "ecossais"
       ],
-      "eval": "-",
       "comment": "Ne pas charger sous les tours ; trébuchets à traction et attaques sur plusieurs côtés."
     },
     {
@@ -203,7 +201,6 @@
         "saint-empire",
         "ordre-dragon"
       ],
-      "eval": "=",
       "comment": "Archers kipchaks et kharash devant, cavalerie sur les flancs."
     },
     {
@@ -213,7 +210,6 @@
         "mongols",
         "macedonienne"
       ],
-      "eval": "=",
       "comment": "Le Khan et les torguuds font pencher les combats égaux."
     },
     {
@@ -222,7 +218,6 @@
         "sengoku",
         "ayyubides"
       ],
-      "eval": "=",
       "comment": "Frapper avant leur pic, viser les villageois."
     }
   ],

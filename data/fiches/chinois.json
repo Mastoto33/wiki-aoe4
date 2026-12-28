@@ -205,7 +205,6 @@
         "rus",
         "templiers"
       ],
-      "eval": "-",
       "comment": "Leur pression arrive avant ton siège : Barbacane, lanciers, murs construits très vite."
     },
     {
@@ -214,7 +213,6 @@
         "mongols",
         "horde-or"
       ],
-      "eval": "-",
       "comment": "Ils contournent le siège et visent les villageois : base compacte, murs, officiers jamais seuls."
     },
     {
@@ -222,7 +220,6 @@
       "ex": [
         "vikings"
       ],
-      "eval": "-",
       "comment": "Économie gratuite et pression d'infanterie dès l'Âge II : murs rapides et chu ko nu pour tenir."
     },
     {
@@ -232,7 +229,6 @@
         "byzantins",
         "delhi"
       ],
-      "eval": "=",
       "comment": "Course à la fin de partie : bombardes et nids d'abeilles pour ouvrir les positions."
     },
     {
@@ -242,7 +238,6 @@
         "ordre-dragon",
         "japonais"
       ],
-      "eval": "+",
       "comment": "Nids d'abeilles et grenadiers sont faits pour casser les blocs d'infanterie."
     },
     {
@@ -251,7 +246,6 @@
         "ottomans",
         "zhu-xi"
       ],
-      "eval": "=",
       "comment": "Duel de siège : protéger ses pièces, viser les leurs avec les lanciers de feu."
     },
     {
@@ -261,7 +255,6 @@
         "maliens",
         "jin"
       ],
-      "eval": "=",
       "comment": "Celui qui lance ses mécaniques le plus proprement prend l'avantage."
     }
   ],

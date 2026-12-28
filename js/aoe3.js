@@ -357,7 +357,7 @@ function ao3Contres(age = '3', mode, ca, cb) {
   const base = ao3Ids('u').filter(id => guerre3(id) && !O3.o[id].q && !['revolutionary', 'uhlan', 'hospitaller'].includes(id)), liste = c => (c ? ao3Ids('u').filter(id => guerre3(id) && ao3A(c, id) && !O3.o[id].env) : base).filter(id => age3(c, id) <= a);
   const L = liste(ca), K = liste(cb), opt = s => `<option value="toutes">Unités communes</option>${ao3Slugs().map(c => `<option value="${c}" ${c === s ? 'selected' : ''}>${esc(C3(c).nom)}</option>`).join('')}`;
   return `<h1 style="font-size:34px">Tableau des contres</h1><p class="lead">Lis la ligne : que vaut cette unité contre celle de la colonne, <b>${nb ? 'à nombre égal' : 'à dépense égale'}</b> ?</p>
-  <div class="picker"><label>En ligne<select data-aoe3ct="a">${opt(ca)}</select></label><span class="vs">contre</span><label>En colonne<select data-aoe3ct="b">${opt(cb)}</select></label></div>
+  <div class="picker"><label>En ligne<select data-aoe3ct="a">${opt(ca)}</select></label>${ca || cb ? boutonInverser(`#/aoe3/contres/${a}/${nb ? 'nombre' : 'depense'}/${cb || 'toutes'}/${ca || 'toutes'}`) : '<span class="vs">contre</span>'}<label>En colonne<select data-aoe3ct="b">${opt(cb)}</select></label></div>
   <div class="filters" style="margin-top:14px" data-aoe3ctx="${a}/${nb ? 'nombre' : 'depense'}">${[2, 3, 4].map(n => `<a class="chip ${n === a ? 'on' : ''}" href="${u(n)}">${O3_AGES[n]}</a>`).join('')}<span class="sep1"></span><a class="chip ${nb ? '' : 'on'}" href="${u(a, false)}">À dépense égale</a><a class="chip ${nb ? 'on' : ''}" href="${u(a, true)}">À nombre égal</a></div>
   <div class="ctmx"><table><tr><th class="cn">Attaquant</th>${K.map(id => `<th><a href="#/aoe3/e/${id}">${ico3(id, 'sm')}<small>${esc(O3.o[id].n)}</small></a></th>`).join('')}</tr>
     ${L.map(x => `<tr><th class="rn"><a href="#/aoe3/e/${x}">${ico3(x, 'sm')}<span>${esc(O3.o[x].n)}</span></a></th>${K.map(y => { if (x === y) return '<td class="na">·</td>'; const d = duel3(x, y, nb), v = V3(d.r); return `<td class="v-${v[0]}" title="${esc(O3.o[x].n)} contre ${esc(O3.o[y].n)} : ${v[2]}${d.fuit > 0 ? ', et peut reculer en tirant' : d.fuit < 0 ? ', mais la cible peut reculer en tirant' : ''}">${v[1]}${d.fuit > 0 ? '<sup>›</sup>' : ''}</td>`; }).join('')}</tr>`).join('')}</table></div>
@@ -411,7 +411,7 @@ function ao3Comparer(a, b, c) {
   const row = (l, f, dir = 1, s = '') => { const x = f(X), y = f(Y); return `<tr><td>${l}</td>${[[x, y], [y, x]].map(([m, o]) => `<td class="${dir && m !== o && m != null && o != null && (m > o) === (dir > 0) ? 'win' : ''}">${m == null ? '-' : fr1(m) + s}</td>`).join('')}</tr>`; };
   const D = guerre3(a) && guerre3(b) && a !== b && [duel3(a, b), duel3(b, a)], v = D && V3(D[0].r);
   return `<h1 style="font-size:34px">Comparateur</h1>${tabs('u')}
-  <div class="picker"><label>Unité 1<select data-aoe3cmp="a">${opt(a)}</select></label><span class="vs">contre</span><label>Unité 2<select data-aoe3cmp="b">${opt(b)}</select></label></div>
+  <div class="picker"><label>Unité 1<select data-aoe3cmp="a">${opt(a)}</select></label>${boutonInverser(`#/aoe3/comparer/${b}/${a}`, 'les deux unités')}<label>Unité 2<select data-aoe3cmp="b">${opt(b)}</select></label></div>
   <div class="tw" style="margin-top:16px"><table class="cmpt"><tr><th></th>${[a, b].map(id => `<th><a class="mcell" href="#/aoe3/e/${id}">${ico3(id)}<span><b>${esc(O3.o[id].n)}</b><small>${O3_AGES[O3.o[id].a]}</small></span></a></th>`).join('')}</tr>
     <tr><td>Coût</td><td>${cost3(X, false)}</td><td>${cost3(Y, false)}</td></tr>${row('Formation (s)', u => u.tt, -1)}${row('Population', u => u.pop, -1)}${row('Points de vie', u => u.hp)}${row('Dégâts à distance', u => u.at?.r?.v)}${row('Portée', u => u.at?.r?.r)}${row('Dégâts au contact', u => u.at?.m?.v)}${row('Résistance, contact', u => u.res?.m || 0, 1, ' %')}${row('Résistance, tir', u => u.res?.r || 0, 1, ' %')}${row('Vitesse', u => u.sp || 0)}${row('Vue', u => u.los)}
     ${D ? `<tr><td>Dégâts par coup sur l’autre</td>${D.map(d => `<td>${fr1(+d.d.toFixed(1))}</td>`).join('')}</tr><tr><td>Coups pour l’abattre</td>${D.map((d, i) => `<td class="${d.coups < D[1 - i].coups ? 'win' : ''}">${d.coups}</td>`).join('')}</tr><tr><td>Temps pour l’abattre (s)</td>${D.map((d, i) => `<td class="${d.t < D[1 - i].t ? 'win' : ''}">${fr1(+d.t.toFixed(1))}</td>`).join('')}</tr>` : ''}</table></div>
@@ -425,7 +425,7 @@ function cmpCivs3(a, b, tabs) {
   const col = (c, d) => { const Z = C3(c); return `<div class="card">${cLink3(c)}<p style="margin:10px 0"><b>${esc(Z.phrase)}</b></p><p>${tag3(wr3(c))} <span class="muted">de victoires, toutes civs confondues</span></p><h3>Particularités</h3><ul class="list">${Z.bonus.map(p => `<li class="fb"><span>${txt3(p)}</span></li>`).join('')}</ul><h3 style="margin-top:14px">Départ</h3><p style="margin:0">${esc(Z.debut)}.</p>
     ${['u', 'b'].map(k => { const m = seul(c, d, k); return m.length ? `<h3 style="margin-top:14px">${O3_T[k][1]} que l’autre n’a pas <small class="muted">${m.length}</small></h3><div class="uql">${m.map(id => dbi3(id, O3.o[id].env ? 'Par envoi' : O3_AGES[age3(c, id)])).join('')}</div>` : ''; }).join('')}</div>`; };
   return `<h1 style="font-size:34px">Comparateur</h1>${tabs}
-  <div class="picker"><label>Civ 1<select data-aoe3cmpc="a">${opt(a)}</select></label><span class="vs">contre</span><label>Civ 2<select data-aoe3cmpc="b">${opt(b)}</select></label></div>
+  <div class="picker"><label>Civ 1<select data-aoe3cmpc="a">${opt(a)}</select></label>${boutonInverser(`#/aoe3/comparer/civs/${b}/${a}`)}<label>Civ 2<select data-aoe3cmpc="b">${opt(b)}</select></label></div>
   ${a === b ? '' : `<p style="margin:14px 0 0"><a class="btn" href="#/aoe3/contres/3/depense/${a}/${b}">Leurs troupes face à face →</a></p>`}
   <div class="grid g2" style="margin-top:16px">${col(a, b)}${a === b ? '<div class="card"><p class="muted" style="margin:0">Choisis une deuxième civ.</p></div>' : col(b, a)}</div>`;
 }
@@ -538,7 +538,7 @@ document.addEventListener('click', e => {
 });
 document.addEventListener('input', e => { if (e.target.matches('[data-aoe3q]')) $('[data-aoe3list]').innerHTML = ao3Rows(e.target.dataset.aoe3q, e.target.value); });
 document.addEventListener('change', e => {
-  if (e.target.matches('[data-aoe3cmp]')) location.hash = `#/aoe3/comparer/${$('[data-aoe3cmp="a"]').value}/${$('[data-aoe3cmp="b"]').value}`;
-  if (e.target.matches('[data-aoe3cmpc]')) location.hash = `#/aoe3/comparer/civs/${$('[data-aoe3cmpc="a"]').value}/${$('[data-aoe3cmpc="b"]').value}`;
-  if (e.target.matches('[data-aoe3ct]')) location.hash = `#/aoe3/contres/${$('[data-aoe3ctx]').dataset.aoe3ctx}/${$('[data-aoe3ct="a"]').value}/${$('[data-aoe3ct="b"]').value}`;
+  if (e.target.matches('[data-aoe3cmp]')) remplacer(`#/aoe3/comparer/${$('[data-aoe3cmp="a"]').value}/${$('[data-aoe3cmp="b"]').value}`);
+  if (e.target.matches('[data-aoe3cmpc]')) remplacer(`#/aoe3/comparer/civs/${$('[data-aoe3cmpc="a"]').value}/${$('[data-aoe3cmpc="b"]').value}`);
+  if (e.target.matches('[data-aoe3ct]')) remplacer(`#/aoe3/contres/${$('[data-aoe3ctx]').dataset.aoe3ctx}/${$('[data-aoe3ct="a"]').value}/${$('[data-aoe3ct="b"]').value}`);
 });

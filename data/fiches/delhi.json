@@ -198,7 +198,6 @@
         "rus",
         "templiers"
       ],
-      "eval": "-",
       "comment": "Lanciers et palissades dès l'Âge II ; survivre jusqu'aux éléphants de guerre."
     },
     {
@@ -207,7 +206,6 @@
         "mongols",
         "horde-or"
       ],
-      "eval": "-",
       "comment": "Ils punissent le début lent : palissades de l'infanterie, érudits jamais sans escorte."
     },
     {
@@ -216,7 +214,6 @@
         "anglais",
         "lancastre"
       ],
-      "eval": "=",
       "comment": "Les éléphants craignent les tirs massés et les arbalétriers : toujours une escorte."
     },
     {
@@ -226,7 +223,6 @@
         "ordre-dragon",
         "japonais"
       ],
-      "eval": "=",
       "comment": "Course aux reliques et aux lieux sacrés : Sainteté donne une longueur d'avance."
     },
     {
@@ -236,7 +232,6 @@
         "zhu-xi",
         "abbassides"
       ],
-      "eval": "=",
       "comment": "Deux fins de partie fortes : celui qui tient la carte au milieu de partie l'emporte."
     },
     {
@@ -245,7 +240,6 @@
         "maliens",
         "ecossais"
       ],
-      "eval": "+",
       "comment": "Peu d'outils contre des éléphants soutenus par des défenses en pierre."
     },
     {
@@ -253,7 +247,6 @@
       "ex": [
         "vikings"
       ],
-      "eval": "-",
       "comment": "Leur économie gratuite et leur pression d'infanterie arrivent avant tes éléphants : tenir derrière les palissades."
     }
   ],

@@ -53,7 +53,9 @@ const cls2 = v => v >= 51 ? 'p' : v > 49 ? 'e' : 'm';
 const tag2 = v => `<span class="ev ${cls2(v)}">${fr1(v)} %</span>`;
 const rangs2 = () => ao2Slugs().sort((a, b) => wr2(b) - wr2(a));
 /* relevé partiel : les duels publiés les plus nets, dans les deux sens */
-const duels2 = c => { const m = new Map(); for (const [a, b, v] of O2.meta.duels) { if (b === c) m.set(a, +(100 - v).toFixed(1)); } for (const [a, b, v] of O2.meta.duels) if (a === c) m.set(b, v); return [...m].sort((x, y) => y[1] - x[1]); };
+/* un duel relevé sur les deux pages donne deux chiffres voisins : on garde leur moyenne, la même vue des deux côtés */
+const duels2 = c => { const m = new Map(); for (const [a, b, v] of O2.meta.duels) { if (b === c) m.set(a, [...(m.get(a) || []), 100 - v]); else if (a === c) m.set(b, [...(m.get(b) || []), v]); }
+  return [...m].map(([k, l]) => [k, +(l.reduce((s, x) => s + x, 0) / l.length).toFixed(1)]).sort((x, y) => y[1] - x[1]); };
 const ao2Bo = c => O2.bo.bo.filter(b => b.civs.includes(c));
 const mesCivs2 = () => store.get('aoe2.civs', []).filter(c => !O2.base || C2(c));
 
@@ -328,7 +330,7 @@ function ao2Comparer(a, b, c) {
   const D = X.at && Y.at && !X.mul && !Y.mul && a !== b && [duel2(a, b), duel2(b, a)], v = D && V2(D[0].r);
   const terre = guerre2(a) && guerre2(b);
   return `<h1 style="font-size:34px">Comparateur</h1>${tabs('u')}
-  <div class="picker"><label>Unité 1<select data-aoe2cmp="a">${opt(a)}</select></label><span class="vs">contre</span><label>Unité 2<select data-aoe2cmp="b">${opt(b)}</select></label></div>
+  <div class="picker"><label>Unité 1<select data-aoe2cmp="a">${opt(a)}</select></label>${boutonInverser(`#/aoe2/comparer/${b}/${a}`, 'les deux unités')}<label>Unité 2<select data-aoe2cmp="b">${opt(b)}</select></label></div>
   <div class="tw" style="margin-top:16px"><table class="cmpt"><tr><th></th>${[a, b].map(id => `<th><a class="mcell" href="#/aoe2/e/${id}">${ico2(id)}<span><b>${esc(O2.o[id].n)}</b><small>${O2_AGES[O2.o[id].a]}</small></span></a></th>`).join('')}</tr>
     <tr><td>Coût</td><td>${cost2(X.c, false)}</td><td>${cost2(Y.c, false)}</td></tr>${row('Formation (s)', u => u.c[4], -1)}${row('Points de vie', u => u.hp)}${row('Dégâts par seconde', dps2)}${row('Portée', u => u.r || 0)}${row('Armure, contact', u => u.ar.m)}${row('Armure, perforant', u => u.ar.p)}${row('Vitesse', u => u.sp || 0)}${row('Vue', u => u.los)}
     ${D ? `<tr><td>Dégâts par coup sur l’autre</td>${[[X, Y], [Y, X]].map(([m, o]) => `<td>${dmg2(m, o)}</td>`).join('')}</tr><tr><td>Coups pour l’abattre</td>${D.map((d, i) => `<td class="${d.coups < D[1 - i].coups ? 'win' : ''}">${d.coups}</td>`).join('')}</tr><tr><td>Temps pour l’abattre (s)</td>${D.map((d, i) => `<td class="${d.t < D[1 - i].t ? 'win' : ''}">${fr1(+d.t.toFixed(1))}</td>`).join('')}</tr>` : ''}</table></div>
@@ -343,7 +345,7 @@ function cmpCivs2(a, b, tabs) {
   const col = (c, d) => { const Z = C2(c), l = seul(c, d); return `<div class="card">${cLink2(c)}<p style="margin:10px 0"><b>${esc(Z.phrase)}</b></p><p>${tag2(wr2(c))} <span class="muted">de victoires, toutes civs confondues</span></p><h3>Bonus</h3><ul class="list">${Z.plus.map(p => `<li class="fb"><span>${bonusTxt(p[0])}</span></li>`).join('')}</ul><h3 style="margin-top:14px">Seule à l’avoir</h3><div class="uql">${[...Z.uniq, ...Z.tech].map(id => dbi2(id)).join('')}</div><h3 style="margin-top:14px">Bonus d’équipe</h3><p style="margin:0">${esc(Z.equipe)}.</p>
     ${['u', 'b', 't'].map(k => { const m = l.filter(id => O2.o[id].k === k); return m.length ? `<h3 style="margin-top:14px">${O2_T[k][1]} que l’autre n’a pas <small class="muted">${m.length}</small></h3><div class="uql">${m.map(id => dbi2(id, O2_AGES[O2.o[id].a])).join('')}</div>` : ''; }).join('')}</div>`; };
   return `<h1 style="font-size:34px">Comparateur</h1>${tabs}
-  <div class="picker"><label>Civ 1<select data-aoe2cmpc="a">${opt(a)}</select></label><span class="vs">contre</span><label>Civ 2<select data-aoe2cmpc="b">${opt(b)}</select></label></div>
+  <div class="picker"><label>Civ 1<select data-aoe2cmpc="a">${opt(a)}</select></label>${boutonInverser(`#/aoe2/comparer/civs/${b}/${a}`)}<label>Civ 2<select data-aoe2cmpc="b">${opt(b)}</select></label></div>
   ${duel ? `<div class="callout" style="margin-top:14px"><b>Duel relevé :</b> ${esc(X.nom)} gagne ${fr1(duel[1])} % des parties contre ${esc(Y.nom)}. Source AoE2Ladder, ${fmtDate(O2.meta.date)}.</div>` : ''}
   <div class="grid g2" style="margin-top:16px">${col(a, b)}${a === b ? '<div class="card"><p class="muted" style="margin:0">Choisis une deuxième civ.</p></div>' : col(b, a)}</div>
   <p class="muted fine">Le relevé des duels est partiel : quand rien ne s’affiche, c’est que la donnée n’a pas été reprise, pas que le duel est équilibré.</p>`;
@@ -458,6 +460,6 @@ document.addEventListener('click', e => {
 });
 document.addEventListener('input', e => { if (e.target.matches('[data-aoe2q]')) $('[data-aoe2list]').innerHTML = ao2Rows(e.target.dataset.aoe2q, e.target.value); });
 document.addEventListener('change', e => {
-  if (e.target.matches('[data-aoe2cmp]')) location.hash = `#/aoe2/comparer/${$('[data-aoe2cmp="a"]').value}/${$('[data-aoe2cmp="b"]').value}`;
-  if (e.target.matches('[data-aoe2cmpc]')) location.hash = `#/aoe2/comparer/civs/${$('[data-aoe2cmpc="a"]').value}/${$('[data-aoe2cmpc="b"]').value}`;
+  if (e.target.matches('[data-aoe2cmp]')) remplacer(`#/aoe2/comparer/${$('[data-aoe2cmp="a"]').value}/${$('[data-aoe2cmp="b"]').value}`);
+  if (e.target.matches('[data-aoe2cmpc]')) remplacer(`#/aoe2/comparer/civs/${$('[data-aoe2cmpc="a"]').value}/${$('[data-aoe2cmpc="b"]').value}`);
 });

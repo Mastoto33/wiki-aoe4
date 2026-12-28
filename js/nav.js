@@ -22,7 +22,7 @@ function navKey(r, a) {
   if (r === 'comparer' && a === 'civs') return 'cmpc';
   if (r === 'comparer') return 'cmpu';
   if (r === 'profil') return 'moi';
-  return { bo: 'outils', mu: 'outils', counter: 'outils', cmpu: 'outils', cmpc: 'outils', outils: 'outils', guide: 'guide', db: 'db', e: 'db', quiz: 'quiz', apprendre: 'apprendre', encyclopedie: 'encyclopedie', outils: 'outils', plus: 'plus' }[r] || '';
+  return { bo: 'bo', outils: 'outils', guide: 'guide', db: 'db', e: 'db', quiz: 'quiz', apprendre: 'apprendre', encyclopedie: 'encyclopedie', plus: 'plus' }[r] || '';
 }
 const PILLAR = { home: 'home', civs: 'civs', bo: 'outils', mu: 'outils', counter: 'outils', cmpu: 'outils', cmpc: 'outils', outils: 'outils', guide: 'apprendre', focus: 'apprendre', apprendre: 'apprendre' };
 function renderNav(r, a) {

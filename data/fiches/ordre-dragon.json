@@ -211,7 +211,6 @@
         "maliens",
         "vikings"
       ],
-      "eval": "=",
       "comment": "Lansquenets dorés pour les dégâts de zone, ne pas se laisser encercler."
     },
     {
@@ -221,7 +220,6 @@
         "rus",
         "chinois"
       ],
-      "eval": "+",
       "comment": "Prendre les reliques et gagner les combats rangés."
     },
     {
@@ -231,7 +229,6 @@
         "jeanne",
         "mongols"
       ],
-      "eval": "-",
       "comment": "Lanciers dorés et tours tôt : ton économie met du temps à payer."
     },
     {
@@ -241,7 +238,6 @@
         "jin",
         "zhu-xi"
       ],
-      "eval": "-",
       "comment": "Cavalerie sur le siège en priorité, armée étalée."
     },
     {
@@ -251,7 +247,6 @@
         "sengoku",
         "templiers"
       ],
-      "eval": "=",
       "comment": "La collecte des reliques et le soin des prélats décident."
     }
   ],

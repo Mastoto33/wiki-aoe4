@@ -219,7 +219,6 @@
         "byzantins",
         "anglais"
       ],
-      "eval": "+",
       "comment": "Prendre l'avantage en améliorations, puis feu grégeois sur les bâtiments."
     },
     {
@@ -229,7 +228,6 @@
         "chinois",
         "lancastre"
       ],
-      "eval": "+",
       "comment": "Garde varègue précoce et champions de l'Hippodrome."
     },
     {
@@ -239,7 +237,6 @@
         "jeanne",
         "templiers"
       ],
-      "eval": "=",
       "comment": "Atgeirmaðr groupés avec d'autres Varègues, Tour de la Corne d'Or pour les arbalétriers."
     },
     {
@@ -248,7 +245,6 @@
         "mongols",
         "horde-or"
       ],
-      "eval": "=",
       "comment": "Protéger les camps de mineurs : c'est ton argent."
     },
     {
@@ -257,7 +253,6 @@
         "zhu-xi",
         "ayyubides"
       ],
-      "eval": "=",
       "comment": "Frapper avant qu'elles ne s'installent, garder le rythme des améliorations."
     }
   ],

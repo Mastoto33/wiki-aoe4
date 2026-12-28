@@ -215,7 +215,6 @@
         "anglais",
         "ecossais"
       ],
-      "eval": "-",
       "comment": "Éviter de charger sous les tours ; éléphants de guerre contre les bâtiments plus tard."
     },
     {
@@ -224,7 +223,6 @@
         "sengoku",
         "japonais"
       ],
-      "eval": "-",
       "comment": "Les samouraïs à kanabo visent tes éléphants : tireurs et éléphants à baliste en soutien."
     },
     {
@@ -233,7 +231,6 @@
         "saint-empire",
         "ordre-dragon"
       ],
-      "eval": "=",
       "comment": "Éléphants à baliste et archers contre les lanciers avant d'engager."
     },
     {
@@ -243,7 +240,6 @@
         "ayyubides",
         "abbassides"
       ],
-      "eval": "=",
       "comment": "Éléphants de guerre contre la cavalerie, attention aux chameaux."
     },
     {
@@ -252,7 +248,6 @@
         "lancastre",
         "chinois"
       ],
-      "eval": "+",
       "comment": "Éléphants de combat sur les tireurs, piétinement pour atteindre l'arrière."
     }
   ],

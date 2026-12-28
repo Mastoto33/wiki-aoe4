@@ -210,7 +210,6 @@
         "abbassides",
         "delhi"
       ],
-      "eval": "+",
       "comment": "Chevaliers royaux tôt sur l'économie, Jeanne prend ses niveaux tranquillement."
     },
     {
@@ -219,7 +218,6 @@
         "anglais",
         "lancastre"
       ],
-      "eval": "=",
       "comment": "Cavaliers de Jeanne et chevaliers sur les archers, éviter les lanciers sous les tours."
     },
     {
@@ -229,7 +227,6 @@
         "ordre-dragon",
         "rus"
       ],
-      "eval": "=",
       "comment": "Champions de Jeanne contre les lanciers, arbalétriers contre l'infanterie lourde."
     },
     {
@@ -239,7 +236,6 @@
         "macedonienne",
         "mongols"
       ],
-      "eval": "-",
       "comment": "Protéger Jeanne, lanciers en soutien, jouer sous tes défenses jusqu'au niveau 3."
     },
     {
@@ -248,7 +244,6 @@
         "francais",
         "templiers"
       ],
-      "eval": "=",
       "comment": "Jeanne et ses soins font la différence dans les combats égaux."
     }
   ],

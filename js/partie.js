@@ -192,7 +192,7 @@ function analyseHtml(x, A, S) {
   const { win, mc, oc, gm } = x, n = { p: 0, m: 1, e: 2 }, ordre = win ? ['p', 'm', 'e'] : ['m', 'p', 'e'];
   const T = { p: 'En ta faveur', m: 'Contre toi', e: 'Neutre' };
   const vs = x.solo && oc && (D.matchups.civs[oc.slug] || D.matchups.civs[oc.base]);
-  const row = x.solo && mc && oc ? muRow(mc.slug, oc.slug) : null, bo = row ? muBO(mc.slug, row.eval) : null;
+  const bo = x.solo && mc && oc ? muBO(mc.slug, verdict(mc.slug, oc.slug)?.k || '=') : null;
   const vieux = S.civ && gm.patch && !S.civ.patchs.includes(String(gm.patch));
   return `<div class="card pt-verdict ${win ? 'w' : 'l'}"><h2>${win ? 'Pourquoi tu as gagné' : 'Pourquoi tu as perdu'}</h2><p class="big">${A.tete} ${A.suite}</p></div>
   <div class="pt-cols">${ordre.map(s => { const L = A.faits.filter(f => f.s === s); return L.length ? `<section class="card"><h3>${T[s]}</h3><ul class="pt-f ${s}">${L.map(f => `<li>${icon(f.ic)}<div><b>${f.t}</b><p>${f.d}</p>${f.sur ? '' : '<small>Piste, à confirmer dans le replay</small>'}</div></li>`).join('')}</ul></section>` : ''; }).join('')}</div>
@@ -234,7 +234,7 @@ async function lancerAnalyse(btn) {
   const html = await analyseZone(), z = $('[data-analyse]');
   if (partie !== P || !z) return; // l'utilisateur a changé de page entre-temps
   z.innerHTML = html;
-  history.replaceState(null, '', partieUrl(P.x.gm.game_id, true));
+  history.replaceState(history.state, '', partieUrl(P.x.gm.game_id, true));
 }
 function saveChiffres(form) {
   const P = partie, gid = form.dataset.chiffres, st = $('[data-chiffres-status]', form);

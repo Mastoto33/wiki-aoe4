@@ -219,7 +219,6 @@
         "jeanne",
         "rus"
       ],
-      "eval": "=",
       "comment": "Gardes du palais et lanciers, défenses à couleuvrine, construction rapide."
     },
     {
@@ -229,7 +228,6 @@
         "horde-or",
         "maliens"
       ],
-      "eval": "-",
       "comment": "Ils visent tes officiers et tes bâtiments isolés : base compacte, officiers à l'abri."
     },
     {
@@ -239,7 +237,6 @@
         "delhi",
         "chinois"
       ],
-      "eval": "+",
       "comment": "Tes pics arrivent plus tôt : frappe à l'Âge II ou III."
     },
     {
@@ -248,7 +245,6 @@
         "sengoku",
         "japonais"
       ],
-      "eval": "-",
       "comment": "Chu ko nu et grenadiers à distance, éviter la mêlée frontale."
     },
     {
@@ -257,7 +253,6 @@
         "ottomans",
         "byzantins"
       ],
-      "eval": "=",
       "comment": "Pilleurs yuan sur l'économie, nids d'abeilles sur les masses."
     }
   ],

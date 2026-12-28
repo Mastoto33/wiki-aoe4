@@ -217,7 +217,6 @@
         "saint-empire",
         "templiers"
       ],
-      "eval": "-",
       "comment": "Arbalètes à support contre l'infanterie de mêlée, pots-de-vin sur leurs unités chères."
     },
     {
@@ -226,7 +225,6 @@
         "horde-or",
         "mongols"
       ],
-      "eval": "-",
       "comment": "Emplacements Meng'an Mouke sur les centres-villes, villageois à cheval repliés vite."
     },
     {
@@ -235,7 +233,6 @@
         "anglais",
         "lancastre"
       ],
-      "eval": "=",
       "comment": "Tribus Mohe et pagodes de fer sur les tireurs."
     },
     {
@@ -245,7 +242,6 @@
         "zhu-xi",
         "abbassides"
       ],
-      "eval": "=",
       "comment": "Harcèlement de cavalerie pour ralentir leur économie."
     },
     {
@@ -254,7 +250,6 @@
         "maliens",
         "vikings"
       ],
-      "eval": "+",
       "comment": "Arbalètes à support et dégâts de zone des pagodes de fer."
     }
   ],

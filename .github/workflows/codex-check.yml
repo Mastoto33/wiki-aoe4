@@ -21,6 +21,7 @@ jobs:
         run: |
           for f in js/*.js; do node --check "$f"; done
           node tools/check.mjs
+          node tools/check-verdicts.mjs
           node tools/check-training.mjs
           node tools/check-search.mjs
           node tools/check-partie.mjs

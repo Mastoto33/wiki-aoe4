@@ -268,7 +268,7 @@ function ao1Comparer(a, b, c) {
   const D = X.at && Y.at && a !== b && [duel1(a, b), duel1(b, a)], v = D && V1(D[0].r);
   const terre = guerre1(a) && guerre1(b);
   return `<h1 style="font-size:34px">Comparateur</h1>${tabs('u')}
-  <div class="picker"><label>Unité 1<select data-aoe1cmp="a">${opt(a)}</select></label><span class="vs">contre</span><label>Unité 2<select data-aoe1cmp="b">${opt(b)}</select></label></div>
+  <div class="picker"><label>Unité 1<select data-aoe1cmp="a">${opt(a)}</select></label>${boutonInverser(`#/aoe1/comparer/${b}/${a}`, 'les deux unités')}<label>Unité 2<select data-aoe1cmp="b">${opt(b)}</select></label></div>
   <div class="tw" style="margin-top:16px"><table class="cmpt"><tr><th></th>${[a, b].map(id => `<th><a class="mcell" href="#/aoe1/e/${id}">${ico1(id)}<span><b>${esc(O1.o[id].n)}</b><small>${O1_AGES[O1.o[id].a]}</small></span></a></th>`).join('')}</tr>
     <tr><td>Coût</td><td>${cost1(X.c, false)}</td><td>${cost1(Y.c, false)}</td></tr>${row('Formation (s)', u => u.c[4], -1)}${row('Points de vie', u => u.hp)}${row('Dégâts par seconde', dps1)}${row('Portée', u => u.r || 0)}${row('Armure, contact', u => u.ar.m)}${row('Armure, perforant', u => u.ar.p)}${row('Vitesse', u => u.sp || 0)}${row('Vue', u => u.los)}
     ${D ? `<tr><td>Dégâts par coup sur l’autre</td>${[[X, Y], [Y, X]].map(([m, o]) => `<td>${dmg1(m, o)}</td>`).join('')}</tr><tr><td>Coups pour l’abattre</td>${D.map((d, i) => `<td class="${d.coups < D[1 - i].coups ? 'win' : ''}">${d.coups}</td>`).join('')}</tr><tr><td>Temps pour l’abattre (s)</td>${D.map((d, i) => `<td class="${d.t < D[1 - i].t ? 'win' : ''}">${fr1(+d.t.toFixed(1))}</td>`).join('')}</tr>` : ''}</table></div>
@@ -282,7 +282,7 @@ function cmpCivs1(a, b, tabs) {
   const col = (c, d) => { const Z = C1(c), l = seul(c, d); return `<div class="card">${cLink1(c)}<p style="margin:10px 0"><b>${esc(Z.phrase)}</b></p><h3>Bonus</h3><ul class="list">${Z.plus.map(p => `<li class="fb"><span>${bonusTxt(p[0])}</span></li>`).join('')}</ul><h3 style="margin-top:14px">Bonus d’équipe</h3><p style="margin:0">${esc(Z.equipe)}.</p>
     ${['u', 'b', 't'].map(k => { const m = l.filter(id => O1.o[id].k === k); return m.length ? `<h3 style="margin-top:14px">${O1_T[k][1]} que l’autre n’a pas <small class="muted">${m.length}</small></h3><div class="uql">${m.map(id => dbi1(id, O1_AGES[O1.o[id].a])).join('')}</div>` : ''; }).join('')}</div>`; };
   return `<h1 style="font-size:34px">Comparateur</h1>${tabs}
-  <div class="picker"><label>Civ 1<select data-aoe1cmpc="a">${opt(a)}</select></label><span class="vs">contre</span><label>Civ 2<select data-aoe1cmpc="b">${opt(b)}</select></label></div>
+  <div class="picker"><label>Civ 1<select data-aoe1cmpc="a">${opt(a)}</select></label>${boutonInverser(`#/aoe1/comparer/civs/${b}/${a}`)}<label>Civ 2<select data-aoe1cmpc="b">${opt(b)}</select></label></div>
   <div class="grid g2" style="margin-top:16px">${col(a, b)}${a === b ? '<div class="card"><p class="muted" style="margin:0">Choisis une deuxième civ.</p></div>' : col(b, a)}</div>
   <p class="muted fine">Aucun taux de victoire entre civs n’est publié pour ce jeu : à toi de lire les écarts.</p>`;
 }
@@ -394,6 +394,6 @@ document.addEventListener('click', e => {
 });
 document.addEventListener('input', e => { if (e.target.matches('[data-aoe1q]')) $('[data-aoe1list]').innerHTML = ao1Rows(e.target.dataset.aoe1q, e.target.value); });
 document.addEventListener('change', e => {
-  if (e.target.matches('[data-aoe1cmp]')) location.hash = `#/aoe1/comparer/${$('[data-aoe1cmp="a"]').value}/${$('[data-aoe1cmp="b"]').value}`;
-  if (e.target.matches('[data-aoe1cmpc]')) location.hash = `#/aoe1/comparer/civs/${$('[data-aoe1cmpc="a"]').value}/${$('[data-aoe1cmpc="b"]').value}`;
+  if (e.target.matches('[data-aoe1cmp]')) remplacer(`#/aoe1/comparer/${$('[data-aoe1cmp="a"]').value}/${$('[data-aoe1cmp="b"]').value}`);
+  if (e.target.matches('[data-aoe1cmpc]')) remplacer(`#/aoe1/comparer/civs/${$('[data-aoe1cmpc="a"]').value}/${$('[data-aoe1cmpc="b"]').value}`);
 });

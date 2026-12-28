@@ -243,7 +243,6 @@
         "rus",
         "chinois"
       ],
-      "eval": "+",
       "comment": "Forteresses avancées et pèlerins en sécurité, puis trébuchets."
     },
     {
@@ -253,7 +252,6 @@
         "jeanne",
         "macedonienne"
       ],
-      "eval": "=",
       "comment": "Empire angevin pour les lanciers lourds, combats près des forteresses."
     },
     {
@@ -262,7 +260,6 @@
         "anglais",
         "lancastre"
       ],
-      "eval": "=",
       "comment": "Royaume de Castille pour les jinetes, chevaliers sur les archers."
     },
     {
@@ -271,7 +268,6 @@
         "sengoku",
         "japonais"
       ],
-      "eval": "-",
       "comment": "Éviter la mêlée frontale : arbalétriers génois et tireurs sous forteresse."
     },
     {
@@ -281,7 +277,6 @@
         "delhi",
         "zhu-xi"
       ],
-      "eval": "=",
       "comment": "République de Venise pour les condottières, finir avant leur artillerie."
     },
     {
@@ -290,7 +285,6 @@
         "mongols",
         "horde-or"
       ],
-      "eval": "=",
       "comment": "Escorter la route des pèlerins, forteresse à mi-chemin."
     }
   ],

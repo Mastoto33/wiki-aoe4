@@ -2,8 +2,35 @@
    Scripts classiques chargés dans l'ordre par index.html : ils partagent la portée globale. */
 'use strict';
 /* ---------- retour ---------- */
-let navN = 0;
-addEventListener('hashchange', () => navN++);
+/* chaque page ouverte dans l'onglet porte son rang (history.state.n) : « Retour » sait donc s'il y a une page du Codex
+   derrière, même après un rechargement ou un passage par les flèches du navigateur. Sinon il remonte à la page parente. */
+let rang = history.state?.n || 0, retourY = null, retourEtat = null; // position et filtres à retrouver quand on revient sur une page
+const positions = {}, etats = {};
+history.scrollRestoration = 'manual';
+history.replaceState({ ...history.state, n: rang }, '');
+addEventListener('scroll', () => { positions[rang] = scrollY; }, { passive: true });
+/* ce que le joueur avait réglé dans la page : champs de recherche, blocs dépliés, pastilles de filtre */
+const PASTILLES = '[data-dbage],[data-dbuq],[data-lmmode]';
+const photo = () => { const v = $('#view'); return { h: rangHash, q: $$('input[type=search]', v).map(i => i.value), d: $$('details', v).map(d => d.open), t: $$(PASTILLES, v).map(b => b.classList.contains('on')) }; };
+function remettre(e) {
+  const v = $('#view'), q = $$('input[type=search]', v), t = $$(PASTILLES, v);
+  if (t.length === e.t.length) t.forEach((b, i) => { if (e.t[i] && !b.classList.contains('on')) b.click(); });
+  if (q.length === e.q.length) q.forEach((x, i) => { if (x.value !== e.q[i]) { x.value = e.q[i]; x.dispatchEvent(new Event('input', { bubbles: true })); } });
+  const d = $$('details', v); if (d.length === e.d.length) d.forEach((x, i) => { x.open = e.d[i]; });
+}
+let rangHash = location.hash;
+function suivreHistorique() {
+  etats[rang] = photo(); rangHash = location.hash;
+  const n = history.state?.n;
+  if (n == null) { rang++; retourY = retourEtat = null; Object.keys(positions).forEach(k => { if (+k >= rang) positions[k] = null; }); history.replaceState({ n: rang }, ''); }
+  else { retourY = positions[n] ?? null; retourEtat = etats[n]?.h === location.hash ? etats[n] : null; rang = n; }
+}
+/* change d'adresse sans ajouter de page à l'historique : réglage d'un outil déjà ouvert */
+function remplacer(hash, garde = true) {
+  if (hash === location.hash) return Promise.resolve();
+  if (garde) retourY = scrollY;
+  history.replaceState({ n: rang }, '', hash); rangHash = hash; return route();
+}
 function parentOf() {
   const [r = '', a, b] = location.hash.replace(/^#\/?/, '').split('/');
   if (JEUX[jeuDe()]?.vue) return jeuCourant().parent(hashParts().slice(1));
@@ -23,9 +50,17 @@ function parentOf() {
   return '#/';
 }
 function goBack() {
-  if (navN > 0) { navN -= 2; history.back(); } else location.hash = parentOf();
+  if (rang > 0) history.back(); else remplacer(parentOf(), false);
 }
 const backBtn = `<button class="back" data-back>${icon('back')}Retour</button>`;
+
+function montrer(el) {
+  el.scrollIntoView({ block: el.offsetHeight > innerHeight * .6 ? 'start' : 'center' });
+  el.classList.remove('vise'); void el.offsetWidth; el.classList.add('vise');
+  if (!el.hasAttribute('tabindex')) el.tabIndex = -1;
+  el.focus({ preventScroll: true });
+  setTimeout(() => el.classList.remove('vise'), 3200);
+}
 
 /* ---------- routeur ---------- */
 let routeVersion = 0;
@@ -62,7 +97,7 @@ async function route() {
     else if (r === 'recherche') html = await viewRecherche(a || '');
     else if (r === 'profil') html = a === 'partie' ? await viewPartie(b, parts[3] === 'analyse') : viewProfil();
     else if (r === 'quiz') { if (a === 'nouveau') quizState = null; html = viewQuiz(); }
-    else if (r === 'partie') { location.replace(`#/civ/${a}/bo`); return; }
+    else if (r === 'partie') { remplacer(`#/civ/${a}/bo`, false); return; }
     else html = viewNotFound();
   } catch (e) {
     console.error(e);
@@ -74,16 +109,21 @@ async function route() {
   view.innerHTML = html;
   mountBuildTraining();
   centrerVille();
-  if (jeu !== 'iv') { document.title = jeu === 'hub' ? 'Hub Age of Empires' : JEUX[jeu].titreDe(parts); window.scrollTo(0, 0); return; }
+  const y0 = retourY ?? 0; retourY = null;
+  if (retourEtat) { const e = retourEtat; retourEtat = null; remettre(e); }
+  if (jeu !== 'iv') { document.title = jeu === 'hub' ? 'Codex Age of Empires' : JEUX[jeu].titreDe(parts); window.scrollTo(0, y0); return; }
   if (r === 'bo' && b === 'build') {
     const build = D.fiches[a]?.bo.find(x => x.id === parts[3]);
     if (build && (boTraining || view.querySelector('.boacc[open]'))) store.set('lastBuild', { civ: a, id: build.id, name: build.nom, training: canTrainBuild(build) });
   }
   const c = r === 'civ' && D.bySlug[a];
   document.title = c ? `${c.nom} · Codex AoE IV` : 'Codex AoE IV';
+  /* définition du glossaire ou chapitre du guide visé par l'adresse : on y descend et on le surligne un instant */
+  const cible = y0 ? null : r === 'savoir' && a === 'glossaire' && b ? 'mot-' + b : r === 'guide' && a ? 'g-' + a : null;
   const pending = sessionStorage.getItem('codex.scroll');
-  if (pending && document.getElementById(pending)) { sessionStorage.removeItem('codex.scroll'); const el = document.getElementById(pending); if (el.tagName === 'DETAILS') { document.querySelectorAll('details.boacc[open]').forEach(d => d !== el && d.removeAttribute('open')); el.open = true; } el.scrollIntoView({ behavior: 'smooth', block: 'start' }); }
-  else window.scrollTo(0, 0);
+  if (cible && document.getElementById(cible)) montrer(document.getElementById(cible));
+  else if (pending && document.getElementById(pending)) { sessionStorage.removeItem('codex.scroll'); const el = document.getElementById(pending); if (el.tagName === 'DETAILS') { document.querySelectorAll('details.boacc[open]').forEach(d => d !== el && d.removeAttribute('open')); el.open = true; } el.scrollIntoView({ behavior: 'smooth', block: 'start' }); }
+  else window.scrollTo(0, y0);
   if (r === 'profil' && !a) loadPlayer();
   /* #/db/<civ>/<type>/<id> : ouvre directement la fiche de l'objet (lien de la recherche) */
   if (r === 'db' && parts[3] && D.db[a]?.[b]) dbModal(a, b, parts[3]);
@@ -119,6 +159,11 @@ document.addEventListener('click', e => {
     else if (ds.unlink !== undefined) { store.set('joueur', null); route(); }
     return;
   }
+  const sw = e.target.closest('[data-swap]');
+  if (sw) { remplacer(sw.dataset.swap).then(() => $('[data-swap]')?.focus({ preventScroll: true })); return; }
+  /* même adresse que la page affichée : pas de changement de page, mais on montre quand même la cible */
+  const la = e.target.closest('a[href^="#/savoir/glossaire/"],a[href^="#/guide/"]');
+  if (la && la.getAttribute('href') === location.hash) { const el = document.getElementById(location.hash.replace(/^#\/savoir\/glossaire\//, 'mot-').replace(/^#\/guide\//, 'g-')); if (el) { e.preventDefault(); montrer(el); } return; }
   const g = e.target.closest('[data-goto]');
   if (g) { document.getElementById(g.dataset.goto)?.scrollIntoView({ behavior: 'smooth', block: 'start' }); return; }
   const t = e.target.closest('[data-set-mine],[data-filter],[data-theme-toggle],[data-scroll],[data-back]');
@@ -155,15 +200,16 @@ document.addEventListener('input', e => {
 });
 document.addEventListener('change', e => {
   const ct = e.target.closest('[data-ct]');
-  if (ct) { const age = location.hash.split('/')[4] || ''; location.hash = `#/contres/${$('[data-ct="me"]').value}/${$('[data-ct="them"]').value}${age ? '/' + age : ''}`; return; }
+  if (ct) { const age = location.hash.split('/')[4] || ''; remplacer(`#/contres/${$('[data-ct="me"]').value}/${$('[data-ct="them"]').value}${age ? '/' + age : ''}`); return; }
   const cp = e.target.closest('[data-cmp]');
-  if (cp) { const v = k => $(`[data-cmp="${k}"]`).value; const k = cp.dataset.cmp; location.hash = `#/comparer/${v('ca')}/${k === 'ca' ? '_' : v('ua')}/${v('cb')}/${k === 'cb' ? '_' : v('ub')}`; return; }
+  if (cp) { const v = k => $(`[data-cmp="${k}"]`).value; const k = cp.dataset.cmp; remplacer(`#/comparer/${v('ca')}/${k === 'ca' ? '_' : v('ua')}/${v('cb')}/${k === 'cb' ? '_' : v('ub')}`); return; }
   const cc = e.target.closest('[data-cmpc]');
-  if (cc) { location.hash = `#/comparer/civs/${$('[data-cmpc="a"]').value}/${$('[data-cmpc="b"]').value}`; return; }
+  if (cc) { remplacer(`#/comparer/civs/${$('[data-cmpc="a"]').value}/${$('[data-cmpc="b"]').value}`); return; }
   const s = e.target.closest('[data-mu]');
   if (!s) return;
   const me = $('[data-mu="me"]').value, them = $('[data-mu="them"]').value;
-  location.hash = `#/matchups/${me || '_'}${them ? '/' + them : ''}`;
+  const url = `#/matchups/${me || '_'}${them ? '/' + them : ''}`;
+  if (hashParts()[2] && them) remplacer(url); else location.hash = url; // le premier adversaire choisi ouvre une page, les suivants la remplacent
 });
 document.addEventListener('keydown', e => {
   if ($('[data-modal]') && e.key === 'Escape') closeModal();
@@ -175,9 +221,9 @@ function applyTheme() { document.documentElement.dataset.theme = curTheme(); }
 async function init() {
   applyTheme();
   try {
-    const [civs, mu, gd, meta, fo, qz] = await Promise.all([getJSON('data/civs.json'), getJSON('data/matchups.json'), getJSON('data/guides.json'), getJSON('data/meta.json').catch(() => null), getJSON('data/savoir/focus.json'), getJSON('data/quiz.json')]);
+    const [civs, mu, gd, meta, fo, qz, ve] = await Promise.all([getJSON('data/civs.json'), getJSON('data/matchups.json'), getJSON('data/guides.json'), getJSON('data/meta.json').catch(() => null), getJSON('data/savoir/focus.json'), getJSON('data/quiz.json'), getJSON('data/verdicts.json').catch(() => null)]);
     FOCUS.push(...fo.map(f => [f.id, f.titre, f.resume, f.civs, f.icone]));
-    D.civs = civs.civs; D.liens = civs.liens; D.dlcs = civs.dlcs; D.matchups = mu; D.guides = gd; D.meta = meta;
+    D.civs = civs.civs; D.liens = civs.liens; D.dlcs = civs.dlcs; D.matchups = mu; D.guides = gd; D.meta = meta; D.verdicts = ve;
     D.civs.forEach(c => { D.bySlug[c.slug] = c; if (c.a4w) A4W_CIV[c.a4w] = c.slug; });
     QZ.push(...qz.questions.map(x => ({ q: x.q, axe: x.axe, r: x.r.map(r => [r.t, r.w]) }))); Object.assign(CTR, qz.profils); Object.assign(TRL, qz.traits); Object.assign(ARCH, qz.archetypes || {});
   } catch (e) {
@@ -186,7 +232,7 @@ async function init() {
   }
   renderFoot();
   setupSearch();
-  addEventListener('hashchange', route);
+  addEventListener('hashchange', () => { suivreHistorique(); route(); });
   route();
   liveMeta();
   /* 127.0.0.1 : pour tester le hors ligne en local (smoke.mjs passe par localhost, sans service worker) */
