@@ -164,6 +164,12 @@ a.dbi,a.mc{text-decoration:none;color:var(--ink)}a.mc:hover{background:var(--pan
 .cpt-s{display:grid;grid-template-columns:repeat(12,1fr);gap:4px;padding:12px 14px 16px;border-top:1px solid var(--line)}
 .cpt-s button{font:inherit;font-size:11.5px;border:0;background:none;color:var(--muted);cursor:pointer;display:flex;flex-direction:column;align-items:center;gap:5px;padding:7px 2px;border-radius:9px;min-width:0}.cpt-s button:hover{background:var(--raise)}.cpt-s span{max-width:100%;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
 .cpt-s .flag.gd{width:42px;height:42px;margin:0}.cpt-s .on{color:var(--ink);font-weight:600;background:var(--raise)}.cpt-s .on .flag{outline:3px solid #c9a24e;outline-offset:2px;border-radius:50%}
+.regs2{display:grid;grid-template-columns:repeat(5,1fr);gap:12px}
+.reg2{position:relative;height:230px;border-radius:8px;overflow:hidden;border:2px solid #a5813f;color:#fff3d2;text-decoration:none;background:#36271a;display:flex;align-items:flex-end}
+.reg2 i{position:absolute;inset:0;background-size:auto 190%;background-position:69% 12%;transition:transform .25s}.reg2:hover i,.reg2:focus-visible i{transform:scale(1.05)}
+.reg2 span{position:relative;width:100%;padding:9px 13px 10px;background:linear-gradient(#59432a,#36271a);border-top:2px solid #a5813f;display:flex;justify-content:space-between;align-items:baseline;gap:8px}.reg2 b{font:700 18px Georgia,serif}.reg2 small{font-size:13px;color:#e4c98c;white-space:nowrap}
+.petit{margin-top:14px}.hud-c small{font-size:12.5px;color:#e4c98c}.petit .reg2{height:92px}.petit .reg2 b{font-size:15.5px}.petit .reg2 span{padding:6px 11px}.reg2.on{border-color:#e3bd62;box-shadow:0 0 0 2px #e3bd62}.reg2.on span{background:linear-gradient(#e3bd62,#b98d35)}.reg2.on b,.reg2.on small{color:#2a1e10}
+.deroule2 .vue3{margin:0}.deroule2{animation:deroule2 .35s ease-out}@keyframes deroule2{from{opacity:0;transform:translateY(-14px)}}@media (prefers-reduced-motion:reduce){.deroule2{animation:none}.reg2 i{transition:none}}
 /* AoE II : le village vu en biais, étiquettes de pierre, cercle de sélection, panneau de commande et mini-carte en losange */
 .vil2 .vil3-in{aspect-ratio:1600/480;background-color:#7f9a4c}
 .lieu2{position:absolute;top:var(--y);width:13.5%;height:33%;transform:translate(-50%,-50%);border-radius:12px;color:#f4e6c3;text-decoration:none}
@@ -192,6 +198,7 @@ a.dbi,a.mc{text-decoration:none;color:var(--ink)}a.mc:hover{background:var(--pan
   .cpt-n{left:10px;top:10px;padding:5px 12px 5px 6px;gap:8px}.cpt-n h2{font-size:17px}.cpt-n .flag.gd.lg{width:40px;height:40px}
   .cpt-f{display:none}.lieu3{bottom:17%}
   .hud2{grid-template-columns:1fr auto;padding:14px;gap:14px}.hud-t,.hud-c{grid-column:1/-1}.hud-t{order:3}.hud-c .flag.gd.lg{width:58px;height:58px}.hud-u{gap:4px}.hud-u a{width:74px}.mini2 div{zoom:.72}
+  .regs2{grid-template-columns:1fr 1fr}.reg2{height:140px}.reg2:first-child{grid-column:1/-1}.petit{display:flex;flex-wrap:wrap;gap:8px}.petit .reg2{height:auto;flex:1 0 auto}.petit .reg2 i{display:none}.petit .reg2 span{border:0}
   .cpt2 .cpt-s{display:grid;grid-auto-flow:column;grid-template-columns:none;grid-template-rows:repeat(2,auto);grid-auto-columns:72px}
   .en3{grid-template-columns:repeat(auto-fill,minmax(98px,1fr))}
 }

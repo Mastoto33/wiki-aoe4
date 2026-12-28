@@ -44,7 +44,7 @@ const ROUTES = [
   'aoe3/e/musketeer', 'aoe3/e/barracks', 'aoe3/e/gang-saw', 'aoe3/e/standard-army', 'aoe3/e/falconet', 'aoe3/e/bow-rider', 'aoe3/e/inconnu', ...['unites', 'batiments', 'technos'].map(t => `aoe3/db/${t}`),
   ...Object.keys(AO3.civs).flatMap(c => [`aoe3/civ/${c}`, `aoe3/civ/${c}/histoire`, `aoe3/civ/${c}/metropole`]), ...['unites', 'batiments', 'technos', 'bo'].map(t => `aoe3/civ/francais/${t}`), 'aoe3/civ/polonais/bo',
   /* AoE II */
-  'aoe2', 'aoe2/civs', 'aoe2/civs/arc', 'aoe2/civs/ameriques', 'aoe2/bo', 'aoe2/bo/rush', 'aoe2/bo/francs', 'aoe2/bo/wei', 'aoe2/bo/eclaireurs-22', 'aoe2/contres', 'aoe2/contres/3', 'aoe2/contres/4/nombre', 'aoe2/contres/4/depense/toutes', 'aoe2/comparer', 'aoe2/comparer/knight/pikeman', 'aoe2/comparer/civs', 'aoe2/comparer/civs/francs/mayas',
+  'aoe2', 'aoe2/civs', 'aoe2/civs/toutes', 'aoe2/civs/europe', 'aoe2/civs/afrique', 'aoe2/civs/orient', 'aoe2/civs/asie', 'aoe2/civs/ameriques', 'aoe2/bo', 'aoe2/bo/rush', 'aoe2/bo/francs', 'aoe2/bo/wei', 'aoe2/bo/eclaireurs-22', 'aoe2/contres', 'aoe2/contres/3', 'aoe2/contres/4/nombre', 'aoe2/contres/4/depense/toutes', 'aoe2/comparer', 'aoe2/comparer/knight/pikeman', 'aoe2/comparer/civs', 'aoe2/comparer/civs/francs/mayas',
   'aoe2/meta', 'aoe2/bases', 'aoe2/histoire', 'aoe2/db', 'aoe2/apprendre', 'aoe2/outils', 'aoe2/encyclopedie', 'aoe2/plus', 'aoe2/sources', 'aoe2/recherche/chevalier', 'aoe2/page-inconnue', 'aoe2/constructor',
   'aoe2/e/knight', 'aoe2/e/castle', 'aoe2/e/bloodlines', 'aoe2/e/longbowman', 'aoe2/e/inconnu', ...['unites', 'batiments', 'technos'].map(t => `aoe2/db/${t}`),
   ...Object.keys(AO2.civs).flatMap(c => [`aoe2/civ/${c}`, `aoe2/civ/${c}/histoire`]), ...['matchups', 'unites', 'batiments', 'technos', 'bo'].map(t => `aoe2/civ/francs/${t}`), 'aoe2/civ/wei/matchups', 'aoe2/civ/wei/bo',
@@ -75,7 +75,7 @@ for (const [name, opts] of VIEWPORTS) {
     if (wide) fails.push(`${name} #/${r} : débordement horizontal`);
   }
   /* bouton Retour sur une page ouverte directement (lien partagé, appli installée) */
-  for (const [from, to] of [['bo/japonais', '#/bo'], ['bo/japonais/eco', '#/bo/japonais'], ['civ/japonais/bo', '#/civs'], ['savoir/glossaire', '#/encyclopedie'], ['contres/francais/anglais/2', '#/outils'], ['db/francais', '#/db'], ['e/unites/spearman', '#/encyclopedie'], ['aom/dieu/zeus', '#/aom/dieux'], ['aom/bo/hades/hades-deux-forums', '#/aom/bo/hades'], ['aom/e/hoplite', '#/aom/encyclopedie'], ['aoe2/civ/francs/histoire', '#/aoe2/civs'], ['aoe2/bo/eclaireurs-22', '#/aoe2/bo'], ['aoe1/civ/grecs/histoire', '#/aoe1/civs'], ['aoe1/e/hoplite', '#/aoe1/db/unites']]) {
+  for (const [from, to] of [['bo/japonais', '#/bo'], ['bo/japonais/eco', '#/bo/japonais'], ['civ/japonais/bo', '#/civs'], ['savoir/glossaire', '#/encyclopedie'], ['contres/francais/anglais/2', '#/outils'], ['db/francais', '#/db'], ['e/unites/spearman', '#/encyclopedie'], ['aom/dieu/zeus', '#/aom/dieux'], ['aom/bo/hades/hades-deux-forums', '#/aom/bo/hades'], ['aom/e/hoplite', '#/aom/encyclopedie'], ['aoe2/civ/francs/histoire', '#/aoe2/civs/europe'], ['aoe2/civs/asie', '#/aoe2/civs'], ['aoe2/bo/eclaireurs-22', '#/aoe2/bo'], ['aoe1/civ/grecs/histoire', '#/aoe1/civs'], ['aoe1/e/hoplite', '#/aoe1/db/unites']]) {
     errs = [];
     const p2 = await ctx.newPage();
     p2.on('pageerror', e => errs.push(e.message));
@@ -135,7 +135,9 @@ for (const [name, opts] of VIEWPORTS) {
     await p3.waitForSelector('#view h1:has-text("Codex AoE III")');
     /* le comptoir : changer de métropole, passer en liste et revenir, entrer par un bâtiment */
     /* les villages d'AoE II : changer de civ, passer en liste et revenir, entrer par un bâtiment */
-    await p3.goto(BASE + '#/aoe2/civs');
+    await p3.goto(BASE + '#/aoe2/civs'); await p3.waitForSelector('.reg2');
+    if (await p3.locator('.cpt2, .gcard').count()) fails.push(name + ' AoE II : des civs affichées avant le choix du continent');
+    await p3.click('.reg2[href="#/aoe2/civs/asie"]');
     await p3.click('.cpt-s [data-aoe2-village="mongols"]');
     await p3.waitForSelector('.hud-c h2:has-text("Mongols")');
     await p3.click('[data-aoe2-vue="liste"]');
