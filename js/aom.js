@@ -34,7 +34,6 @@ const AOM_T = { u: ['Unité', 'Unités', 'unites'], b: ['Bâtiment', 'Bâtiments
 const AOM_RES = [['Nourriture', 'food'], ['Bois', 'wood'], ['Or', 'goldr'], ['Faveur', 'favor']];
 const AOM_CL = { inf: "l'infanterie", arc: 'les soldats à distance', cav: 'la cavalerie', siege: 'le siège', myth: 'les unités mythiques', hero: 'les héros', vil: 'les villageois', ship: 'les navires', hum: 'les soldats humains', titan: 'les Titans', arcship: 'les navires à flèches', ccship: 'les navires de corps à corps', bat: 'les bâtiments', tour: 'les tours', gibier: 'le gibier' };
 const AOM_KIND = { inf: 'Infanterie', arc: 'Soldat à distance', cav: 'Cavalerie', siege: 'Siège', myth: 'Unité mythique', hero: 'Héros', vil: 'Villageois', ship: 'Navire', titan: 'Titan', scout: 'Éclaireur' };
-const fr1 = n => String(n).replace('.', ',');
 const pct1 = n => n.toFixed(1).replace('.', ',') + ' %';
 const ageTri = (a, b) => A.age[a] - A.age[b] || A.o[a].i - A.o[b].i;
 
@@ -76,7 +75,6 @@ const gico = (g, cls = '') => `<img class="flag gd ${cls}" src="img/aom/dieu-${g
 const art = g => `img/aom/art-${g}.webp`;
 /* illustration calée sur le visage du dieu (« visage » : hauteur en % dans l'image) */
 const artBg = g => `<i class="artbg" style="background-image:url(${art(g)});transform:translateY(-${G_(g).visage}%)"></i>`;
-const enTag = (en, n) => en === n ? '' : `<span class="en" lang="en" title="Nom officiel anglais">${esc(en)}</span>`;
 const aCost = (c, t = true) => !c ? '' : `<div class="costs">${AOM_RES.map(([n, v], i) => c[i] ? `<span title="${n}"><i style="background:var(--${v})"></i>${fr1(c[i])}</span>` : '').join('')}${t && c[4] ? `<span class="muted">${icon('clock', 'h-ic')}${fr1(c[4])} s</span>` : ''}</div>`;
 const favCost = x => x.fav ? `<div class="costs"><span title="Faveur, à partir du 2e lancement"><i style="background:var(--favor)"></i>${fr1(x.fav[0])}${x.fav[1] ? ` <small class="muted">+${fr1(x.fav[1])} par usage</small>` : ''}</span><span class="muted">${icon('clock', 'h-ic')}${fr1(x.fav[2])} s</span></div>` : x.copie ? '<p class="muted fine">Même prix que le pouvoir copié</p>' : '';
 const aKind = x => x.k !== 'u' ? AOM_T[x.k][0] : (x.cl || []).map(c => AOM_KIND[c]).filter(Boolean).slice(0, 2).join(', ') || 'Unité';
@@ -86,12 +84,8 @@ const aHead = (g, k, t, s, ic = '') => `<div class="dbhead">${artBg(g)}<div>${ic
 const gLink = g => `<a class="glink" href="#/aom/dieu/${g}">${gico(g, 'sm')}${esc(G_(g).nom)}</a>`;
 const mLink = m => `<a class="glink" href="#/aom/mineur/${m}">${mico(m, 'sm')}${esc(A.base.mineurs[m].n)}</a>`;
 const oldBo = b => (new Date(A.meta.patch.date) - new Date(b.maj || b.date)) / 864e5 > 365;
-/* textes des builds : [Nom|identifiant] devient un lien vers la fiche */
-const REFO = /\[([^|\]]+)\|([^\]]+)\]/g;
 const boTxt = t => esc(t).replace(REFO, (_, n, id) => A.o[id] ? `<a class="elink" href="#/aom/e/${id}">${n}</a>` : n);
 const boIcs = t => [...new Set([...t.matchAll(REFO)].map(m => m[2]))].filter(id => A.o[id]).slice(0, 4).map(id => aico(id, 'sm')).join('');
-/* chiffres mis en avant dans un bonus */
-const bonusTxt = t => t.split(/([+−]?\d+(?:,\d+)?(?: %)?)/).map((x, i) => i % 2 ? `<em class="num">${esc(x)}</em>` : esc(x)).join('');
 function aomMine() {
   const f = mesDieux().filter(g => A.base && G_(g));
   return f.length ? `<h4>${f.length > 1 ? 'Mes dieux' : 'Mon dieu'}</h4>${f.map((g, i) => `<a class="mine" href="#/aom/dieu/${g}">${gico(g, 'sm')}<b>${esc(G_(g).nom)}</b>${i ? '' : '<small>principal</small>'}</a>`).join('')}` : '';
@@ -169,12 +163,12 @@ function aomHome() {
       ${tile('#/aom/outils', 'target', 'Préparer une partie', 'Builds et comparateur d’unités')}
       ${tile('#/aom/sources', 'info', 'Sources et fiabilité', 'D’où viennent les infos, et ce qui manque')}
     </div></div>
-    <div class="card minecard"><div class="mclabel">Mon dieu</div>
+    <div class="card minecard ${G ? '' : 'vide'}"><div class="mclabel">Mon dieu</div>
       ${G ? `<a href="#/aom/dieu/${g}" class="mchead">${gico(g, 'lg')}<div><h2 class="display" style="font-size:22px">${esc(G.nom)}</h2><span class="muted">${A.panth[G.pan].nom}</span></div></a>
         <p class="muted" style="margin:0 0 12px;font-size:14px">${esc(G.focus)}. ${pct1(s.wr)} de victoires, ${aRank(g)}<sup>e</sup> sur ${A.meta.stats.length}.</p>
         <div style="display:flex;gap:8px;flex-wrap:wrap"><a class="btn sm" href="#/aom/dieu/${g}/mineurs">Ses dieux mineurs</a><a class="btn sm" href="#/aom/bo/${g}">Ses build orders</a></div>
         <div class="mclinks"><details class="chg"><summary>Changer de dieu principal</summary>${godPicker()}</details></div>`
-      : `<p style="margin:6px 0 10px;font-size:14px">Épingle ton dieu majeur pour le retrouver ici et dans le menu.</p><details class="home-pick"><summary class="btn">Choisir mon dieu</summary>${godPicker()}</details>`}
+      : `<p>Épingle ton dieu majeur pour le retrouver ici et dans le menu.</p><details class="home-pick"><summary class="btn">Choisir mon dieu</summary>${godPicker()}</details>`}
     </div></div>${aomMeta()}`;
 }
 
@@ -182,7 +176,7 @@ function aomHome() {
 const gCard = g => { const G = G_(g), n = aBO(g).length; return `<a class="gcard" href="#/aom/dieu/${g}"><div class="gc" style="background-image:url(${art(g)})">${n ? `<span class="dot">${n} build${n > 1 ? 's' : ''}</span>` : ''}</div><div class="gb"><b>${esc(G.nom)}</b><p>${esc(G.focus)}</p></div></a>`; };
 function aomDieux(pan) {
   const P = A.panth[pan] ? [A.panth[pan]] : A.base.pantheons;
-  return `<h1 style="font-size:34px">Dieux majeurs</h1><p class="lead">Tu choisis un dieu majeur avant la partie. À chaque âge, il te propose deux dieux mineurs : tu en prends un, avec son pouvoir, son unité mythique et ses technologies.</p>
+  return `<h1 class="ptitre">Dieux majeurs</h1><p class="lead">Tu choisis un dieu majeur avant la partie. À chaque âge, il te propose deux dieux mineurs : tu en prends un, avec son pouvoir, son unité mythique et ses technologies.</p>
   <div class="filters"><a class="chip ${A.panth[pan] ? '' : 'on'}" href="#/aom/dieux">Tous les panthéons</a>${A.base.pantheons.map(p => `<a class="chip ${p.id === pan ? 'on' : ''}" href="#/aom/dieux/${p.id}">${p.nom}</a>`).join('')}</div>
   ${P.map(p => `<div class="sec-title"><h2>${p.nom}</h2><span class="muted" style="font-size:13px">${p.dieux.length} dieux</span></div><div class="gallery aomg">${p.dieux.map(gCard).join('')}</div>`).join('')}`;
 }
@@ -222,7 +216,7 @@ async function aomDieu(g, tab = 'apercu') {
   </aside></div>`;
 }
 function aomMineurs() {
-  return `<h1 style="font-size:34px">Dieux mineurs</h1><p class="lead">Les ${Object.keys(A.base.mineurs).length} dieux mineurs, par âge. Chacun apporte un pouvoir divin, une ou plusieurs unités mythiques et des technologies.</p>${[2, 3, 4].map(a => `<div class="sec-title"><h2>${AOM_AGES[a]}</h2></div><div class="dbgrid">${Object.entries(A.base.mineurs).filter(([, m]) => m.age === a).map(([k, m]) => `<a class="dbi" href="#/aom/mineur/${k}">${mico(k)}<div><b>${esc(m.n)}</b><span>${esc(m.titre)}</span><span class="muted">${esc(m.focus)}</span></div></a>`).join('')}</div>`).join('')}`;
+  return `<h1 class="ptitre">Dieux mineurs</h1><p class="lead">Les ${Object.keys(A.base.mineurs).length} dieux mineurs, par âge. Chacun apporte un pouvoir divin, une ou plusieurs unités mythiques et des technologies.</p>${[2, 3, 4].map(a => `<div class="sec-title"><h2>${AOM_AGES[a]}</h2></div><div class="dbgrid">${Object.entries(A.base.mineurs).filter(([, m]) => m.age === a).map(([k, m]) => `<a class="dbi" href="#/aom/mineur/${k}">${mico(k)}<div><b>${esc(m.n)}</b><span>${esc(m.titre)}</span><span class="muted">${esc(m.focus)}</span></div></a>`).join('')}</div>`).join('')}`;
 }
 async function aomMineur(m) {
   const X = A.base.mineurs[m]; if (!X) return aom404();
@@ -239,7 +233,7 @@ async function aomMineur(m) {
 function aomPouvoirs() {
   const P = Object.keys(A.o).filter(id => A.o[id].k === 'p').sort(ageTri), l = P.filter(id => !A.o[id].passif), pas = P.filter(id => A.o[id].passif);
   const card = id => { const x = A.o[id], src = A.mi[id] ? [...A.mi[id]].map(m => esc(A.base.mineurs[m].n)) : [...A.own[id]].map(g => esc(G_(g).nom)); return `<a class="mc" href="#/aom/e/${id}">${aico(id)}<div><b>${esc(x.n)}</b> <span class="muted" style="font-size:13px">${src.join(', ')}</span><p>${esc(x.d)}</p>${favCost(x)}</div></a>`; };
-  return `<h1 style="font-size:34px">Pouvoirs divins</h1><p class="lead">Le premier lancement est gratuit. Ensuite, chaque relance coûte de la faveur, un peu plus cher à chaque fois, et il faut attendre la recharge.</p>
+  return `<h1 class="ptitre">Pouvoirs divins</h1><p class="lead">Le premier lancement est gratuit. Ensuite, chaque relance coûte de la faveur, un peu plus cher à chaque fois, et il faut attendre la recharge.</p>
   ${[1, 2, 3, 4].map(a => { const k = l.filter(id => A.age[id] === a); return k.length ? `<div class="sec-title"><h2>${AOM_AGES[a]}</h2><span class="muted" style="font-size:13px">${k.length}</span></div><div class="meca">${k.map(card).join('')}</div>` : ''; }).join('')}
   <div class="sec-title"><h2>Bénédictions et voies du Bushido</h2><span class="muted" style="font-size:13px">permanentes</span></div><div class="meca">${pas.map(card).join('')}</div>`;
 }
@@ -268,7 +262,7 @@ function aomBO(g, id) {
   if (g) { const G = G_(g); return aHead(g, 'Build orders', esc(G.nom), esc(G.focus), gico(g, 'lg')) + `<div style="height:16px"></div>` + aomBoList(g, aBO(g).some(b => b.id === id) ? id : '') +
     `<div class="sec-title"><h2>Autre dieu</h2><a href="#/aom/dieu/${g}">Fiche de ${esc(G.nom)} →</a></div><div class="exs">${[...new Set(A.bo.bo.map(b => b.d))].filter(x => x !== g).map(x => `<a class="glink" href="#/aom/bo/${x}">${gico(x, 'sm')}${esc(G_(x).nom)}</a>`).join('')}</div>`; }
   const tileB = x => { const n = aBO(x).length; return `<a class="botile ${n ? '' : 'off'}" href="#/aom/bo/${x}"><div class="bt-c aomb" style="background-image:url(${art(x)})"></div><div class="bt-b"><b>${esc(G_(x).nom)}</b><span>${n ? `${n} build` : 'pas encore de source'}</span></div></a>`; };
-  return `<h1 style="font-size:34px">Build orders</h1><p class="lead">${A.bo.bo.length} builds, tous tirés de guides publiés, avec l'auteur, le lien et la date. Un dieu grisé n'a pas encore de build que je puisse sourcer.</p>
+  return `<h1 class="ptitre">Build orders</h1><p class="lead">${A.bo.bo.length} builds, tous tirés de guides publiés, avec l'auteur, le lien et la date. Un dieu grisé n'a pas encore de build que je puisse sourcer.</p>
     ${A.base.pantheons.map(p => `<div class="sec-title"><h2>${p.nom}</h2></div><div class="botiles">${p.dieux.map(tileB).join('')}</div>`).join('')}`;
 }
 
@@ -281,7 +275,7 @@ function aomDbRows(pan, k, q = '') {
   return l.length ? byAge(l, id => { const own = all.filter(g => A.own[id].has(g)); return dbi(id, `${k === 't' ? esc(A.o[id].d) : aKind(A.o[id])}${own.length < all.length ? `<em class="mgk only">${own.map(g => esc(G_(g).nom)).join(', ')}</em>` : ''}`); }) : '<p class="muted">Rien ne correspond.</p>';
 }
 function aomDB(pan, type) {
-  if (!A.panth[pan]) return `<h1 style="font-size:34px">Base de données</h1><p class="lead">Unités, bâtiments et technologies de chaque panthéon, avec coûts et statistiques tirés des fichiers du jeu.</p><div class="gallery">${A.base.pantheons.map(p => `<a class="gcard" href="#/aom/db/${p.id}/unites"><div class="gc aomb" style="background-image:url(${art(p.dieux[0])})"></div><div class="gb"><b>${p.nom}</b><p>${panIds(p.id, 'u').length} unités, ${panIds(p.id, 'b').length} bâtiments, ${panIds(p.id, 't').length} technologies</p></div></a>`).join('')}</div>`;
+  if (!A.panth[pan]) return `<h1 class="ptitre">Base de données</h1><p class="lead">Unités, bâtiments et technologies de chaque panthéon, avec coûts et statistiques tirés des fichiers du jeu.</p><div class="gallery">${A.base.pantheons.map(p => `<a class="gcard" href="#/aom/db/${p.id}/unites"><div class="gc aomb" style="background-image:url(${art(p.dieux[0])})"></div><div class="gb"><b>${p.nom}</b><p>${panIds(p.id, 'u').length} unités, ${panIds(p.id, 'b').length} bâtiments, ${panIds(p.id, 't').length} technologies</p></div></a>`).join('')}</div>`;
   const [t, k] = DB_T.find(x => x[0] === type) || DB_T[0], P = A.panth[pan];
   return aHead(P.dieux[0], 'Base de données', P.nom, `données du jeu ${A.base.donnees}, équilibrage ${A.base.patch} ajouté`) +
     `<div class="filters">${A.base.pantheons.map(p => `<a class="chip ${p.id === pan ? 'on' : ''}" href="#/aom/db/${p.id}/${t}">${p.nom}</a>`).join('')}</div>
@@ -329,7 +323,7 @@ function aomComparer(a, b) {
   const main = u => u.w[0] || { d: [0, 0, 0, 0] }, dmg = u => u.w.length ? +(main(u).d.reduce((s, n) => s + n, 0) / (main(u).s || 1)).toFixed(1) : 0;
   const vs = (u, v) => Math.max(1, ...(v.cl || []).map(c => bonusVs(u, c)));
   const phrase = (u, v) => { const m = vs(u, v); return m > 1 ? `<li><b>${esc(u.n)}</b> a un multiplicateur de <b>×${fr1(m)}</b> contre ${esc(v.n)}.</li>` : ''; };
-  return `<h1 style="font-size:34px">Comparateur d'unités</h1><p class="lead">Deux unités côte à côte, avec leurs valeurs de base. La meilleure est en vert.</p>
+  return `<h1 class="ptitre">Comparateur d'unités</h1><p class="lead">Deux unités côte à côte, avec leurs valeurs de base. La meilleure est en vert.</p>
   <div class="picker"><label>Unité 1<select data-aomcmp="a">${opt(a)}</select></label>${boutonInverser(`#/aom/comparer/${b}/${a}`, 'les deux unités')}<label>Unité 2<select data-aomcmp="b">${opt(b)}</select></label></div>
   <div class="tw" style="margin-top:16px"><table class="cmpt"><tr><th></th>${[a, b].map(id => `<th><a class="mcell" href="#/aom/e/${id}">${aico(id)}<span><b>${esc(A.o[id].n)}</b><small>${aKind(A.o[id])}</small></span></a></th>`).join('')}</tr>
     <tr><td>Coût</td><td>${aCost(X.c, false)}</td><td>${aCost(Y.c, false)}</td></tr>${row('Formation (s)', u => u.c[4], -1)}${row('Population', u => u.pop || 0, -1)}${row('Points de vie', u => u.hp)}${row('Armure, tranchant (%)', u => u.ar[0])}${row('Armure, perforant (%)', u => u.ar[1])}${row('Armure, écrasement (%)', u => u.ar[2])}${row('Dégâts par seconde, attaque principale', dmg)}${row('Portée', u => main(u).r > 2 ? main(u).r : 0)}${row('Vitesse', u => u.sp || 0)}${row('Vue', u => u.los || 0, 1)}</table></div>
@@ -355,12 +349,12 @@ const aomPantheons = () => aHead('odin', 'Apprendre', 'Les 7 panthéons', 'Comme
 const aomApprendre = () => aHead('odin', 'Apprendre', 'Apprendre à jouer', 'Les règles propres à Mythology, puis les différences entre panthéons.') + `<div class="quick" style="margin-top:18px">${tile('#/aom/bases', 'guide', 'Les bases', 'Contres, faveur, pouvoirs, âges')}${tile('#/aom/pantheons', 'book', 'Les 7 panthéons', 'Faveur, style et dieux de chacun')}${tile('#/aom/histoire', 'scroll', 'Histoire et mythes', 'Qui sont les dieux, du majeur au mineur')}${tile('#/aom/bo', 'bo', 'Build orders', 'Des ouvertures étape par étape')}${tile('#/aom/dieux', 'civs', 'Choisir son dieu', 'Les 23 dieux majeurs et leurs bonus')}</div>`;
 const aomOutils = () => aHead('hades', 'Stratégie', 'Préparer une partie', 'Choisis ton ouverture et vérifie tes unités.') + `<div class="quick" style="margin-top:18px">${tile('#/aom/bo', 'bo', 'Build orders', `${A.bo.bo.length} builds sourcés`)}${tile('#/aom/comparer', 'scale', 'Comparateur d’unités', 'Deux unités côte à côte')}${tile('#/aom/bases', 'target', 'Qui bat qui', 'Le triangle des contres')}${tile('#/aom/mineurs', 'starf', 'Dieux mineurs', 'Comparer les choix de chaque âge')}</div>`;
 const aomEncyclo = () => aHead('isis', 'Encyclopédie', 'Encyclopédie', 'Tout le contenu du jeu, tiré de ses fichiers de données.') + `<form class="psearch" data-qsearch style="margin-top:18px"><input name="q" type="search" placeholder="Une unité, un pouvoir, une techno, en français ou en anglais…" aria-label="Rechercher dans l'encyclopédie"><button class="btn primary" type="submit">Chercher</button></form><div class="quick" style="margin-top:18px">${tile('#/aom/db', 'db', 'Base de données', 'Unités, bâtiments et technos des 7 panthéons')}${tile('#/aom/dieux', 'civs', 'Dieux majeurs', 'Les 23, par panthéon')}${tile('#/aom/mineurs', 'starf', 'Dieux mineurs', `Les ${Object.keys(A.base.mineurs).length}, par âge`)}${tile('#/aom/histoire', 'scroll', 'Histoire et mythes', 'Les récits derrière les 92 dieux')}${tile('#/aom/pouvoirs', 'bulb', 'Pouvoirs divins', 'Effet, coût et recharge')}</div>`;
-const aomPlus = () => `<h1 style="font-size:30px">Plus</h1>${AOM_NAV.filter(([t]) => t && t !== 'Apprendre').map(([t, hub, items]) => `<div class="sec-title"><h2>${t}</h2>${hub ? `<a href="#/${hub}">Tout voir →</a>` : ''}</div><div class="hits">${items.map(([, h, ic, l]) => `<a class="hit" href="#/${h}"><span class="mi bat">${icon(ic)}</span><span class="ht"><b>${l}</b></span></a>`).join('')}</div>`).join('')}<div class="sec-title"><h2>Hub</h2></div><div class="hits"><a class="hit" href="#/jeux"><span class="mi bat">${icon('more')}</span><span class="ht"><b>Changer de jeu</b></span></a></div>`;
+const aomPlus = () => `<h1 class="ptitre">Plus</h1>${AOM_NAV.filter(([t]) => t && t !== 'Apprendre').map(([t, hub, items]) => `<div class="sec-title"><h2>${t}</h2>${hub ? `<a href="#/${hub}">Tout voir →</a>` : ''}</div><div class="hits">${items.map(([, h, ic, l]) => `<a class="hit" href="#/${h}"><span class="mi bat">${icon(ic)}</span><span class="ht"><b>${l}</b></span></a>`).join('')}</div>`).join('')}<div class="sec-title"><h2>Hub</h2></div><div class="hits"><a class="hit" href="#/jeux"><span class="mi bat">${icon('more')}</span><span class="ht"><b>Changer de jeu</b></span></a></div>`;
 function aomSources() {
   const sans = Object.keys(A.base.dieux).filter(g => !aBO(g).length);
   const li = (ev, t, d) => `<tr><td><span class="ev ${ev[0]}">${ev[1]}</span></td><td><b>${t}</b></td><td>${d}</td></tr>`;
   const S = ['p', 'Sourcé'], M = ['e', 'À nuancer'], N = ['m', 'Manquant'];
-  return `<h1 style="font-size:34px">Sources et fiabilité</h1><p class="lead">Ce qui est solide, ce qui l'est moins, et ce qui manque.</p>
+  return `<h1 class="ptitre">Sources et fiabilité</h1><p class="lead">Ce qui est solide, ce qui l'est moins, et ce qui manque.</p>
   <div class="tw"><table><tr><th>État</th><th>Contenu</th><th>D'où ça vient</th></tr>
     ${li(S, 'Coûts, statistiques, arbres des dieux', `Fichiers du jeu au niveau du patch ${A.base.donnees}, repris de <a href="https://aomtechtree.com/" target="_blank" rel="noopener">aomtechtree.com ↗</a> (projet libre). J'y ai ajouté l'équilibrage du ${A.base.patch} pour l'Archère amazone, les murs, les tours et le Lycaon. Écarts connus : l'Homme-scorpion (dégâts dans la durée baissés au 19.16764) et quelques effets spéciaux du 19.18883, comme ceux de l'Oni et de la Sirène, ne sont pas chiffrés ici.`)}
     ${li(S, 'Bonus des dieux majeurs et faveur', 'Textes et valeurs du jeu.')}

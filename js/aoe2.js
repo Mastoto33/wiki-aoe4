@@ -3,7 +3,7 @@
    #/aoe2/comparer/<a>/<b>, #/aoe2/comparer/civs/<a>/<b>, #/aoe2/bases, #/aoe2/histoire/<civ>, #/aoe2/db/<type>, #/aoe2/e/<objet>,
    #/aoe2/sources, #/aoe2/recherche/<texte>.
    Données : data/aoe2/ (base.json et db.json sont générés par tools/build_aoe2.py ; meta.json, bo.json et histoire/ sont écrits à la main).
-   Scripts classiques chargés dans l'ordre par index.html : ils partagent la portée globale (enTag, fr1… viennent de js/aom.js). */
+   Scripts classiques chargés dans l'ordre par index.html : ils partagent la portée globale (enTag, fr1… viennent de js/jeux.js). */
 'use strict';
 const AO2_NAV = [
   [null, null, [['home', 'aoe2', 'home', 'Accueil'], ['civs', 'aoe2/civs', 'civs', 'Civilisations']]],
@@ -96,7 +96,6 @@ function duel2(a, b, nombre) {
   /* tireur plus rapide qu'une cible de corps à corps : il peut reculer en tirant */
   return { r, fuit: ecart > 0 && !Y.r && X.sp > Y.sp ? 1 : ecart < 0 && !X.r && Y.sp > X.sp ? -1 : 0, coups: Math.ceil(Y.hp / dmg2(X, Y)), t: Math.ceil(Y.hp / dmg2(X, Y)) * X.rt };
 }
-const V2 = r => r >= 2 ? ['pp', '++', 'très favorable'] : r >= 1.25 ? ['p', '+', 'favorable'] : r > .8 ? ['e', '=', 'équilibré'] : r > .5 ? ['m', '−', 'défavorable'] : ['mm', '−−', 'très défavorable'];
 
 /* ---------- accueil ---------- */
 const picker2 = () => `<div class="fpick"><div class="fpg">${ao2Slugs().map(c => `<button class="fp" data-aoe2-main="${c}" title="${esc(C2(c).nom)}">${cico2(c, 'fpf')}<span>${esc(C2(c).nom)}</span></button>`).join('')}</div></div>`;
@@ -112,12 +111,12 @@ function ao2Home() {
       ${tile('#/aoe2/outils', 'target', 'Préparer une partie', 'Builds, contres et comparateurs')}
       ${tile('#/aoe2/sources', 'info', 'Sources et fiabilité', 'D’où viennent les infos, et ce qui manque')}
     </div></div>
-    <div class="card minecard"><div class="mclabel">Ma civ</div>
+    <div class="card minecard ${X ? '' : 'vide'}"><div class="mclabel">Ma civ</div>
       ${X ? `<a href="#/aoe2/civ/${c}" class="mchead">${cico2(c, 'lg')}<div><h2 class="display" style="font-size:22px">${esc(X.nom)}</h2><span class="muted">${esc(X.focus)}</span></div></a>
         <p class="muted" style="margin:0 0 12px;font-size:14px">${esc(X.phrase)}</p>
         <div style="display:flex;gap:8px;flex-wrap:wrap"><a class="btn sm" href="#/aoe2/bo/${c}">Ses build orders</a><a class="btn sm" href="#/aoe2/civ/${c}/histoire">Son histoire</a></div>
         <div class="mclinks"><details class="chg"><summary>Changer de civ principale</summary>${picker2()}</details></div>`
-      : `<p style="margin:6px 0 10px;font-size:14px">Épingle ta civ pour la retrouver ici et dans le menu.</p><details class="home-pick"><summary class="btn">Choisir ma civ</summary>${picker2()}</details>`}
+      : `<p>Épingle ta civ pour la retrouver ici et dans le menu.</p><details class="home-pick"><summary class="btn">Choisir ma civ</summary>${picker2()}</details>`}
     </div></div>
   <div class="sec-title"><h2>En ce moment</h2><a href="#/aoe2/meta">Taux de victoire →</a></div>
   <div class="patchband"><div><span class="pill acc">Mise à jour ${esc(O2.base.maj.nom)}</span><b>Données du ${fmtDate(O2.base.maj.date)}</b></div><ul><li>Definitive Edition, avec ses 56 civs : les Danois, les Saxons, les Varègues, les Mapuche, les Muisca et les Tupi sont dedans.</li><li>Les Achéménides, Athéniens, Spartiates et autres civs du mode Chronicles ne sont pas couvertes.</li></ul></div>
@@ -148,7 +147,7 @@ const region2 = c => O2_REGIONS.find(r => r[2](C2(c).cap[1], C2(c).cap[2]))[0];
 function ao2Civs(st) {
   const R = O2_REGIONS.find(x => x[0] === st), tout = st === 'toutes', l = tout ? ao2Slugs() : R ? ao2Slugs().filter(c => region2(c) === st) : [], liste = tout || store.get('aoe2.vue', 'village') === 'liste';
   const carte = ([k, n, , ex]) => { const cs = ao2Slugs().filter(c => region2(c) === k); return `<a class="reg2 ${k === st ? 'on' : ''}" href="#/aoe2/civs/${k}" ${k === st ? 'aria-current="true"' : ''}><i style="background-image:url(img/aoe2/village-${ex}.svg)"></i><span><b>${n}</b><small>${cs.length} civs</small></span></a>`; };
-  return `<h1 style="font-size:34px">Civilisations</h1>${l.length ? '' : `<p class="lead">56 civs, un arbre technologique presque commun. Ce qui change : les bonus, une ou deux <b>unités uniques</b>, deux technologies uniques, et ce qui <b>manque</b> à chacune.</p>
+  return `<h1 class="ptitre">Civilisations</h1>${l.length ? '' : `<p class="lead">56 civs, un arbre technologique presque commun. Ce qui change : les bonus, une ou deux <b>unités uniques</b>, deux technologies uniques, et ce qui <b>manque</b> à chacune.</p>
   <div class="sec-title"><h2>Choisis un continent</h2><a href="#/aoe2/civs/toutes">Voir les 56 d’un coup →</a></div>`}
   <nav class="regs2 ${l.length ? 'petit' : ''}" aria-label="Continents">${O2_REGIONS.map(carte).join('')}</nav>
   ${l.length ? `<div class="deroule2"><div class="sec-title"><h2>${tout ? 'Toutes les civs' : R[1]} <small class="muted">${l.length}</small></h2>${tout ? '' : `<div class="vue3" role="group" aria-label="Affichage"><button class="${liste ? '' : 'on'}" data-aoe2-vue="village">Villages</button><button class="${liste ? 'on' : ''}" data-aoe2-vue="liste">Liste</button></div>`}</div>
@@ -256,7 +255,7 @@ function ao2BO(x) {
   if (x && C2(x)) return head2(x, 'Build orders', esc(C2(x).nom), esc(C2(x).focus), cico2(x, 'lg')) + `<div style="height:16px"></div>` + boCiv2(x) + `<p style="margin-top:18px"><a class="btn" href="#/aoe2/civ/${x}">Fiche complète →</a></p>`;
   if (x && !K) return ao2404();
   const cats = K ? [K] : O2.bo.cats;
-  return `<h1 style="font-size:34px">Build orders</h1><p class="lead">${O2.bo.bo.length} plans tirés de guides publiés, avec le lien et des repères de temps quand le guide en donne. Les nombres de villageois sont ceux du guide.</p>
+  return `<h1 class="ptitre">Build orders</h1><p class="lead">${O2.bo.bo.length} plans tirés de guides publiés, avec le lien et des repères de temps quand le guide en donne. Les nombres de villageois sont ceux du guide.</p>
     <div class="filters"><a class="chip ${K ? '' : 'on'}" href="#/aoe2/bo">Tous</a>${O2.bo.cats.map(([k, n]) => `<a class="chip ${k === x ? 'on' : ''}" href="#/aoe2/bo/${k}">${n}</a>`).join('')}</div>
     ${cats.map(([k, n, t]) => `<div class="sec-title"><h2>${n}</h2><span class="muted" style="font-size:13px">${t}</span></div><div class="grid g2 bo1">${O2.bo.bo.filter(b => b.cat === k).map(b => `<a class="card" href="#/aoe2/bo/${b.id}"><div class="bs-l">${pill2(b)}</div><h3>${esc(b.nom)}</h3><p>${esc(b.but)}</p><div class="exs">${b.civs.length ? b.civs.slice(0, 8).map(c => `<span title="${esc(C2(c).nom)}">${cico2(c, 'sm')}</span>`).join('') : '<span class="muted" style="font-size:13px">Général</span>'}</div></a>`).join('')}</div>`).join('')}
     <div class="sec-title"><h2>Par civ</h2></div><div class="exs">${ao2Slugs().filter(c => ao2Bo(c).length).map(c => `<a class="glink" href="#/aoe2/bo/${c}">${cico2(c, 'sm')}${esc(C2(c).nom)} <small class="muted">${ao2Bo(c).length || 'aucun'}</small></a>`).join('')}</div>`;
@@ -266,7 +265,7 @@ function ao2BO(x) {
 function ao2Contres(age = '3', mode, tout) {
   const nb = mode === 'nombre', reg = tout === 'toutes', a = [2, 3, 4].includes(+age) ? +age : 3, u = (x, m = nb, t = reg) => `#/aoe2/contres/${x}/${m ? 'nombre' : 'depense'}${t ? '/toutes' : ''}`, last = id => !O2.lignes.some(l => l.includes(id) && l.slice(l.indexOf(id) + 1).some(n => O2.o[n].a <= a));
   const U = ao2Ids('u').filter(id => guerre2(id) && (reg ? O2.o[id].q !== 'u' : !O2.o[id].q) && O2.o[id].a <= a && last(id)).sort((x, y) => O2.o[x].i - O2.o[y].i);
-  return `<h1 style="font-size:34px">Tableau des contres</h1><p class="lead">Lis la ligne : que vaut cette unité contre celle de la colonne, <b>${nb ? 'à nombre égal' : 'à dépense égale'}</b> ?</p>
+  return `<h1 class="ptitre">Tableau des contres</h1><p class="lead">Lis la ligne : que vaut cette unité contre celle de la colonne, <b>${nb ? 'à nombre égal' : 'à dépense égale'}</b> ?</p>
   <div class="filters">${[2, 3, 4].map(n => `<a class="chip ${n === a ? 'on' : ''}" href="${u(n)}">${O2_AGES[n]}</a>`).join('')}<span class="sep1"></span><a class="chip ${nb ? '' : 'on'}" href="${u(a, false)}">À dépense égale</a><a class="chip ${nb ? 'on' : ''}" href="${u(a, true)}">À nombre égal</a><span class="sep1"></span><a class="chip ${reg ? 'on' : ''}" href="${u(a, nb, !reg)}">Avec les unités régionales</a></div>
   <div class="ctmx"><table><tr><th class="cn">Attaquant</th>${U.map(id => `<th><a href="#/aoe2/e/${id}">${ico2(id, 'sm')}<small>${esc(O2.o[id].n)}</small></a></th>`).join('')}</tr>
     ${U.map(x => `<tr><th class="rn"><a href="#/aoe2/e/${x}">${ico2(x, 'sm')}<span>${esc(O2.o[x].n)}</span></a></th>${U.map(y => { if (x === y) return '<td class="na">·</td>'; const d = duel2(x, y, nb), v = V2(d.r); return `<td class="v-${v[0]}" title="${esc(O2.o[x].n)} contre ${esc(O2.o[y].n)} : ${v[2]}${d.fuit > 0 ? ', et peut reculer en tirant' : d.fuit < 0 ? ', mais la cible peut reculer en tirant' : ''}">${v[1]}${d.fuit > 0 ? '<sup>›</sup>' : ''}</td>`; }).join('')}</tr>`).join('')}</table></div>
@@ -329,7 +328,7 @@ function ao2Comparer(a, b, c) {
   const row = (l, f, dir = 1) => { const x = f(X), y = f(Y); return `<tr><td>${l}</td>${[[x, y], [y, x]].map(([m, o]) => `<td class="${m !== o && m != null && o != null && (m > o) === (dir > 0) ? 'win' : ''}">${m == null ? '-' : fr1(m)}</td>`).join('')}</tr>`; };
   const D = X.at && Y.at && !X.mul && !Y.mul && a !== b && [duel2(a, b), duel2(b, a)], v = D && V2(D[0].r);
   const terre = guerre2(a) && guerre2(b);
-  return `<h1 style="font-size:34px">Comparateur</h1>${tabs('u')}
+  return `<h1 class="ptitre">Comparateur</h1>${tabs('u')}
   <div class="picker"><label>Unité 1<select data-aoe2cmp="a">${opt(a)}</select></label>${boutonInverser(`#/aoe2/comparer/${b}/${a}`, 'les deux unités')}<label>Unité 2<select data-aoe2cmp="b">${opt(b)}</select></label></div>
   <div class="tw" style="margin-top:16px"><table class="cmpt"><tr><th></th>${[a, b].map(id => `<th><a class="mcell" href="#/aoe2/e/${id}">${ico2(id)}<span><b>${esc(O2.o[id].n)}</b><small>${O2_AGES[O2.o[id].a]}</small></span></a></th>`).join('')}</tr>
     <tr><td>Coût</td><td>${cost2(X.c, false)}</td><td>${cost2(Y.c, false)}</td></tr>${row('Formation (s)', u => u.c[4], -1)}${row('Points de vie', u => u.hp)}${row('Dégâts par seconde', dps2)}${row('Portée', u => u.r || 0)}${row('Armure, contact', u => u.ar.m)}${row('Armure, perforant', u => u.ar.p)}${row('Vitesse', u => u.sp || 0)}${row('Vue', u => u.los)}
@@ -344,7 +343,7 @@ function cmpCivs2(a, b, tabs) {
   const seul = (c, d) => Object.keys(O2.o).filter(id => O2.o[id].q !== 'u' && ao2A(c, id) && !ao2A(d, id) && !id.endsWith('-recherche'));
   const col = (c, d) => { const Z = C2(c), l = seul(c, d); return `<div class="card">${cLink2(c)}<p style="margin:10px 0"><b>${esc(Z.phrase)}</b></p><p>${tag2(wr2(c))} <span class="muted">de victoires, toutes civs confondues</span></p><h3>Bonus</h3><ul class="list">${Z.plus.map(p => `<li class="fb"><span>${bonusTxt(p[0])}</span></li>`).join('')}</ul><h3 style="margin-top:14px">Seule à l’avoir</h3><div class="uql">${[...Z.uniq, ...Z.tech].map(id => dbi2(id)).join('')}</div><h3 style="margin-top:14px">Bonus d’équipe</h3><p style="margin:0">${esc(Z.equipe)}.</p>
     ${['u', 'b', 't'].map(k => { const m = l.filter(id => O2.o[id].k === k); return m.length ? `<h3 style="margin-top:14px">${O2_T[k][1]} que l’autre n’a pas <small class="muted">${m.length}</small></h3><div class="uql">${m.map(id => dbi2(id, O2_AGES[O2.o[id].a])).join('')}</div>` : ''; }).join('')}</div>`; };
-  return `<h1 style="font-size:34px">Comparateur</h1>${tabs}
+  return `<h1 class="ptitre">Comparateur</h1>${tabs}
   <div class="picker"><label>Civ 1<select data-aoe2cmpc="a">${opt(a)}</select></label>${boutonInverser(`#/aoe2/comparer/civs/${b}/${a}`)}<label>Civ 2<select data-aoe2cmpc="b">${opt(b)}</select></label></div>
   ${duel ? `<div class="callout" style="margin-top:14px"><b>Duel relevé :</b> ${esc(X.nom)} gagne ${fr1(duel[1])} % des parties contre ${esc(Y.nom)}. Source AoE2Ladder, ${fmtDate(O2.meta.date)}.</div>` : ''}
   <div class="grid g2" style="margin-top:16px">${col(a, b)}${a === b ? '<div class="card"><p class="muted" style="margin:0">Choisis une deuxième civ.</p></div>' : col(b, a)}</div>
@@ -397,11 +396,11 @@ function ao2Bases() {
 const ao2Apprendre = () => head2('hub', 'Apprendre', 'Apprendre à jouer', 'Les règles propres à Age of Empires II, puis les civs et leur histoire.') + `<div class="quick" style="margin-top:18px">${tile('#/aoe2/bases', 'guide', 'Les bases', 'Âges, contres, dépôts, technologies clés')}${tile('#/aoe2/histoire', 'scroll', 'Histoire des civs', 'De Rome aux Mapuche, avec carte et dates')}${tile('#/aoe2/bo', 'bo', 'Build orders', 'Des plans étape par étape')}${tile('#/aoe2/civs', 'civs', 'Choisir sa civ', 'Les 56, par style de jeu')}</div>`;
 const ao2Outils = () => head2('hub', 'Stratégie', 'Préparer une partie', 'Choisis ton plan, vérifie tes contres.') + `<div class="quick" style="margin-top:18px">${tile('#/aoe2/bo', 'bo', 'Build orders', `${O2.bo.bo.length} plans sourcés`)}${tile('#/aoe2/contres', 'vs', 'Tableau des contres', 'Qui bat qui, à dépense égale')}${tile('#/aoe2/comparer', 'scale', 'Comparer deux unités', 'Statistiques et duel')}${tile('#/aoe2/comparer/civs', 'civs', 'Comparer deux civs', 'Bonus et arbre côte à côte')}${tile('#/aoe2/meta', 'up', 'Taux de victoire', 'Les 56 civs en ce moment')}</div>`;
 const ao2Encyclo = () => head2('hub', 'Encyclopédie', 'Encyclopédie', 'Tout le contenu du jeu, tiré de ses fichiers de données.') + `<form class="psearch" data-qsearch style="margin-top:18px"><input name="q" type="search" placeholder="Une unité, une techno, une civ, en français ou en anglais…" aria-label="Rechercher dans l'encyclopédie"><button class="btn primary" type="submit">Chercher</button></form><div class="quick" style="margin-top:18px">${tile('#/aoe2/db/unites', 'helmet', 'Unités', `${ao2Ids('u').length}, avec contres et améliorations`)}${tile('#/aoe2/db/batiments', 'castle', 'Bâtiments', `${ao2Ids('b').length}, et ce qu’on y fait`)}${tile('#/aoe2/db/technos', 'bulb', 'Technologies', `${ao2Ids('t').length}, effet et coût`)}${tile('#/aoe2/civs', 'civs', 'Civilisations', 'Les 56, par style')}${tile('#/aoe2/histoire', 'scroll', 'Histoire', 'Ce que raconte chaque civ')}</div>`;
-const ao2Plus = () => `<h1 style="font-size:30px">Plus</h1>${AO2_NAV.filter(([t]) => t && t !== 'Apprendre').map(([t, hub, items]) => `<div class="sec-title"><h2>${t}</h2>${hub ? `<a href="#/${hub}">Tout voir →</a>` : ''}</div><div class="hits">${items.map(([, h, ic, l]) => `<a class="hit" href="#/${h}"><span class="mi bat">${icon(ic)}</span><span class="ht"><b>${l}</b></span></a>`).join('')}</div>`).join('')}<div class="sec-title"><h2>Hub</h2></div><div class="hits"><a class="hit" href="#/jeux"><span class="mi bat">${icon('more')}</span><span class="ht"><b>Changer de jeu</b></span></a></div>`;
+const ao2Plus = () => `<h1 class="ptitre">Plus</h1>${AO2_NAV.filter(([t]) => t && t !== 'Apprendre').map(([t, hub, items]) => `<div class="sec-title"><h2>${t}</h2>${hub ? `<a href="#/${hub}">Tout voir →</a>` : ''}</div><div class="hits">${items.map(([, h, ic, l]) => `<a class="hit" href="#/${h}"><span class="mi bat">${icon(ic)}</span><span class="ht"><b>${l}</b></span></a>`).join('')}</div>`).join('')}<div class="sec-title"><h2>Hub</h2></div><div class="hits"><a class="hit" href="#/jeux"><span class="mi bat">${icon('more')}</span><span class="ht"><b>Changer de jeu</b></span></a></div>`;
 function ao2Sources() {
   const sans = ao2Slugs().filter(c => !ao2Bo(c).length), li = (ev, t, d) => `<tr><td><span class="ev ${ev[0]}">${ev[1]}</span></td><td><b>${t}</b></td><td>${d}</td></tr>`;
   const S = ['p', 'Sourcé'], M = ['e', 'À nuancer'], N = ['m', 'Manquant'];
-  return `<h1 style="font-size:34px">Sources et fiabilité</h1><p class="lead">Ce qui est solide, ce qui l’est moins, et ce qui manque.</p>
+  return `<h1 class="ptitre">Sources et fiabilité</h1><p class="lead">Ce qui est solide, ce qui l’est moins, et ce qui manque.</p>
   <div class="tw"><table><tr><th>État</th><th>Contenu</th><th>D’où ça vient</th></tr>
     ${li(S, 'Coûts, statistiques, arbres des 56 civs', `Fichiers du jeu, mise à jour ${O2.base.maj.nom} (${fmtDate(O2.base.maj.date)}), repris du projet libre <a href="https://github.com/SiegeEngineers/aoe2techtree" target="_blank" rel="noopener">aoe2techtree ↗</a>.`)}
     ${li(S, 'Noms français', 'Noms officiels du jeu, avec le nom anglais à côté. Quelques abréviations de l’arbre ont été rétablies en entier.')}

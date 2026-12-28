@@ -74,14 +74,14 @@ function viewHome() {
       ${tile('#/profil', 'user', 'Ma progression', 'Bilan de mes parties et débrief des défaites')}
     </div>
     </div>
-    <div class="card minecard">
+    <div class="card minecard ${c ? '' : 'vide'}">
       <div class="mclabel">Ma civ</div>
       ${c ? `<a href="#/civ/${c.slug}" class="mchead">${badge(c, 'lg')}<div><h2 class="display" style="font-size:22px">${esc(c.nom)}</h2>${stars(c.diff)}</div></a>
         <p class="muted" style="margin:0 0 12px;font-size:14px">${esc(c.retenir || c.style)}</p>
         <div style="display:flex;gap:8px;flex-wrap:wrap"><a class="btn sm" href="#/bo/${c.slug}">Ses build orders</a><a class="btn sm" href="#/matchups/${c.slug}">Ses matchups</a></div>
         ${favs().length > 1 ? `<div class="mcother"><span class="muted">Aussi :</span>${favs().slice(1).map(s => `<a href="#/civ/${s}">${badge(D.bySlug[s], 'sm')}${esc(nomCourt(D.bySlug[s]))}</a>`).join('')}</div>` : ''}
         <div class="mclinks"><details class="chg"><summary>Changer de civ principale</summary>${flagPicker(c.slug)}</details><a href="#/profil">Ma progression →</a></div>`
-      : `<p style="margin:6px 0 10px;font-size:14px">Épingle ta civilisation pour retrouver ses builds et matchups ici.</p><details class="home-pick"><summary class="btn">Choisir ma civilisation</summary>${flagPicker('')}</details><a class="home-quiz" href="#/quiz">Je ne sais pas laquelle choisir →</a>`}
+      : `<p>Épingle ta civilisation pour retrouver ses builds et matchups ici.</p><details class="home-pick"><summary class="btn">Choisir ma civilisation</summary>${flagPicker('')}</details><a class="home-quiz" href="#/quiz">Je ne sais pas laquelle choisir →</a>`}
     </div>
   </div>
 
@@ -94,7 +94,7 @@ function viewCivs(params) {
   const chip = (k, v, l) => `<button class="chip ${f[k] === v ? 'on' : ''}" data-filter="${k}" data-v="${v}">${l}</button>`;
   const sep = '<span style="width:1px;background:var(--line);margin:0 4px"></span>';
   const princ = D.civs.filter(c => c.type === 'principale' && ok(c)), vars = D.civs.filter(c => c.type === 'variante' && ok(c));
-  return `<h1 style="font-size:34px">Civilisations</h1>
+  return `<h1 class="ptitre">Civilisations</h1>
   <p class="lead">Les ${D.civs.length} civilisations du jeu : ${D.civs.filter(c => c.type === 'principale').length} principales et ${D.civs.filter(c => c.type === 'variante').length} variantes. Une variante reprend une civ principale et change une partie de ses unités, bonus et monuments. Les fiches marquées <span class="dot" style="position:static">Fiche complète</span> ont aussi leurs build orders détaillés.</p>
   <div class="filters">
     ${['tout', 'Europe', 'Asie', 'Moyen-Orient', 'Afrique'].map(o => chip('origine', o, o === 'tout' ? 'Toutes origines' : o)).join('')}
@@ -249,7 +249,7 @@ async function viewBO(x, y, id, mode) {
       return `<a class="botile ${n ? '' : 'off'} ${c.slug === mine ? 'me' : ''}" href="#/bo/${c.slug}${but ? '/' + but : ''}"><div class="bt-c" style="background-image:url(${cover(c.slug)})">${badge(c, 'gf')}${c.slug === mine ? '<span class="dot">Ma civ</span>' : ''}</div>
         <div class="bt-b"><b>${esc(nomCourt(c))}</b><span>${n} build${n > 1 ? 's' : ''}${but ? ' « ' + BUTS[but][0].toLowerCase() + ' »' : ''}</span><div class="bt-i">${[...new Set(bos.map(b => b.but))].map(k => BUTS[k] ? `<i class="but-${k}" title="${BUTS[k][0]}">${icon(BUTS[k][1])}</i>` : '').join('')}</div></div></a>`; };
     const sorted = t => withF.filter(c => c.type === t).sort((a, b) => (b.slug === mine) - (a.slug === mine));
-    return `<h1 style="font-size:34px">Build orders</h1>
+    return `<h1 class="ptitre">Build orders</h1>
     <p class="lead">Choisis ta civ, ses build orders se déroulent en dessous. Tu peux aussi filtrer d'abord par <b>ce que tu veux faire de ta partie</b>.</p>
     <div class="buts mini">${Object.entries(BUTS).map(([k, [l, i]]) => `<a class="butc but-${k} ${but === k ? 'on' : ''}" href="#/bo${but === k ? '' : '/' + k}">${icon(i)}<b>${l}</b><span>${BUTD[k]}</span></a>`).join('')}</div>
     ${mine && D.bySlug[mine]?.fiche ? '' : ''}
@@ -293,7 +293,9 @@ const muRow = (me, them) => { const f = me && D.fiches[me]; if (!f) return null;
 /* build conseillé selon le verdict ; à objectif égal, un build vérifié au patch en cours passe devant */
 const muBO = (me, ev) => { const f = D.fiches[me]; if (!f) return null;
   const pref = ev === '+' ? ['agressif', 'chateau', 'eco'] : ev === '-' ? ['defense', 'chateau', 'eco', 'tardif'] : ['eco', 'chateau', 'agressif'];
-  for (const k of pref) { const l = f.bo.filter(x => x.but === k), b = l.find(x => x.patch === curPatch()) || l[0]; if (b) return b; } return f.bo[0]; };
+  /* d'abord un build vérifié sur le patch en cours, dans l'ordre des objectifs ; à défaut, le premier qui convient */
+  const ok = b => b.patch === curPatch(), par = l => pref.map(k => l.find(b => b.but === k)).find(Boolean);
+  return par(f.bo.filter(ok)) || par(f.bo) || f.bo[0]; };
 /* échange les deux camps : « url » est la même page, vue de l'autre côté */
 const boutonInverser = (url, quoi = 'les deux civilisations') => `<button type="button" class="vs swap" data-swap="${esc(url)}" aria-label="Inverser ${quoi}" title="Inverser ${quoi}">${icon('swap')}</button>`;
 const doDont = (jouer, eviter, cls = '') => `<div class="dd ${cls}"><div class="do"><span class="ddl">${icon('check')}Joue</span><p>${esc(jouer)}</p></div><div class="dont"><span class="ddl">${icon('x')}Évite</span><p>${esc(eviter)}</p></div></div>`;
@@ -401,7 +403,7 @@ async function viewGuide() {
   const G = D.guides;
   const SIC = { macro: 'clock', 'apprendre-bo': 'bo', reperes: 'target', erreurs: 'down', triangle: 'vs' };
   const point = (p, n, s) => `<div class="gp ${s.id === 'erreurs' ? 'bad' : ''}"><div class="gpi">${(GICO[p.t] || []).map(gi).join('') || `<span class="nb">${n + 1}</span>`}</div><div><b>${esc(p.t)}</b><p>${hl(p.d)}</p></div></div>`;
-  return `<h1 style="font-size:34px">Bien jouer</h1>
+  return `<h1 class="ptitre">Bien jouer</h1>
   <p class="lead">Les fondamentaux pour progresser de débutant à intermédiaire. Pas besoin de micro de fou : la macro fait gagner la majorité des parties à ce niveau.</p>
   <div class="gnav">${G.sections.map(s => `<a href="#/guide/${s.id}">${icon(SIC[s.id] || 'bulb')}<b>${esc(s.titre)}</b><span>${esc(s.niveau)}</span></a>`).join('')}</div>
   ${G.sections.map(s => `<section class="gsec" id="g-${s.id}"><div class="sec-title"><h2>${hic(SIC[s.id] || 'bulb', s.id === 'erreurs' ? 'bad' : '')}${esc(s.titre)}</h2><span class="pill">${esc(s.niveau)}</span></div>

@@ -90,7 +90,7 @@ function unitOpts(civ, sel) {
 }
 const defUnit = civ => (D.db[civ].unites.find(u => u.id === 'man-at-arms') || D.db[civ].unites.find(u => (u.k || []).includes('manatarms')) || D.db[civ].unites.find(u => (u.k || []).includes('military') && u.v?.[0]?.hp))?.id;
 async function viewComparer(a, b, c, d, e) {
-  const head = `<h1 style="font-size:34px">Comparateur d'unités</h1><p class="lead">Mets deux unités côte à côte : stats, coûts, bonus et duel simulé à ressources égales.</p>`;
+  const head = `<h1 class="ptitre">Comparateur d'unités</h1><p class="lead">Mets deux unités côte à côte : stats, coûts, bonus et duel simulé à ressources égales.</p>`;
   if (a === 'civs') {
     const x = D.bySlug[b] ? b : (store.get('maCiv') || 'francais'), y = D.bySlug[c] ? c : (x === 'anglais' ? 'francais' : 'anglais');
     await Promise.all([x, y].flatMap(s => [fiche(s), dbCiv(s)]));

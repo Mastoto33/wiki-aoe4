@@ -72,9 +72,18 @@ async function route() {
   const [r = '', a, b] = parts;
   clearBuildTraining();
   closeModal();
+  const view = $('#view');
+  if (jeu !== 'hub') {
+    try { await chargerJeu(jeu); }
+    catch (e) {
+      console.error(e);
+      if (version === routeVersion) view.innerHTML = `<h1>Oups</h1><p>Impossible de charger ${esc(JEUX[jeu].nom)}. Vérifie ta connexion et recharge.</p><p><a class="btn" href="#/jeux">Choisir un autre jeu</a></p>`;
+      return;
+    }
+    if (version !== routeVersion) return;
+  }
   habillerJeu();
   if (jeu !== 'hub') renderNav(r, a);
-  const view = $('#view');
   let html;
   try {
     if (jeu === 'hub') html = viewHub();
@@ -218,23 +227,21 @@ document.addEventListener('keydown', e => {
 const curTheme = () => store.get('theme', null) || 'light';
 function applyTheme() { document.documentElement.dataset.theme = curTheme(); }
 
-async function init() {
+/* données communes du Codex AoE IV, chargées à sa première ouverture */
+async function chargerIV() {
+  const [civs, mu, gd, meta, fo, qz, ve] = await Promise.all([getJSON('data/civs.json'), getJSON('data/matchups.json'), getJSON('data/guides.json'), getJSON('data/meta.json').catch(() => null), getJSON('data/savoir/focus.json'), getJSON('data/quiz.json'), getJSON('data/verdicts.json').catch(() => null)]);
+  FOCUS.push(...fo.map(f => [f.id, f.titre, f.resume, f.civs, f.icone]));
+  D.civs = civs.civs; D.liens = civs.liens; D.dlcs = civs.dlcs; D.matchups = mu; D.guides = gd; D.meta = meta; D.verdicts = ve;
+  D.civs.forEach(c => { D.bySlug[c.slug] = c; if (c.a4w) A4W_CIV[c.a4w] = c.slug; });
+  QZ.push(...qz.questions.map(x => ({ q: x.q, axe: x.axe, r: x.r.map(r => [r.t, r.w]) }))); Object.assign(CTR, qz.profils); Object.assign(TRL, qz.traits); Object.assign(ARCH, qz.archetypes || {});
+  liveMeta();
+}
+
+function init() {
   applyTheme();
-  try {
-    const [civs, mu, gd, meta, fo, qz, ve] = await Promise.all([getJSON('data/civs.json'), getJSON('data/matchups.json'), getJSON('data/guides.json'), getJSON('data/meta.json').catch(() => null), getJSON('data/savoir/focus.json'), getJSON('data/quiz.json'), getJSON('data/verdicts.json').catch(() => null)]);
-    FOCUS.push(...fo.map(f => [f.id, f.titre, f.resume, f.civs, f.icone]));
-    D.civs = civs.civs; D.liens = civs.liens; D.dlcs = civs.dlcs; D.matchups = mu; D.guides = gd; D.meta = meta; D.verdicts = ve;
-    D.civs.forEach(c => { D.bySlug[c.slug] = c; if (c.a4w) A4W_CIV[c.a4w] = c.slug; });
-    QZ.push(...qz.questions.map(x => ({ q: x.q, axe: x.axe, r: x.r.map(r => [r.t, r.w]) }))); Object.assign(CTR, qz.profils); Object.assign(TRL, qz.traits); Object.assign(ARCH, qz.archetypes || {});
-  } catch (e) {
-    $('#view').innerHTML = `<h1>Oups</h1><p>Impossible de charger les données. Vérifie ta connexion et recharge.</p>`;
-    console.error(e); return;
-  }
-  renderFoot();
   setupSearch();
   addEventListener('hashchange', () => { suivreHistorique(); route(); });
   route();
-  liveMeta();
   /* 127.0.0.1 : pour tester le hors ligne en local (smoke.mjs passe par localhost, sans service worker) */
   if ('serviceWorker' in navigator && (location.protocol === 'https:' || location.hostname === '127.0.0.1')) navigator.serviceWorker.register('sw.js').catch(() => {});
 }

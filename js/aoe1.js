@@ -3,7 +3,7 @@
    #/aoe1/comparer/<a>/<b>, #/aoe1/comparer/civs/<a>/<b>, #/aoe1/bases, #/aoe1/versions, #/aoe1/histoire/<civ>, #/aoe1/db/<type>, #/aoe1/e/<objet>,
    #/aoe1/sources, #/aoe1/recherche/<texte>.
    Données : data/aoe1/ (base.json et db.json sont générés par tools/build_aoe1.py ; bo.json et histoire/ sont écrits à la main).
-   Scripts classiques chargés dans l'ordre par index.html : ils partagent la portée globale (enTag, fr1, AOM_RES… viennent de js/aom.js). */
+   Scripts classiques chargés dans l'ordre par index.html : ils partagent la portée globale (enTag, fr1… viennent de js/jeux.js). */
 'use strict';
 const AO1_NAV = [
   [null, null, [['home', 'aoe1', 'home', 'Accueil'], ['civs', 'aoe1/civs', 'civs', 'Civilisations']]],
@@ -101,12 +101,12 @@ function ao1Home() {
       ${tile('#/aoe1/outils', 'target', 'Préparer une partie', 'Builds, contres et comparateurs')}
       ${tile('#/aoe1/sources', 'info', 'Sources et fiabilité', 'D’où viennent les infos, et ce qui manque')}
     </div></div>
-    <div class="card minecard"><div class="mclabel">Ma civ</div>
+    <div class="card minecard ${X ? '' : 'vide'}"><div class="mclabel">Ma civ</div>
       ${X ? `<a href="#/aoe1/civ/${c}" class="mchead">${cico(c, 'lg')}<div><h2 class="display" style="font-size:22px">${esc(X.nom)}</h2><span class="muted">${esc(X.focus)}</span></div></a>
         <p class="muted" style="margin:0 0 12px;font-size:14px">${esc(X.phrase)}</p>
         <div style="display:flex;gap:8px;flex-wrap:wrap"><a class="btn sm" href="#/aoe1/bo/${c}">Ses build orders</a><a class="btn sm" href="#/aoe1/civ/${c}/histoire">Son histoire</a></div>
         <div class="mclinks"><details class="chg"><summary>Changer de civ principale</summary>${picker1()}</details></div>`
-      : `<p style="margin:6px 0 10px;font-size:14px">Épingle ta civ pour la retrouver ici et dans le menu.</p><details class="home-pick"><summary class="btn">Choisir ma civ</summary>${picker1()}</details>`}
+      : `<p>Épingle ta civ pour la retrouver ici et dans le menu.</p><details class="home-pick"><summary class="btn">Choisir ma civ</summary>${picker1()}</details>`}
     </div></div>
   <div class="sec-title"><h2>En ce moment</h2><a href="#/aoe1/versions">Quelle version jouer ? →</a></div>
   <div class="patchband"><div><span class="pill acc">Return of Rome ${esc(O1.base.maj.nom)}</span><b>Données du ${fmtDate(O1.base.maj.date)}</b></div><ul><li>Tout le site suit Return of Rome, le premier Age of Empires jouable dans AoE II: Definitive Edition : 17 civs, dont les Lac Viet.</li><li>Les mises à jour sorties depuis, jusqu’au 22 septembre 2026, corrigent des bugs mais ne changent pas l’équilibrage.</li></ul></div>
@@ -124,7 +124,7 @@ const O1_STYLES = [['tir', 'Archers', /archer/i], ['inf', 'Infanterie', /infante
 const cCard1 = c => { const X = C1(c), n = ao1Bo(c).length; return `<a class="gcard" href="#/aoe1/civ/${c}"><div class="gc" style="background-image:url(${art1(c)})">${n ? `<span class="dot">${n} plan${n > 1 ? 's' : ''}</span>` : ''}${cico(c, 'gf1')}</div><div class="gb"><b>${esc(X.nom)}</b><p>${esc(X.focus)}</p></div></a>`; };
 function ao1Civs(st) {
   const S = O1_STYLES.find(x => x[0] === st), l = ao1Slugs().filter(c => !S || S[2].test(C1(c).focus));
-  return `<h1 style="font-size:34px">Civilisations</h1><p class="lead">Toutes les civs partagent les mêmes unités : pas d’unité unique ici. Ce qui change, ce sont les bonus, et surtout ce qui <b>manque</b> à chacune.</p>
+  return `<h1 class="ptitre">Civilisations</h1><p class="lead">Toutes les civs partagent les mêmes unités : pas d’unité unique ici. Ce qui change, ce sont les bonus, et surtout ce qui <b>manque</b> à chacune.</p>
   <div class="filters"><a class="chip ${S ? '' : 'on'}" href="#/aoe1/civs">Toutes (${ao1Slugs().length})</a>${O1_STYLES.map(([k, n]) => `<a class="chip ${k === st ? 'on' : ''}" href="#/aoe1/civs/${k}">${n}</a>`).join('')}</div>
   <div class="gallery aomg c1g">${l.map(cCard1).join('')}</div>`;
 }
@@ -194,7 +194,7 @@ function ao1BO(x) {
   if (x && C1(x)) return head1(x, 'Build orders', esc(C1(x).nom), esc(C1(x).focus), cico(x, 'lg')) + `<div style="height:16px"></div>` + boCiv1(x) + `<p style="margin-top:18px"><a class="btn" href="#/aoe1/civ/${x}">Fiche complète →</a></p>`;
   if (x && !K) return ao1404();
   const cats = K ? [K] : O1.bo.cats;
-  return `<h1 style="font-size:34px">Build orders</h1><p class="lead">${O1.bo.bo.length} plans tirés de guides publiés, avec l’auteur, le lien et la date. « Pas à pas » : le guide donne l’ordre des villageois. Les autres décrivent la stratégie sans la minuter.</p>
+  return `<h1 class="ptitre">Build orders</h1><p class="lead">${O1.bo.bo.length} plans tirés de guides publiés, avec l’auteur, le lien et la date. « Pas à pas » : le guide donne l’ordre des villageois. Les autres décrivent la stratégie sans la minuter.</p>
     <div class="filters"><a class="chip ${K ? '' : 'on'}" href="#/aoe1/bo">Tous</a>${O1.bo.cats.map(([k, n]) => `<a class="chip ${k === x ? 'on' : ''}" href="#/aoe1/bo/${k}">${n}</a>`).join('')}</div>
     ${cats.map(([k, n, t]) => `<div class="sec-title"><h2>${n}</h2><span class="muted" style="font-size:13px">${t}</span></div><div class="grid g2 bo1">${O1.bo.bo.filter(b => b.cat === k).map(b => `<a class="card" href="#/aoe1/bo/${b.id}"><div class="bs-l">${pill1(b)}</div><h3>${esc(b.nom)}</h3><p>${esc(b.but)}</p><div class="exs">${b.civs.length ? b.civs.map(c => `<span title="${esc(C1(c).nom)}">${cico(c, 'sm')}</span>`).join('') : '<span class="muted" style="font-size:13px">Toutes les civs</span>'}</div></a>`).join('')}</div>`).join('')}
     <div class="sec-title"><h2>Par civ</h2></div><div class="exs">${ao1Slugs().map(c => `<a class="glink ${ao1Bo(c).length ? '' : 'off1'}" href="#/aoe1/bo/${c}">${cico(c, 'sm')}${esc(C1(c).nom)} <small class="muted">${ao1Bo(c).length || 'aucun'}</small></a>`).join('')}</div>`;
@@ -204,7 +204,7 @@ function ao1BO(x) {
 function ao1Contres(age = '3', mode) {
   const nb = mode === 'nombre', a = [2, 3, 4].includes(+age) ? +age : 3, last = id => !O1.lignes.some(l => l.includes(id) && l.slice(l.indexOf(id) + 1).some(n => O1.o[n].a <= a));
   const U = ao1Ids('u').filter(id => guerre1(id) && O1.o[id].a <= a && last(id)).sort((x, y) => O1.o[x].i - O1.o[y].i);
-  return `<h1 style="font-size:34px">Tableau des contres</h1><p class="lead">Lis la ligne : que vaut cette unité contre celle de la colonne, <b>${nb ? 'à nombre égal' : 'à dépense égale'}</b> ?</p>
+  return `<h1 class="ptitre">Tableau des contres</h1><p class="lead">Lis la ligne : que vaut cette unité contre celle de la colonne, <b>${nb ? 'à nombre égal' : 'à dépense égale'}</b> ?</p>
   <div class="filters">${[2, 3, 4].map(n => `<a class="chip ${n === a ? 'on' : ''}" href="#/aoe1/contres/${n}${nb ? '/nombre' : ''}">${O1_AGES[n]}</a>`).join('')}<span class="sep1"></span><a class="chip ${nb ? '' : 'on'}" href="#/aoe1/contres/${a}">À dépense égale</a><a class="chip ${nb ? 'on' : ''}" href="#/aoe1/contres/${a}/nombre">À nombre égal</a></div>
   <div class="ctmx"><table><tr><th class="cn">Attaquant</th>${U.map(id => `<th><a href="#/aoe1/e/${id}">${ico1(id, 'sm')}<small>${esc(O1.o[id].n)}</small></a></th>`).join('')}</tr>
     ${U.map(x => `<tr><th class="rn"><a href="#/aoe1/e/${x}">${ico1(x, 'sm')}<span>${esc(O1.o[x].n)}</span></a></th>${U.map(y => { if (x === y) return '<td class="na">·</td>'; const d = duel1(x, y, nb), v = V1(d.r); return `<td class="v-${v[0]}" title="${esc(O1.o[x].n)} contre ${esc(O1.o[y].n)} : ${v[2]}${d.fuit > 0 ? ', et peut reculer en tirant' : d.fuit < 0 ? ', mais la cible peut reculer en tirant' : ''}">${v[1]}${d.fuit > 0 ? '<sup>›</sup>' : ''}</td>`; }).join('')}</tr>`).join('')}</table></div>
@@ -267,7 +267,7 @@ function ao1Comparer(a, b, c) {
   const row = (l, f, dir = 1) => { const x = f(X), y = f(Y); return `<tr><td>${l}</td>${[[x, y], [y, x]].map(([m, o]) => `<td class="${m !== o && m != null && o != null && (m > o) === (dir > 0) ? 'win' : ''}">${m == null ? '-' : fr1(m)}</td>`).join('')}</tr>`; };
   const D = X.at && Y.at && a !== b && [duel1(a, b), duel1(b, a)], v = D && V1(D[0].r);
   const terre = guerre1(a) && guerre1(b);
-  return `<h1 style="font-size:34px">Comparateur</h1>${tabs('u')}
+  return `<h1 class="ptitre">Comparateur</h1>${tabs('u')}
   <div class="picker"><label>Unité 1<select data-aoe1cmp="a">${opt(a)}</select></label>${boutonInverser(`#/aoe1/comparer/${b}/${a}`, 'les deux unités')}<label>Unité 2<select data-aoe1cmp="b">${opt(b)}</select></label></div>
   <div class="tw" style="margin-top:16px"><table class="cmpt"><tr><th></th>${[a, b].map(id => `<th><a class="mcell" href="#/aoe1/e/${id}">${ico1(id)}<span><b>${esc(O1.o[id].n)}</b><small>${O1_AGES[O1.o[id].a]}</small></span></a></th>`).join('')}</tr>
     <tr><td>Coût</td><td>${cost1(X.c, false)}</td><td>${cost1(Y.c, false)}</td></tr>${row('Formation (s)', u => u.c[4], -1)}${row('Points de vie', u => u.hp)}${row('Dégâts par seconde', dps1)}${row('Portée', u => u.r || 0)}${row('Armure, contact', u => u.ar.m)}${row('Armure, perforant', u => u.ar.p)}${row('Vitesse', u => u.sp || 0)}${row('Vue', u => u.los)}
@@ -281,7 +281,7 @@ function cmpCivs1(a, b, tabs) {
   const seul = (c, d) => Object.keys(O1.o).filter(id => ao1A(c, id) && !ao1A(d, id) && !id.endsWith('-recherche'));
   const col = (c, d) => { const Z = C1(c), l = seul(c, d); return `<div class="card">${cLink1(c)}<p style="margin:10px 0"><b>${esc(Z.phrase)}</b></p><h3>Bonus</h3><ul class="list">${Z.plus.map(p => `<li class="fb"><span>${bonusTxt(p[0])}</span></li>`).join('')}</ul><h3 style="margin-top:14px">Bonus d’équipe</h3><p style="margin:0">${esc(Z.equipe)}.</p>
     ${['u', 'b', 't'].map(k => { const m = l.filter(id => O1.o[id].k === k); return m.length ? `<h3 style="margin-top:14px">${O1_T[k][1]} que l’autre n’a pas <small class="muted">${m.length}</small></h3><div class="uql">${m.map(id => dbi1(id, O1_AGES[O1.o[id].a])).join('')}</div>` : ''; }).join('')}</div>`; };
-  return `<h1 style="font-size:34px">Comparateur</h1>${tabs}
+  return `<h1 class="ptitre">Comparateur</h1>${tabs}
   <div class="picker"><label>Civ 1<select data-aoe1cmpc="a">${opt(a)}</select></label>${boutonInverser(`#/aoe1/comparer/civs/${b}/${a}`)}<label>Civ 2<select data-aoe1cmpc="b">${opt(b)}</select></label></div>
   <div class="grid g2" style="margin-top:16px">${col(a, b)}${a === b ? '<div class="card"><p class="muted" style="margin:0">Choisis une deuxième civ.</p></div>' : col(b, a)}</div>
   <p class="muted fine">Aucun taux de victoire entre civs n’est publié pour ce jeu : à toi de lire les écarts.</p>`;
@@ -343,11 +343,11 @@ const ao1Versions = () => head1('hub', 'Apprendre', 'Quelle version jouer ?', 'L
 const ao1Apprendre = () => head1('hub', 'Apprendre', 'Apprendre à jouer', 'Les règles propres au premier Age of Empires, puis les civs et leur histoire.') + `<div class="quick" style="margin-top:18px">${tile('#/aoe1/bases', 'guide', 'Les bases', 'Âges, contres, dépôts, technologies clés')}${tile('#/aoe1/versions', 'info', 'Quelle version jouer', 'Return of Rome, Definitive Edition ou l’original')}${tile('#/aoe1/histoire', 'scroll', 'Histoire des civs', 'De Sumer au Yamato, avec carte et dates')}${tile('#/aoe1/bo', 'bo', 'Build orders', 'Des plans étape par étape')}${tile('#/aoe1/civs', 'civs', 'Choisir sa civ', 'Les 17, par style de jeu')}</div>`;
 const ao1Outils = () => head1('hub', 'Stratégie', 'Préparer une partie', 'Choisis ton plan, vérifie tes contres.') + `<div class="quick" style="margin-top:18px">${tile('#/aoe1/bo', 'bo', 'Build orders', `${O1.bo.bo.length} plans sourcés`)}${tile('#/aoe1/contres', 'vs', 'Tableau des contres', 'Qui bat qui, à dépense égale')}${tile('#/aoe1/comparer', 'scale', 'Comparer deux unités', 'Statistiques et duel')}${tile('#/aoe1/comparer/civs', 'civs', 'Comparer deux civs', 'Bonus et arbre côte à côte')}</div>`;
 const ao1Encyclo = () => head1('hub', 'Encyclopédie', 'Encyclopédie', 'Tout le contenu du jeu, tiré de ses fichiers de données.') + `<form class="psearch" data-qsearch style="margin-top:18px"><input name="q" type="search" placeholder="Une unité, une techno, une civ, en français ou en anglais…" aria-label="Rechercher dans l'encyclopédie"><button class="btn primary" type="submit">Chercher</button></form><div class="quick" style="margin-top:18px">${tile('#/aoe1/db/unites', 'helmet', 'Unités', `${ao1Ids('u').length}, avec contres et améliorations`)}${tile('#/aoe1/db/batiments', 'castle', 'Bâtiments', `${ao1Ids('b').length}, et ce qu’on y fait`)}${tile('#/aoe1/db/technos', 'bulb', 'Technologies', `${ao1Ids('t').length}, effet et coût`)}${tile('#/aoe1/civs', 'civs', 'Civilisations', 'Les 17, par style')}${tile('#/aoe1/histoire', 'scroll', 'Histoire', 'Ce que raconte chaque civ')}</div>`;
-const ao1Plus = () => `<h1 style="font-size:30px">Plus</h1>${AO1_NAV.filter(([t]) => t && t !== 'Apprendre').map(([t, hub, items]) => `<div class="sec-title"><h2>${t}</h2>${hub ? `<a href="#/${hub}">Tout voir →</a>` : ''}</div><div class="hits">${items.map(([, h, ic, l]) => `<a class="hit" href="#/${h}"><span class="mi bat">${icon(ic)}</span><span class="ht"><b>${l}</b></span></a>`).join('')}</div>`).join('')}<div class="sec-title"><h2>Hub</h2></div><div class="hits"><a class="hit" href="#/jeux"><span class="mi bat">${icon('more')}</span><span class="ht"><b>Changer de jeu</b></span></a></div>`;
+const ao1Plus = () => `<h1 class="ptitre">Plus</h1>${AO1_NAV.filter(([t]) => t && t !== 'Apprendre').map(([t, hub, items]) => `<div class="sec-title"><h2>${t}</h2>${hub ? `<a href="#/${hub}">Tout voir →</a>` : ''}</div><div class="hits">${items.map(([, h, ic, l]) => `<a class="hit" href="#/${h}"><span class="mi bat">${icon(ic)}</span><span class="ht"><b>${l}</b></span></a>`).join('')}</div>`).join('')}<div class="sec-title"><h2>Hub</h2></div><div class="hits"><a class="hit" href="#/jeux"><span class="mi bat">${icon('more')}</span><span class="ht"><b>Changer de jeu</b></span></a></div>`;
 function ao1Sources() {
   const sans = ao1Slugs().filter(c => !ao1Bo(c).length), li = (ev, t, d) => `<tr><td><span class="ev ${ev[0]}">${ev[1]}</span></td><td><b>${t}</b></td><td>${d}</td></tr>`;
   const S = ['p', 'Sourcé'], M = ['e', 'À nuancer'], N = ['m', 'Manquant'], n = f => O1.bo.bo.filter(f).length;
-  return `<h1 style="font-size:34px">Sources et fiabilité</h1><p class="lead">Ce qui est solide, ce qui l’est moins, et ce qui manque.</p>
+  return `<h1 class="ptitre">Sources et fiabilité</h1><p class="lead">Ce qui est solide, ce qui l’est moins, et ce qui manque.</p>
   <div class="tw"><table><tr><th>État</th><th>Contenu</th><th>D’où ça vient</th></tr>
     ${li(S, 'Coûts, statistiques, arbres des 17 civs', `Fichiers de Return of Rome ${O1.base.maj.nom} (${fmtDate(O1.base.maj.date)}), repris du projet libre <a href="https://github.com/SiegeEngineers/aoe2techtree" target="_blank" rel="noopener">aoe2techtree ↗</a>. J’ai relu les notes officielles suivantes jusqu’au 22 septembre 2026 : aucune ne change l’équilibrage de Return of Rome.`)}
     ${li(S, 'Noms français', 'Noms officiels du jeu. Quelques-uns sont surprenants (le Juggernaut devient « Mastodonte »), donc le nom anglais reste affiché.')}

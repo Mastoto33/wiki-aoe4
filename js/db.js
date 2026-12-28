@@ -63,7 +63,7 @@ async function viewDB(civ, type) {
   if (!D.bySlug[civ]) {
     const mine = store.get('maCiv') && D.bySlug[store.get('maCiv')];
     const tile = c => `<a class="gcard sm" href="#/db/${c.slug}/unites"><div class="gc" style="background-image:url(${cover(c.slug)})">${badge(c, 'gf')}</div><div class="gb"><b>${esc(c.nom)}</b></div></a>`;
-    return `<h1 style="font-size:34px">Base de données</h1>
+    return `<h1 class="ptitre">Base de données</h1>
     <p class="lead">Unités, bâtiments et technologies de chaque civilisation, avec les noms officiels du jeu, les coûts et les stats par âge. Choisis la civilisation à consulter.</p>
     ${mine ? `<div class="sec-title"><h2>Ma civ</h2></div><div class="gallery small">${tile(mine)}</div>` : ''}
     <div class="sec-title"><h2>Civilisations principales</h2></div><div class="gallery small">${D.civs.filter(c => c.type === 'principale').map(tile).join('')}</div>

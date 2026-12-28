@@ -221,7 +221,7 @@ function viewProfil() {
       <div class="fc-a"><a class="btn sm" href="#/bo/${c.slug}">${icon('bo')}Build orders</a><a class="btn sm" href="#/matchups/${c.slug}">${icon('vs')}Matchups</a></div>
       <div class="fc-a sub">${i ? `<button class="lnk" data-fav-main="${c.slug}">${icon('star')}Mettre en principale</button>` : ''}<button class="lnk" data-fav="${c.slug}">${icon('x')}Retirer</button></div></div></div>`;
   };
-  return `<div class="profhead"><h1 style="font-size:34px">Ma progression</h1><p class="lead">Comprends tes résultats, retiens les erreurs de tes défaites et retrouve les ressources pour progresser à ton rythme. Tes notes et préférences restent dans ce navigateur.</p></div>
+  return `<div class="profhead"><h1 class="ptitre">Ma progression</h1><p class="lead">Comprends tes résultats, retiens les erreurs de tes défaites et retrouve les ressources pour progresser à ton rythme. Tes notes et préférences restent dans ce navigateur.</p></div>
   <div class="sec-title"><h2>${icon('user', 'h-ic')}Mes parties & statistiques</h2><a href="https://aoe4world.com" target="_blank" rel="noopener">AoE4 World ↗</a></div>
   <div class="card pcard" data-player>${pl ? '<p class="muted">Chargement du compte…</p>' : `<p style="margin:0 0 10px">Retrouve tes parties à partir de ton pseudo public. Analyse tes défaites, note les erreurs que tu as repérées et accède aux guides utiles. Aucun mot de passe nécessaire.</p>${playerSearchBox()}`}</div>
 
@@ -238,14 +238,14 @@ function viewProfil() {
 }
 
 /* ---------- hors ligne : tout télécharger ---------- */
-/* les fiches, histoires et pages Apprendre sont mises en cache dès la première visite (sw.js) ;
-   ce bouton ajoute la base de données, les icônes et les illustrations des 25 civs (≈ 12 Mo) */
+/* les textes et données d'un jeu sont gardés à sa première ouverture (sw.js) ;
+   ce bouton ajoute les icônes et les illustrations des 25 civs (≈ 10 Mo) */
 const offlineFiles = () => [...D.civs.flatMap(c => [`data/db/${c.slug}.json`, `img/db/${c.slug}.webp`, `img/covers/${c.slug}.webp`, `img/flags/${c.slug}.png`]),
   ...['food', 'gold', 'popcap', 'stone', 'time', 'wood'].map(r => `img/res/${r}.png`)];
 function offlineCard(msg) {
   const done = store.get('horsLigne');
   const sw = 'serviceWorker' in navigator && (location.protocol === 'https:' || location.hostname === '127.0.0.1');
-  return `<p style="margin:0 0 10px">${done ? `Tout est téléchargé (le ${new Date(done).toLocaleDateString('fr-FR')}) : l'app marche sans connexion, base de données et icônes comprises. Après une mise à jour du site, relance le téléchargement.` : `Les fiches, les build orders et les pages Apprendre marchent déjà sans connexion une fois ouverts. Ce bouton ajoute la base de données, les icônes et les illustrations des 25 civs, environ 12 Mo.`}</p>
+  return `<p style="margin:0 0 10px">${done ? `Tout est téléchargé (le ${new Date(done).toLocaleDateString('fr-FR')}) : l'app marche sans connexion, base de données et icônes comprises. Après une mise à jour du site, relance le téléchargement.` : `Les textes, les build orders et la base de données marchent déjà sans connexion : chaque jeu est gardé en entier à sa première ouverture. Ce bouton ajoute les icônes et les illustrations des 25 civs d'AoE IV, environ 10 Mo.`}</p>
     ${msg ? `<p class="muted" style="margin:0 0 10px" data-offmsg>${msg}</p>` : ''}
     ${sw ? `<button class="btn primary" data-offline-all>${icon('down')}${done ? 'Retélécharger' : 'Tout télécharger pour le hors ligne'}</button>` : `<p class="muted fine" style="margin:0">Disponible sur le site publié (adresse en https), dans le navigateur ou l'app installée.</p>`}`;
 }

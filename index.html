@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Hub Age of Empires</title>
-<meta name="claude:search" content="Hub de guides pour Age of Empires IV, Age of Mythology Retold, Age of Empires I, II et III. Pour AoE IV : fiches des civilisations, build orders pas à pas, matchups, tableau des contres, base de données des unités et conseils pour progresser. Style sobre et clair façon wiki Notion, avec les drapeaux des civilisations. Équivalent d'un wiki ou d'un guide de stratégie AoE4.">
+<title>Codex Age of Empires</title>
+<meta name="claude:search" content="Codex, des guides pour Age of Empires IV, Age of Mythology Retold, Age of Empires I, II et III. Pour AoE IV : fiches des civilisations, build orders pas à pas, matchups, tableau des contres, base de données des unités et conseils pour progresser. Style sobre et clair façon wiki Notion, avec les drapeaux des civilisations. Équivalent d'un wiki ou d'un guide de stratégie AoE4.">
 <meta name="description" content="Choisis ton jeu : Age of Empires IV, Age of Mythology: Retold, Age of Empires I, II ou III. Civilisations, dieux, build orders, encyclopédie et conseils.">
 <meta name="theme-color" content="#FFFFFF">
 <link rel="manifest" href="site.webmanifest">
@@ -12,8 +12,13 @@
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="mobile-web-app-capable" content="yes">
-<meta name="apple-mobile-web-app-title" content="Hub AoE">
+<meta name="apple-mobile-web-app-title" content="Codex">
 <meta name="apple-mobile-web-app-status-bar-style" content="default">
+<script>/* thème et cadre posés avant le premier affichage : ni flash blanc, ni menu d'un autre jeu */
+(() => { const h = document.documentElement, r = location.hash.replace(/^#\/?/, '').split('/')[0];
+  try { h.dataset.theme = JSON.parse(localStorage.getItem('codex.theme')) || 'light'; } catch { h.dataset.theme = 'light'; }
+  h.dataset.jeu = !location.hash || location.hash === '#' || r === 'jeux' ? 'hub' : ['aom', 'aoe1', 'aoe2', 'aoe3'].includes(r) ? r : 'iv'; })();
+</script>
 <link rel="stylesheet" href="styles.css">
 <link rel="stylesheet" href="histoire.css">
 <link rel="stylesheet" href="progression.css">
@@ -92,10 +97,6 @@
 <script src="js/piliers.js"></script>
 <script src="js/encyclo.js"></script>
 <script src="js/entrainement.js"></script>
-<script src="js/aom.js"></script>
-<script src="js/aoe1.js"></script>
-<script src="js/aoe2.js"></script>
-<script src="js/aoe3.js"></script>
 <script src="js/jeux.js"></script>
 <script src="js/app.js"></script>
 </body>

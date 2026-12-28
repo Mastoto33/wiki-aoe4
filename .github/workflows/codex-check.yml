@@ -37,4 +37,6 @@ jobs:
         run: |
           python3 -m http.server 8000 > /tmp/codex-server.log 2>&1 &
           node tools/parcours.mjs
+          node tools/check-horsligne.mjs
+          node tools/check-liens.mjs
           node tools/smoke.mjs
