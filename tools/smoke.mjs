@@ -54,7 +54,8 @@ const VIEWPORTS = [['PC', { viewport: { width: 1440, height: 900 } }], ['mobile'
 const fails = [];
 process.on('uncaughtExceptionMonitor', () => { if (fails.length) console.error(fails.join('\n')); });
 const browser = await chromium.launch(process.env.CHROMIUM ? { executablePath: process.env.CHROMIUM } : {});
-for (const [name, opts] of VIEWPORTS) {
+/* PC et mobile sont indépendants : ils passent en même temps */
+await Promise.all(VIEWPORTS.map(async ([name, opts]) => {
   const ctx = await browser.newContext(opts);
   /* pas d'appel réseau externe pendant les tests (AoE4 World) : la page doit se débrouiller sans */
   await ctx.route(u => !u.href.startsWith(BASE), r => r.abort());
@@ -63,17 +64,29 @@ for (const [name, opts] of VIEWPORTS) {
   page.on('pageerror', e => errs.push(e.message));
   page.on('console', m => { if (m.type() === 'error' && !/net::ERR_FAILED|Failed to load resource/.test(m.text())) errs.push(m.text()); });
   page.on('response', r => { if (r.status() >= 400 && r.url().startsWith(BASE)) errs.push(`fichier manquant ${r.url().slice(BASE.length)}`); });
-  for (const r of ROUTES) {
-    errs = [];
-    await page.goto(BASE + '#/' + r);
-    await page.waitForTimeout(250);
-    const h1 = await page.locator('#view h1').count();
-    if (await page.locator('#view h1').first().textContent().catch(()=> '') === 'Oups') fails.push(name+' #/'+r+' : page en erreur');
-    const wide = await page.evaluate(() => document.documentElement.scrollWidth > innerWidth + 1);
-    if (errs.length) fails.push(`${name} #/${r} : ${errs.join(' ; ')}`);
-    if (!h1) fails.push(`${name} #/${r} : aucun titre h1`);
-    if (wide) fails.push(`${name} #/${r} : débordement horizontal`);
-  }
+  /* toutes les pages, réparties sur trois onglets */
+  const reste = [...ROUTES];
+  await Promise.all(Array.from({ length: 3 }, async () => {
+    const pg = await ctx.newPage();
+    let errs = [];
+    pg.on('pageerror', e => errs.push(e.message));
+    pg.on('console', m => { if (m.type() === 'error' && !/net::ERR_FAILED|Failed to load resource/.test(m.text())) errs.push(m.text()); });
+    pg.on('response', r => { if (r.status() >= 400 && r.url().startsWith(BASE)) errs.push(`fichier manquant ${r.url().slice(BASE.length)}`); });
+    while (reste.length) {
+      const r = reste.shift();
+      errs = [];
+      await pg.goto(BASE + '#/' + r);
+      await pg.waitForSelector('#view h1', { timeout: 5000 }).catch(() => {});
+      await pg.waitForTimeout(250);
+      const h1 = await pg.locator('#view h1').count();
+      if (await pg.locator('#view h1').first().textContent().catch(() => '') === 'Oups') fails.push(name + ' #/' + r + ' : page en erreur');
+      const wide = await pg.evaluate(() => document.documentElement.scrollWidth > innerWidth + 1);
+      if (errs.length) fails.push(`${name} #/${r} : ${errs.join(' ; ')}`);
+      if (!h1) fails.push(`${name} #/${r} : aucun titre h1`);
+      if (wide) fails.push(`${name} #/${r} : débordement horizontal`);
+    }
+    await pg.close();
+  }));
   /* bouton Retour sur une page ouverte directement (lien partagé, appli installée) */
   for (const [from, to] of [['bo/japonais', '#/bo'], ['bo/japonais/eco', '#/bo/japonais'], ['civ/japonais/bo', '#/civs'], ['savoir/glossaire', '#/encyclopedie'], ['contres/francais/anglais/2', '#/outils'], ['db/francais', '#/db'], ['e/unites/spearman', '#/encyclopedie'], ['aom/dieu/zeus', '#/aom/dieux'], ['aom/bo/hades/hades-deux-forums', '#/aom/bo/hades'], ['aom/e/hoplite', '#/aom/encyclopedie'], ['aoe2/civ/francs/histoire', '#/aoe2/civs/europe'], ['aoe2/civs/asie', '#/aoe2/civs'], ['aoe2/bo/eclaireurs-22', '#/aoe2/bo'], ['aoe1/civ/grecs/histoire', '#/aoe1/civs'], ['aoe1/e/hoplite', '#/aoe1/db/unites']]) {
     errs = [];
@@ -263,7 +276,7 @@ for (const [name, opts] of VIEWPORTS) {
   await page.locator('[data-back]').first().click();
   if (errs.length) fails.push(name+' erreurs progression : '+errs.join('; '));
   await ctx.close();
-}
+}));
 await browser.close();
 const n = ROUTES.length * VIEWPORTS.length;
 console.log(fails.length ? `ÉCHEC (${fails.length}) :\n` + fails.join('\n') : `OK : ${n} pages et 20 retours testés, aucune erreur`);
