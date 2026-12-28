@@ -272,44 +272,40 @@
       "d": "Vulnérables aux lanciers et aux arbalétriers en nombre : toujours avec de l'infanterie ou des ghazis."
     }
   ],
+  "technos": "Toutes tes technologies sont gratuites mais lentes : lance-les dès qu'elles s'ouvrent, et mets des érudits en garnison pour accélérer.",
   "bo": [
     {
       "id": "erudits-lieux-sacres",
       "nom": "Tour de la victoire, érudits et lieux sacrés",
       "niveau": 3,
       "but": "eco",
-      "objectif": "Ouverture standard Tour de la victoire, érudits sur les lieux sacrés, puis Féodal ou Âge III avec l'Enceinte du défenseur.",
+      "objectif": "Tour de la victoire vers 2:35, premiers lanciers vers 4:40, ghazis, Sainteté et érudits sur les lieux sacrés, puis Féodal agressif ou Âge III.",
       "quand": "la carte a des lieux sacrés accessibles.",
-      "patch": null,
-      "plan": [
-        {
-          "age": 1,
-          "items": [
-            "Moulin collé aux baies (verger), première mosquée",
-            "Lancer tout de suite les technologies économiques gratuites"
-          ]
-        },
-        {
-          "age": 2,
-          "items": [
-            "Dôme de la foi, érudits en garnison",
-            "Sainteté, puis lieux sacrés avec une escorte de lanciers et d'archers",
-            "Palissades de l'infanterie autour des lieux tenus"
-          ]
-        }
-      ],
+      "patch": "17.1",
       "detail": true,
       "etapes": [
         {
           "age": 1,
-          "pop": 7,
+          "pop": 6,
           "vils": [
-            1,
+            0,
             5,
             0,
             0
           ],
-          "txt": "1 villageois pose un moulin puis la mosquée ; 5 sur un arbre isolé, puis nourriture."
+          "txt": "5 villageois au bois. Le 6e pose le moulin, une maison, puis va aux baies."
+        },
+        {
+          "age": 1,
+          "pop": 8,
+          "vils": [
+            5,
+            0,
+            0,
+            0
+          ],
+          "txt": "Dès 50 de bois, les bûcherons vont aux baies. Le 1er villageois produit construit la mosquée, puis les baies.",
+          "t": "≈ 0:25"
         },
         {
           "age": 1,
@@ -320,7 +316,198 @@
             0,
             0
           ],
-          "txt": "Une maison, nourriture jusqu'à 8.",
+          "txt": "Lance Brouette, Techniques de survie et Production efficace (gratuites), et Piété à la mosquée.",
+          "t": "≈ 0:40"
+        },
+        {
+          "age": 1,
+          "pop": 11,
+          "vils": [
+            8,
+            0,
+            3,
+            0
+          ],
+          "txt": "3 à l'or avec un camp de mineurs.",
+          "t": "≈ 0:45"
+        },
+        {
+          "age": 1,
+          "pop": 13,
+          "vils": [
+            10,
+            0,
+            3,
+            0
+          ],
+          "txt": "Ralliement moutons (10 à la nourriture), puis bois.",
+          "t": "≈ 1:45"
+        },
+        {
+          "age": 1,
+          "pop": 13,
+          "vils": [
+            3,
+            5,
+            3,
+            0
+          ],
+          "txt": "2 bergers construisent la Tour de la victoire, 5 cueilleurs passent au bois.",
+          "t": "≈ 2:35",
+          "cle": true
+        },
+        {
+          "age": 1,
+          "pop": 15,
+          "vils": [
+            3,
+            6,
+            3,
+            0
+          ],
+          "txt": "Un bûcheron pose le camp de bûcherons.",
+          "t": "≈ 3:05"
+        },
+        {
+          "age": 1,
+          "pop": 19,
+          "vils": [
+            5,
+            7,
+            3,
+            0
+          ],
+          "txt": "Annule Piété et forme un érudit. Un bûcheron construit la caserne.",
+          "t": "≈ 4:00"
+        },
+        {
+          "age": 1,
+          "pop": 19,
+          "vils": [
+            6,
+            8,
+            3,
+            0
+          ],
+          "txt": "2 lanciers pour gêner les éclaireurs adverses.",
+          "t": "≈ 4:40"
+        },
+        {
+          "age": 2,
+          "pop": 20,
+          "vils": [
+            9,
+            8,
+            3,
+            0
+          ],
+          "txt": "Mets toutes les technos Féodal en file. Tour de la victoire : Cotte de mailles en fer, Flèche en acier, Bas fourneau. Mosquée : Sainteté puis Œil omniscient.",
+          "t": "≈ 5:10",
+          "cle": true
+        },
+        {
+          "age": 2,
+          "pop": 20,
+          "vils": [
+            9,
+            8,
+            2,
+            0
+          ],
+          "txt": "Un mineur construit l'écurie, puis le camp de tir. Ghazis en continu.",
+          "t": "≈ 5:15"
+        },
+        {
+          "age": 2,
+          "pop": 25,
+          "vils": [
+            14,
+            8,
+            3,
+            0
+          ],
+          "txt": "Choisis : archers en masse, avec un érudit dans le camp de tir, ou or (8 mineurs) pour l'Âge III.",
+          "t": "≈ 6:45"
+        },
+        {
+          "age": 2,
+          "pop": 28,
+          "vils": [
+            14,
+            8,
+            6,
+            0
+          ],
+          "txt": "Érudits près des lieux sacrés juste avant la fin de Sainteté, escortés si la zone n'est pas sûre.",
+          "t": "≈ 7:45",
+          "cle": true
+        },
+        {
+          "age": 2,
+          "pop": 32,
+          "vils": [
+            8,
+            8,
+            4,
+            0
+          ],
+          "txt": "Âge III : Maison du savoir le plus souvent, Enceinte du défenseur pour jouer la défense. 12 villageois construisent."
+        }
+      ],
+      "conseils": [
+        "Sans le Dôme de la foi, un érudit coûte cher : n'en perds pas."
+      ],
+      "source": {
+        "url": "https://aoe4guides.com/builds/PfkaGj9MlMiRmBPefOSx",
+        "auteur": "Jockxtar",
+        "titre": "Delhi | Feudal tempo (ToV)",
+        "saison": "Saison 13",
+        "maj": "2026-06-05"
+      }
+    },
+    {
+      "id": "pression-infanterie",
+      "nom": "Ghazis rapides puis Âge III",
+      "niveau": 2,
+      "but": "agressif",
+      "objectif": "Dôme de la foi sur les baies vers 2:30, ghazis en continu depuis l'écurie, puis Âge III une fois 2 hardes de cerfs sécurisées.",
+      "quand": "l'adversaire part sur un boom.",
+      "patch": "17.1",
+      "detail": true,
+      "etapes": [
+        {
+          "age": 1,
+          "pop": 6,
+          "vils": [
+            0,
+            5,
+            0,
+            0
+          ],
+          "txt": "5 villageois prennent 50 de bois sur un arbre isolé, puis posent un moulin sur les baies. Le 6e construit la mosquée."
+        },
+        {
+          "age": 1,
+          "pop": 7,
+          "vils": [
+            0,
+            5,
+            0,
+            0
+          ],
+          "txt": "Le suivant construit une maison, puis va aux baies.",
+          "t": "≈ 0:20"
+        },
+        {
+          "age": 1,
+          "pop": 8,
+          "vils": [
+            8,
+            0,
+            0,
+            0
+          ],
+          "txt": "8 à la nourriture.",
           "t": "≈ 0:40"
         },
         {
@@ -337,233 +524,84 @@
         },
         {
           "age": 1,
-          "pop": 13,
+          "pop": 14,
           "vils": [
             8,
-            2,
+            3,
             3,
             0
           ],
-          "txt": "2 au bois sur l'arbre coupé, puis camp de bûcherons.",
+          "txt": "2 au bois sur l'arbre entamé, puis un camp de bûcherons en lisière. Ralliement bois jusqu'à 5.",
           "t": "≈ 2:00"
         },
         {
           "age": 1,
-          "pop": 13,
+          "pop": 14,
           "vils": [
             4,
-            2,
+            3,
             3,
             0
           ],
-          "txt": "4 villageois de la nourriture construisent la Tour de la victoire. Ralliement bois.",
+          "txt": "4 cueilleurs construisent le Dôme de la foi sur les baies.",
           "t": "≈ 2:30",
           "cle": true
         },
         {
           "age": 1,
-          "pop": 9,
-          "vils": [
-            4,
-            5,
-            0,
-            0
-          ],
-          "txt": "À 3 770 d'or dans la veine, les mineurs vont au bois. Un érudit en file.",
-          "t": "≈ 3:40"
-        },
-        {
-          "age": 2,
-          "pop": 18,
+          "pop": 16,
           "vils": [
             8,
-            10,
-            0,
+            5,
+            3,
             0
           ],
-          "txt": "Forge (2 si l'adversaire n'attaque pas tout de suite). Éco 50/50 nourriture-bois.",
-          "t": "≈ 4:10",
-          "cle": true
+          "txt": "En file, sans rien payer : Brouette et Techniques de survie au moulin, Production efficace à la mosquée, Gestion forestière au camp de bûcherons. Ralliement moutons jusqu'à 12."
         },
         {
           "age": 2,
           "pop": 24,
           "vils": [
-            11,
             12,
-            1,
+            12,
+            0,
             0
           ],
-          "txt": "Palissade autour des lieux sacrés, érudits dessus."
+          "txt": "Toutes les technos Féodal en file. 2 bûcherons construisent l'écurie : un érudit dedans, ghazis en continu.",
+          "cle": true
         },
         {
           "age": 2,
-          "pop": 28,
+          "pop": 36,
           "vils": [
-            12,
-            13,
-            3,
+            18,
+            18,
+            0,
             0
           ],
-          "txt": "Écurie et camp de tir contre Anglais, Maliens, Saint-Empire, Chinois ; caserne et camp de tir contre Abbassides, Delhi, Ottomans."
+          "txt": "Forge, camp de tir et caserne selon le besoin (2 forges vers 8 à 10 min). Alterne ensuite 6 au bois, 6 à la nourriture."
         },
         {
           "age": 3,
-          "pop": 36,
+          "pop": 64,
           "vils": [
-            14,
-            14,
-            7,
-            1
+            40,
+            24,
+            0,
+            0
           ],
-          "txt": "Pour un timing : Enceinte du défenseur, 3-4 casernes et hommes d'armes en masse."
+          "txt": "Âge III seulement avec 2 hardes de cerfs sécurisées (Éclaireurs professionnels). Éléphants de guerre, 2 camps de tir de plus, pierre pour les donjons."
         }
       ],
       "conseils": [
-        "Recherche tout : c'est gratuit. Mets en pause ce qui n'est pas urgent."
+        "La source donne les répartitions, pas les temps après 2:30 : avance au rythme de tes ressources."
       ],
       "source": {
-        "url": "https://aoe4guides.com/builds/cuoaFU7jsHTcEfw46e27",
-        "auteur": "Valdemar1902",
-        "titre": "Standard ToV Delhi Opener",
-        "saison": "Saison 5",
-        "maj": "2024-03-24"
-      }
-    },
-    {
-      "id": "pression-infanterie",
-      "nom": "Ghazi rapides puis Âge III",
-      "niveau": 2,
-      "but": "agressif",
-      "objectif": "Dôme de la foi sur les baies, Ghazi en continu depuis l'écurie dès 4:15, puis Âge III avec éléphants de guerre une fois 2 hardes de cerfs sécurisées.",
-      "quand": "l'adversaire part sur un boom.",
-      "patch": null,
-      "plan": [
-        {
-          "age": 2,
-          "items": [
-            "Tour de la victoire, casernes et camps de tir dans son influence",
-            "Lanciers, archers et pilleurs ghazis, forge gratuite en continu",
-            "Érudits en garnison pour que les améliorations arrivent à temps"
-          ]
-        }
-      ],
-      "detail": true,
-      "etapes": [
-        {
-          "age": 1,
-          "pop": 6,
-          "vils": [
-            0,
-            5,
-            0,
-            0
-          ],
-          "txt": "5 villageois prennent 50 bois sur un arbre puis posent un moulin sur les baies. Le 6e construit une mosquée."
-        },
-        {
-          "age": 1,
-          "pop": 7,
-          "vils": [
-            0,
-            5,
-            0,
-            0
-          ],
-          "txt": "Le suivant : maison, puis baies.",
-          "t": "≈ 0:20"
-        },
-        {
-          "age": 1,
-          "pop": 9,
-          "vils": [
-            8,
-            0,
-            1,
-            0
-          ],
-          "txt": "3 suivants à l'or avec un camp de mineurs.",
-          "t": "≈ 1:00"
-        },
-        {
-          "age": 1,
-          "pop": 12,
-          "vils": [
-            8,
-            1,
-            3,
-            0
-          ],
-          "txt": "2 au bois sur l'arbre coupé, puis un camp de bûcherons.",
-          "t": "≈ 2:00"
-        },
-        {
-          "age": 1,
-          "pop": 13,
-          "vils": [
-            4,
-            2,
-            3,
-            0
-          ],
-          "txt": "Dôme de la foi sur les baies avec 4 cueilleurs.",
-          "t": "≈ 2:30",
-          "cle": true
-        },
-        {
-          "age": 1,
-          "pop": 18,
-          "vils": [
-            10,
-            5,
-            3,
-            0
-          ],
-          "txt": "5 au bois, puis moutons jusqu'à 12, puis bois jusqu'à 12."
-        },
-        {
-          "age": 2,
-          "pop": 21,
-          "vils": [
-            11,
-            5,
-            3,
-            0
-          ],
-          "txt": "Toutes les technos Féodal en file. 2 bûcherons construisent une écurie : un érudit dedans, Ghazi en continu.",
-          "t": "≈ 4:15",
-          "cle": true
-        },
-        {
-          "age": 2,
-          "pop": 24,
-          "vils": [
-            12,
-            9,
-            3,
-            0
-          ],
-          "txt": "Forge, camp de tir, caserne (2 forges vers 8-10 min).",
-          "t": "≈ 6:25"
-        },
-        {
-          "age": 3,
-          "pop": 36,
-          "vils": [
-            14,
-            10,
-            10,
-            1
-          ],
-          "txt": "Âge III seulement avec 2 hardes de cerfs sécurisées (Éclaireurs pro). Éléphants de guerre, 2 camps de tir, pierre pour donjons."
-        }
-      ],
-      "source": {
-        "url": "https://aoe4guides.com/builds/S3FUuhz7WEB8VYUL5qPb",
-        "auteur": "Valdemar1902",
+        "url": "https://aoe4guides.com/builds/QnLeANs4VNDNo3bo5v7F",
+        "auteur": "The Prophet",
         "titre": "Delhi Fast Ghazi into Age 3 (2026)",
         "saison": "Saison 12",
-        "maj": "2026-02-19"
+        "maj": "2026-05-28"
       }
     },
     {
@@ -666,7 +704,8 @@
           ],
           "txt": "Bêtes blindées, Howdahs, escopettiers en soutien."
         }
-      ]
+      ],
+      "controle": "17.1"
     }
   ]
 }

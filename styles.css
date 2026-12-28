@@ -1019,3 +1019,6 @@ h4.ok{color:var(--good-tx)} h4.ko{color:var(--bad-tx)}
 @media (max-width:760px){ .vs.swap{justify-self:center;width:52px} .vs.swap svg{transform:rotate(90deg)} .muttw td:first-child{width:auto} }
 @media (prefers-reduced-motion:reduce){ .vise{animation:none;background-color:var(--mid-soft);box-shadow:0 0 0 2px var(--mid)} }
 .cmpcivs .cmpvs{align-self:start;margin-top:88px} @media (max-width:900px){.cmpcivs .cmpvs{margin-top:0}}
+.vils.nd{font-size:12px;color:var(--muted);white-space:normal}
+.callout.nosrc{margin:0 0 12px}
+.callout.nosrc p{margin:4px 0 0}

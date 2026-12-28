@@ -285,38 +285,22 @@
       "d": "10 marchands en garnison, c'est un revenu d'or passif qui finance tout le reste."
     }
   ],
+  "technos": "Les technologies de vizir coûtent un point de vizir, pas de ressources : ne laisse pas un point dormir.",
   "bo": [
     {
       "id": "ecole-militaire",
       "nom": "École militaire et Minarets jumeaux",
       "niveau": 2,
       "but": "agressif",
-      "objectif": "École militaire à 0:30, Minarets jumeaux pour monter, sipahis depuis l'écurie et 2e école vers 5:20.",
+      "objectif": "École militaire dès les premières secondes, Minarets jumeaux vers 3:00, armée adaptée à l'adversaire, puis Palais impérial d'Istanbul.",
       "quand": "tu veux garder l'initiative sans sacrifier l'économie.",
-      "patch": null,
+      "patch": "17.1",
       "notesPatch": {
         "patch": "17.1",
         "notes": [
           "École militaire plus rapide (72 ressources par minute au lieu de 65,5) ; mehter moins cher (100 nourriture, 60 or) et plus résistant (180 PV)."
         ]
       },
-      "plan": [
-        {
-          "age": 1,
-          "items": [
-            "Économie standard, une école militaire dès que possible sur de l'infanterie",
-            "Éclaireur sur les axes d'attaque"
-          ]
-        },
-        {
-          "age": 2,
-          "items": [
-            "Sultanhani ou Minarets jumeaux",
-            "Deuxième école près d'une forge",
-            "Harcèlement continu, premiers points de vizir sur un bonus militaire"
-          ]
-        }
-      ],
       "detail": true,
       "etapes": [
         {
@@ -328,273 +312,293 @@
             0,
             5
           ],
-          "txt": "5 villageois ramènent 50 de pierre (longue distance), 1 construit une maison."
+          "txt": "1 construit une maison, puis va aux moutons. 5 prennent un peu de pierre, puis 50 de bois sur un arbre isolé.",
+          "t": "≈ 0:05"
         },
         {
           "age": 1,
           "pop": 7,
           "vils": [
-            1,
-            5,
+            4,
             0,
+            2,
             0
           ],
-          "txt": "Ils prennent ensuite 50 bois sur un arbre isolé : École militaire.",
-          "t": "≈ 0:30"
-        },
-        {
-          "age": 1,
-          "pop": 8,
-          "vils": [
-            7,
-            0,
-            0,
-            0
-          ],
-          "txt": "Les bûcherons vont à la nourriture jusqu'à 8.",
-          "t": "≈ 0:55"
-        },
-        {
-          "age": 1,
-          "pop": 11,
-          "vils": [
-            8,
-            0,
-            3,
-            0
-          ],
-          "txt": "3 à l'or, puis ralliement nourriture.",
-          "t": "≈ 1:05"
-        },
-        {
-          "age": 1,
-          "pop": 14,
-          "vils": [
-            11,
-            0,
-            3,
-            0
-          ],
-          "txt": "4 villageois de la nourriture construisent les Minarets jumeaux.",
-          "t": "≈ 2:50",
+          "txt": "2 posent un camp de mineurs sur l'or, 3 vont aux moutons. École militaire. Ralliement moutons.",
           "cle": true
         },
         {
           "age": 1,
-          "pop": 12,
+          "pop": 13,
+          "vils": [
+            11,
+            0,
+            2,
+            0
+          ],
+          "txt": "Le 1er lancier harcèle ou regroupe les cerfs.",
+          "t": "≈ 2:20"
+        },
+        {
+          "age": 1,
+          "pop": 15,
           "vils": [
             4,
-            5,
-            0,
-            3
+            6,
+            1,
+            0
           ],
-          "txt": "Les mineurs d'or passent à la pierre (3), 5 au bois. Maison, camp de bûcherons.",
-          "t": "≈ 3:00"
-        },
-        {
-          "age": 2,
-          "pop": 19,
-          "vils": [
-            8,
-            8,
-            0,
-            3
-          ],
-          "txt": "Âge II : bâtisseurs à la nourriture.",
-          "t": "≈ 4:30"
-        },
-        {
-          "age": 2,
-          "pop": 20,
-          "vils": [
-            8,
-            9,
-            0,
-            3
-          ],
-          "txt": "Écurie, sipahis en continu.",
-          "t": "≈ 4:45",
+          "txt": "4 villageois construisent les Minarets jumeaux de Medrese. 4 restent aux moutons, les autres au bois. Maison et camp de bûcherons.",
+          "t": "≈ 3:00",
           "cle": true
-        },
-        {
-          "age": 2,
-          "pop": 22,
-          "vils": [
-            8,
-            11,
-            0,
-            3
-          ],
-          "txt": "2e école militaire. 100 de pierre en plus pour le Campus militaire, puis bois.",
-          "t": "≈ 5:20"
         },
         {
           "age": 2,
           "pop": 21,
           "vils": [
-            8,
-            13,
-            0,
+            10,
+            10,
+            1,
             0
           ],
-          "txt": "Forge. Ensuite : armée ou Âge III, reliques, 2e forum.",
-          "t": "≈ 5:30"
+          "txt": "Âge II : forge, caserne, camp de tir ou écurie selon l'adversaire. 2 villageois de la nourriture passent à l'or.",
+          "cle": true
+        },
+        {
+          "age": 2,
+          "pop": 22,
+          "vils": [
+            10,
+            9,
+            3,
+            0
+          ],
+          "txt": "Double doloire. Points de vizir : Travail de terrain, puis Tambours mehters."
+        },
+        {
+          "age": 3,
+          "pop": null,
+          "vils": null,
+          "txt": "Âge III avec le Palais impérial d'Istanbul."
         }
       ],
+      "conseils": [
+        "La source s'arrête aux répartitions de l'Âge II."
+      ],
       "source": {
-        "url": "https://aoe4guides.com/builds/V125Ljbch5hAHFBNTg7F",
-        "auteur": "Valdemar1902",
-        "titre": "Ottomans (2026)",
-        "saison": "Saison 12",
-        "maj": "2026-03-24"
+        "url": "https://aoe4guides.com/builds/Qw883olQI2LzPplEqPES",
+        "auteur": "Asmitha",
+        "titre": "Ottoman Standard Opening",
+        "saison": "Saison 13",
+        "maj": "2026-07-01"
       }
     },
     {
       "id": "sultanhani-conseil",
-      "nom": "Marchands et Conseil impérial",
+      "nom": "2 forums et Armurerie impériale de Mehmed",
       "niveau": 3,
       "but": "eco",
-      "objectif": "École militaire de lanciers tôt, Réseau commercial Sultanhani, sipahis, puis marchands et Palais impérial d'Istanbul.",
+      "objectif": "Minarets jumeaux vers 2:25, 5 à la pierre, 2e forum vers 4:45, 2 écoles militaires de sipahis, puis Âge III vers 10:30.",
       "quand": "la carte est calme.",
-      "patch": null,
+      "patch": "17.1",
       "notesPatch": {
         "patch": "17.1",
         "notes": [
           "École militaire plus rapide (72 ressources par minute au lieu de 65,5) ; mehter moins cher (100 nourriture, 60 or) et plus résistant (180 PV)."
         ]
       },
-      "plan": [
-        {
-          "age": 2,
-          "items": [
-            "Réseau commercial Sultanhani",
-            "Jusqu'à 10 marchands en garnison",
-            "Deuxième école militaire"
-          ]
-        },
-        {
-          "age": 3,
-          "items": [
-            "Palais impérial d'Istanbul",
-            "Sipahis, janissaires et mehters"
-          ]
-        }
-      ],
       "detail": true,
       "etapes": [
         {
           "age": 1,
           "pop": 6,
           "vils": [
+            6,
             0,
-            0,
-            0,
-            5
-          ],
-          "txt": "5 villageois ramènent 50 de pierre, 1 construit une maison."
-        },
-        {
-          "age": 1,
-          "pop": 7,
-          "vils": [
-            1,
-            5,
             0,
             0
           ],
-          "txt": "50 bois sur un arbre isolé : École militaire (lanciers pour pousser les cerfs chez toi).",
-          "t": "≈ 0:30"
+          "txt": "6 aux moutons. Ralliement or."
         },
         {
           "age": 1,
-          "pop": 10,
+          "pop": 8,
           "vils": [
-            8,
+            6,
             0,
             2,
             0
           ],
-          "txt": "Nourriture jusqu'à 8, 2 à l'or, puis nourriture.",
-          "t": "≈ 1:05"
+          "txt": "2 à l'or : le premier construit une maison et un camp de mineurs. Puis ralliement moutons jusqu'à 11.",
+          "t": "≈ 0:20"
         },
         {
           "age": 1,
-          "pop": 14,
+          "pop": 13,
           "vils": [
-            12,
+            11,
             0,
-            2,
+            0,
             0
           ],
-          "txt": "4 villageois de la nourriture construisent le Réseau commercial Sultanhani.",
-          "t": "≈ 2:50",
+          "txt": "Les 2 mineurs construisent les Minarets jumeaux de Medrese.",
+          "t": "≈ 2:25",
           "cle": true
         },
         {
           "age": 1,
-          "pop": 12,
+          "pop": 13,
           "vils": [
             4,
-            5,
+            4,
             0,
             3
           ],
-          "txt": "Mineurs d'or à la pierre (3), 5 au bois.",
-          "t": "≈ 3:00"
+          "txt": "4 bergers au bois avec un camp de bûcherons, 3 à la pierre avec un camp de mineurs.",
+          "t": "≈ 2:30"
+        },
+        {
+          "age": 1,
+          "pop": 17,
+          "vils": [
+            4,
+            7,
+            0,
+            4
+          ],
+          "txt": "Une maison, puis un 4e à la pierre.",
+          "t": "≈ 3:40"
+        },
+        {
+          "age": 1,
+          "pop": 20,
+          "vils": [
+            4,
+            9,
+            0,
+            5
+          ],
+          "txt": "Un 5e à la pierre.",
+          "t": "≈ 4:40"
         },
         {
           "age": 2,
           "pop": 20,
           "vils": [
-            8,
-            9,
+            6,
             0,
-            3
+            0,
+            5
           ],
-          "txt": "Âge II : écurie et sipahis.",
-          "t": "≈ 4:45"
+          "txt": "Âge II : les 9 bûcherons construisent le 2e forum sur le bois. Les 2 bâtisseurs des Minarets aux moutons.",
+          "t": "≈ 4:45",
+          "cle": true
         },
         {
           "age": 2,
-          "pop": 22,
+          "pop": 23,
           "vils": [
-            8,
-            11,
-            0,
-            3
-          ],
-          "txt": "2e école, forge.",
-          "t": "≈ 5:20"
-        },
-        {
-          "age": 2,
-          "pop": 30,
-          "vils": [
-            11,
+            6,
             12,
+            0,
+            5
+          ],
+          "txt": "Les bâtisseurs reviennent au bois. 4 bergers passent aux baies des Minarets.",
+          "t": "≈ 5:40"
+        },
+        {
+          "age": 2,
+          "pop": 29,
+          "vils": [
+            9,
+            13,
+            0,
+            5
+          ],
+          "txt": "2 écoles militaires, puis une forge. 1er point de vizir : Travail de terrain.",
+          "t": "≈ 6:00"
+        },
+        {
+          "age": 2,
+          "pop": 31,
+          "vils": [
+            13,
+            13,
             5,
             0
           ],
-          "txt": "Marché, marchands (jusqu'à 10 en garnison)."
+          "txt": "Les 5 mineurs de pierre passent à l'or. Sipahis dans les 2 écoles.",
+          "t": "≈ 7:00"
+        },
+        {
+          "age": 2,
+          "pop": 33,
+          "vils": [
+            27,
+            0,
+            5,
+            0
+          ],
+          "txt": "12 bûcherons construisent un moulin sur les cerfs. Palissades.",
+          "t": "≈ 7:35"
+        },
+        {
+          "age": 2,
+          "pop": 39,
+          "vils": [
+            20,
+            0,
+            17,
+            0
+          ],
+          "txt": "Tout le ralliement à l'or, plus 6 bergers.",
+          "t": "≈ 8:20"
+        },
+        {
+          "age": 2,
+          "pop": 46,
+          "vils": [
+            9,
+            1,
+            17,
+            0
+          ],
+          "txt": "15 villageois construisent l'Armurerie impériale de Mehmed. Double doloire.",
+          "t": "≈ 9:30",
+          "cle": true
         },
         {
           "age": 3,
-          "pop": 40,
+          "pop": 52,
           "vils": [
-            14,
-            9,
-            11,
-            2
+            20,
+            15,
+            16,
+            1
           ],
-          "txt": "Palais impérial d'Istanbul, sipahis, janissaires et mehters."
+          "txt": "Âge III : les bâtisseurs se partagent entre nourriture et bois. Brouette, Horticulture, reliques. 2e point de vizir : Campus militaire.",
+          "t": "≈ 10:30",
+          "cle": true
+        },
+        {
+          "age": 3,
+          "pop": 56,
+          "vils": [
+            20,
+            19,
+            16,
+            1
+          ],
+          "txt": "2 écoles militaires de plus, mosquée, puis Observatoire d'Istanbul vers 13:30.",
+          "t": "≈ 11:00"
         }
       ],
       "source": {
-        "url": "https://aoe4guides.com/builds/YzmsZAlYeuZDEq4XoCcD",
-        "auteur": "Valdemar1902",
-        "titre": "Military School Feudal Standard Build (S9)",
-        "saison": "Saison 9",
-        "maj": "2025-02-05"
+        "url": "https://aoe4guides.com/builds/noqFRskWt2M7pDK4hJKg",
+        "auteur": "Bastos",
+        "titre": "OTTO 2 TC",
+        "saison": "Saison 13",
+        "maj": "2026-06-12"
       }
     },
     {
@@ -706,7 +710,8 @@
           ],
           "txt": "Observatoire d'Istanbul, grandes bombardes, janissaires et mehters."
         }
-      ]
+      ],
+      "controle": "17.1"
     }
   ]
 }

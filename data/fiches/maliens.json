@@ -279,38 +279,22 @@
       "d": "Forums principaux, avant-postes et éclaireurs repèrent les unités furtives."
     }
   ],
+  "technos": "Améliorations vétéran à moitié prix et deux fois plus rapides : prends-les dès l'Âge III.",
   "bo": [
     {
       "id": "or-prioritaire",
-      "nom": "Mine à ciel ouvert rapide puis bétail",
+      "nom": "2 forums, bétail et Garnison de Farimba (Beasty)",
       "niveau": 2,
       "but": "eco",
-      "objectif": "Mine à ciel ouvert entourée de maisons dès le début, Carrière de Mansa, puis boom au bétail avec donsos et lanceurs de javelot.",
+      "objectif": "Mine à ciel ouvert dès le départ, Réseau commercial saharien, 2e forum, 20 têtes de bétail, puis donsos et lanceurs de javelot en masse.",
       "quand": "la carte est calme.",
-      "patch": null,
+      "patch": "17.1",
       "notesPatch": {
         "patch": "17.1",
         "notes": [
           "Poison des Maliens : dure 8 s (avant 6), mêmes dégâts ; mine à ciel ouvert : 1 750 PV (avant 1 600)."
         ]
       },
-      "plan": [
-        {
-          "age": 1,
-          "items": [
-            "Mine à ciel ouvert sur le filon le plus proche, maisons dans son influence",
-            "Bétail au moulin pour la nourriture"
-          ]
-        },
-        {
-          "age": 2,
-          "items": [
-            "Carrière de Mansa",
-            "Premier ranch, quelques donsos contre les raids",
-            "Repérage avant de choisir économie, défense ou attaque"
-          ]
-        }
-      ],
       "detail": true,
       "etapes": [
         {
@@ -322,127 +306,89 @@
             0,
             0
           ],
-          "txt": "5 villageois coupent 150 bois sur un arbre isolé puis vont à la nourriture. Le 6e pose la mine à ciel ouvert et 7 maisons autour."
+          "txt": "5 au bois, 1 construit les maisons et la mine à ciel ouvert, collées entre elles. Ralliement nourriture, puis tout le monde à la nourriture."
         },
         {
           "age": 1,
-          "pop": 7,
+          "pop": 16,
           "vils": [
-            0,
-            6,
-            0,
+            4,
+            8,
+            2,
             0
           ],
-          "txt": "1 de plus coupe 25 bois sur un 2e arbre. Puis ralliement nourriture.",
-          "t": "≈ 0:20"
-        },
-        {
-          "age": 1,
-          "pop": 12,
-          "vils": [
-            12,
-            0,
-            0,
-            0
-          ],
-          "txt": "5 villageois construisent la Carrière de Mansa.",
-          "t": "≈ 2:45",
+          "txt": "2 villageois construisent le Réseau commercial saharien à côté de l'or. Ralliement bois.",
           "cle": true
         },
         {
-          "age": 1,
-          "pop": 13,
-          "vils": [
-            4,
-            4,
-            0,
-            0
-          ],
-          "txt": "50 bois sur un arbre isolé, puis camp de bûcherons. Bois jusqu'à 10.",
-          "t": "≈ 2:50"
-        },
-        {
           "age": 2,
-          "pop": 19,
-          "vils": [
-            9,
-            9,
-            0,
-            0
-          ],
-          "txt": "Âge II : bâtisseurs aux moutons. Brouette et Double hache.",
-          "t": "≈ 4:10"
-        },
-        {
-          "age": 2,
-          "pop": 19,
+          "pop": 25,
           "vils": [
             8,
-            10,
-            0,
+            15,
+            2,
             0
           ],
-          "txt": "Caserne et donsos. Puis ralliement nourriture.",
-          "t": "≈ 4:35"
+          "txt": "Âge II : 2e forum sur le bois, Double doloire. Ranch de bovins et bétail, avec 2 moulins. Ralliement or.",
+          "cle": true
         },
         {
           "age": 2,
-          "pop": 20,
+          "pop": 38,
           "vils": [
-            10,
-            10,
-            0,
+            8,
+            15,
+            15,
             0
           ],
-          "txt": "Camp de tir, lanceurs de javelot.",
-          "t": "≈ 5:00"
+          "txt": "Ralliement nourriture. Caserne ou camp de tir : donsos et lanceurs de javelot pour défendre. Pioche spécialisée et Brouette."
         },
         {
           "age": 2,
-          "pop": 23,
+          "pop": 48,
           "vils": [
-            13,
-            10,
-            0,
+            25,
+            15,
+            8,
             0
           ],
-          "txt": "Avec 2 donsos et 2 lanceurs : 2e mine à ciel ouvert. Horticulture.",
-          "t": "≈ 5:50"
+          "txt": "À 20 têtes de bétail, prends cerfs et baies. Palissades, 2e mine à ciel ouvert, Textiles, Horticulture, Techniques de survie.",
+          "cle": true
         },
         {
           "age": 2,
-          "pop": 20,
+          "pop": 68,
           "vils": [
-            11,
-            9,
-            0,
+            35,
+            25,
+            8,
             0
           ],
-          "txt": "5 bergers vont sur les cerfs avec un avant-poste de péage.",
-          "t": "≈ 7:00"
+          "txt": "Âge III avec la Garnison de Farimba.",
+          "cle": true
         },
         {
           "age": 3,
-          "pop": 41,
+          "pop": 68,
           "vils": [
-            1,
-            30,
-            10,
+            25,
+            25,
+            15,
             0
           ],
-          "txt": "Au moins 12 vaches avant l'Âge III. Puis archers et sofas, reliques, raids et expansion.",
-          "t": "≈ 12:15"
+          "txt": "Casernes et camps de tir en plus, mosquée, forge, 3e mine à ciel ouvert. Donsos et lanceurs de javelot en masse, puis fermes."
         }
       ],
       "conseils": [
-        "L'or est ta ressource de base : ne laisse jamais la mine à ciel ouvert vide."
+        "L'or est ta ressource de base : ne laisse jamais la mine à ciel ouvert sans maisons autour.",
+        "La source donne l'ordre et les répartitions, pas les temps."
       ],
       "source": {
-        "url": "https://aoe4guides.com/builds/0DSW4iLRlv22BXBjlirM",
-        "auteur": "Valdemar1902",
-        "titre": "Fast Pit Mine Into Cows (2026)",
-        "saison": "Saison 12",
-        "maj": "2025-12-23"
+        "url": "https://aoe4guides.com/builds/tNDVujgefC3oZCqUVifk",
+        "auteur": "DopeLamar",
+        "titre": "Beasty's Malian 2TC Cow Boom into Farimba",
+        "saison": "Saison 15",
+        "maj": "2026-12-08"
       }
     },
     {
@@ -545,7 +491,8 @@
           ],
           "txt": "Garnison de Farimba, sofas pour la mobilité, lanceurs de javelot contre les archers."
         }
-      ]
+      ],
+      "controle": "17.1"
     },
     {
       "id": "contre-adapte",
@@ -658,7 +605,8 @@
           ],
           "txt": "Griot Bara, festival selon le besoin."
         }
-      ]
+      ],
+      "controle": "17.1"
     }
   ]
 }

@@ -278,15 +278,16 @@
       "d": "+40 population chacun, trois maximum, bien moins cher que des maisons."
     }
   ],
+  "technos": "La Chimie est offerte dès le départ. Chaque technologie recherchée génère aussi de l'impôt, à faire collecter par un officier impérial.",
   "bo": [
     {
       "id": "song-eco",
-      "nom": "Song 2 forums",
+      "nom": "Dynastie Song rapide",
       "niveau": 2,
       "but": "eco",
-      "objectif": "Jardins de méditation pour monter, Tour du Jiangnan, 2e forum vers 5:30.",
+      "objectif": "Jardins de méditation vers 2:25, Tour du Jiangnan vers 3:45, dynastie Song vers 4:50, puis bâtiments militaires dans la zone de la tour.",
       "quand": "la partie est calme au Féodal et que tu veux la meilleure économie.",
-      "patch": null,
+      "patch": "17.1",
       "notesPatch": {
         "patch": "17.1",
         "notes": [
@@ -294,26 +295,139 @@
           "Tour du Jiangnan : 1re armée gratuite à 2 500 ressources récoltées (avant 2 400)."
         ]
       },
-      "plan": [
+      "detail": true,
+      "etapes": [
         {
           "age": 1,
-          "items": [
-            "Officier impérial en supervision, premier landmark (à -15 % grâce aux Tang)"
-          ]
+          "pop": 5,
+          "vils": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "txt": "Les 5 villageois construisent un moulin sur les baies, moutons autour. L'officier impérial le supervise."
+        },
+        {
+          "age": 1,
+          "pop": 5,
+          "vils": [
+            4,
+            0,
+            0,
+            0
+          ],
+          "txt": "Moutons. 1 villageois construit un village."
+        },
+        {
+          "age": 1,
+          "pop": 6,
+          "vils": [
+            5,
+            0,
+            0,
+            0
+          ],
+          "txt": "Le 1er villageois produit pose un camp de mineurs sur l'or."
+        },
+        {
+          "age": 1,
+          "pop": 7,
+          "vils": [
+            5,
+            0,
+            2,
+            0
+          ],
+          "txt": "2 à l'or, puis ralliement nourriture."
+        },
+        {
+          "age": 1,
+          "pop": 12,
+          "vils": [
+            8,
+            0,
+            2,
+            0
+          ],
+          "txt": "2 villageois construisent les Jardins de méditation.",
+          "t": "≈ 2:25",
+          "cle": true
+        },
+        {
+          "age": 1,
+          "pop": 15,
+          "vils": [
+            11,
+            0,
+            2,
+            0
+          ],
+          "txt": "Nourriture jusqu'à 11, puis ralliement bois."
         },
         {
           "age": 2,
-          "items": [
-            "Second landmark, dynastie Song, silos à grain, villages pour la population"
-          ]
+          "pop": 16,
+          "vils": [
+            11,
+            1,
+            0,
+            0
+          ],
+          "txt": "Les 2 mineurs construisent la Tour du Jiangnan. Un bâtisseur des Jardins vient les aider.",
+          "t": "≈ 3:45",
+          "cle": true
         },
         {
-          "age": 3,
-          "items": [
-            "Académie du mont Lu, deuxième forum"
-          ]
+          "age": 2,
+          "pop": 17,
+          "vils": [
+            7,
+            7,
+            0,
+            0
+          ],
+          "txt": "Rééquilibre pour payer les bâtiments militaires. Alterne ralliement bois et nourriture."
+        },
+        {
+          "age": 2,
+          "pop": 19,
+          "vils": [
+            8,
+            8,
+            0,
+            0
+          ],
+          "txt": "Dynastie Song : caserne, camp de tir ou écurie tout de suite, dans la zone de la tour.",
+          "t": "≈ 4:50",
+          "cle": true
         }
       ],
+      "conseils": [
+        "Source publiée le 19 décembre, encore peu jouée : prends les temps comme un ordre de grandeur."
+      ],
+      "source": {
+        "url": "https://aoe4guides.com/builds/x27JgHUCrwRQ0OBnc2uA",
+        "auteur": "RivtalDM",
+        "titre": "Zhu Xi Fast Song Dynasty",
+        "saison": "Saison 15",
+        "maj": "2026-12-19"
+      }
+    },
+    {
+      "id": "gardes-palais",
+      "nom": "Académie du mont Lu et pression continue (Vortix)",
+      "niveau": 2,
+      "but": "agressif",
+      "objectif": "Académie du mont Lu vers 2:10, 5 éclaireurs pour les cerfs, bâtiments militaires en série dès 5:45, puis Tour du Jiangnan vers 11:50.",
+      "quand": "tu veux tenir la pression au Féodal sans sacrifier l'économie.",
+      "patch": "17.1",
+      "notesPatch": {
+        "patch": "17.1",
+        "notes": [
+          "Tour du Jiangnan : 1re armée gratuite à 2 500 ressources récoltées (avant 2 400)."
+        ]
+      },
       "detail": true,
       "etapes": [
         {
@@ -325,7 +439,204 @@
             0,
             0
           ],
-          "txt": "Les 5 villageois de départ posent un moulin sur les baies."
+          "txt": "5 villageois posent un moulin, tous aux moutons. L'officier impérial supervise le moulin."
+        },
+        {
+          "age": 1,
+          "pop": 6,
+          "vils": [
+            5,
+            0,
+            0,
+            0
+          ],
+          "txt": "Le 1er villageois produit construit un village.",
+          "t": "≈ 1:00"
+        },
+        {
+          "age": 1,
+          "pop": 9,
+          "vils": [
+            7,
+            0,
+            2,
+            0
+          ],
+          "txt": "2 à l'or, puis ralliement nourriture.",
+          "t": "≈ 1:30"
+        },
+        {
+          "age": 1,
+          "pop": 12,
+          "vils": [
+            4,
+            2,
+            4,
+            0
+          ],
+          "txt": "2 villageois construisent l'Académie du mont Lu, 2 de plus à l'or. Ralliement bois.",
+          "t": "≈ 2:10",
+          "cle": true
+        },
+        {
+          "age": 1,
+          "pop": 14,
+          "vils": [
+            4,
+            4,
+            4,
+            0
+          ],
+          "txt": "Un officier de plus pour le camp de bûcherons, posé une fois le premier arbre coupé.",
+          "t": "≈ 2:50"
+        },
+        {
+          "age": 2,
+          "pop": 15,
+          "vils": [
+            6,
+            4,
+            5,
+            0
+          ],
+          "txt": "Âge II : l'officier passe du moulin à l'or, puis revient. Collecte l'impôt à la main.",
+          "t": "≈ 3:40",
+          "cle": true
+        },
+        {
+          "age": 2,
+          "pop": 17,
+          "vils": [
+            6,
+            7,
+            4,
+            0
+          ],
+          "txt": "Éclaireurs professionnels. 2 bûcherons construisent l'écurie, supervisée. 3e officier.",
+          "t": "≈ 4:30"
+        },
+        {
+          "age": 2,
+          "pop": 18,
+          "vils": [
+            10,
+            6,
+            2,
+            0
+          ],
+          "txt": "5 éclaireurs ramènent les cerfs au moulin. Techniques de survie.",
+          "t": "≈ 5:00"
+        },
+        {
+          "age": 2,
+          "pop": 20,
+          "vils": [
+            10,
+            8,
+            2,
+            0
+          ],
+          "txt": "Caserne, camp de tir ou écurie selon l'adversaire, puis d'autres bâtiments militaires.",
+          "t": "≈ 5:45",
+          "cle": true
+        },
+        {
+          "age": 2,
+          "pop": 23,
+          "vils": [
+            11,
+            10,
+            2,
+            0
+          ],
+          "txt": "Double doloire et unités en continu.",
+          "t": "≈ 6:50"
+        },
+        {
+          "age": 2,
+          "pop": 29,
+          "vils": [
+            17,
+            10,
+            2,
+            0
+          ],
+          "txt": "Levée en masse provinciale. Protège tes éclaireurs.",
+          "t": "≈ 9:00"
+        },
+        {
+          "age": 2,
+          "pop": 31,
+          "vils": [
+            19,
+            10,
+            2,
+            0
+          ],
+          "txt": "Forge : Flèche en acier. 4e officier.",
+          "t": "≈ 9:20"
+        },
+        {
+          "age": 2,
+          "pop": 34,
+          "vils": [
+            9,
+            9,
+            10,
+            0
+          ],
+          "txt": "Âge III une fois les dégâts faits : 6 villageois construisent la Tour du Jiangnan.",
+          "t": "≈ 11:50",
+          "cle": true
+        },
+        {
+          "age": 3,
+          "pop": 37,
+          "vils": [
+            15,
+            12,
+            10,
+            0
+          ],
+          "txt": "Monastère et reliques. Lanciers de cavalerie et chu ko nu, ou l'armée qui contre la sienne.",
+          "t": "≈ 12:30"
+        }
+      ],
+      "source": {
+        "url": "https://aoe4guides.com/builds/uQZLzF0SANbDgFFIyMUs",
+        "auteur": "Ceset",
+        "titre": "VortiX Zhu Xi Build Order",
+        "saison": "Saison 13",
+        "maj": "2026-10-13"
+      }
+    },
+    {
+      "id": "ming",
+      "nom": "Château rapide par la Tour du Jiangnan",
+      "niveau": 2,
+      "but": "chateau",
+      "objectif": "Tour du Jiangnan vers 2:30 avec un seul bâtisseur, nourriture en continu, second landmark vers 5:20.",
+      "quand": "l'adversaire n'attaque pas tôt.",
+      "patch": "17.1",
+      "notesPatch": {
+        "patch": "17.1",
+        "notes": [
+          "Jardins de méditation : bonus complet en 270 s (avant 330), +6 % par palier de 30 s (avant +5 %).",
+          "Grenadiers : 13 de dégâts (avant 12)."
+        ]
+      },
+      "detail": true,
+      "etapes": [
+        {
+          "age": 1,
+          "pop": 5,
+          "vils": [
+            0,
+            5,
+            0,
+            0
+          ],
+          "txt": "5 villageois prennent du bois sur un arbre isolé, puis posent un moulin. Près du forum pour la sécurité, sinon sur les baies."
         },
         {
           "age": 1,
@@ -336,7 +647,7 @@
             0,
             0
           ],
-          "txt": "Village entre le moulin et le forum.",
+          "txt": "Ralliement nourriture jusqu'à 8. L'officier impérial supervise le moulin.",
           "t": "≈ 0:20"
         },
         {
@@ -348,230 +659,8 @@
             0,
             0
           ],
-          "txt": "Nourriture jusqu'à 8, puis or jusqu'à 4.",
+          "txt": "Le 7e villageois construit un village, puis va à la nourriture.",
           "t": "≈ 0:40"
-        },
-        {
-          "age": 1,
-          "pop": 12,
-          "vils": [
-            7,
-            0,
-            4,
-            0
-          ],
-          "txt": "Passage avec les Jardins de méditation sur un groupe de ressources (1 villageois).",
-          "t": "≈ 2:30",
-          "cle": true
-        },
-        {
-          "age": 1,
-          "pop": 13,
-          "vils": [
-            7,
-            1,
-            4,
-            0
-          ],
-          "txt": "Ralliement bois.",
-          "t": "≈ 2:40"
-        },
-        {
-          "age": 1,
-          "pop": 15,
-          "vils": [
-            7,
-            3,
-            0,
-            4
-          ],
-          "txt": "Les 4 mineurs d'or passent à la pierre.",
-          "t": "≈ 3:25"
-        },
-        {
-          "age": 1,
-          "pop": 17,
-          "vils": [
-            4,
-            5,
-            0,
-            4
-          ],
-          "txt": "3 cueilleurs construisent la Tour du Jiangnan. Le fonctionnaire supervise la pierre.",
-          "t": "≈ 4:00",
-          "cle": true
-        },
-        {
-          "age": 2,
-          "pop": 20,
-          "vils": [
-            7,
-            9,
-            0,
-            4
-          ],
-          "txt": "Tour finie : bâtisseurs à la nourriture.",
-          "t": "≈ 5:15"
-        },
-        {
-          "age": 2,
-          "pop": 21,
-          "vils": [
-            7,
-            10,
-            0,
-            4
-          ],
-          "txt": "2e forum.",
-          "t": "≈ 5:30",
-          "cle": true
-        }
-      ],
-      "source": {
-        "url": "https://aoe4guides.com/builds/uKhbeD49dz5DnwZYkcDD",
-        "auteur": "Valdemar1902",
-        "titre": "Song 2TC (2026)",
-        "saison": "Saison 12",
-        "maj": "2026-01-07"
-      }
-    },
-    {
-      "id": "gardes-palais",
-      "nom": "Gardes du palais à l'Âge II",
-      "niveau": 2,
-      "but": "agressif",
-      "objectif": "Profiter d'une infanterie lourde rapide avant l'adversaire.",
-      "quand": "l'adversaire est une civ patiente qui veut booster.",
-      "patch": null,
-      "notesPatch": {
-        "patch": "17.1",
-        "notes": [
-          "Tour du Jiangnan : 1re armée gratuite à 2 500 ressources récoltées (avant 2 400)."
-        ]
-      },
-      "plan": [
-        {
-          "age": 2,
-          "items": [
-            "Tour du Jiangnan, casernes dans sa zone, gardes du palais primitifs et chu ko nu",
-            "Les armées gratuites de la tour entretiennent la pression"
-          ]
-        }
-      ],
-      "detail": true,
-      "etapes": [
-        {
-          "age": 1,
-          "pop": 5,
-          "vils": [
-            5,
-            0,
-            0,
-            0
-          ],
-          "txt": "Moutons."
-        },
-        {
-          "age": 1,
-          "pop": 15,
-          "vils": [
-            8,
-            4,
-            3,
-            0
-          ],
-          "txt": "Bois, or."
-        },
-        {
-          "age": 1,
-          "pop": 16,
-          "vils": [
-            8,
-            4,
-            4,
-            0
-          ],
-          "txt": "Tour du Jiangnan.",
-          "t": "≈ 3:45",
-          "cle": true
-        },
-        {
-          "age": 2,
-          "pop": 20,
-          "vils": [
-            9,
-            5,
-            5,
-            0
-          ],
-          "txt": "Casernes dans sa zone, gardes du palais primitifs et chu ko nu."
-        },
-        {
-          "age": 2,
-          "pop": 26,
-          "vils": [
-            10,
-            6,
-            7,
-            0
-          ],
-          "txt": "Les armées gratuites de la tour entretiennent la pression."
-        }
-      ]
-    },
-    {
-      "id": "ming",
-      "nom": "Château super rapide (Shaolin)",
-      "niveau": 3,
-      "but": "chateau",
-      "objectif": "Jardins de méditation à 2:30, Monastère Shaolin vers 5:15 avec les mineurs, moines Shaolin et contrôle des reliques.",
-      "quand": "la partie va à l'Âge IV et que tes impôts tournent.",
-      "patch": null,
-      "notesPatch": {
-        "patch": "17.1",
-        "notes": [
-          "Jardins de méditation : bonus complet en 270 s (avant 330), +6 % par palier de 30 s (avant +5 %).",
-          "Grenadiers : 13 de dégâts (avant 12)."
-        ]
-      },
-      "plan": [
-        {
-          "age": 3,
-          "items": [
-            "Grenadiers précoces, Bombes à enveloppe rigide, nids d'abeilles"
-          ]
-        },
-        {
-          "age": 4,
-          "items": [
-            "Les deux landmarks, Protecteurs dynastiques, 10 000 carreaux"
-          ]
-        }
-      ],
-      "detail": true,
-      "etapes": [
-        {
-          "age": 1,
-          "pop": 5,
-          "vils": [
-            5,
-            0,
-            0,
-            0
-          ],
-          "txt": "Les 5 villageois de départ posent un moulin sur les baies."
-        },
-        {
-          "age": 1,
-          "pop": 6,
-          "vils": [
-            6,
-            0,
-            0,
-            0
-          ],
-          "txt": "Village entre le moulin et le forum.",
-          "t": "≈ 0:20"
         },
         {
           "age": 1,
@@ -582,8 +671,20 @@
             1,
             0
           ],
-          "txt": "Nourriture jusqu'à 8, puis or jusqu'à 4.",
+          "txt": "Ralliement or jusqu'à 4. Le 9e pose le camp de mineurs.",
           "t": "≈ 1:20"
+        },
+        {
+          "age": 1,
+          "pop": 12,
+          "vils": [
+            8,
+            0,
+            4,
+            0
+          ],
+          "txt": "L'officier récolte l'impôt du moulin, puis le supervise à nouveau.",
+          "t": "≈ 2:20"
         },
         {
           "age": 1,
@@ -594,15 +695,15 @@
             4,
             0
           ],
-          "txt": "Passage avec les Jardins de méditation (1 villageois de la nourriture).",
+          "txt": "1 villageois construit la Tour du Jiangnan. Laisse de la place autour.",
           "t": "≈ 2:30",
           "cle": true
         },
         {
           "age": 1,
-          "pop": 12,
+          "pop": 17,
           "vils": [
-            8,
+            12,
             0,
             4,
             0
@@ -612,16 +713,27 @@
         },
         {
           "age": 2,
-          "pop": 21,
+          "pop": 18,
           "vils": [
-            17,
+            14,
             0,
             4,
             0
           ],
-          "txt": "Monastère Shaolin avec les 4 mineurs.",
-          "t": "≈ 5:15",
-          "cle": true
+          "txt": "Âge II.",
+          "t": "≈ 4:20"
+        },
+        {
+          "age": 2,
+          "pop": 20,
+          "vils": [
+            16,
+            0,
+            4,
+            0
+          ],
+          "txt": "L'officier récolte encore l'impôt du moulin.",
+          "t": "≈ 5:00"
         },
         {
           "age": 2,
@@ -632,39 +744,21 @@
             0,
             0
           ],
-          "txt": "5 cueilleurs au bois.",
-          "t": "≈ 5:20"
-        },
-        {
-          "age": 3,
-          "pop": 23,
-          "vils": [
-            14,
-            5,
-            4,
-            0
-          ],
-          "txt": "1 à 3 moines Shaolin. Écurie pour les lanciers et la carte, ou caserne sous pression.",
-          "t": "≈ 6:15"
-        },
-        {
-          "age": 3,
-          "pop": 32,
-          "vils": [
-            16,
-            8,
-            8,
-            0
-          ],
-          "txt": "Masse d'unités, reliques et lieux sacrés, jeu agressif."
+          "txt": "Les 4 mineurs construisent le second landmark. 5 villageois de la nourriture au bois avec un camp de bûcherons.",
+          "t": "≈ 5:20",
+          "cle": true
         }
       ],
+      "conseils": [
+        "La source ne nomme pas le second landmark : le Monastère Shaolin si tu vises les reliques, l'autre sinon.",
+        "Source publiée le 23 décembre, encore peu jouée : prends les temps comme un ordre de grandeur."
+      ],
       "source": {
-        "url": "https://aoe4guides.com/builds/axY2p0OCUpKZgZelOlux",
-        "auteur": "Valdemar1902",
-        "titre": "Superfast Castle (2026)",
-        "saison": "Saison 12",
-        "maj": "2026-01-07"
+        "url": "https://aoe4guides.com/builds/cVC7PF6qKN48bCHVagi4",
+        "auteur": "Ringil7",
+        "titre": "Fast Castle",
+        "saison": "Saison 15",
+        "maj": "2026-12-23"
       }
     }
   ]

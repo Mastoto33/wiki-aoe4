@@ -272,35 +272,16 @@
       "d": "La limite de population arrive bien plus vite : compte en unités dorées, pas en nombre de soldats."
     }
   ],
+  "technos": "Avec le Palais de Meinwerk, les technologies de forge coûtent moitié moins et vont plus vite : inutile de bâtir une forge à côté.",
   "bo": [
     {
       "id": "chateau-reliques",
-      "nom": "Montée rapide à l'Âge III",
-      "niveau": 1,
+      "nom": "Château rapide sur les cerfs et reliques",
+      "niveau": 2,
       "but": "chateau",
-      "objectif": "Chapelle d'Aix-la-Chapelle à 2:55, cavaliers dorés, Cathédrale de Regnitz vers 7:00 puis prélats sur les reliques.",
-      "quand": "l'adversaire n'attaque pas fort au Féodal : c'est le plan le plus naturel de la civ.",
-      "patch": null,
-      "plan": [
-        {
-          "age": 1,
-          "items": [
-            "Villageois dorés en continu, or tôt"
-          ]
-        },
-        {
-          "age": 2,
-          "items": [
-            "Chapelle d'Aix-la-Chapelle, quelques lanciers dorés pour tenir, passage à l'Âge III"
-          ]
-        },
-        {
-          "age": 3,
-          "items": [
-            "Prélats sur les reliques, reliques dans les avant-postes et tours, infanterie dorée au Burgrave"
-          ]
-        }
-      ],
+      "objectif": "Moulin sur les cerfs, passage d'âge vers 2:50 avec un seul bâtisseur, Cathédrale de Regnitz vers 5:30, puis chevaliers dorés et reliques.",
+      "quand": "l'adversaire boome. À éviter s'il ouvre aux lanciers sur ta nourriture et ton or.",
+      "patch": "17.1",
       "detail": true,
       "etapes": [
         {
@@ -312,103 +293,134 @@
             0,
             0
           ],
-          "txt": "5 villageois dorés sur les moutons."
+          "txt": "5 villageois dorés aux moutons. L'éclaireur cherche moutons et cerfs, puis va voir l'adversaire."
         },
         {
           "age": 1,
-          "pop": 6,
+          "pop": 5,
           "vils": [
-            5,
+            4,
             0,
-            1,
+            0,
             0
           ],
-          "txt": "2 à l'or. Cerfs trouvés : 4-5 villageois dessus et Techniques de survie.",
-          "t": "≈ 0:25"
+          "txt": "Dès que les cerfs sont repérés, tous dessus : moulin et Techniques de survie. Sauf si l'adversaire attaque dès l'Âge I."
         },
         {
           "age": 1,
           "pop": 8,
           "vils": [
-            6,
+            5,
             0,
-            2,
+            3,
             0
           ],
-          "txt": "Nourriture jusqu'à 8.",
-          "t": "≈ 1:10"
+          "txt": "3 suivants à l'or, puis ralliement moutons."
         },
         {
           "age": 1,
           "pop": 12,
           "vils": [
-            8,
-            2,
-            2,
+            7,
+            0,
+            4,
             0
           ],
-          "txt": "3 villageois construisent la Chapelle d'Aix-la-Chapelle près du bois.",
-          "t": "≈ 2:55",
+          "txt": "1 seul villageois construit le Palais de Meinwerk, ou la Chapelle d'Aix-la-Chapelle si elle couvre or, moutons et bois.",
+          "t": "≈ 2:50",
           "cle": true
         },
         {
           "age": 1,
-          "pop": 12,
+          "pop": 15,
           "vils": [
-            4,
-            6,
+            8,
             2,
+            4,
             0
           ],
-          "txt": "Ralliement nourriture.",
-          "t": "≈ 4:15"
+          "txt": "2 au bois, puis ralliement moutons.",
+          "t": "≈ 3:00"
         },
         {
-          "age": 2,
+          "age": 1,
           "pop": 16,
           "vils": [
             8,
-            6,
             2,
+            5,
             0
           ],
-          "txt": "Écurie et un cavalier doré. Ensuite 2 nourriture pour 1 or.",
-          "t": "≈ 4:25"
+          "txt": "Avant-poste sur l'or, son bâtisseur y reste (5 mineurs)."
         },
         {
           "age": 2,
-          "pop": 22,
+          "pop": 17,
           "vils": [
-            14,
-            0,
-            8,
+            9,
+            3,
+            5,
             0
           ],
-          "txt": "Cathédrale de Regnitz avec 6 villageois de la nourriture.",
-          "t": "≈ 6:55",
+          "txt": "Âge II : le bâtisseur du landmark va au bois. Ralliement moutons."
+        },
+        {
+          "age": 2,
+          "pop": 20,
+          "vils": [
+            12,
+            3,
+            5,
+            0
+          ],
+          "txt": "Cathédrale de Regnitz si l'adversaire boome, Palais du Burgrave s'il a des unités. Garde 12 à la nourriture.",
+          "t": "≈ 5:30",
           "cle": true
         },
         {
           "age": 3,
-          "pop": 26,
+          "pop": 22,
           "vils": [
             12,
-            6,
-            8,
+            5,
+            5,
             0
           ],
-          "txt": "Prélats en masse pour les reliques et le soin, chevaliers et archers dorés, fermes autour de la chapelle."
+          "txt": "Écurie pour 2 ou 3 chevaliers dorés. Les prélats partent sur les reliques, escortés.",
+          "cle": true
+        },
+        {
+          "age": 3,
+          "pop": 25,
+          "vils": [
+            12,
+            8,
+            5,
+            0
+          ],
+          "txt": "Ralliement bois jusqu'à la fin, tu y prendras les villageois qui manquent ailleurs."
+        },
+        {
+          "age": 3,
+          "pop": 30,
+          "vils": [
+            12,
+            13,
+            5,
+            0
+          ],
+          "txt": "Camp de tir : archers et arbalétriers dorés. Lieux sacrés, puis fermes quand la nourriture s'épuise."
         }
       ],
       "conseils": [
         "Chaque villageois perdu coûte cher : garde-les à l'abri."
       ],
       "source": {
-        "url": "https://aoe4guides.com/builds/Osr0kBDqupiejJsGQcFy",
-        "auteur": "Valdemar1902",
-        "titre": "Fast Castle (2026)",
-        "saison": "Saison 12",
-        "maj": "2025-12-21"
+        "url": "https://aoe4guides.com/builds/fMmMTVlh2xW63REwPjhG",
+        "auteur": "JampiX",
+        "titre": "OOTD fast castle relics",
+        "saison": "Saison 14",
+        "maj": "2026-09-11"
       }
     },
     {

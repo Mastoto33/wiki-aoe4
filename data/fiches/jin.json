@@ -377,7 +377,7 @@
             4,
             0
           ],
-          "txt": "Forge, Sous-maille de fer."
+          "txt": "Forge, Cotte de mailles en fer."
         }
       ],
       "source": {
@@ -390,12 +390,12 @@
     },
     {
       "id": "villageois-cheval",
-      "nom": "Démarrage Jin (Swaggy)",
+      "nom": "Château rapide au Pavillon du Dragon (Swaggy)",
       "niveau": 3,
-      "but": "eco",
-      "objectif": "Villageois à cheval sur l'or puis les cerfs, Grande pâture vers 2:45, pagodes de fer pour la pression, 20 villageois à cheval et Pavillon du Dragon vers 10:10.",
+      "but": "chateau",
+      "objectif": "Villageois à cheval sur l'or puis la nourriture, Grande pâture vers 2:45, pagodes de fer pour tenir, puis Pavillon du Dragon.",
       "quand": "la carte a des comptoirs neutres et que l'adversaire ne presse pas tôt.",
-      "patch": null,
+      "patch": "17.1",
       "notesPatch": {
         "patch": "17.1",
         "notes": [
@@ -404,20 +404,6 @@
           "Le Pavillon du Dragon ne donne plus d'émissaire gratuit : il faut le produire."
         ]
       },
-      "plan": [
-        {
-          "age": 2,
-          "items": [
-            "Pagode des fleurs, jardin de fleurs sur la récolte, montée progressive vers 20 villageois à cheval"
-          ]
-        },
-        {
-          "age": 3,
-          "items": [
-            "Pavillon du Dragon, émissaires sur les comptoirs neutres, marchands"
-          ]
-        }
-      ],
       "detail": true,
       "etapes": [
         {
@@ -429,19 +415,7 @@
             3,
             0
           ],
-          "txt": "3 villageois à cheval à l'or avec un camp de mineurs. Ralliement cerfs."
-        },
-        {
-          "age": 1,
-          "pop": 4,
-          "vils": [
-            1,
-            0,
-            3,
-            0
-          ],
-          "txt": "Production continue de villageois à cheval.",
-          "t": "≈ 0:35"
+          "txt": "Les 3 villageois à cheval posent un camp de mineurs sur l'or. Ralliement sur les rennes, villageois à cheval uniquement."
         },
         {
           "age": 1,
@@ -452,19 +426,19 @@
             0,
             0
           ],
-          "txt": "À 400 d'or ramassé, tout le monde sur les cerfs. 1re maison.",
+          "txt": "Quand la mine est à 3 600, les 3 mineurs passent à la nourriture. L'un construit une maison en route.",
           "t": "≈ 2:00"
         },
         {
           "age": 1,
-          "pop": 6,
+          "pop": 7,
           "vils": [
             1,
             0,
-            2,
+            3,
             0
           ],
-          "txt": "3 chasseurs construisent la Grande pâture, puis 1 or, 2 nourriture.",
+          "txt": "3 construisent la Grande pâture, 3 autres vont à l'or.",
           "t": "≈ 2:45",
           "cle": true
         },
@@ -477,7 +451,7 @@
             4,
             0
           ],
-          "txt": "Pagode de fer dès que possible et pression.",
+          "txt": "Âge II : les bâtisseurs se répartissent, 2 au bois et 1 à l'or. Pagode de fer en file tout de suite.",
           "t": "≈ 3:55",
           "cle": true
         },
@@ -486,24 +460,11 @@
           "pop": 10,
           "vils": [
             4,
-            2,
+            1,
             4,
             0
           ],
-          "txt": "1 bûcheron construit une prairie, 1 chasseur passe à l'or.",
-          "t": "≈ 4:30"
-        },
-        {
-          "age": 2,
-          "pop": 11,
-          "vils": [
-            5,
-            1,
-            5,
-            0
-          ],
-          "txt": "Contre des lanciers : tribus Mohe.",
-          "t": "≈ 5:00"
+          "txt": "À 100 de bois, un bûcheron construit une prairie, puis va à l'or."
         },
         {
           "age": 2,
@@ -514,41 +475,47 @@
             5,
             0
           ],
-          "txt": "8 sur la nourriture : sanglier et cerfs. Ascendance Mohe au moulin.",
-          "t": "≈ 6:30"
+          "txt": "8 à la nourriture : va au sanglier, ou aux cerfs. Ascendance Mohe quand le moulin est fini."
         },
         {
           "age": 2,
-          "pop": 20,
+          "pop": 17,
+          "vils": [
+            8,
+            1,
+            8,
+            0
+          ],
+          "txt": "Ralliement or. Pagodes de fer et membres de la tribu Mohe en continu pendant que tu économises."
+        },
+        {
+          "age": 2,
+          "pop": 21,
           "vils": [
             8,
             1,
             4,
             0
           ],
-          "txt": "20 villageois à cheval : Pavillon du Dragon avec 7 mineurs.",
-          "t": "≈ 10:10",
+          "txt": "8 mineurs construisent le Pavillon du Dragon, là où il défend une bonne ressource.",
           "cle": true
         },
         {
           "age": 3,
-          "pop": 22,
-          "vils": [
-            8,
-            7,
-            7,
-            0
-          ],
-          "txt": "Émissaire vers un marché neutre.",
-          "t": "≈ 11:10"
+          "pop": null,
+          "vils": null,
+          "txt": "Envoie un émissaire au comptoir voisin et installe tes fermes autour."
         }
       ],
+      "conseils": [
+        "Après 3:55, la source donne l'ordre et les répartitions, pas les temps."
+      ],
       "source": {
-        "url": "https://aoe4guides.com/builds/tu8Z6S1y6myRbMBsEfWO",
-        "auteur": "murtuk, d'après Swaggy Professor",
-        "titre": "Swaggy's Jin Starter",
-        "saison": "Saison 13",
-        "maj": "2026-05-07"
+        "url": "https://aoe4guides.com/builds/2hX1DgaRM8vY5sLYFeq6",
+        "auteur": "Lancaster 2tc fc",
+        "titre": "Jin Castle from Swaggy Professor",
+        "saison": "Saison 15",
+        "maj": "2026-12-26"
       }
     },
     {
@@ -608,7 +575,8 @@
           ],
           "txt": "Zhanma devant, érupteurs derrière, Armure lamellaire rembourrée."
         }
-      ]
+      ],
+      "controle": "17.1"
     }
   ]
 }

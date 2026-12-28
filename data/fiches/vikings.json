@@ -282,6 +282,7 @@
       "d": "Il se produit sans ralentir l'économie."
     }
   ],
+  "technos": "Pas de technologie de dégâts ou d'armure à payer : les extensions forge et métier à tisser des maisons longues les donnent. Les sagas se gagnent, elles ne s'achètent pas.",
   "bo": [
     {
       "id": "raid-feodal",
@@ -409,7 +410,7 @@
             7,
             0
           ],
-          "txt": "Pâturage et Métier, forge, brouette. Ajoute une caserne.",
+          "txt": "Pâturage et tissage, forge, Brouette. Ajoute une caserne.",
           "t": "≈ 7:00"
         },
         {
@@ -666,7 +667,7 @@
             9,
             1
           ],
-          "txt": "Temple de Gullinn, Völur sacrifié sur une relique pour le Verger.",
+          "txt": "Temple de Gullinn : les Völur peuvent établir des Vergers sacrés sur les lieux sacrés.",
           "t": "≈ 11:00",
           "cle": true
         },
@@ -692,7 +693,8 @@
           ],
           "txt": "Armée Hirdman et Berserk soutenue par le Verger, saga du Dreki."
         }
-      ]
+      ],
+      "controle": "17.1"
     },
     {
       "id": "valdemar-naval",

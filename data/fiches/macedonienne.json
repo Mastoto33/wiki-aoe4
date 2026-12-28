@@ -282,6 +282,7 @@
       "d": "Régulièrement ajustée par les patchs : vérifie son niveau du moment avant de la jouer en classé."
     }
   ],
+  "technos": "Tes technologies d'armes et d'armures se paient en argent, à l'arsenal varègue : six niveaux par catégorie au lieu de trois.",
   "bo": [
     {
       "id": "garde-varegue",
@@ -387,105 +388,80 @@
     },
     {
       "id": "hippodrome",
-      "nom": "Hippodrome, pression puis Âge III",
+      "nom": "Hippodrome, cerfs et pression",
       "niveau": 2,
       "but": "agressif",
-      "objectif": "Cerfs dès le départ, Hippodrome impérial vers 2:45, cavaliers et forteresse varègue, puis Âge III vers 9-10 min.",
-      "quand": "la carte est ouverte et que l'éco adverse est exposée.",
-      "patch": null,
+      "objectif": "Cerfs dès 0:30, Hippodrome impérial vers 2:45, cavaliers au Féodal, puis Âge III vers 10:45 et riddari en continu.",
+      "quand": "la carte est ouverte et que l'éco adverse est exposée. À éviter contre les Mongols et les Japonais.",
+      "patch": "17.1",
       "notesPatch": {
         "patch": "17.1",
         "notes": [
           "Soudage de motifs et Incrustation de lame coûtent plus d'argent : 200, 400, 800 (avant 175, 350, 700)."
         ]
       },
-      "plan": [
-        {
-          "age": 2,
-          "items": [
-            "Hippodrome impérial, champions sur les villageois adverses, Incrustation de lame pour la cavalerie"
-          ]
-        },
-        {
-          "age": 3,
-          "items": [
-            "Riddari en nombre, Citerne de la Première colline pour accélérer la production"
-          ]
-        }
-      ],
       "detail": true,
       "etapes": [
         {
           "age": 1,
           "pop": 6,
           "vils": [
-            6,
+            5,
             0,
             0,
             0
           ],
-          "txt": "6 sur les moutons, l'éclaireur cherche les cerfs."
+          "txt": "6 aux moutons, puis 1 construit le camp de guerre varègue. Ralliement or pour les 3 suivants."
         },
         {
           "age": 1,
           "pop": 7,
           "vils": [
-            6,
+            1,
             0,
             1,
             0
           ],
-          "txt": "3 suivants à l'or. Cerfs trouvés : 5 bergers dessus, Techniques de survie.",
-          "t": "≈ 0:20"
-        },
-        {
-          "age": 1,
-          "pop": 10,
-          "vils": [
-            7,
-            0,
-            3,
-            0
-          ],
-          "txt": "Ralliement moutons jusqu'au passage.",
-          "t": "≈ 1:20"
-        },
-        {
-          "age": 1,
-          "pop": 13,
-          "vils": [
-            5,
-            1,
-            3,
-            0
-          ],
-          "txt": "Hippodrome impérial avec 4 villageois.",
-          "t": "≈ 2:45",
-          "cle": true
+          "txt": "Dès que tu vois les cerfs, 5 bergers y posent un moulin. Techniques de survie.",
+          "t": "≈ 0:30"
         },
         {
           "age": 1,
           "pop": 9,
           "vils": [
-            5,
-            1,
+            6,
+            0,
             3,
             0
           ],
-          "txt": "8 au bois.",
-          "t": "≈ 2:50"
+          "txt": "Ralliement moutons jusqu'à l'Âge II.",
+          "t": "≈ 1:00"
+        },
+        {
+          "age": 1,
+          "pop": 14,
+          "vils": [
+            5,
+            2,
+            3,
+            0
+          ],
+          "txt": "4 bergers construisent l'Hippodrome impérial, les autres vont au bois. Ralliement bois jusqu'à 8.",
+          "t": "≈ 2:45",
+          "cle": true
         },
         {
           "age": 2,
-          "pop": 19,
+          "pop": 20,
           "vils": [
             9,
-            7,
+            8,
             3,
             0
           ],
-          "txt": "Âge II : bâtisseurs aux moutons. Brouette et cavaliers.",
-          "t": "≈ 4:20"
+          "txt": "Âge II : ralliement moutons. Cavaliers, plus l'unité qui contre la sienne.",
+          "t": "≈ 4:40",
+          "cle": true
         },
         {
           "age": 2,
@@ -496,41 +472,68 @@
             3,
             0
           ],
-          "txt": "Double hache. Les chasseurs construisent la forteresse varègue et un avant-poste.",
-          "t": "≈ 5:10",
-          "cle": true
+          "txt": "Brouette et Double doloire. Un chasseur construit une citadelle varègue.",
+          "t": "≈ 5:00"
         },
         {
           "age": 2,
-          "pop": 24,
+          "pop": 23,
           "vils": [
-            13,
+            12,
             8,
             3,
             0
           ],
-          "txt": "Arsenal varègue sur l'or : armure de cavalerie, dégâts des archers. Sécurise le sanglier et la 2e harde.",
-          "t": "≈ 6:00"
+          "txt": "Un mineur construit l'arsenal varègue : l'argent rentre tout seul.",
+          "t": "≈ 5:40"
+        },
+        {
+          "age": 2,
+          "pop": 36,
+          "vils": [
+            26,
+            0,
+            10,
+            0
+          ],
+          "txt": "Vide le bois : 2 à la nourriture pour 1 à l'or, afin de payer l'Âge III.",
+          "t": "≈ 10:00"
+        },
+        {
+          "age": 2,
+          "pop": 38,
+          "vils": [
+            15,
+            0,
+            11,
+            0
+          ],
+          "txt": "12 villageois construisent le landmark de l'Âge III.",
+          "t": "≈ 10:45",
+          "cle": true
         },
         {
           "age": 3,
-          "pop": 34,
+          "pop": 40,
           "vils": [
-            13,
-            6,
-            12,
-            1
+            18,
+            7,
+            15,
+            0
           ],
-          "txt": "Vers 9-10 min, les bûcherons passent à l'or pour l'Âge III.",
-          "t": "≈ 10:00"
+          "txt": "Retour au bois : monastère, 2e citadelle varègue et riddari en continu.",
+          "t": "≈ 11:25"
         }
       ],
+      "conseils": [
+        "Contre une civ très passive (Maliens par exemple), une ouverture aux lanciers passe aussi."
+      ],
       "source": {
-        "url": "https://aoe4guides.com/builds/HuzXbYxxy3LMgjhXA9n0",
-        "auteur": "Valdemar1902",
-        "titre": "Hippodrome Aggro Into Age 3 Timing (2026)",
-        "saison": "Saison 12",
-        "maj": "2026-02-13"
+        "url": "https://aoe4guides.com/builds/rXPrmn41aWe0Dn9b8IMw",
+        "auteur": "Piepet",
+        "titre": "Aggro macedonians, deer opener",
+        "saison": "Saison 13",
+        "maj": "2026-08-27"
       }
     },
     {
@@ -590,7 +593,8 @@
           ],
           "txt": "École palatine ou Société d'ingénierie, derniers niveaux, feu grégeois."
         }
-      ]
+      ],
+      "controle": "17.1"
     }
   ]
 }

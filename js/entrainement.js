@@ -90,7 +90,7 @@ function renderBuildTraining() {
   trainingField('progress').value = finished ? b.etapes.length : i + 1;
   trainingField('step').innerHTML = finished
     ? `<div class="bo-train-complete">${icon('check')}<h2>Build terminé !</h2><p>Tu as parcouru les ${b.etapes.length} étapes. Tu peux reprendre le tableau ou recommencer l'entraînement.</p></div>`
-    : `<div class="bo-train-timing"><div><span class="muted">Timing indicatif</span><strong>${esc(s.t || '—')}</strong></div><div class="bo-train-pop"><strong>${esc(s.pop)}</strong><span>Population</span></div></div>
+    : `<div class="bo-train-timing"><div><span class="muted">Timing indicatif</span><strong>${esc(s.t || '—')}</strong></div><div class="bo-train-pop"><strong>${esc(s.pop ?? '—')}</strong><span>Population</span></div></div>
         <h2 class="bo-train-instruction">${esc(s.txt)}</h2>
         ${(icons => icons ? `<div class="sics bo-train-icons">${icons}</div>` : '')(gameIcons(slug, s.txt, 3))}
         <div class="bo-train-res" aria-label="Villageois par ressource">${RES.map(([key, name], j) => `<div class="bo-train-resource ${key}"><span class="bo-train-dot" aria-hidden="true"></span><strong>${esc(s.vils?.[j] ?? '—')}</strong><span>${name}</span></div>`).join('')}</div>`;

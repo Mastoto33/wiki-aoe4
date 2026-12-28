@@ -276,165 +276,99 @@
   "bo": [
     {
       "id": "chevaliers-feodaux",
-      "nom": "Porte dorée : chevaliers et archers",
+      "nom": "Kremlin et chevaliers",
       "niveau": 2,
       "but": "agressif",
-      "objectif": "Porte dorée pour l'or des tickets, éclaireurs pro, puis chevaliers et archers en continu pour une poussée vers 11 min.",
+      "objectif": "Deux cabanes de chasse, Kremlin sur le gibier vers 2:20, puis chevaliers en continu avec des archers dès 4:45.",
       "quand": "l'adversaire joue de l'infanterie lente ou ouvre sur un boom.",
-      "patch": null,
-      "plan": [
-        {
-          "age": 1,
-          "items": [
-            "Chasser tout de suite (moutons, cerfs, sanglier) pour la prime",
-            "Première cabane au milieu des arbres, pas en bordure"
-          ]
-        },
-        {
-          "age": 2,
-          "items": [
-            "Porte dorée, ou Kremlin selon la menace",
-            "Écurie, 2 à 4 chevaliers sur les villageois isolés",
-            "Les replier dès que les lanciers arrivent"
-          ]
-        },
-        {
-          "age": 3,
-          "items": [
-            "Moines-guerriers et archers de cavalerie"
-          ]
-        }
-      ],
+      "patch": "17.1",
       "detail": true,
       "etapes": [
         {
           "age": 1,
           "pop": 6,
           "vils": [
-            0,
-            5,
-            0,
-            0
-          ],
-          "txt": "5 villageois prennent 50 bois sur un arbre isolé puis vont aux moutons. Le 6e construit une cabane sur le bois, puis une maison."
-        },
-        {
-          "age": 1,
-          "pop": 7,
-          "vils": [
             4,
             0,
             0,
             0
           ],
-          "txt": "Le suivant construit la 2e cabane. Un éclaireur par cabane (3 au total).",
-          "t": "≈ 0:20"
+          "txt": "4 aux moutons. 1 construit une cabane de chasse puis une maison, 1 une cabane dans une autre forêt, puis moutons."
         },
         {
           "age": 1,
-          "pop": 14,
+          "pop": 8,
           "vils": [
-            14,
+            6,
             0,
             0,
             0
           ],
-          "txt": "4 villageois des moutons construisent la Porte dorée.",
-          "t": "≈ 2:45",
+          "txt": "La 1re cabane forme un éclaireur de plus pour les moutons. Ralliement moutons jusqu'à 12.",
+          "t": "≈ 0:45"
+        },
+        {
+          "age": 1,
+          "pop": 12,
+          "vils": [
+            12,
+            0,
+            0,
+            0
+          ],
+          "txt": "Ralliement bois. Envoie 5 bergers près du gibier, là où ira le Kremlin.",
+          "t": "≈ 2:05"
+        },
+        {
+          "age": 1,
+          "pop": 13,
+          "vils": [
+            5,
+            3,
+            0,
+            0
+          ],
+          "txt": "5 villageois construisent le Kremlin : il protège les cerfs ou le sanglier et couvre une lisière. Le reste au bois.",
+          "t": "≈ 2:20",
           "cle": true
         },
         {
-          "age": 1,
-          "pop": 15,
-          "vils": [
-            6,
-            5,
-            0,
-            0
-          ],
-          "txt": "5 au bois, le reste sur les moutons pour la prime en or. Une maison.",
-          "t": "≈ 3:20"
-        },
-        {
           "age": 2,
-          "pop": 19,
+          "pop": 20,
           "vils": [
-            14,
             5,
-            0,
-            0
-          ],
-          "txt": "Vends 100 de nourriture : Éclaireurs professionnels et 2 éclaireurs de plus.",
-          "t": "≈ 4:20"
-        },
-        {
-          "age": 2,
-          "pop": 21,
-          "vils": [
             10,
-            11,
             0,
             0
           ],
-          "txt": "Camp de bûcherons, forteresse en bois.",
-          "t": "≈ 5:30"
+          "txt": "Âge II : les 5 bâtisseurs construisent l'écurie, puis une cabane sur le gibier.",
+          "t": "≈ 4:05",
+          "cle": true
         },
         {
           "age": 2,
           "pop": 22,
           "vils": [
-            11,
-            11,
-            0,
-            0
-          ],
-          "txt": "Écurie, chevaliers en continu. Tickets : Brouette, Double hache, Techniques de survie.",
-          "t": "≈ 6:00",
-          "cle": true
-        },
-        {
-          "age": 2,
-          "pop": 23,
-          "vils": [
-            11,
+            10,
             12,
             0,
             0
           ],
-          "txt": "2 camps de tir, archers en continu.",
-          "t": "≈ 6:40"
-        },
-        {
-          "age": 2,
-          "pop": 31,
-          "vils": [
-            16,
-            15,
-            0,
-            0
-          ],
-          "txt": "Horticulture, 2e écurie, forge (Flèches en acier, Sous-maille de fer).",
-          "t": "≈ 9:00"
-        },
-        {
-          "age": 2,
-          "pop": 36,
-          "vils": [
-            21,
-            15,
-            0,
-            0
-          ],
-          "txt": "Vers 11 min : 10 chevaliers et 25 archers. Pousse si tu peux gagner au Féodal, sinon monte.",
-          "t": "≈ 11:00"
+          "txt": "Ralliement moutons. Chevaliers en continu, archers en renfort.",
+          "t": "≈ 4:45"
         }
       ],
+      "conseils": [
+        "Le premier éclaireur vole des moutons chez l'adversaire, le second repère cerfs et sanglier.",
+        "L'or vient de la prime de chasse : tue vite le gibier.",
+        "Variante Château : 8 au bois au lieu de 10, puis 7 à l'or."
+      ],
       "source": {
-        "url": "https://aoe4guides.com/builds/oThd30ZpTFKaKIXsbqI8",
-        "auteur": "Valdemar1902",
-        "titre": "Rus Feudal Aggression (S10)",
-        "saison": "Saison 10",
-        "maj": "2025-06-10"
+        "url": "https://aoe4guides.com/builds/sXbLY9JdD0tmkRgKHVO2",
+        "auteur": "JampiX",
+        "titre": "Rus | Kremlin feudal aggro",
+        "saison": "Saison 13",
+        "maj": "2026-08-06"
       }
     },
     {
@@ -569,7 +503,7 @@
             5,
             0
           ],
-          "txt": "Les deux forums à l'or jusqu'à 9. Brouette, Horticulture, Double hache.",
+          "txt": "Les deux forums à l'or jusqu'à 9. Brouette, Horticulture, Double doloire.",
           "t": "≈ 7:25"
         },
         {
@@ -707,7 +641,8 @@
           ],
           "txt": "Streltsy derrière la cavalerie, bombardes."
         }
-      ]
+      ],
+      "controle": "17.1"
     }
   ]
 }

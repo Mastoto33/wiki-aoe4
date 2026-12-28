@@ -268,6 +268,7 @@
       "d": "Repositionne-les si la zone devient dangereuse."
     }
   ],
+  "technos": "Choisis ta région tôt : un landmark des Highlands ou des Lowlands divise par deux le prix des technologies de sa région au Hall de rassemblement.",
   "bo": [
     {
       "id": "turtle-lowlands",

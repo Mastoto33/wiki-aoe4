@@ -155,7 +155,7 @@ function analysePartie(x, S = {}, before = [], C = {}) {
     vil: ['Produis des villageois sans arrêt', 'Garde toujours un villageois en production au forum : c’est le gain le plus facile à aller chercher.', '#/guide', 'Revoir les réflexes d’économie'],
     pertes: ['Prends de meilleurs combats', 'Regarde sa composition avant de t’engager et évite de te battre sous ses défenses.', mc && oc && x.solo ? `#/contres/${mc.slug}/${oc.slug}` : '#/contres', 'Voir les contres'],
     court: ['Tiens les dix premières minutes', 'Envoie ton éclaireur voir sa base et produis tes premières unités de défense avant son attaque.', '#/apprendre/debutant', 'Revoir les bases'],
-    long: ['Prépare la fin de partie', 'Lance les améliorations d’économie et de forge plus tôt et change de composition quand il change la sienne.', '#/apprendre/intermediaire', 'Revoir les transitions'],
+    long: ['Prépare la fin de partie', `${D.fiches[mc?.slug]?.technos || 'Lance les améliorations d’économie et de forge plus tôt.'} Et change de composition quand il change la sienne.`, '#/apprendre/intermediaire', 'Revoir les transitions'],
     milieu: ['Vérifie ta composition', 'Compare ce que tu produisais avec ce qu’il avait au moment du combat décisif.', mc && oc && x.solo ? `#/contres/${mc.slug}/${oc.slug}` : '#/contres', 'Voir les contres'] };
   V.push(...(court ? ['À quelle minute arrive la première attaque, et l’avais-tu vue venir ?', 'Combien d’unités militaires avais-tu à ce moment-là ?', 'Ton forum a-t-il arrêté de produire des villageois avant ?']
     : longue ? ['Qui avait le plus de villageois et de forums vers 20 minutes ?', 'Avais-tu des ressources qui dormaient pendant les gros combats ?', 'Qui tenait les reliques et les sites sacrés ?']

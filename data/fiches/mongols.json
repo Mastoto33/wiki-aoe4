@@ -286,6 +286,7 @@
       "d": "Un bâtiment détruit en construction rapporte la prime : camps avancés en priorité."
     }
   ],
+  "technos": "Dans l'influence d'un ovoo, la pierre achète la version améliorée d'une technologie : garde-la pour celles qui comptent.",
   "bo": [
     {
       "id": "pression-age-1",
@@ -540,7 +541,8 @@
           ],
           "txt": "Redoute de la steppe sur une mine d'or, trébuchets à traction."
         }
-      ]
+      ],
+      "controle": "17.1"
     },
     {
       "id": "route-soie",
@@ -650,9 +652,10 @@
             12,
             3
           ],
-          "txt": "Le stupa blanc pour convertir l'économie en armée doublée."
+          "txt": "Le stupa blanc : 240 de pierre par minute et production doublée à moitié prix en pierre."
         }
-      ]
+      ],
+      "controle": "17.1"
     }
   ]
 }

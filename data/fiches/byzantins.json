@@ -421,7 +421,7 @@
             4,
             0
           ],
-          "txt": "Forge : Flèches en acier, Sous-maille de fer.",
+          "txt": "Forge : Flèche en acier, Cotte de mailles en fer.",
           "t": "≈ 6:00"
         },
         {
@@ -751,7 +751,8 @@
           ],
           "txt": "Société d'ingénierie étrangère : nids d'abeilles et huihui pao contre de l'huile."
         }
-      ]
+      ],
+      "controle": "17.1"
     }
   ]
 }

@@ -543,7 +543,7 @@
             6,
             0
           ],
-          "txt": "Sous-maille de fer, puis plongée avec hobelars, seigneurs, lanciers et yeomen.",
+          "txt": "Cotte de mailles en fer, puis plongée avec hobelars, seigneurs, lanciers et yeomen.",
           "t": "≈ 8:00"
         },
         {
@@ -623,7 +623,8 @@
           ],
           "txt": "Palais du Berkshire, donjons en plus, Écuage, Milice exacte."
         }
-      ]
+      ],
+      "controle": "17.1"
     }
   ]
 }

@@ -274,6 +274,7 @@
       "d": "Laisse monter les stocks du Forgeron d'armes avant d'attaquer."
     }
   ],
+  "technos": "La forge a une technologie de dégâts de mêlée de plus, Tatara, dès l'Âge I.",
   "bo": [
     {
       "id": "fc-porte-flottante",
@@ -571,7 +572,7 @@
             8,
             0
           ],
-          "txt": "Towara, Takezaiku, Double hache, Tatara, Pioche spécialisée.",
+          "txt": "Towara, Takezaiku, Double doloire, Tatara, Pioche spécialisée.",
           "t": "≈ 7:00"
         },
         {
@@ -613,155 +614,165 @@
     },
     {
       "id": "pression-samourais",
-      "nom": "Rush Onna-bugeisha au Féodal",
-      "niveau": 2,
-      "objectif": "Âge II rapide avec l'entrepôt Kura, puis onna-bugeisha en continu et transition samouraïs vers 9-12 min.",
-      "plan": [
-        {
-          "age": 1,
-          "items": [
-            "Caserne (moitié prix) tôt, techno Tatara à la forge (+1 dégâts mêlée)"
-          ]
-        },
-        {
-          "age": 2,
-          "items": [
-            "Samouraïs et ashigaru à yumi, porte-bannière à katana derrière la ligne",
-            "Béliers pour menacer les bâtiments ; Manoir Daimyo pour un 2e porte-bannière"
-          ]
-        }
-      ],
-      "but": "agressif",
-      "quand": "l'adversaire est lent à démarrer ou part sur un gros boom.",
-      "patch": null,
+      "nom": "Lanciers tôt puis samouraïs montés",
+      "niveau": 3,
+      "but": "chateau",
+      "objectif": "Caserne et 2 lanciers pour gêner l'or adverse, Entrepôt Kura vers 3:30, Porte flottante vers 6:45, puis samouraïs montés en continu.",
+      "quand": "l'adversaire est lent à démarrer. À éviter contre les Anglais, Lancastre, les Rus et les Mongols.",
+      "patch": "17.1",
       "detail": true,
       "etapes": [
         {
           "age": 1,
           "pop": 6,
           "vils": [
-            5,
-            0,
-            1,
-            0
-          ],
-          "txt": "5 sur les moutons, 1 à l'or : maison de ferme et forge sur l'or. Un de plus à l'or."
-        },
-        {
-          "age": 1,
-          "pop": 7,
-          "vils": [
-            5,
-            0,
-            2,
-            0
-          ],
-          "txt": "Tous les suivants à la nourriture."
-        },
-        {
-          "age": 1,
-          "pop": 12,
-          "vils": [
-            10,
-            0,
-            2,
-            0
-          ],
-          "txt": "Dépose la nourriture, entrepôt Kura au bord du forum.",
-          "t": "≈ 2:10",
-          "cle": true
-        },
-        {
-          "age": 1,
-          "pop": 9,
-          "vils": [
-            4,
-            3,
-            2,
-            0
-          ],
-          "txt": "Rééquilibre : bois jusqu'à 150."
-        },
-        {
-          "age": 1,
-          "pop": 11,
-          "vils": [
             6,
-            3,
-            2,
+            0,
+            0,
             0
           ],
-          "txt": "Tatara.",
-          "t": "≈ 3:10"
+          "txt": "6 à la nourriture. L'éclaireur file vers la base adverse."
+        },
+        {
+          "age": 1,
+          "pop": 6,
+          "vils": [
+            3,
+            2,
+            0,
+            0
+          ],
+          "txt": "2 au bois, 1 construit une caserne puis une maison de ferme. Garde la place de l'Entrepôt Kura près du bois.",
+          "t": "≈ 0:05"
+        },
+        {
+          "age": 1,
+          "pop": 8,
+          "vils": [
+            5,
+            2,
+            0,
+            0
+          ],
+          "txt": "2 lanciers pour gêner l'or adverse, sans insister. Tawara quand la maison de ferme est finie.",
+          "t": "≈ 0:50"
         },
         {
           "age": 1,
           "pop": 11,
           "vils": [
-            7,
+            5,
+            2,
             4,
-            0,
             0
           ],
-          "txt": "Caserne avec les 2 mineurs, puis retour.",
-          "t": "≈ 3:30"
+          "txt": "4 bergers à l'or.",
+          "t": "≈ 1:50"
         },
         {
-          "age": 2,
+          "age": 1,
+          "pop": 13,
+          "vils": [
+            8,
+            0,
+            4,
+            0
+          ],
+          "txt": "Les bûcherons reviennent aux moutons. 1 villageois construit une maison de ferme aux baies.",
+          "t": "≈ 2:30"
+        },
+        {
+          "age": 1,
           "pop": 14,
           "vils": [
             10,
-            4,
             0,
+            4,
             0
           ],
-          "txt": "Onna-bugeisha en continu. Chaque ferme du Kura reçoit un villageois de la nourriture.",
-          "t": "≈ 3:50",
+          "txt": "9 villageois passent aux baies : garde les moutons pour plus tard, sous le forum.",
+          "t": "≈ 2:40"
+        },
+        {
+          "age": 1,
+          "pop": 16,
+          "vils": [
+            9,
+            2,
+            4,
+            0
+          ],
+          "txt": "1 seul villageois construit l'Entrepôt Kura. Ralliement bois.",
+          "t": "≈ 3:30",
+          "cle": true
+        },
+        {
+          "age": 1,
+          "pop": 18,
+          "vils": [
+            11,
+            3,
+            4,
+            0
+          ],
+          "txt": "3 au bois, puis ralliement moutons. Un mineur construit un avant-poste sur l'or.",
+          "t": "≈ 3:40"
+        },
+        {
+          "age": 2,
+          "pop": 25,
+          "vils": [
+            19,
+            0,
+            6,
+            0
+          ],
+          "txt": "Âge II : Archières sur l'avant-poste de l'or. Fermes de l'Entrepôt Kura.",
+          "t": "≈ 6:40",
           "cle": true
         },
         {
           "age": 2,
-          "pop": 20,
+          "pop": 26,
           "vils": [
-            7,
-            5,
+            10,
             3,
-            5
-          ],
-          "txt": "5 à la pierre pour le Manoir Daimyo, ils y restent jusqu'au Palais Daimyo.",
-          "t": "≈ 5:00"
-        },
-        {
-          "age": 2,
-          "pop": 21,
-          "vils": [
-            8,
             6,
-            2,
-            5
+            0
           ],
-          "txt": "Hizukuri, puis camp de tir ou écurie selon ses défenses.",
-          "t": "≈ 5:40"
+          "txt": "7 villageois de la nourriture construisent la Porte flottante.",
+          "t": "≈ 6:45",
+          "cle": true
         },
         {
           "age": 3,
-          "pop": 34,
+          "pop": 29,
           "vils": [
-            14,
-            8,
-            10,
-            2
+            12,
+            4,
+            6,
+            0
           ],
-          "txt": "Âge III vers 9-12 min avec samouraïs, sinon l'effet de surprise est perdu.",
-          "t": "≈ 10:30"
+          "txt": "Les 7 bâtisseurs construisent l'écurie. Vise 2 villageois à la nourriture pour 1 à l'or : samouraïs montés en continu.",
+          "t": "≈ 8:00",
+          "cle": true
+        },
+        {
+          "age": 3,
+          "pop": null,
+          "vils": null,
+          "txt": "1er prêtre shinto : yorishiro dans l'écurie, puis reliques. Si elles sont accessibles, 3 villageois de plus au bois pour un sanctuaire."
         }
       ],
+      "conseils": [
+        "Si le danger monte avant l'Âge III, fortifie l'avant-poste ; sinon garde la pierre pour le Manoir Daimyo."
+      ],
       "source": {
-        "url": "https://aoe4guides.com/builds/GCCKUzy9o8JOXhXiFUKU",
-        "auteur": "Valdemar1902",
-        "titre": "Feudal Rush (Onna Bugeisha)",
-        "saison": "Saison 6",
-        "maj": "2024-03-24"
+        "url": "https://aoe4guides.com/builds/4s1KfKflyC2N235tISp2",
+        "auteur": "Piepet",
+        "titre": "Agro into mounted samurai",
+        "saison": "Saison 13",
+        "maj": "2026-08-29"
       }
     },
     {
@@ -848,7 +859,8 @@
           ],
           "txt": "Ozutsu et ribaudequins, Tactique d'Oda, Château du Shogunat."
         }
-      ]
+      ],
+      "controle": "17.1"
     }
   ]
 }

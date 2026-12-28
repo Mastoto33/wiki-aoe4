@@ -465,7 +465,7 @@
             4,
             0
           ],
-          "txt": "Pilleurs gratuits sur les villageois adverses ; un nouveau groupe toutes les 2 minutes."
+          "txt": "Pilleurs gratuits sur les villageois adverses ; un de plus toutes les 2 minutes."
         },
         {
           "age": 2,
@@ -489,7 +489,8 @@
           ],
           "txt": "Lanciers chameliers et ghulams, siège construit sur place par l'infanterie."
         }
-      ]
+      ],
+      "controle": "17.1"
     },
     {
       "id": "chameaux-siege",
