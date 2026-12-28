@@ -196,7 +196,6 @@
         "rus",
         "templiers"
       ],
-      "eval": "-",
       "comment": "Leur cavalerie chasse les prélats et bloque les reliques : lanciers, palissades, pas d'Âge III sans défense."
     },
     {
@@ -205,7 +204,6 @@
         "mongols",
         "horde-or"
       ],
-      "eval": "=",
       "comment": "Tours près des zones de récolte, escorte pour chaque prélat."
     },
     {
@@ -215,7 +213,6 @@
         "lancastre",
         "ecossais"
       ],
-      "eval": "=",
       "comment": "Hommes d'armes blindés et béliers ; ne pas leur laisser les reliques."
     },
     {
@@ -225,7 +222,6 @@
         "chinois",
         "byzantins"
       ],
-      "eval": "-",
       "comment": "Dégâts de zone et javelots : étaler l'armée, ajouter siège et cavalerie."
     },
     {
@@ -234,7 +230,6 @@
         "abbassides",
         "delhi"
       ],
-      "eval": "+",
       "comment": "Croissance propre avec la Chapelle, puis reliques avant eux."
     },
     {
@@ -243,7 +238,6 @@
         "saint-empire",
         "ordre-dragon"
       ],
-      "eval": "=",
       "comment": "La course aux reliques décide souvent de la partie."
     }
   ],
@@ -269,194 +263,159 @@
       "d": "Garde-les pour un landmark ou un bâtiment clé sur le point de tomber."
     }
   ],
+  "technos": "Avec le Palais de Meinwerk, les technologies de forge coûtent moitié moins et vont plus vite : inutile de bâtir une forge à côté.",
   "bo": [
     {
       "id": "reliques-regnitz",
-      "nom": "Château rapide, reliques et Regnitz",
-      "niveau": 2,
+      "nom": "Lanciers tôt, fermes puis Regnitz (Vortix)",
+      "niveau": 3,
       "but": "eco",
-      "objectif": "Chapelle d'Aix-la-Chapelle, fermes tôt, Cathédrale de Regnitz vers 6:20, puis chevaliers pour sécuriser les reliques.",
+      "objectif": "Caserne dès le départ et 2 lanciers pour gêner, Chapelle d'Aix-la-Chapelle sur le bois, 9 fermes autour, puis Cathédrale de Regnitz et reliques.",
       "quand": "la carte a des reliques accessibles et l'adversaire ne presse pas fort au Féodal.",
-      "patch": null,
-      "plan": [
-        {
-          "age": 1,
-          "items": [
-            "Premier prélat au forum dès que possible, inspiration en boucle sur la nourriture puis l'or",
-            "Éclaireur pour repérer les reliques"
-          ]
-        },
-        {
-          "age": 2,
-          "items": [
-            "Chapelle d'Aix-la-Chapelle au milieu des ressources, un prélat en garnison",
-            "Défense légère (lanciers, tours), priorité à l'or"
-          ]
-        },
-        {
-          "age": 3,
-          "items": [
-            "Cathédrale de Regnitz, deux ou trois prélats escortés sur les reliques",
-            "Reliques en plus dans les donjons et tours clés"
-          ]
-        }
-      ],
+      "patch": "17.1",
       "detail": true,
       "etapes": [
         {
           "age": 1,
           "pop": 6,
           "vils": [
-            3,
             0,
-            3,
+            5,
+            0,
             0
           ],
-          "txt": "3 sur les moutons, 3 à l'or (maison et camp de mineurs). Ralliement nourriture."
+          "txt": "5 au bois, 1 construit une caserne et une maison. Ralliement nourriture."
         },
         {
           "age": 1,
-          "pop": 6,
+          "pop": 7,
           "vils": [
-            3,
+            4,
+            2,
             0,
-            3,
             0
           ],
-          "txt": "Le prélat inspire une fois les 3 mineurs, puis retourne sur la nourriture.",
-          "t": "≈ 1:00"
-        },
-        {
-          "age": 1,
-          "pop": 10,
-          "vils": [
-            3,
-            3,
-            3,
-            0
-          ],
-          "txt": "4 villageois de la nourriture construisent la Chapelle d'Aix-la-Chapelle, à 2 cases entre le bois et le forum.",
-          "t": "≈ 2:00",
-          "cle": true
+          "txt": "2 restent au bois pour payer au moins 2 lanciers, le reste à la nourriture. Continue les lanciers s'ils font des dégâts."
         },
         {
           "age": 1,
           "pop": 11,
           "vils": [
-            4,
-            3,
-            4,
+            9,
+            2,
+            0,
             0
           ],
-          "txt": "3 au bois (un arbre entier), 1 de plus à l'or. Avant-poste sur l'or.",
-          "t": "≈ 3:10"
+          "txt": "À 9 sur la nourriture, prépare 4 villageois pour l'or avec un camp de mineurs."
         },
         {
-          "age": 2,
+          "age": 1,
           "pop": 16,
           "vils": [
-            8,
-            4,
+            10,
+            2,
             4,
             0
           ],
-          "txt": "Âge II : bâtisseurs au bois. Maison, Meurtrières, un 2e prélat sur l'or. Fermes dès 75 bois.",
-          "t": "≈ 4:00"
+          "txt": "Prêt pour la Chapelle d'Aix-la-Chapelle."
+        },
+        {
+          "age": 1,
+          "pop": 17,
+          "vils": [
+            5,
+            2,
+            4,
+            0
+          ],
+          "txt": "6 villageois construisent la Chapelle, toujours sur le bois.",
+          "cle": true
+        },
+        {
+          "age": 1,
+          "pop": 17,
+          "vils": [
+            3,
+            6,
+            2,
+            0
+          ],
+          "txt": "2 mineurs passent au bois. Garde 3 à la nourriture, puis ralliement nourriture. Reste actif avec les lanciers sans les perdre."
         },
         {
           "age": 2,
-          "pop": 22,
+          "pop": 21,
           "vils": [
-            6,
-            4,
-            4,
+            7,
+            12,
+            2,
             0
           ],
-          "txt": "8 bergers construisent la Cathédrale de Regnitz.",
-          "t": "≈ 6:20",
+          "txt": "Âge II : les 6 bâtisseurs vont au bois. Un prélat dans la Chapelle. Ralliement or.",
           "cle": true
         },
         {
           "age": 2,
-          "pop": 17,
+          "pop": 23,
           "vils": [
-            9,
-            4,
-            4,
-            0
-          ],
-          "txt": "Écurie. Les 2 prélats partent sur les reliques si la carte est sûre.",
-          "t": "≈ 7:00"
-        },
-        {
-          "age": 3,
-          "pop": 27,
-          "vils": [
-            11,
             12,
-            4,
+            6,
+            5,
             0
           ],
-          "txt": "Âge III : prélats et chevaliers pour sécuriser les reliques.",
-          "t": "≈ 7:30"
+          "txt": "Fermes avec les bûcherons, jusqu'à 6 autour de la Chapelle. Avant-poste sur l'or."
         },
         {
-          "age": 3,
+          "age": 2,
+          "pop": 26,
+          "vils": [
+            18,
+            3,
+            5,
+            0
+          ],
+          "txt": "À 5 sur l'or, ralliement moutons. 3 fermes de plus."
+        },
+        {
+          "age": 2,
           "pop": 30,
           "vils": [
-            15,
-            8,
-            4,
-            3
+            10,
+            5,
+            5,
+            0
           ],
-          "txt": "3 à la pierre, 2e écurie si besoin, tours pour stocker les reliques.",
-          "t": "≈ 9:00"
+          "txt": "10 villageois construisent la Cathédrale de Regnitz. Ralliement bois.",
+          "cle": true
         },
         {
           "age": 3,
-          "pop": 43,
-          "vils": [
-            14,
-            10,
-            4,
-            3
-          ],
-          "txt": "Âge IV avec quelques chevaliers, ou reste au Château si l'adversaire attaque.",
-          "t": "≈ 11:30"
+          "pop": null,
+          "vils": null,
+          "txt": "Écurie, puis prélats escortés sur les reliques."
         }
       ],
+      "conseils": [
+        "Hommes d'armes primitifs si l'adversaire n'a pas de chevaliers, cavaliers sinon.",
+        "Si l'adversaire se défend avec des unités, prends plutôt le Palais du Burgrave.",
+        "La source donne l'ordre et les répartitions, pas les temps."
+      ],
       "source": {
-        "url": "https://aoe4guides.com/builds/KHFPSUZVPY3RVIf8WeGY",
-        "auteur": "Valdemar1902",
-        "titre": "HRE Fast Castle / IMP",
-        "saison": "Saison 9",
-        "maj": "2024-12-30"
+        "url": "https://aoe4guides.com/builds/uIX0FfLWqmBKG1qDQAKP",
+        "auteur": "Sabroclair",
+        "titre": "vortix hre sprearush into chapelle + FC",
+        "saison": "Saison 13",
+        "maj": "2026-07-15"
       }
     },
     {
       "id": "burgrave",
-      "nom": "Meinwerk : pression Féodal puis Château",
-      "niveau": 3,
-      "but": "agressif",
-      "objectif": "Palais de Meinwerk dès 2:10 pour les améliorations à moitié prix, lanciers, hommes d'armes et archers, puis Palais du Burgrave à l'Âge III.",
+      "nom": "Palais du Burgrave : l'agression au Château",
+      "niveau": 2,
+      "but": "chateau",
+      "objectif": "Chapelle d'Aix-la-Chapelle vers 3:00, avant-poste sur l'or, Palais du Burgrave vers 6:30 à 7:00, puis infanterie en masse.",
       "quand": "il n'y a pas de reliques faciles, ou l'adversaire boome derrière des défenses.",
-      "patch": null,
-      "plan": [
-        {
-          "age": 2,
-          "items": [
-            "Palais de Meinwerk pour les améliorations à moitié prix",
-            "Hommes d'armes primitifs et lanciers pour tenir la carte"
-          ]
-        },
-        {
-          "age": 3,
-          "items": [
-            "Palais du Burgrave, production continue d'hommes d'armes et de lansquenets",
-            "Guerriers inspirés, béliers pour ouvrir la base"
-          ]
-        }
-      ],
+      "patch": "17.1",
       "detail": true,
       "etapes": [
         {
@@ -468,87 +427,115 @@
             3,
             0
           ],
-          "txt": "3 sur les moutons, 3 à l'or (maison et camp de mineurs). Ralliement nourriture."
+          "txt": "3 à l'or, 3 aux moutons."
         },
         {
           "age": 1,
-          "pop": 9,
+          "pop": 7,
+          "vils": [
+            3,
+            0,
+            4,
+            0
+          ],
+          "txt": "1 de plus à l'or, puis ralliement moutons. Le prélat inspire les mineurs une ou deux fois."
+        },
+        {
+          "age": 1,
+          "pop": 12,
           "vils": [
             6,
             0,
-            3,
+            4,
             0
           ],
-          "txt": "Le prélat inspire une fois les mineurs, puis la nourriture.",
-          "t": "≈ 1:00"
+          "txt": "2 villageois construisent la Chapelle d'Aix-la-Chapelle près du bois et de l'or.",
+          "t": "≈ 3:00",
+          "cle": true
+        },
+        {
+          "age": 1,
+          "pop": 13,
+          "vils": [
+            6,
+            1,
+            4,
+            0
+          ],
+          "txt": "Ralliement bois jusqu'à 250 à 300 de bois : 2 maisons et un avant-poste."
         },
         {
           "age": 1,
           "pop": 13,
           "vils": [
             3,
-            7,
-            0,
-            0
+            1,
+            4,
+            3
           ],
-          "txt": "Les 3 mineurs construisent le Palais de Meinwerk. 3 à la nourriture, 7 au bois.",
-          "t": "≈ 2:10",
-          "cle": true
+          "txt": "3 bergers prennent un chargement de pierre pour les Archières de l'avant-poste."
         },
         {
           "age": 1,
-          "pop": 14,
+          "pop": 17,
           "vils": [
-            4,
-            7,
-            0,
+            6,
+            1,
+            5,
             0
           ],
-          "txt": "Cerfs proches : 5 villageois dessus et Techniques de survie. Sinon moutons.",
-          "t": "≈ 2:40"
+          "txt": "Avant-poste sur l'or, qui garde 5 mineurs. Forme un prélat avant la fin du passage : il ira dans la Chapelle.",
+          "t": "≈ 5:00"
         },
         {
           "age": 2,
           "pop": 18,
           "vils": [
-            8,
-            7,
-            3,
+            12,
+            0,
+            6,
             0
           ],
-          "txt": "Bâtisseurs à l'or. Caserne et camp de tir : lanciers et archers contre un château rapide, lanciers-archers-hommes d'armes contre la cavalerie.",
-          "t": "≈ 4:05",
+          "txt": "Âge II : ralliement nourriture jusqu'au passage suivant.",
+          "t": "≈ 5:30",
           "cle": true
         },
         {
           "age": 2,
-          "pop": 26,
+          "pop": 24,
           "vils": [
-            11,
-            9,
+            8,
+            4,
             6,
             0
           ],
-          "txt": "Technos éco, sanglier."
+          "txt": "6 villageois construisent le Palais du Burgrave. Garde au moins 8 à la nourriture, le reste au bois près de la Chapelle.",
+          "t": "≈ 6:30",
+          "cle": true
         },
         {
           "age": 3,
           "pop": 34,
           "vils": [
+            10,
             12,
-            9,
-            11,
-            1
+            8,
+            2
           ],
-          "txt": "Âge III une fois les dégâts faits : Palais du Burgrave, hommes d'armes et lansquenets."
+          "txt": "Monastère, forge et murs autour de la base. Les bâtisseurs vont à la nourriture, le palais produit en continu.",
+          "t": "≈ 10:00"
         }
       ],
+      "conseils": [
+        "Contre les civs à chevaliers (Français, Rus), prends plus de pierre pour renforcer l'avant-poste.",
+        "L'auteur présente ce plan comme encore en rodage : l'ordre est sûr, les temps après 7:00 sont larges."
+      ],
       "source": {
-        "url": "https://aoe4guides.com/builds/PZycr2KliA5cvZCB5gWI",
-        "auteur": "Valdemar1902",
-        "titre": "HRE Feudal Aggro Into Castle (2026)",
-        "saison": "Saison 12",
-        "maj": "2026-03-03"
+        "url": "https://aoe4guides.com/builds/Ko24yEoxn6IPj1hKfudX",
+        "auteur": "Blondeyboy",
+        "titre": "HRE Burgrave Aggression - via RTS_Papercut Video",
+        "saison": "Saison 13",
+        "maj": "2026-12-03"
       }
     },
     {
@@ -638,7 +625,8 @@
           ],
           "txt": "Palais de Souabe, élite : hommes d'armes, lansquenets, cavaliers noirs, artillerie."
         }
-      ]
+      ],
+      "controle": "17.1"
     }
   ]
 }

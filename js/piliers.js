@@ -63,7 +63,7 @@ function viewOutils() {
 /* mobile : tout ce qui n'est pas dans la barre d'onglets */
 function viewPlus() {
   const sec = NAV.filter(([t]) => t && t !== 'Apprendre');
-  return `<h1 style="font-size:30px">Plus</h1>
+  return `<h1 class="ptitre">Plus</h1>
     ${sec.map(([t, hub, items]) => `<div class="sec-title"><h2>${t}</h2>${hub ? `<a href="#/${hub}">Tout voir →</a>` : ''}</div>
       <div class="hits">${items.map(([, h, ic, l]) => `<a class="hit" href="#/${h}"><span class="mi bat">${icon(ic)}</span><span class="ht"><b>${l}</b></span></a>`).join('')}</div>`).join('')}
     <div class="sec-title"><h2>Affichage</h2></div>
@@ -83,6 +83,6 @@ function prepHead(k, me, them) {
     contres: 'Qui bat qui entre tes unités et les siennes, calculé à partir des vraies stats du jeu : bonus de dégâts, armure, points de vie, cadence, portée et coût.',
     civs: 'Les deux civs côte à côte : forces, unités clés, taux de victoire du moment.',
   }[k];
-  return `<h1 style="font-size:34px">Préparer un matchup</h1><p class="lead">${lead}</p>
+  return `<h1 class="ptitre">Préparer un matchup</h1><p class="lead">${lead}</p>
     <nav class="tabs" aria-label="Préparer un matchup">${tabs.map(([key, h, l]) => `<a href="${h}" class="${key === k ? 'on' : ''}"${key === k ? ' aria-current="page"' : ''}>${l}</a>`).join('')}</nav>`;
 }

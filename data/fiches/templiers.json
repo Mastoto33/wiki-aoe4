@@ -243,7 +243,6 @@
         "rus",
         "chinois"
       ],
-      "eval": "+",
       "comment": "Forteresses avancées et pèlerins en sécurité, puis trébuchets."
     },
     {
@@ -253,7 +252,6 @@
         "jeanne",
         "macedonienne"
       ],
-      "eval": "=",
       "comment": "Empire angevin pour les lanciers lourds, combats près des forteresses."
     },
     {
@@ -262,7 +260,6 @@
         "anglais",
         "lancastre"
       ],
-      "eval": "=",
       "comment": "Royaume de Castille pour les jinetes, chevaliers sur les archers."
     },
     {
@@ -271,7 +268,6 @@
         "sengoku",
         "japonais"
       ],
-      "eval": "-",
       "comment": "Éviter la mêlée frontale : arbalétriers génois et tireurs sous forteresse."
     },
     {
@@ -281,7 +277,6 @@
         "delhi",
         "zhu-xi"
       ],
-      "eval": "=",
       "comment": "République de Venise pour les condottières, finir avant leur artillerie."
     },
     {
@@ -290,7 +285,6 @@
         "mongols",
         "horde-or"
       ],
-      "eval": "=",
       "comment": "Escorter la route des pèlerins, forteresse à mi-chemin."
     }
   ],
@@ -430,7 +424,7 @@
             6,
             0
           ],
-          "txt": "Flèches en acier, Sous-maille de fer.",
+          "txt": "Flèche en acier, Cotte de mailles en fer.",
           "t": "≈ 8:00"
         },
         {
@@ -456,27 +450,12 @@
     },
     {
       "id": "pelerins-forteresses",
-      "nom": "Hospitaliers et 2 forums",
-      "niveau": 2,
+      "nom": "Antioche, 2 forums et pèlerins (Vortix)",
+      "niveau": 3,
       "but": "eco",
-      "objectif": "Âge II avec les Chevaliers hospitaliers à 2:20, 6 au bois et 6 à la pierre, 2e forum vers 4:30.",
-      "quand": "l'adversaire est agressif ou défensif et que les sites sacrés sont proches.",
-      "patch": null,
-      "plan": [
-        {
-          "age": 2,
-          "items": [
-            "Chevaliers hospitaliers ou Principauté d'Antioche",
-            "Passage sécurisé, première forteresse sur la route"
-          ]
-        },
-        {
-          "age": 3,
-          "items": [
-            "Deuxième forteresse, Tours de trésors, Citadelles du désert (+1/+1 d'armure près des forteresses)"
-          ]
-        }
-      ],
+      "objectif": "Principauté d'Antioche vers 2:50, Passage sécurisé, 2e forum vers 4:25, sergents et lanciers, puis Royaume de Castille vers 9:15.",
+      "quand": "les lieux sacrés sont proches et que tu veux une armée qui répond à tout.",
+      "patch": "17.1",
       "detail": true,
       "etapes": [
         {
@@ -488,87 +467,167 @@
             0,
             0
           ],
-          "txt": "6 sur les moutons, une maison."
-        },
-        {
-          "age": 1,
-          "pop": 7,
-          "vils": [
-            6,
-            0,
-            1,
-            0
-          ],
-          "txt": "2 à l'or.",
-          "t": "≈ 0:20"
+          "txt": "6 à la nourriture. Ralliement or jusqu'à 2, avec une maison et un camp de mineurs."
         },
         {
           "age": 1,
           "pop": 9,
           "vils": [
-            7,
-            0,
+            6,
+            1,
             2,
             0
           ],
-          "txt": "Ralliement moutons jusqu'au passage.",
+          "txt": "Ralliement bois.",
           "t": "≈ 1:00"
         },
         {
           "age": 1,
           "pop": 13,
           "vils": [
+            6,
+            5,
+            0,
+            2
+          ],
+          "txt": "Les 2 mineurs passent à la pierre.",
+          "t": "≈ 2:25"
+        },
+        {
+          "age": 1,
+          "pop": 14,
+          "vils": [
+            1,
+            8,
+            0,
+            5
+          ],
+          "txt": "Lance la Principauté d'Antioche. 3 villageois de la nourriture à la pierre, 2 au bois.",
+          "t": "≈ 2:50",
+          "cle": true
+        },
+        {
+          "age": 2,
+          "pop": 15,
+          "vils": [
+            1,
+            9,
+            0,
+            5
+          ],
+          "txt": "Âge II : Passage sécurisé tout de suite.",
+          "t": "≈ 4:00",
+          "cle": true
+        },
+        {
+          "age": 2,
+          "pop": 15,
+          "vils": [
             1,
             6,
             0,
-            6
+            8
           ],
-          "txt": "Passage avec les Chevaliers hospitaliers. 1 reste à la nourriture, 6 au bois, 6 à la pierre.",
-          "t": "≈ 2:20",
-          "cle": true
+          "txt": "3 bûcherons à la pierre. Ralliement nourriture.",
+          "t": "≈ 4:05"
         },
         {
           "age": 2,
-          "pop": 14,
+          "pop": 15,
           "vils": [
-            2,
+            1,
             6,
             0,
-            6
+            0
           ],
-          "txt": "Quand la pierre est à 850/1 200, les tailleurs construisent le 2e forum.",
-          "t": "≈ 4:30",
+          "txt": "Les 8 mineurs construisent le 2e forum sur les cerfs. Un moulin, puis Techniques de survie.",
+          "t": "≈ 4:25",
           "cle": true
         },
         {
           "age": 2,
-          "pop": 24,
+          "pop": 21,
           "vils": [
-            10,
-            8,
-            4,
+            15,
+            6,
+            0,
             0
           ],
-          "txt": "Passage sécurisé pour les pèlerins, première forteresse sur la route."
+          "txt": "2 casernes.",
+          "t": "≈ 6:00"
+        },
+        {
+          "age": 2,
+          "pop": 25,
+          "vils": [
+            16,
+            6,
+            3,
+            0
+          ],
+          "txt": "Ralliement or d'un forum. Sergents en continu, puis lanciers.",
+          "t": "≈ 6:40"
+        },
+        {
+          "age": 2,
+          "pop": 31,
+          "vils": [
+            19,
+            6,
+            6,
+            0
+          ],
+          "txt": "Forge et Bas fourneau. Si l'adversaire sort des archers, arrête l'armée et accélère vers le Château.",
+          "t": "≈ 7:30"
+        },
+        {
+          "age": 2,
+          "pop": 41,
+          "vils": [
+            24,
+            6,
+            11,
+            0
+          ],
+          "txt": "Lance le Royaume de Castille. 2 camps de tir et une maison.",
+          "t": "≈ 9:15",
+          "cle": true
         },
         {
           "age": 3,
-          "pop": 36,
+          "pop": 43,
           "vils": [
-            14,
-            9,
-            9,
-            3
+            18,
+            13,
+            12,
+            0
           ],
-          "txt": "Deuxième forteresse, Citadelles du désert."
+          "txt": "Âge III : améliorations vétéran des sergents et des lanciers, monastère, jinetes.",
+          "t": "≈ 10:05",
+          "cle": true
+        },
+        {
+          "age": 3,
+          "pop": 50,
+          "vils": [
+            18,
+            12,
+            12,
+            8
+          ],
+          "txt": "Décarburation. 8 bûcherons à la pierre pour une forteresse.",
+          "t": "≈ 11:30"
         }
       ],
+      "conseils": [
+        "Repère de la source à 11:30 : 8 sergents, 5 lanciers et 3 jinetes."
+      ],
       "source": {
-        "url": "https://aoe4guides.com/builds/ragP5grVn0xaWCinXA9L",
-        "auteur": "Valdemar1902",
-        "titre": "(2026) Templar 2TC",
-        "saison": "Saison 12",
-        "maj": "2026-03-19"
+        "url": "https://aoe4guides.com/builds/41yOCHHtg3snki8AopmV",
+        "auteur": "murtuk",
+        "titre": "Vortix's 2TC Serjeant & Genitour + Pilgrim",
+        "saison": "Saison 13",
+        "maj": "2026-08-22"
       }
     },
     {
@@ -635,7 +694,8 @@
           ],
           "txt": "Trébuchets en nombre derrière une ligne de chevaliers teutoniques et de frères templiers."
         }
-      ]
+      ],
+      "controle": "17.1"
     }
   ]
 }

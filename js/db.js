@@ -63,7 +63,7 @@ async function viewDB(civ, type) {
   if (!D.bySlug[civ]) {
     const mine = store.get('maCiv') && D.bySlug[store.get('maCiv')];
     const tile = c => `<a class="gcard sm" href="#/db/${c.slug}/unites"><div class="gc" style="background-image:url(${cover(c.slug)})">${badge(c, 'gf')}</div><div class="gb"><b>${esc(c.nom)}</b></div></a>`;
-    return `<h1 style="font-size:34px">Base de données</h1>
+    return `<h1 class="ptitre">Base de données</h1>
     <p class="lead">Unités, bâtiments et technologies de chaque civilisation, avec les noms officiels du jeu, les coûts et les stats par âge. Choisis la civilisation à consulter.</p>
     ${mine ? `<div class="sec-title"><h2>Ma civ</h2></div><div class="gallery small">${tile(mine)}</div>` : ''}
     <div class="sec-title"><h2>Civilisations principales</h2></div><div class="gallery small">${D.civs.filter(c => c.type === 'principale').map(tile).join('')}</div>
@@ -87,7 +87,7 @@ function dbBlock(civ, type, base) {
   <div data-dblist>${dbList(civ, type)}</div>`;
 }
 const civLink = slug => { const c = D.bySlug[slug]; return c ? `<a href="#/civ/${slug}">${esc(nomCourt(c))}</a>` : ''; };
-const vils = (v, cls = '') => `<span class="vils ${cls}">${RES.map(([k, n], i) => `<span class="vil ${k}${v[i] ? '' : ' z'}" title="${n}"><i></i>${v[i]}</span>`).join('')}</span>`;
+const vils = (v, cls = '') => !v ? `<span class="vils nd ${cls}">Répartition non donnée par la source</span>` : `<span class="vils ${cls}">${RES.map(([k, n], i) => `<span class="vil ${k}${v[i] ? '' : ' z'}" title="${n}"><i></i>${v[i]}</span>`).join('')}</span>`;
 const legend = `<div class="legend">${RES.map(([k, n]) => `<span><i style="background:var(--${k === 'f' ? 'food' : k === 'w' ? 'wood' : k === 'g' ? 'goldr' : 'stone'})"></i>${n}</span>`).join('')}<span>· villageois par ressource</span></div>`;
 
 function civCard(c) {

@@ -205,7 +205,6 @@
         "rus",
         "templiers"
       ],
-      "eval": "-",
       "comment": "Leur pression arrive avant ton siège : Barbacane, lanciers, murs construits très vite."
     },
     {
@@ -214,7 +213,6 @@
         "mongols",
         "horde-or"
       ],
-      "eval": "-",
       "comment": "Ils contournent le siège et visent les villageois : base compacte, murs, officiers jamais seuls."
     },
     {
@@ -222,7 +220,6 @@
       "ex": [
         "vikings"
       ],
-      "eval": "-",
       "comment": "Économie gratuite et pression d'infanterie dès l'Âge II : murs rapides et chu ko nu pour tenir."
     },
     {
@@ -232,7 +229,6 @@
         "byzantins",
         "delhi"
       ],
-      "eval": "=",
       "comment": "Course à la fin de partie : bombardes et nids d'abeilles pour ouvrir les positions."
     },
     {
@@ -242,7 +238,6 @@
         "ordre-dragon",
         "japonais"
       ],
-      "eval": "+",
       "comment": "Nids d'abeilles et grenadiers sont faits pour casser les blocs d'infanterie."
     },
     {
@@ -251,7 +246,6 @@
         "ottomans",
         "zhu-xi"
       ],
-      "eval": "=",
       "comment": "Duel de siège : protéger ses pièces, viser les leurs avec les lanciers de feu."
     },
     {
@@ -261,7 +255,6 @@
         "maliens",
         "jin"
       ],
-      "eval": "=",
       "comment": "Celui qui lance ses mécaniques le plus proprement prend l'avantage."
     }
   ],
@@ -287,6 +280,7 @@
       "d": "Jamais devant : c'est ton assurance contre les masses d'unités."
     }
   ],
+  "technos": "La Chimie est offerte dès le départ. Chaque technologie recherchée génère aussi de l'impôt, à faire collecter par un fonctionnaire.",
   "bo": [
     {
       "id": "song-2-forums",
@@ -539,7 +533,7 @@
             11,
             0
           ],
-          "txt": "Pousse l'or pour l'Âge III. Double hache et marché.",
+          "txt": "Pousse l'or pour l'Âge III. Double doloire et marché.",
           "t": "≈ 7:30"
         },
         {
@@ -566,28 +560,18 @@
     },
     {
       "id": "chu-ko-nu",
-      "nom": "Académie impériale et impôts",
+      "nom": "Académie impériale et agression 1 forum",
       "niveau": 2,
       "but": "agressif",
-      "objectif": "Académie impériale rapide, 4 fonctionnaires qui collectent l'impôt, puis production selon l'adversaire et éclaireurs pro pour les cerfs.",
+      "objectif": "Académie impériale à 5 villageois, 3 à 4 fonctionnaires, éclaireurs pro, puis cavaliers, archers et lanciers en continu.",
       "quand": "l'adversaire joue des unités légères ou boome.",
-      "patch": null,
+      "patch": "17.1",
       "notesPatch": {
         "patch": "17.1",
         "notes": [
           "Impôt sur les dépôts des villageois divisé par deux (+50 % au lieu de +100 %) ; la réduction liée aux fonctionnaires passe de 30 % à 15 %."
         ]
       },
-      "plan": [
-        {
-          "age": 2,
-          "items": [
-            "Les deux landmarks rapidement pour la dynastie Song",
-            "Chu ko nu en masse, camp de tir supervisé",
-            "Lanciers contre la cavalerie, béliers si l'avantage se confirme"
-          ]
-        }
-      ],
       "detail": true,
       "etapes": [
         {
@@ -599,7 +583,18 @@
             0,
             0
           ],
-          "txt": "6 villageois posent un moulin vers la forêt (laisse la place au camp de bûcherons et à l'Académie)."
+          "txt": "6 villageois posent un moulin sur les baies. Laisse la place pour l'Académie impériale et un camp de bûcherons à côté."
+        },
+        {
+          "age": 1,
+          "pop": 7,
+          "vils": [
+            6,
+            0,
+            0,
+            0
+          ],
+          "txt": "Moutons au moulin. Le 1er villageois produit construit un camp de mineurs."
         },
         {
           "age": 1,
@@ -610,105 +605,133 @@
             2,
             0
           ],
-          "txt": "2 à l'or.",
-          "t": "≈ 0:20"
+          "txt": "Le 2e construit une maison, puis va à l'or. Ralliement moutons."
         },
         {
           "age": 1,
-          "pop": 9,
+          "pop": 13,
           "vils": [
-            7,
+            6,
             0,
             2,
             0
           ],
-          "txt": "Ralliement nourriture jusqu'au passage.",
-          "t": "≈ 1:00"
-        },
-        {
-          "age": 1,
-          "pop": 12,
-          "vils": [
-            10,
-            0,
-            2,
-            0
-          ],
-          "txt": "Académie impériale avec 5 villageois, tournée vers le bois et le moulin.",
-          "t": "≈ 2:15",
+          "txt": "5 villageois construisent l'Académie impériale, au contact du moulin et du bois.",
           "cle": true
         },
         {
           "age": 1,
-          "pop": 8,
-          "vils": [
-            6,
-            0,
-            2,
-            0
-          ],
-          "txt": "35 d'or pour un fonctionnaire, puis les mineurs vont aux arbres. Ralliement bois.",
-          "t": "≈ 2:20"
-        },
-        {
-          "age": 2,
           "pop": 15,
           "vils": [
             7,
-            8,
-            0,
+            1,
+            2,
             0
           ],
-          "txt": "Fonctionnaires en file jusqu'à 4 : supervision du moulin et du camp de bûcherons.",
-          "t": "≈ 3:10",
-          "cle": true
+          "txt": "Ralliement moutons, puis bois."
         },
         {
           "age": 2,
           "pop": 16,
           "vils": [
-            7,
-            9,
-            0,
+            8,
+            5,
+            2,
             0
           ],
-          "txt": "Village.",
-          "t": "≈ 3:45"
+          "txt": "Âge II : rééquilibre et mets un fonctionnaire en file.",
+          "cle": true
         },
         {
           "age": 2,
-          "pop": 19,
+          "pop": 18,
           "vils": [
             8,
-            11,
-            0,
+            7,
+            2,
             0
           ],
-          "txt": "Camp de tir, caserne ou écurie selon le besoin. Ralliement nourriture.",
-          "t": "≈ 4:20"
+          "txt": "Une maison, puis un camp de bûcherons. Le 1er fonctionnaire récolte l'impôt, puis supervise le camp."
         },
         {
           "age": 2,
-          "pop": 26,
+          "pop": 20,
           "vils": [
-            12,
+            8,
+            9,
+            2,
+            0
+          ],
+          "txt": "Un berger construit l'écurie : environ 3 éclaireurs."
+        },
+        {
+          "age": 2,
+          "pop": 22,
+          "vils": [
+            11,
+            9,
+            2,
+            0
+          ],
+          "txt": "Éclaireurs professionnels une fois 3 fonctionnaires sortis, puis Techniques de survie."
+        },
+        {
+          "age": 2,
+          "pop": 23,
+          "vils": [
+            10,
+            10,
+            2,
+            0
+          ],
+          "txt": "Camp de tir ou caserne : cavaliers avec archers, ou cavaliers avec lanciers.",
+          "cle": true
+        },
+        {
+          "age": 2,
+          "pop": 27,
+          "vils": [
+            10,
             14,
+            2,
+            0
+          ],
+          "txt": "Le bâtiment qui manque pour avoir les trois unités. Double doloire, puis Horticulture. Forge dès que possible."
+        },
+        {
+          "age": 2,
+          "pop": 32,
+          "vils": [
+            16,
+            16,
             0,
             0
           ],
-          "txt": "Éclaireurs professionnels, écurie et 4 éclaireurs pour les cerfs. Forge.",
-          "t": "≈ 6:50"
+          "txt": "Les mineurs passent à la nourriture : les impôts paient l'or. Cherche les dégâts sur les ressources exposées."
+        },
+        {
+          "age": 2,
+          "pop": 32,
+          "vils": [
+            16,
+            16,
+            0,
+            0
+          ],
+          "txt": "Barbacane du soleil en avant (Textiles d'abord) pour couvrir des béliers, ou Âge III avec l'Horloge astronomique."
         }
       ],
       "conseils": [
-        "Les impôts paient tes technos : collecte-les régulièrement avec les fonctionnaires."
+        "Pas de fonctionnaire à l'Âge I dans ce plan.",
+        "Collecte l'impôt régulièrement : il remplace tes mineurs.",
+        "La source ne donne pas de temps, seulement l'ordre et les répartitions."
       ],
       "source": {
-        "url": "https://aoe4guides.com/builds/gzZ29Jf9aytL113LZOEm",
-        "auteur": "Valdemar1902",
-        "titre": "Fast Aggro Tax Build (2026)",
-        "saison": "Saison 12",
-        "maj": "2026-01-12"
+        "url": "https://aoe4guides.com/builds/RNVJawHbF47r1YPV4gsV",
+        "auteur": "Jitterbug",
+        "titre": "1TC Feudal Aggression",
+        "saison": "Saison 13",
+        "maj": "2026-07-04"
       }
     }
   ]

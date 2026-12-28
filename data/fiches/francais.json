@@ -191,7 +191,6 @@
         "lancastre",
         "ecossais"
       ],
-      "eval": "=",
       "comment": "Faire des dégâts au Féodal, avant les fortifications ; ensuite attaquer par les flancs, jamais de face."
     },
     {
@@ -201,7 +200,6 @@
         "zhu-xi",
         "delhi"
       ],
-      "eval": "+",
       "comment": "Harcèlement permanent : ils ont besoin de temps, ne leur en donne pas."
     },
     {
@@ -210,7 +208,6 @@
         "saint-empire",
         "ordre-dragon"
       ],
-      "eval": "+",
       "comment": "Les chevaliers chassent les prélats et bloquent les reliques."
     },
     {
@@ -220,7 +217,6 @@
         "ayyubides",
         "maliens"
       ],
-      "eval": "-",
       "comment": "Ton identité est contrée : plus d'arbalétriers et de siège, moins de cavalerie pure."
     },
     {
@@ -229,7 +225,6 @@
         "mongols",
         "horde-or"
       ],
-      "eval": "=",
       "comment": "Survivre au début, puis punir leur éco exposée ; protéger le commerce."
     },
     {
@@ -239,7 +234,6 @@
         "templiers",
         "jeanne"
       ],
-      "eval": "=",
       "comment": "Duel de chevalerie : charges bien gérées et éco du forum font la différence."
     },
     {
@@ -248,7 +242,6 @@
         "byzantins",
         "japonais"
       ],
-      "eval": "-",
       "comment": "Ne pas s'empaler sur leurs positions : plusieurs fronts, puis canons."
     }
   ],
@@ -274,6 +267,7 @@
       "d": "En fin de partie, règle-les sur Bois ou Nourriture si besoin plutôt que sur l'Or."
     }
   ],
+  "technos": "Technologies éco à -35 %, et la forge offre celles de dégâts de mêlée après chaque passage d'âge : ne paie que les armures et les flèches.",
   "bo": [
     {
       "id": "chevaliers-feodal",
@@ -388,7 +382,7 @@
             5,
             0
           ],
-          "txt": "Technos éco : Techniques de survie, Pioche spécialisée, Brouette, Double hache.",
+          "txt": "Technos éco : Techniques de survie, Pioche spécialisée, Brouette, Double doloire.",
           "t": "≈ 4:30"
         },
         {
@@ -437,7 +431,7 @@
             13,
             0
           ],
-          "txt": "Âge III : améliore chevaliers et archers, technos de forge.",
+          "txt": "Âge III : améliore chevaliers et archers, puis armures et flèches à la forge (les dégâts de mêlée sont offerts).",
           "t": "≈ 13:50"
         }
       ],
@@ -619,7 +613,7 @@
             8,
             0
           ],
-          "txt": "Moulin sur les cerfs quand les moutons s'épuisent. Harcèlement en chevaliers, Sous-maille de fer.",
+          "txt": "Moulin sur les cerfs quand les moutons s'épuisent. Harcèlement en chevaliers, Cotte de mailles en fer.",
           "t": "≈ 7:30"
         },
         {
@@ -719,7 +713,7 @@
             5,
             0
           ],
-          "txt": "Technos éco en série, marché. Tours et quelques chevaliers sur la route."
+          "txt": "Technos éco en série (-35 %), marché. Tours et quelques chevaliers sur la route."
         },
         {
           "age": 3,
@@ -743,7 +737,8 @@
           ],
           "txt": "Guildes des marchands : chaque marchand actif génère de l'or. Palais rouge pour la base."
         }
-      ]
+      ],
+      "controle": "17.1"
     }
   ]
 }

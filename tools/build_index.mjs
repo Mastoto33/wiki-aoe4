@@ -57,7 +57,8 @@ for (const g of groups.values()) {
 }
 
 const G = read('data/savoir/glossaire.json');
-for (const t of G.termes) out.push({ k: 'mot', n: t.t, s: t.d, u: '#/savoir/glossaire' });
+const ancre = s => s.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase().replace(/œ/g, 'oe').replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, ''); // comme js/core.js
+for (const t of G.termes) out.push({ k: 'mot', n: t.t, s: t.d, u: '#/savoir/glossaire/' + ancre(t.t) });
 for (const f of read('data/savoir/focus.json')) out.push({ k: 'focus', n: f.titre, s: f.resume, u: `#/savoir/${f.id}`, c: f.civs });
 
 const PAGES = [

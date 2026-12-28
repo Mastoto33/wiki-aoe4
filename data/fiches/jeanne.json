@@ -210,7 +210,6 @@
         "abbassides",
         "delhi"
       ],
-      "eval": "+",
       "comment": "Chevaliers royaux tôt sur l'économie, Jeanne prend ses niveaux tranquillement."
     },
     {
@@ -219,7 +218,6 @@
         "anglais",
         "lancastre"
       ],
-      "eval": "=",
       "comment": "Cavaliers de Jeanne et chevaliers sur les archers, éviter les lanciers sous les tours."
     },
     {
@@ -229,7 +227,6 @@
         "ordre-dragon",
         "rus"
       ],
-      "eval": "=",
       "comment": "Champions de Jeanne contre les lanciers, arbalétriers contre l'infanterie lourde."
     },
     {
@@ -239,7 +236,6 @@
         "macedonienne",
         "mongols"
       ],
-      "eval": "-",
       "comment": "Protéger Jeanne, lanciers en soutien, jouer sous tes défenses jusqu'au niveau 3."
     },
     {
@@ -248,7 +244,6 @@
         "francais",
         "templiers"
       ],
-      "eval": "=",
       "comment": "Jeanne et ses soins font la différence dans les combats égaux."
     }
   ],
@@ -274,6 +269,7 @@
       "d": "Elle revient si elle tombe, mais le temps passé sans elle te coûte ton avance."
     }
   ],
+  "technos": "Technologies éco à -35 %. À la forge en revanche, tout se paie : la gratuité des dégâts de mêlée est réservée aux Français.",
   "bo": [
     {
       "id": "chevaliers-jeanne",
@@ -388,7 +384,7 @@
             4,
             0
           ],
-          "txt": "Chevaliers royaux en continu, Double hache, Pioche spécialisée.",
+          "txt": "Chevaliers royaux en continu, Double doloire, Pioche spécialisée.",
           "cle": true
         },
         {
@@ -518,7 +514,7 @@
             5,
             0
           ],
-          "txt": "Technos éco en série (chacune donne un marchand gratuit)."
+          "txt": "Technos éco en série (-35 %, et un marchand gratuit chacune)."
         },
         {
           "age": 3,
@@ -542,7 +538,8 @@
           ],
           "txt": "Armée complète payée par le commerce."
         }
-      ]
+      ],
+      "controle": "17.1"
     },
     {
       "id": "jeanne-niveau-4",
@@ -601,7 +598,8 @@
           ],
           "txt": "École d'artillerie, Jeanne en forme de siège, compagnons élite en première ligne."
         }
-      ]
+      ],
+      "controle": "17.1"
     }
   ]
 }

@@ -184,7 +184,6 @@
         "chinois",
         "abbassides"
       ],
-      "eval": "+",
       "comment": "Cavalerie par lots dès le début, empêcher l'expansion."
     },
     {
@@ -194,7 +193,6 @@
         "anglais",
         "ecossais"
       ],
-      "eval": "-",
       "comment": "Ne pas charger sous les tours ; trébuchets à traction et attaques sur plusieurs côtés."
     },
     {
@@ -203,7 +201,6 @@
         "saint-empire",
         "ordre-dragon"
       ],
-      "eval": "=",
       "comment": "Archers kipchaks et kharash devant, cavalerie sur les flancs."
     },
     {
@@ -213,7 +210,6 @@
         "mongols",
         "macedonienne"
       ],
-      "eval": "=",
       "comment": "Le Khan et les torguuds font pencher les combats égaux."
     },
     {
@@ -222,7 +218,6 @@
         "sengoku",
         "ayyubides"
       ],
-      "eval": "=",
       "comment": "Frapper avant leur pic, viser les villageois."
     }
   ],
@@ -252,77 +247,28 @@
       "d": "Souvent retouchée par les patchs : vérifie son niveau du moment avant le classé."
     }
   ],
+  "technos": "Tes technologies uniques ne coûtent que de la pierre : elles passent avant les donjons et les tours.",
   "bo": [
     {
       "id": "cavalerie-precoce",
-      "nom": "Kheshigs et torguuds rapides",
+      "nom": "Khan, kheshigs et torguuds",
       "niveau": 2,
       "but": "agressif",
-      "objectif": "Ovoo puis Tente dorée, passage à 2:50, Khan, torguuds et kheshigs dès 4:40 pour harceler.",
+      "objectif": "Ovoo puis Tente dorée, passage vers 2:55, puis kheshigs, archers, Khan et torguuds dès 4:40.",
       "quand": "l'adversaire démarre lentement (Delhi, Chinois, Abbassides).",
-      "patch": null,
-      "plan": [
-        {
-          "age": 1,
-          "items": [
-            "Enclos à bétail, écurie, premiers cavaliers par deux sur l'éclaireur et les villageois adverses"
-          ]
-        },
-        {
-          "age": 2,
-          "items": [
-            "Batu Khan et torguuds avec la pierre du premier ovoo, kheshigs en soutien"
-          ]
-        }
-      ],
+      "patch": "17.1",
       "detail": true,
       "etapes": [
         {
           "age": 1,
-          "pop": 5,
+          "pop": 6,
           "vils": [
             4,
             0,
             0,
             0
           ],
-          "txt": "4 sur les moutons, 1 construit l'Ovoo, la Tente dorée puis un ger sur l'or et y reste."
-        },
-        {
-          "age": 1,
-          "pop": 7,
-          "vils": [
-            6,
-            0,
-            0,
-            0
-          ],
-          "txt": "Nourriture jusqu'à 7.",
-          "t": "≈ 0:40"
-        },
-        {
-          "age": 1,
-          "pop": 9,
-          "vils": [
-            7,
-            0,
-            2,
-            0
-          ],
-          "txt": "Puis 2 à l'or.",
-          "t": "≈ 1:15"
-        },
-        {
-          "age": 1,
-          "pop": 11,
-          "vils": [
-            9,
-            0,
-            2,
-            0
-          ],
-          "txt": "Ralliement moutons jusqu'au passage.",
-          "t": "≈ 1:50"
+          "txt": "4 aux moutons. 1 construit l'ovoo, la Tente dorée et un ger, puis va à l'or. Ralliement nourriture."
         },
         {
           "age": 1,
@@ -333,24 +279,12 @@
             2,
             0
           ],
-          "txt": "Passage avec le Khan de la Tente dorée.",
-          "t": "≈ 2:50",
+          "txt": "Passage d'âge à la Tente dorée : Khan et Torguuds. 8 villageois vont au bois, 1 construit le 2e ovoo.",
+          "t": "≈ 2:55",
           "cle": true
         },
         {
-          "age": 1,
-          "pop": 15,
-          "vils": [
-            5,
-            8,
-            2,
-            0
-          ],
-          "txt": "Répartition : 8 au bois. Ralliement nourriture.",
-          "t": "≈ 3:00"
-        },
-        {
-          "age": 1,
+          "age": 2,
           "pop": 19,
           "vils": [
             9,
@@ -358,19 +292,7 @@
             2,
             0
           ],
-          "txt": "Envoie les bûcherons vers la 2e pierre pour un Ovoo.",
-          "t": "≈ 4:25"
-        },
-        {
-          "age": 2,
-          "pop": 18,
-          "vils": [
-            9,
-            7,
-            2,
-            0
-          ],
-          "txt": "Ovoo et écurie tout de suite : Khan et torguuds.",
+          "txt": "Âge II. Il est normal de ne pas pouvoir produire en continu tout de suite.",
           "t": "≈ 4:40",
           "cle": true
         },
@@ -383,140 +305,149 @@
             2,
             0
           ],
-          "txt": "Kheshigs. Avec 2 kheshigs, 2 torguuds et le Khan, harcèle.",
-          "t": "≈ 5:15"
+          "txt": "Kheshigs, archers, Khan et torguuds : mets la pression. Contre une civ à chevaliers : lanciers, archers et un poste avancé fortifié sur l'or."
         },
         {
           "age": 2,
-          "pop": 23,
-          "vils": [
-            8,
-            8,
-            2,
-            0
-          ],
-          "txt": "5 villageois sur les cerfs avec un avant-poste fortifié.",
-          "t": "≈ 5:35"
-        },
-        {
-          "age": 2,
-          "pop": 30,
+          "pop": 25,
           "vils": [
             11,
-            9,
+            8,
             6,
             0
           ],
-          "txt": "Il fait des unités : reste au Féodal. Il monte : refuse-lui les ressources, puis monte après lui."
+          "txt": "Ralliement or. Double doloire, Brouette, puis Cotte de mailles en fer. Prive l'adversaire de son or."
+        },
+        {
+          "age": 2,
+          "pop": null,
+          "vils": null,
+          "txt": "Prends sur le bois pour payer l'Âge III. À la Tente dorée : une option militaire si tu frappes vite, Ovoos à reliques pour l'économie (plus risqué).",
+          "cle": true
+        },
+        {
+          "age": 4,
+          "pop": null,
+          "vils": null,
+          "txt": "Âge IV : Armées de pierre pour payer l'armée en pierre, ou Commerce sur le réseau du yam pour l'or."
         }
       ],
+      "conseils": [
+        "Garde un kharash avec l'armée.",
+        "L'édit du kharash vaut le plus souvent mieux que celui de l'enclos à bétail.",
+        "La source ne donne ni temps ni répartition à partir de l'Âge III."
+      ],
       "source": {
-        "url": "https://aoe4guides.com/builds/InVCf1SztRCvgzi1gEFf",
-        "auteur": "Valdemar1902",
-        "titre": "(2026) Fast Keshik + Torguuds",
-        "saison": "Saison 12",
-        "maj": "2026-03-04"
+        "url": "https://aoe4guides.com/builds/AcwGrCsjonTrvmdPS6qf",
+        "auteur": "Asmitha",
+        "titre": "What to do with golden Horde",
+        "saison": "Saison 13",
+        "maj": "2026-06-17"
       }
     },
     {
       "id": "enclos-or",
-      "nom": "Enclos et édit de l'or",
+      "nom": "2 forums avec Khan et torguuds",
       "niveau": 2,
       "but": "eco",
-      "objectif": "Monter une économie solide avant la grosse armée.",
+      "objectif": "11 villageois à la nourriture, passage d'âge avec le Khan et les torguuds, puis 2e forum vers 5:30.",
       "quand": "l'adversaire se défend bien tôt et que tu veux le dépasser en économie.",
-      "patch": null,
-      "plan": [
-        {
-          "age": 1,
-          "items": [
-            "Enclos sous postes avancés, édit de l'enclos à bétail"
-          ]
-        },
-        {
-          "age": 2,
-          "items": [
-            "Deuxième ovoo, postes avancés sur chaque zone de récolte"
-          ]
-        },
-        {
-          "age": 3,
-          "items": [
-            "Pâturage en rotation et Surpâturage, technologies Renforts, marchands pour la Route de la soie"
-          ]
-        }
-      ],
+      "patch": "17.1",
       "detail": true,
       "etapes": [
         {
           "age": 1,
           "pop": 6,
           "vils": [
-            6,
+            2,
             0,
             0,
             0
           ],
-          "txt": "Moutons."
+          "txt": "2 aux moutons. 1 construit l'ovoo, 1 un ger, 1 la Tente dorée, puis tous les 3 à l'or. Ralliement nourriture."
         },
         {
           "age": 1,
           "pop": 10,
           "vils": [
             7,
+            0,
             3,
+            0
+          ],
+          "txt": "À 200 d'or, les mineurs passent à la nourriture."
+        },
+        {
+          "age": 1,
+          "pop": 13,
+          "vils": [
+            11,
+            2,
             0,
             0
           ],
-          "txt": "Enclos sous des postes avancés, édit de l'enclos à bétail."
+          "txt": "À 11 sur la nourriture, ralliement bois, un arbre isolé par villageois."
         },
         {
           "age": 1,
-          "pop": 15,
+          "pop": 14,
           "vils": [
-            9,
-            3,
-            3,
+            11,
+            2,
+            0,
             0
           ],
-          "txt": "Bois et or."
-        },
-        {
-          "age": 1,
-          "pop": 16,
-          "vils": [
-            9,
-            4,
-            3,
-            0
-          ],
-          "txt": "Passage à l'Âge II.",
-          "t": "≈ 4:00",
+          "txt": "Passage d'âge : Khan et Torguuds, ou Chariots de construction. Puis 6 villageois passent au bois.",
           "cle": true
         },
         {
           "age": 2,
-          "pop": 24,
+          "pop": 21,
           "vils": [
-            12,
-            6,
-            6,
+            5,
+            16,
+            0,
             0
           ],
-          "txt": "Deuxième ovoo, postes avancés sur chaque zone de récolte."
+          "txt": "Âge II : Khan et torguuds pour défendre ou harceler pendant que le bois monte.",
+          "t": "≈ 4:50",
+          "cle": true
         },
         {
-          "age": 3,
-          "pop": 34,
+          "age": 2,
+          "pop": 23,
           "vils": [
-            14,
-            8,
-            10,
-            1
+            7,
+            0,
+            0,
+            0
           ],
-          "txt": "Pâturage en rotation, Surpâturage, technologies Renforts, marchands (Route de la soie)."
+          "txt": "Les 16 bûcherons construisent le 2e forum.",
+          "t": "≈ 5:30",
+          "cle": true
+        },
+        {
+          "age": 2,
+          "pop": 23,
+          "vils": [
+            13,
+            5,
+            5,
+            0
+          ],
+          "txt": "Rééquilibre, puis adapte-toi à la partie."
         }
-      ]
+      ],
+      "conseils": [
+        "Le 2e forum coûte 750 de bois et pas de pierre : ne touche pas au bois avant lui."
+      ],
+      "source": {
+        "url": "https://aoe4guides.com/builds/HVKBR95daLKot8GKK5Hz",
+        "auteur": "Skimsh",
+        "titre": "Golden Horde best 2TC in 6min",
+        "saison": "Saison 13",
+        "maj": "2026-08-17"
+      }
     },
     {
       "id": "maree",
@@ -588,7 +519,8 @@
           ],
           "txt": "Dîme de l'ovoo, trébuchets à traction, Khan au centre de l'armée."
         }
-      ]
+      ],
+      "controle": "17.1"
     }
   ]
 }

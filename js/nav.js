@@ -22,7 +22,7 @@ function navKey(r, a) {
   if (r === 'comparer' && a === 'civs') return 'cmpc';
   if (r === 'comparer') return 'cmpu';
   if (r === 'profil') return 'moi';
-  return { bo: 'outils', mu: 'outils', counter: 'outils', cmpu: 'outils', cmpc: 'outils', outils: 'outils', guide: 'guide', db: 'db', e: 'db', quiz: 'quiz', apprendre: 'apprendre', encyclopedie: 'encyclopedie', outils: 'outils', plus: 'plus' }[r] || '';
+  return { bo: 'bo', outils: 'outils', guide: 'guide', db: 'db', e: 'db', quiz: 'quiz', apprendre: 'apprendre', encyclopedie: 'encyclopedie', plus: 'plus' }[r] || '';
 }
 const PILLAR = { home: 'home', civs: 'civs', bo: 'outils', mu: 'outils', counter: 'outils', cmpu: 'outils', cmpc: 'outils', outils: 'outils', guide: 'apprendre', focus: 'apprendre', apprendre: 'apprendre' };
 function renderNav(r, a) {
@@ -185,7 +185,7 @@ function setupSearch() {
 async function viewRecherche(q = '') {
   const all = q ? await runQuery(q) : [];
   const by = {}; all.forEach(e => (by[e.k] ||= []).push(e));
-  return `<h1 style="font-size:34px">Recherche</h1>
+  return `<h1 class="ptitre">Recherche</h1>
   <form class="psearch" data-qsearch style="margin-top:10px"><input name="q" type="search" value="${esc(q)}" placeholder="${jeuCourant().quoi}" aria-label="Rechercher"><button class="btn primary" type="submit">Chercher</button></form>
   ${q ? `<p class="muted" style="margin:12px 0 0">${all.length ? `${all.length} résultat${all.length > 1 ? 's' : ''} pour « ${esc(q)} »` : `Rien trouvé pour « ${esc(q)} ». Essaie un nom plus court ou sans accent.`}</p>` : `<p class="muted">${jeuCourant().aide}</p>`}
   ${all.length ? `<nav class="search-categories" aria-label="Catégories de résultats">${KIND_ORDER.filter(k => by[k]).map(k => `<button class="chip" data-goto="search-kind-${k}">${KIND_TITLE[k]} · ${by[k].length}</button>`).join('')}</nav>` : ''}

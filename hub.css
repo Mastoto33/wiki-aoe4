@@ -7,9 +7,12 @@
 :root[data-jeu="aom"] .tbme{display:none}
 .jeusw{margin-bottom:-4px;border:1px solid var(--line);background:var(--card)}
 /* écran d'arrivée */
-.hub{max-width:1120px;margin:0 auto;padding-top:28px}
-.hubh{margin-bottom:26px}
-.hubh h1{font-size:40px;margin-bottom:8px}
+.hub{max-width:1180px;margin:0 auto;padding-top:clamp(12px,5vh,56px)}
+.hubh{display:flex;align-items:center;gap:18px;margin-bottom:26px}
+.hubh .logo{width:68px;height:68px;flex:none}
+.hubh h1{font-size:40px;line-height:1.1;margin:0 0 4px}
+.hubh p{margin:0;color:var(--muted);font-size:16px}
+.hubq{font-size:20px;margin:0 0 14px}
 /* bandeau d'accueil des jeux */
 .homehead{height:clamp(250px,23vw,400px);margin-top:-28px;margin-bottom:22px;position:relative;display:flex;align-items:flex-end;background:#1d232a center 12%/cover}
 [data-jeu="iv"] .homehead{background-position-x:70%}
@@ -20,16 +23,28 @@
 .homehead h1{font-size:36px;color:#fff;margin:2px 0}
 .homehead .k{font-size:12px;letter-spacing:.1em;text-transform:uppercase;font-weight:600}
 .homehead span{font-size:14.5px}
-.jeux{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
-.jeu{display:flex;flex-direction:column;border:1px solid var(--line);border-radius:10px;overflow:hidden;text-decoration:none;color:var(--ink);background:var(--card);transition:box-shadow .15s}
-.jeu:hover{box-shadow:0 6px 22px rgba(15,15,15,.13)}
-.jeu-c{height:230px;background-size:cover;background-position:center 22%;background-color:#2b2a27;position:relative}
-.jeu-b{position:absolute;left:18px;bottom:-26px;width:64px;height:64px;filter:drop-shadow(0 2px 6px rgba(0,0,0,.3))}
-.jeu-t{padding:36px 20px 20px;display:flex;flex-direction:column;gap:8px;flex:1}
-.jeu-t h2{font-size:23px}
-.jeu-t p{margin:0;font-size:15px}
-.jeu-t .muted{font-size:13.5px}
-.jeu-t .btn{align-self:flex-start;margin-top:auto}
+/* cinq univers d'un coup d'œil : cinq cartes de front, puis 2 + 3 sur tablette, puis des bandeaux sur mobile */
+.jeux{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:14px}
+.jeu{position:relative;display:flex;align-items:flex-end;height:clamp(300px,46vh,400px);border-radius:10px;overflow:hidden;text-decoration:none;color:#fff;background:#2b2a27 center/cover;isolation:isolate;transition:box-shadow .15s,transform .15s}
+.jeu::before{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(180deg,transparent 30%,rgba(12,14,18,.62) 62%,rgba(12,14,18,.92))}
+.jeu:hover,.jeu:focus-visible{box-shadow:0 8px 26px rgba(15,15,15,.28);transform:translateY(-2px)}
+.jeu-t{padding:16px;width:100%;text-shadow:0 1px 4px rgba(0,0,0,.6)}
+.jeu-b{width:46px;height:46px;display:block;margin-bottom:10px;filter:drop-shadow(0 2px 6px rgba(0,0,0,.4))}
+.jeu-t h2{font-size:19px;line-height:1.2;margin:0 0 4px;color:#fff}
+.jeu-t p{margin:0 0 6px;font-size:14px;line-height:1.35}
+.jeu-t span{display:block;font-size:13px;line-height:1.35;opacity:.85}
+@media (prefers-reduced-motion:reduce){.jeu{transition:none}.jeu:hover{transform:none}}
+@media (max-width:1040px){
+  .jeux{grid-template-columns:repeat(6,minmax(0,1fr))}.jeu{grid-column:span 2;height:290px}.jeu:nth-child(-n+2){grid-column:span 3}
+}
+@media (max-width:620px){
+  .jeux{grid-template-columns:minmax(0,1fr);gap:10px}.jeu,.jeu:nth-child(-n+2){grid-column:auto;height:clamp(104px,15vh,132px)}
+  .jeu{background-color:#14161b;background-repeat:no-repeat;background-size:72% auto;background-position:100% 16%!important}
+  .jeu::before{background:linear-gradient(90deg,#14161b 28%,rgba(20,22,27,.72) 52%,rgba(20,22,27,.1))}
+  .jeu-t{display:flex;align-items:center;gap:14px;align-self:center;padding:12px 14px}.jeu-b{width:44px;height:44px;margin:0;flex:none}
+  .jeu-t h2{font-size:18px}.jeu-t p{font-size:13.5px;margin-bottom:2px}.jeu .dot{top:8px;right:8px}
+  .jeu[data-jeu-carte="iv"]{background-size:auto 150%;background-position:88% 30%!important}
+}
 .hubf{margin-top:34px;font-size:14px}.hubf a{color:var(--muted);text-decoration:none}.hubf .legal{margin:12px 0 0}
 /* Mythology */
 .flag.gd{width:44px;height:44px;border-radius:8px;object-fit:cover}
@@ -66,9 +81,8 @@ a.dbi,a.mc{text-decoration:none;color:var(--ink)}a.mc:hover{background:var(--pan
 @media (max-width:900px){
   .layout > div{min-width:0}.meca{grid-template-columns:minmax(0,1fr)}
   .step .when{padding-right:0}
-  .hub{padding-top:6px}.hubh h1{font-size:30px}
+  .hub{padding-top:6px}.hubh{gap:14px;margin-bottom:18px}.hubh .logo{width:52px;height:52px}.hubh h1{font-size:30px}.hubh p{font-size:14.5px}
   .homehead{height:230px;margin-top:-16px;margin-bottom:16px}.homehead::before{background:linear-gradient(180deg,transparent 25%,rgba(12,14,18,.82))}.homehead > div{padding:0 16px 16px;gap:12px}.homehead .logo{width:48px;height:48px}.homehead h1{font-size:26px}.homehead span{font-size:13px}
-  .jeux{grid-template-columns:1fr}.jeu-c{height:170px}
   .topbar .brand b{display:none}
   .flag.gd.lg{width:68px;height:68px}
   .cover + .civhead:has(.flag.gd) > div:first-of-type{margin-top:42px;flex:1}
@@ -202,3 +216,14 @@ a.dbi,a.mc{text-decoration:none;color:var(--ink)}a.mc:hover{background:var(--pan
   .cpt2 .cpt-s{display:grid;grid-auto-flow:column;grid-template-columns:none;grid-template-rows:repeat(2,auto);grid-auto-columns:72px}
   .en3{grid-template-columns:repeat(auto-fill,minmax(98px,1fr))}
 }
+
+/* accueil des jeux, sans civ épinglée : le bloc « Ma civ » devient un bandeau d'une ligne, sans colonne vide */
+.hero:has(> .minecard.vide){grid-template-columns:1fr}
+.hero:has(> .minecard.vide) .hl{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr)}
+.hero .card.minecard.vide{display:flex;align-items:center;flex-wrap:wrap;gap:8px 18px;padding:14px 20px}
+.minecard.vide .mclabel{flex:none}
+.minecard.vide > p{flex:1 1 240px;margin:0;font-size:14px}
+.minecard.vide .home-pick summary{width:auto}
+.minecard.vide .home-pick[open]{flex:1 1 100%;order:9}
+.minecard.vide .home-quiz{margin:0}
+@media (max-width:900px){.hero:has(> .minecard.vide) .hl{display:flex}}

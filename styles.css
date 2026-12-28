@@ -621,7 +621,7 @@ details.chg[open] summary::before{content:"▾ "}
 .verd.sm{font-size:11.5px;padding:3px 8px;border-radius:6px;margin-left:4px}
 .verd.p{background:var(--good);color:#fff} .verd.e{background:var(--mid);color:#1F1A10} .verd.m{background:var(--bad-tx);color:#fff} :root[data-theme="dark"] .verd.m{background:var(--bad)}
 :root[data-theme="dark"] .verd.p,:root[data-theme="dark"] .verd.m,:root[data-theme="dark"] .tline .tb.int{color:#111}
-:root[data-theme="dark"] .but-tardif{color:#B795D6} .verd.n{background:var(--ink);color:var(--card)}
+:root[data-theme="dark"] .but-tardif{color:#B795D6} .verd.n{background:#6B6862;color:#fff}
 .mc-c{position:relative} .verd.on{position:absolute;right:8px;top:8px;margin:0;box-shadow:0 2px 6px rgba(0,0,0,.25)}
 .vsban{display:grid;grid-template-columns:1fr auto 1fr;gap:0;margin-top:22px;border-radius:var(--r);overflow:hidden;border:1px solid var(--line);background:var(--card)}
 .vsside{position:relative;display:flex;align-items:center;gap:14px;padding:22px;background-size:cover;background-position:center;min-height:120px;color:#fff}
@@ -994,3 +994,34 @@ h4.ok{color:var(--good-tx)} h4.ko{color:var(--bad-tx)}
 .mutips{list-style:none;margin:12px 0 0;padding:12px 0 0;border-top:1px solid var(--line);display:grid;gap:8px}
 .mutips li{display:grid;grid-template-columns:150px 1fr;gap:10px;font-size:14.5px;line-height:1.5}.mutips b{color:var(--accent-tx)}
 @media (max-width:600px){.mutips li{grid-template-columns:1fr;gap:0}}
+
+/* ---------- V1.0 : verdicts, inversion, entraînement, cible du glossaire ---------- */
+.vs.swap{display:inline-flex;align-items:center;justify-content:center;align-self:end;width:42px;height:38px;padding:0;margin:0;border:1px solid var(--line);border-radius:8px;background:var(--card);color:var(--ink);cursor:pointer}
+.vs.swap:hover{border-color:var(--accent);color:var(--accent-tx);background:var(--raise)} .vs.swap svg{width:20px;height:20px}
+.cmpvs .swap{align-self:center}
+.vsmid{gap:0;max-width:320px} .vsmid .vsnum{font-size:13px} .vsmid .vsnum b{color:var(--ink)}
+.vsbo{margin-top:12px;max-width:100%;text-align:left} .vsbo span{white-space:normal;line-height:1.3}
+.vssrc{margin:8px 2px 0} .vssrc b{color:var(--ink);font-weight:600}
+.duels{display:flex;flex-wrap:wrap;gap:6px;margin-top:8px} .duels.col{flex-direction:column;gap:4px;margin:6px 0 12px}
+.duelc{display:inline-flex;align-items:center;gap:7px;padding:3px 8px 3px 5px;border-radius:7px;background:var(--raise);color:var(--ink);text-decoration:none;font-size:13px;line-height:1.4;border:1px solid transparent}
+.duelc:hover{border-color:currentColor} .duelc b{margin-left:auto;font-size:12.5px;font-variant-numeric:tabular-nums} .duelc .flag{width:22px;height:14px;flex:none}
+.duelc.p{background:var(--good-soft)} .duelc.p b{color:var(--good-tx)} .duelc.m{background:var(--bad-soft)} .duelc.m b{color:var(--bad-tx)} .duelc.e{background:var(--mid-soft)} .duelc.e b{color:var(--mid-tx)} .duelc.n b{color:var(--muted)}
+.duelsum h4{margin:10px 0 0;font-size:12.5px} .duelsum h4.ok{color:var(--good-tx)} .duelsum h4.ko{color:var(--bad-tx)} .duelsum>a{font-size:13.5px}
+.duelleg{display:flex;flex-wrap:wrap;gap:6px 14px;margin-top:10px;font-size:13px;color:var(--muted)} .duelleg span{display:inline-flex;align-items:center;gap:6px}
+.duelleg span::before{content:"";width:11px;height:11px;border-radius:3px;background:var(--stone)} .duelleg .p::before{background:var(--good)} .duelleg .e::before{background:var(--mid)} .duelleg .m::before{background:var(--bad)}
+.muttw td:first-child{width:46%}
+.step.ici{outline:2px solid var(--accent);outline-offset:-2px;border-radius:8px}
+.bo-train-live{display:inline-flex;align-items:center;gap:7px;font-size:14px;color:var(--muted)} .bo-train-live svg{width:16px;height:16px;flex:none} .bo-train-live b{color:var(--ink);font-variant-numeric:tabular-nums}
+.gt,.gsec{scroll-margin-top:80px} .gt:focus,.gsec:focus{outline:none}
+@keyframes vise{0%,70%{background-color:var(--mid-soft);box-shadow:0 0 0 2px var(--mid)}100%{box-shadow:0 0 0 2px transparent}}
+.vise{animation:vise 3s ease-out;border-radius:var(--r)}
+@media (max-width:900px){ .vsmid{padding:18px 16px} }
+@media (max-width:760px){ .vs.swap{justify-self:center;width:52px} .vs.swap svg{transform:rotate(90deg)} .muttw td:first-child{width:auto} }
+@media (prefers-reduced-motion:reduce){ .vise{animation:none;background-color:var(--mid-soft);box-shadow:0 0 0 2px var(--mid)} }
+.cmpcivs .cmpvs{align-self:start;margin-top:88px} @media (max-width:900px){.cmpcivs .cmpvs{margin-top:0}}
+.vils.nd{font-size:12px;color:var(--muted);white-space:normal}
+.callout.nosrc{margin:0 0 12px}
+.callout.nosrc p{margin:4px 0 0}
+/* titre des pages sans bandeau : même échelle dans les cinq jeux, plus petit sur mobile comme les autres titres */
+.ptitre{font-size:34px}
+@media (max-width:900px){.ptitre{font-size:27px}}

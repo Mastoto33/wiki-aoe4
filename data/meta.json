@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-14",
+ "maj": "2026-12-28",
  "patch": {
   "nom": "Patch 17.1",
   "build": "17.1.12388 (+ correctif 17.1.12465)",
@@ -12,156 +12,31 @@
   "detail": "Classé 1v1 solo, tous niveaux, depuis le patch 17.1"
  },
  "stats": [
-  {
-   "civ": "vikings",
-   "wr": 55.4,
-   "pr": 10.7,
-   "n": 28234
-  },
-  {
-   "civ": "jin",
-   "wr": 54.5,
-   "pr": 2.7,
-   "n": 7376
-  },
-  {
-   "civ": "zhu-xi",
-   "wr": 53.3,
-   "pr": 3.8,
-   "n": 10379
-  },
-  {
-   "civ": "ordre-dragon",
-   "wr": 52.2,
-   "pr": 3.8,
-   "n": 10475
-  },
-  {
-   "civ": "horde-or",
-   "wr": 52.0,
-   "pr": 1.8,
-   "n": 4912
-  },
-  {
-   "civ": "macedonienne",
-   "wr": 51.6,
-   "pr": 1.8,
-   "n": 5068
-  },
-  {
-   "civ": "templiers",
-   "wr": 51.5,
-   "pr": 7.0,
-   "n": 18763
-  },
-  {
-   "civ": "japonais",
-   "wr": 51.3,
-   "pr": 4.0,
-   "n": 10980
-  },
-  {
-   "civ": "ecossais",
-   "wr": 50.2,
-   "pr": 6.4,
-   "n": 17090
-  },
-  {
-   "civ": "saint-empire",
-   "wr": 50.1,
-   "pr": 5.8,
-   "n": 15638
-  },
-  {
-   "civ": "lancastre",
-   "wr": 49.9,
-   "pr": 3.0,
-   "n": 8227
-  },
-  {
-   "civ": "mongols",
-   "wr": 49.5,
-   "pr": 4.2,
-   "n": 11324
-  },
-  {
-   "civ": "francais",
-   "wr": 49.4,
-   "pr": 9.6,
-   "n": 25612
-  },
-  {
-   "civ": "tughluq",
-   "wr": 48.9,
-   "pr": 1.5,
-   "n": 4064
-  },
-  {
-   "civ": "jeanne",
-   "wr": 48.7,
-   "pr": 1.3,
-   "n": 3566
-  },
-  {
-   "civ": "ayyubides",
-   "wr": 48.7,
-   "pr": 1.1,
-   "n": 3160
-  },
-  {
-   "civ": "rus",
-   "wr": 48.1,
-   "pr": 3.4,
-   "n": 9400
-  },
-  {
-   "civ": "anglais",
-   "wr": 47.3,
-   "pr": 13.1,
-   "n": 34065
-  },
-  {
-   "civ": "delhi",
-   "wr": 47.1,
-   "pr": 1.5,
-   "n": 4172
-  },
-  {
-   "civ": "byzantins",
-   "wr": 46.7,
-   "pr": 2.7,
-   "n": 7333
-  },
-  {
-   "civ": "ottomans",
-   "wr": 46.4,
-   "pr": 3.0,
-   "n": 8137
-  },
-  {
-   "civ": "sengoku",
-   "wr": 45.9,
-   "pr": 1.2,
-   "n": 3345
-  },
-  {
-   "civ": "maliens",
-   "wr": 45.8,
-   "pr": 2.1,
-   "n": 5803
-  },
-  {
-   "civ": "abbassides",
-   "wr": 45.3,
-   "pr": 1.6,
-   "n": 4465
-  },
-  {
-   "civ": "chinois",
-   "wr": 44.6,
-   "pr": 3.0,
-   "n": 8122
-  }
+  {"civ": "vikings", "wr": 55.4, "pr": 10.8, "n": 62120},
+  {"civ": "jin", "wr": 54.9, "pr": 2.6, "n": 15819},
+  {"civ": "zhu-xi", "wr": 52.8, "pr": 3.9, "n": 23376},
+  {"civ": "ordre-dragon", "wr": 51.6, "pr": 3.9, "n": 23235},
+  {"civ": "templiers", "wr": 51.6, "pr": 7.0, "n": 41240},
+  {"civ": "macedonienne", "wr": 51.5, "pr": 1.8, "n": 11171},
+  {"civ": "horde-or", "wr": 51.4, "pr": 1.8, "n": 10679},
+  {"civ": "ecossais", "wr": 51.0, "pr": 6.2, "n": 36581},
+  {"civ": "lancastre", "wr": 50.4, "pr": 2.9, "n": 17461},
+  {"civ": "saint-empire", "wr": 50.3, "pr": 5.9, "n": 34607},
+  {"civ": "japonais", "wr": 50.2, "pr": 4.0, "n": 24137},
+  {"civ": "tughluq", "wr": 49.5, "pr": 1.4, "n": 8578},
+  {"civ": "francais", "wr": 49.3, "pr": 9.5, "n": 54991},
+  {"civ": "jeanne", "wr": 48.7, "pr": 1.4, "n": 8282},
+  {"civ": "mongols", "wr": 48.7, "pr": 4.0, "n": 24084},
+  {"civ": "rus", "wr": 48.2, "pr": 3.6, "n": 21434},
+  {"civ": "ayyubides", "wr": 48.2, "pr": 1.2, "n": 7209},
+  {"civ": "anglais", "wr": 47.6, "pr": 13.1, "n": 73831},
+  {"civ": "delhi", "wr": 47.3, "pr": 1.5, "n": 9018},
+  {"civ": "ottomans", "wr": 46.7, "pr": 2.9, "n": 17606},
+  {"civ": "sengoku", "wr": 46.6, "pr": 1.2, "n": 7189},
+  {"civ": "byzantins", "wr": 46.5, "pr": 2.5, "n": 15248},
+  {"civ": "maliens", "wr": 46.3, "pr": 2.1, "n": 12710},
+  {"civ": "chinois", "wr": 44.3, "pr": 3.0, "n": 18104},
+  {"civ": "abbassides", "wr": 44.1, "pr": 1.7, "n": 10085}
  ],
  "tendances": [
   {
@@ -174,7 +49,7 @@
   },
   {
    "t": "Zhu Xi, le contre des Vikings",
-   "d": "Plus de 53 % de victoires et le pire matchup des Vikings. Les joueurs se plaignent des unités bonus débloquées pour presque rien ; le 17.1 a raboté les taxes du forum mais renforcé les grenadiers.",
+   "d": "Près de 53 % de victoires et le pire matchup des Vikings. Les joueurs se plaignent des unités bonus débloquées pour presque rien ; le 17.1 a raboté les taxes du forum mais renforcé les grenadiers.",
    "civs": [
     "zhu-xi"
    ],
@@ -193,7 +68,7 @@
   },
   {
    "t": "Les Anglais : la civ la plus jouée, mais pas la plus forte",
-   "d": "13 % des parties pour 47 % de victoires. Le 17.1 les renforce un peu (Salle du conseil -10 % sur toutes ses unités, feux de camp +15 % de chasse).",
+   "d": "13 % des parties pour moins de 48 % de victoires. Le 17.1 les renforce un peu (Salle du conseil -10 % sur toutes ses unités, feux de camp +15 % de chasse).",
    "civs": [
     "anglais"
    ],
@@ -201,7 +76,7 @@
   },
   {
    "t": "Le bas du classement attend du soutien",
-   "d": "Chinois, Abbassides, Maliens et Sengoku sont sous 46 %. Le 17.1 aide les Sengoku (domaines de daimyo moins chers, Temple de l'Égalité) et les Maliens (poison plus long).",
+   "d": "Chinois, Abbassides, Maliens et Sengoku sont sous 47 %. Le 17.1 aide les Sengoku (domaines de daimyo moins chers, Temple de l'Égalité) et les Maliens (poison plus long).",
    "civs": [
     "chinois",
     "abbassides",

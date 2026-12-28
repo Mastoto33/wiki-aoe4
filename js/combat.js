@@ -52,7 +52,7 @@ async function viewContres(me, them, age) {
   const mc = D.bySlug[me], tc = D.bySlug[them];
   const head = `${prepHead('contres', me, them)}
   <div class="card picker" style="margin-top:16px">
-    <label>Je joue<select data-ct="me">${civOpts(me)}</select></label><div class="vs">VS</div>
+    <label>Je joue<select data-ct="me">${civOpts(me)}</select></label>${boutonInverser(`#/contres/${them}/${me}/${age}`)}
     <label>Contre<select data-ct="them">${civOpts(them)}</select></label>
   </div>
   <div class="dbbar" style="margin-top:12px">${[2, 3, 4].map(a => `<a class="chip ${a === age ? 'on' : ''}" href="#/contres/${me}/${them}/${a}">${AGES[a]}</a>`).join('')}</div>`;
@@ -90,7 +90,7 @@ function unitOpts(civ, sel) {
 }
 const defUnit = civ => (D.db[civ].unites.find(u => u.id === 'man-at-arms') || D.db[civ].unites.find(u => (u.k || []).includes('manatarms')) || D.db[civ].unites.find(u => (u.k || []).includes('military') && u.v?.[0]?.hp))?.id;
 async function viewComparer(a, b, c, d, e) {
-  const head = `<h1 style="font-size:34px">Comparateur d'unités</h1><p class="lead">Mets deux unités côte à côte : stats, coûts, bonus et duel simulé à ressources égales.</p>`;
+  const head = `<h1 class="ptitre">Comparateur d'unités</h1><p class="lead">Mets deux unités côte à côte : stats, coûts, bonus et duel simulé à ressources égales.</p>`;
   if (a === 'civs') {
     const x = D.bySlug[b] ? b : (store.get('maCiv') || 'francais'), y = D.bySlug[c] ? c : (x === 'anglais' ? 'francais' : 'anglais');
     await Promise.all([x, y].flatMap(s => [fiche(s), dbCiv(s)]));
@@ -114,7 +114,7 @@ async function viewComparer(a, b, c, d, e) {
   const v = VERD(x);
   const line = (X, Y, h, t) => h ? `<p><b>${esc(X.u.n)}</b> inflige <b class="num">${h.dmg}</b> par coup à ${esc(Y.u.n)}${h.b ? ` (dont <b class="num">+${h.b}</b> de bonus)` : ''} : il le tue en <b class="num">${Math.ceil(Y.v.hp / h.dmg)}</b> coups, environ <b class="num">${fmtN(t)} s</b>.</p>` : `<p><b>${esc(X.u.n)}</b> ne peut pas attaquer ${esc(Y.u.n)}.</p>`;
   return head + `<div class="dbbar" style="margin-top:14px">${[1, 2, 3, 4].map(k => `<a class="chip ${k === age ? 'on' : ''} ${k < Math.max(ua.a, ub.a) ? 'off' : ''}" href="#/comparer/${ca}/${ua.id}/${cb}/${ub.id}/${k}">${AGES[k]}</a>`).join('')}</div>
-  <div class="cmpgrid">${side(ca, ua, A.v, 'a')}<div class="cmpvs">VS</div>${side(cb, ub, B.v, 'b')}</div>
+  <div class="cmpgrid">${side(ca, ua, A.v, 'a')}<div class="cmpvs">${boutonInverser(`#/comparer/${cb}/${ub.id}/${ca}/${ua.id}${e ? '/' + age : ''}`, 'les deux unités')}</div>${side(cb, ub, B.v, 'b')}</div>
   <div class="tw cmpt"><table>${rows}<tr><td>${bon(A)}</td><th>Bonus</th><td>${bon(B)}</td></tr></table></div>
   <div class="card cmpduel"><h3>${icon('vs')}Bataille à ressources égales</h3><span class="verd ${v[0].replace(/(.)\1/, '$1')}">${esc(A.u.n)} : ${v[1].toLowerCase()}</span>
     ${line(A, B, ha, ta)}${line(B, A, hb, tb)}
@@ -133,8 +133,8 @@ function muCounters(a, b, age = 3) {
 function muTips(a, b, full = true) {
   const A = D.bySlug[a], B = D.bySlug[b], tips = [];
   if (!A || !B) return '';
-  const back = muRow(b, a);
-  if (back) tips.push(['Vu d’en face', `La fiche ${nomCourt(B)} classe ce matchup « ${EVAL[back.eval][1].toLowerCase()} » pour eux et leur dit : ${back.comment}`]);
+  const back = a !== b && muRow(b, a);
+  if (back) tips.push(['Vu d’en face', `Ce que la fiche ${nomCourt(B)} leur conseille contre toi : ${back.comment}`]);
   muCounters(a, b).forEach(x => tips.push(['Contre leur ' + x.T.u.n, `Ta meilleure réponse à l'Âge III est ${x.m.u.n} (coefficient ×${fmtN(x.r)} à ressources égales, sans technos).`]));
   const M = D.matchups, key = M?.civs[b] ? b : B.base, vs = key && M.civs[key];
   if (full && vs) { tips.push(['Ce qui marche', vs.jouer + '. ' + vs.quoi]); tips.push(['Le piège', vs.eviter + '.']); }
@@ -158,8 +158,8 @@ function compareCivs(a, b) {
       ${uq.length ? `<h4>${icon('starf')}Unités uniques</h4><div class="uqi">${uq.map(u => tipIco(s, 'unites', u)).join('')}</div>` : ''}
       <a class="btn sm" href="#/civ/${s}" style="margin-top:12px">Fiche complète →</a></div>`;
   };
-  const row = muRow(a, b);
-  return `<div class="cmpcivs">${col(a)}<div class="cmpvs">VS</div>${col(b)}</div>
-    ${row ? `<div class="card mukey" style="margin-top:14px"><h3>${icon('target')}Le matchup en une phrase</h3><p><span class="ev ${EVAL[row.eval][0]}">${EVAL[row.eval][1]}</span> ${esc(row.comment)}</p>${muTips(a, b)}</div>` : ''}
+  const row = muRow(a, b), v = verdict(a, b);
+  return `<div class="cmpcivs">${col(a)}<div class="cmpvs">${boutonInverser(`#/comparer/civs/${b}/${a}`)}</div>${col(b)}</div>
+    ${row || v ? `<div class="card mukey" style="margin-top:14px"><h3>${icon('target')}Le matchup en une phrase</h3>${v ? `<p>${verdPill(v, 'sm')} <b>${esc(verdictChiffres(v))}</b>. ${verdictPhrase(v)}</p>` : ''}${row ? `<p style="margin-top:8px">${esc(row.comment)}</p>` : ''}${muTips(a, b)}<p class="muted fine">Source : ${verdictSource()}.</p></div>` : ''}
     <p style="margin-top:14px;display:flex;gap:8px;flex-wrap:wrap"><a class="btn" href="#/matchups/${a}/${b}">Plan de matchup →</a><a class="btn" href="#/contres/${a}/${b}">Tableau des contres →</a></p>`;
 }

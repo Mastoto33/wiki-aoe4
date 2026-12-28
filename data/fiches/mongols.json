@@ -211,7 +211,6 @@
         "lancastre",
         "ecossais"
       ],
-      "eval": "-",
       "comment": "Jamais de face contre une base fortifiée : villageois éloignés, puis trébuchets à traction."
     },
     {
@@ -222,7 +221,6 @@
         "rus",
         "templiers"
       ],
-      "eval": "=",
       "comment": "Les mangudaï fuient les chevaliers sans peine ; quelques lanciers près des pâturages et de l'Ovoo."
     },
     {
@@ -233,7 +231,6 @@
         "delhi",
         "abbassides"
       ],
-      "eval": "+",
       "comment": "Le terrain idéal : pression dès l'Âge I, ne pas les laisser atteindre leur fin de partie."
     },
     {
@@ -243,7 +240,6 @@
         "maliens",
         "saint-empire"
       ],
-      "eval": "-",
       "comment": "Plus de mangudaï et d'infanterie, éviter les combats au contact."
     },
     {
@@ -253,7 +249,6 @@
         "vikings",
         "byzantins"
       ],
-      "eval": "=",
       "comment": "Les mangudaï usent l'infanterie lente ; attention aux arbalétriers et archers en nombre."
     },
     {
@@ -262,7 +257,6 @@
         "mongols",
         "horde-or"
       ],
-      "eval": "=",
       "comment": "Viser l'Ovoo adverse et protéger le sien : qui perd sa pierre perd son rythme."
     }
   ],
@@ -292,6 +286,7 @@
       "d": "Un bâtiment détruit en construction rapporte la prime : camps avancés en priorité."
     }
   ],
+  "technos": "Dans l'influence d'un ovoo, la pierre achète la version améliorée d'une technologie : garde-la pour celles qui comptent.",
   "bo": [
     {
       "id": "pression-age-1",
@@ -300,7 +295,7 @@
       "but": "agressif",
       "objectif": "Ovoo dès le départ, passage à 2:35 avec l'Arbre d'argent ou les Pierres à cerf, 2 kheshigs immédiats puis archers et commerce.",
       "quand": "l'adversaire part sur un boom ou une économie lente.",
-      "patch": "17.1",
+      "patch": null,
       "plan": [
         {
           "age": 1,
@@ -430,11 +425,11 @@
         }
       ],
       "source": {
-        "url": "https://aoe4guides.com/builds/ALGIbwqnF3QtIgPjYvmH",
-        "auteur": "Lorde Ly, d'après Valdemar1902",
-        "titre": "4:30 Feudal Rush Mongol, copie",
-        "saison": "Saison 15",
-        "maj": "2026-12-02"
+        "url": "https://aoe4guides.com/builds/rFzvQhcpWLGIfxkA740u",
+        "auteur": "Valdemar1902",
+        "titre": "4:30 Feudal Rush Mongol",
+        "saison": "Saison 5",
+        "maj": "2024-03-24"
       },
       "conseils": [
         "Variante récente (décembre 2026) : 1 écurie et 2 camps de tir, cavaliers et mangudaï au lieu des kheshigs."
@@ -546,7 +541,8 @@
           ],
           "txt": "Redoute de la steppe sur une mine d'or, trébuchets à traction."
         }
-      ]
+      ],
+      "controle": "17.1"
     },
     {
       "id": "route-soie",
@@ -656,9 +652,10 @@
             12,
             3
           ],
-          "txt": "Le stupa blanc pour convertir l'économie en armée doublée."
+          "txt": "Le stupa blanc : 240 de pierre par minute et production doublée à moitié prix en pierre."
         }
-      ]
+      ],
+      "controle": "17.1"
     }
   ]
 }

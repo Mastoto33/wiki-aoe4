@@ -1,4 +1,4 @@
-# Hub Age of Empires
+# Codex Age of Empires
 
 L'adresse nue ouvre l'écran « À quoi tu joues ? ». Chaque jeu garde ensuite la même mise en page :
 
@@ -78,7 +78,7 @@ Vue PC : barre latérale groupée par pilier, fiche + colonne « en bref » à d
 ```
 index.html            squelette (barre latérale, barre d'onglets mobile, icônes SVG)
 styles.css            styles, thème clair et sombre
-js/*.js               scripts sans dépendance, chargés dans l'ordre par index.html :
+js/*.js               scripts sans dépendance, chargés dans l'ordre par index.html ; ceux des autres jeux (aom, aoe1, aoe2, aoe3) à la première ouverture du jeu :
                       core (utilitaires, données) · contenu (Markdown, mécaniques) · histoire (onglet Histoire) · db · icones
                       nav (menu, recherche) · vues · profil · combat · meta · savoir · piliers · encyclo · entrainement · app (routeur)
 data/civs.json        liste des civs (métadonnées, période, difficulté, extension, identifiant AoE4 World a4w)
@@ -96,8 +96,11 @@ data/meta.json        patch en cours, notes et stratégies du moment
 tools/build_index.mjs régénère data/index.json
 tools/build_cartes.mjs redessine les cartes de l'onglet Histoire après un changement de lieu
 tools/check.mjs       vérifie les données (node tools/check.mjs)
+tools/parcours.mjs    ce que l'on garde en changeant de page, sur 4 formats et 2 thèmes
+tools/check-horsligne.mjs chargement par jeu, hors ligne et mise à jour du cache
+tools/check-liens.mjs suit tous les liens internes (--externes : teste aussi les adresses extérieures)
 tools/smoke.mjs       tests de fumée : ouvre toutes les pages, PC et mobile (voir plus bas)
-sw.js                 hors ligne
+sw.js                 hors ligne : socle gardé à la première visite, chaque jeu gardé en entier à sa première ouverture
 ```
 
 ## Vérifier avant de publier
@@ -108,6 +111,9 @@ node tools/check-training.mjs # liens et mode entraînement : tous les builds (s
 node tools/check.mjs          # cohérence des données (fichiers, noms d'unités et de landmarks, périodes, index à jour)
 python3 -m http.server 8000   # dans un autre terminal
 node tools/smoke.mjs          # toutes les routes, PC et mobile : zéro erreur JavaScript attendue
+node tools/parcours.mjs       # parcours utilisateur, tablette et thème sombre compris
+node tools/check-horsligne.mjs # hors ligne, avec son propre serveur
+node tools/check-liens.mjs    # environ 10 000 pages, une minute
 ```
 
 `smoke.mjs` utilise Playwright (`npm i -g playwright` puis `npx playwright install chromium` si besoin) ; l'adresse se change avec `BASE=http://localhost:8000/ node tools/smoke.mjs`.
@@ -116,7 +122,7 @@ node tools/smoke.mjs          # toutes les routes, PC et mobile : zéro erreur J
 
 1. Créer `data/fiches/<slug>.json` sur le modèle de `francais.json` : chaque unité et chaque landmark porte l'`id` de l'objet dans `data/db/<slug>.json`.
 2. Mettre `"fiche": true` et l'identifiant AoE4 World (`a4w`) sur la civ dans `data/civs.json`, ajouter son profil dans `data/quiz.json`.
-3. Ajouter le fichier à la liste `CORE` de `sw.js` et monter la version `V`.
+3. Ajouter le fichier à la liste `iv` de `sw.js` et monter la version `V`.
 4. `node tools/build_index.mjs` puis `node tools/check.mjs`.
 
 ## Format d'un build order pas à pas
@@ -127,7 +133,7 @@ node tools/smoke.mjs          # toutes les routes, PC et mobile : zéro erreur J
 
 `vils` = villageois sur Nourriture, Bois, Or, Pierre. `cle` surligne une étape clé (passage d'âge). `t` est optionnel.
 
-Chaque build porte aussi `"patch"` : le patch sur lequel il a été vérifié (`"17.1"`), ou `null` tant qu'il ne l'est pas. Un build repris d'aoe4guides garde sa `source` (`url`, `auteur`, `titre`, `saison`, `maj` = date de mise à jour de la source). L'app affiche « Vérifié patch 17.1 » quand `patch` vaut le patch en cours (data/meta.json), « Source 2024, à revérifier » quand la source a plus d'un an, « À vérifier » sinon. `check.mjs` en fait le compte. `notesPatch` (`{"patch": "17.1", "notes": […]}`) liste ce que le dernier patch change pour ce build ; un build est marqué vérifié quand sa source date de l'équilibrage du patch précédent ou plus récent et que les changements du patch en cours ont été relevés.
+Chaque build porte aussi `"patch"` : le patch sur lequel il a été vérifié (`"17.1"`), ou `null` tant qu'il ne l'est pas. Un build repris d'aoe4guides garde sa `source` (`url`, `auteur`, `titre`, `saison`, `maj` = date de mise à jour de la source). L'app affiche « Vérifié patch 17.1 » quand `patch` vaut le patch en cours (data/meta.json), « Source 2024, à revérifier » quand la source a plus d'un an, « À vérifier » sinon. Un plan de jeu qui n'a pas d'équivalent publié porte `"controle": "17.1"` (noms, âges et technologies comparés à la base du patch) et s'affiche « Plan de jeu, sans source » : ses temps sont indicatifs. Une étape que la source ne chiffre pas garde `"pop": null, "vils": null` : ne jamais compléter à la main. Le champ `technos` de la fiche (technologies gratuites, à prix réduit, en argent…) s'ajoute aux conseils de tous les builds de la civ et à la priorité de l'analyse de partie. `check.mjs` en fait le compte. `notesPatch` (`{"patch": "17.1", "notes": […]}`) liste ce que le dernier patch change pour ce build ; un build est marqué vérifié quand sa source date de l'équilibrage du patch précédent ou plus récent et que les changements du patch en cours ont été relevés.
 
 Voir [SETUP.md](SETUP.md) pour la mise en ligne.
 

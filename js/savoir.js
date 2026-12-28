@@ -11,9 +11,9 @@ async function viewSavoir(a) {
     const G = D.glossaire ||= await getJSON('data/savoir/glossaire.json');
     await dbCiv('francais');
     const ti = t => { if (t.i) { const [civ, n] = t.i.split(':'); const h = gameIcon(civ, n); if (h) return h; } if (t.civ) return `<span class="gflags">${t.civ.map(s => badge(D.bySlug[s], 'sm')).join('')}</span>`; return `<span class="mi">${icon(t.s || 'bulb')}</span>`; };
-    return `<div class="dbhead" style="background-image:url(${cover('francais')})"><div><div><div class="k">Apprendre</div><h1>Glossaire</h1><span>Les mots du jeu et des joueurs, expliqués simplement.</span></div></div></div>
+    return `<div class="dbhead" style="background-image:url(${cover('francais')})"><div><div><div class="k">Encyclopédie</div><h1>Glossaire</h1><span>Les mots du jeu et des joueurs, expliqués simplement.</span></div></div></div>
       <div class="dbbar" style="margin-top:14px"><input type="search" placeholder="Chercher un mot…" data-gq aria-label="Chercher un mot"></div>
-      ${G.cats.map(([k, l]) => `<div class="sec-title"><h2>${l}</h2></div><div class="gloss">${G.termes.filter(t => t.c === k).map(t => `<div class="card gt" data-gt="${esc(norm(t.t + ' ' + t.d))}">${ti(t)}<div><b>${esc(t.t)}</b><p>${esc(t.d)}</p>${t.l ? `<a href="${t.l}">En savoir plus →</a>` : ''}</div></div>`).join('')}</div>`).join('')}`;
+      ${G.cats.map(([k, l]) => `<div class="sec-title"><h2>${l}</h2></div><div class="gloss">${G.termes.filter(t => t.c === k).map(t => `<div class="card gt" id="mot-${ancre(t.t)}" data-gt="${esc(norm(t.t + ' ' + t.d))}">${ti(t)}<div><b>${esc(t.t)}</b><p>${esc(t.d)}</p>${t.l ? `<a href="${t.l}">En savoir plus →</a>` : ''}</div></div>`).join('')}</div>`).join('')}`;
   }
   if (a === 'chronologie') {
     const R = D.reperes ||= await getJSON('data/savoir/reperes.json'); // grands repères du Moyen Âge

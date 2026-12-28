@@ -247,7 +247,6 @@
         "ordre-dragon",
         "templiers"
       ],
-      "eval": "+",
       "comment": "Clan Hojo : les samouraïs à kanabo font des dégâts proportionnels à la vie de la cible."
     },
     {
@@ -256,7 +255,6 @@
         "delhi",
         "tughluq"
       ],
-      "eval": "+",
       "comment": "Clan Hojo : kanabo protégés par des lanciers."
     },
     {
@@ -265,7 +263,6 @@
         "anglais",
         "lancastre"
       ],
-      "eval": "=",
       "comment": "Hojo ou Oda : samouraïs tôt pour bloquer les archers, Ikko-ikki pour tenir."
     },
     {
@@ -275,7 +272,6 @@
         "jeanne",
         "rus"
       ],
-      "eval": "-",
       "comment": "Clan Takeda : lanciers et cavalerie à yari, protéger les yatai."
     },
     {
@@ -284,7 +280,6 @@
         "mongols",
         "horde-or"
       ],
-      "eval": "-",
       "comment": "Clan Takeda : ton économie étalée est leur cible, joue compact et contre-raide."
     },
     {
@@ -294,7 +289,6 @@
         "zhu-xi",
         "ottomans"
       ],
-      "eval": "=",
       "comment": "Clan Oda : frapper à l'Âge III avant leur artillerie, siège payé par la Brasserie de saké."
     },
     {
@@ -304,7 +298,6 @@
         "byzantins",
         "japonais"
       ],
-      "eval": "=",
       "comment": "Clan Oda : pousser avant qu'ils ne se stabilisent."
     }
   ],
@@ -338,6 +331,7 @@
       "d": "Rapproche-les quand le marchand va partir, pour ne pas perdre ses 50 nourriture."
     }
   ],
+  "technos": "La forge a une technologie de dégâts de mêlée de plus, Tatara, dès l'Âge I.",
   "bo": [
     {
       "id": "hojo",
@@ -455,7 +449,8 @@
           ],
           "txt": "Temple de l'Égalité (moines) ou Brasserie de saké (or)."
         }
-      ]
+      ],
+      "controle": "17.1"
     },
     {
       "id": "oda",
@@ -569,7 +564,7 @@
             4,
             0
           ],
-          "txt": "Âge II : domaine Oda tout de suite, Double hache.",
+          "txt": "Âge II : domaine Oda tout de suite, Double doloire.",
           "t": "≈ 4:55",
           "cle": true
         },
@@ -606,7 +601,7 @@
             3,
             0
           ],
-          "txt": "Forge : Higoyumi puis Flèches en acier.",
+          "txt": "Forge : Higoyumi puis Flèche en acier.",
           "t": "≈ 7:00"
         },
         {
@@ -618,7 +613,7 @@
             4,
             0
           ],
-          "txt": "3e camp de tir, domaine Takeda (2e domaine : 200 bois et 200 pierre), Sous-maille de fer.",
+          "txt": "3e camp de tir, domaine Takeda (2e domaine : 200 bois et 200 pierre), Cotte de mailles en fer.",
           "t": "≈ 8:30"
         }
       ],
@@ -632,33 +627,18 @@
     },
     {
       "id": "takeda",
-      "nom": "Daimyo rapide Takeda",
+      "nom": "Matsuri sur l'or et domaine Takeda",
       "niveau": 3,
       "but": "agressif",
-      "objectif": "Matsuri sur le bois, 3 yatai sur la chasse, Bourg de Kōka vers 3:50, puis 2 écuries et domaine Takeda pour raider.",
+      "objectif": "Matsuri sur l'or, 3 yatai payés en bois acheté, Ryokan vers 4:00, caserne, puis domaine Takeda vers 6:00.",
       "quand": "l'adversaire est mobile ou joue de la cavalerie précoce.",
-      "patch": null,
+      "patch": "17.1",
       "notesPatch": {
         "patch": "17.1",
         "notes": [
           "Domaines du daimyo moins chers : 100 bois et 100 pierre le 1er, 200/200 le 2e, 400/400 le 3e (avant 125, 250, 500)."
         ]
       },
-      "plan": [
-        {
-          "age": 2,
-          "items": [
-            "Domaine Takeda, Dressage des chevaux, cavalerie à yari sur les villageois et les tireurs",
-            "Ryokan pour soigner entre deux raids"
-          ]
-        },
-        {
-          "age": 3,
-          "items": [
-            "Samouraïs montés avec Ōdachi, daimyo en tête"
-          ]
-        }
-      ],
       "detail": true,
       "etapes": [
         {
@@ -666,140 +646,114 @@
           "pop": 6,
           "vils": [
             0,
-            6,
-            0,
+            2,
+            4,
             0
           ],
-          "txt": "6 au bois avec un matsuri comme dépôt."
-        },
-        {
-          "age": 1,
-          "pop": 7,
-          "vils": [
-            1,
-            6,
-            0,
-            0
-          ],
-          "txt": "1 construit une maison de ferme sur les baies (Towara tout de suite).",
-          "t": "≈ 0:20"
+          "txt": "2 au bois, 4 à l'or. Matsuri sur l'or, avec les baies ou le bois à portée. Ralliement nourriture."
         },
         {
           "age": 1,
           "pop": 8,
           "vils": [
             2,
-            6,
-            0,
+            2,
+            4,
             0
           ],
-          "txt": "3 de plus aux baies.",
-          "t": "≈ 0:40"
+          "txt": "Achète du bois au matsuri et pose un 1er yatai. Un berger construit une maison de ferme.",
+          "t": "≈ 0:45"
         },
         {
           "age": 1,
-          "pop": 9,
-          "vils": [
-            3,
-            6,
-            0,
-            0
-          ],
-          "txt": "1er yatai, vers le sanglier.",
-          "t": "≈ 1:10"
-        },
-        {
-          "age": 1,
-          "pop": 11,
-          "vils": [
-            5,
-            6,
-            0,
-            0
-          ],
-          "txt": "Ralliement moutons. 2e yatai vers les cerfs.",
-          "t": "≈ 1:55"
-        },
-        {
-          "age": 1,
-          "pop": 12,
-          "vils": [
-            6,
-            6,
-            0,
-            0
-          ],
-          "txt": "3e yatai dans la base, entre moutons et baies.",
-          "t": "≈ 2:20"
-        },
-        {
-          "age": 1,
-          "pop": 14,
-          "vils": [
-            8,
-            0,
-            6,
-            0
-          ],
-          "txt": "À 100 bois, les 6 bûcherons passent à l'or.",
-          "t": "≈ 2:50"
-        },
-        {
-          "age": 1,
-          "pop": 12,
+          "pop": 10,
           "vils": [
             4,
             2,
-            6,
+            4,
             0
           ],
-          "txt": "Passage avec le Bourg de Kōka (5 bergers).",
-          "t": "≈ 3:50",
+          "txt": "Achète du bois, 2e yatai.",
+          "t": "≈ 1:35"
+        },
+        {
+          "age": 1,
+          "pop": 13,
+          "vils": [
+            7,
+            2,
+            4,
+            0
+          ],
+          "txt": "Achète du bois, 3e yatai.",
+          "t": "≈ 2:40"
+        },
+        {
+          "age": 1,
+          "pop": 16,
+          "vils": [
+            0,
+            12,
+            4,
+            0
+          ],
+          "txt": "À 400 de nourriture, les villageois de la nourriture passent au bois.",
+          "t": "≈ 3:40"
+        },
+        {
+          "age": 1,
+          "pop": 17,
+          "vils": [
+            0,
+            10,
+            4,
+            0
+          ],
+          "txt": "Maison de ferme sur les baies, puis Ryokan avec 2 bûcherons.",
+          "t": "≈ 4:00",
           "cle": true
         },
         {
           "age": 1,
-          "pop": 21,
+          "pop": 17,
           "vils": [
+            0,
+            10,
             4,
-            6,
-            6,
             0
           ],
-          "txt": "Ralliement bois. Achète 2 fois 100 bois avec le surplus d'or.",
-          "t": "≈ 5:10"
+          "txt": "Caserne près du Ryokan.",
+          "t": "≈ 4:20"
         },
         {
           "age": 2,
-          "pop": 22,
+          "pop": 23,
           "vils": [
-            7,
-            7,
-            6,
+            8,
+            10,
+            4,
             0
           ],
-          "txt": "2 écuries, domaine Takeda, Dressage des chevaux.",
-          "t": "≈ 5:20",
+          "txt": "Domaine de daimyo du clan Takeda.",
+          "t": "≈ 6:00",
           "cle": true
         },
         {
           "age": 2,
-          "pop": 26,
-          "vils": [
-            9,
-            8,
-            7,
-            0
-          ],
-          "txt": "Daimyo, ashigaru à yumi si besoin. Raids constants, puis Âge III et lanciers."
+          "pop": null,
+          "vils": null,
+          "txt": "Brasserie de saké dans l'aura du matsuri, puis cavalerie avec Dressage des chevaux."
         }
       ],
+      "conseils": [
+        "Garde les 3 yatai dans l'aura du matsuri : ils portent toute ton économie du début."
+      ],
       "source": {
-        "url": "https://aoe4guides.com/builds/1RhBij4kaJESj1anpCIC",
-        "auteur": "Valdemar1902",
-        "titre": "Sengoku Fast Daimyo (2026)",
-        "saison": "Saison 12",
-        "maj": "2026-02-02"
+        "url": "https://aoe4guides.com/builds/KU51mZrTdid5f5lbShIA",
+        "auteur": "linutux",
+        "titre": "Sengoku Overpowered",
+        "saison": "Saison 13",
+        "maj": "2026-06-24"
       }
     }
   ]

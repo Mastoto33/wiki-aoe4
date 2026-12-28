@@ -199,7 +199,6 @@
         "jeanne",
         "templiers"
       ],
-      "eval": "-",
       "comment": "Ils frappent avant que citernes et mercenaires tournent : limitanei en mur de boucliers, citernes en Praesidium, Akritai sur les raids."
     },
     {
@@ -208,7 +207,6 @@
         "mongols",
         "horde-or"
       ],
-      "eval": "-",
       "comment": "Leur harcèlement teste une civ lente à lancer ses mécaniques : base compacte autour des citernes."
     },
     {
@@ -218,7 +216,6 @@
         "lancastre",
         "ecossais"
       ],
-      "eval": "=",
       "comment": "Choisir le contrat en conséquence ; cataphractaires pour aller chercher les archers."
     },
     {
@@ -229,7 +226,6 @@
         "saint-empire",
         "japonais"
       ],
-      "eval": "=",
       "comment": "Partie longue : la polyvalence des citernes et des mercenaires permet de s'adapter."
     },
     {
@@ -237,7 +233,6 @@
       "ex": [
         "maliens"
       ],
-      "eval": "+",
       "comment": "Leurs unités fragiles encaissent mal limitanei et cataphractaires."
     },
     {
@@ -245,7 +240,6 @@
       "ex": [
         "vikings"
       ],
-      "eval": "-",
       "comment": "La civ la plus forte du patch 17.1 et son économie gratuite démarre bien plus vite : tenir l'Âge II sans perdre de villageois."
     },
     {
@@ -255,7 +249,6 @@
         "tughluq",
         "ottomans"
       ],
-      "eval": "=",
       "comment": "Mercenaires adaptés et feu grégeois ; la Société d'ingénierie répond à leur siège."
     }
   ],
@@ -428,7 +421,7 @@
             4,
             0
           ],
-          "txt": "Forge : Flèches en acier, Sous-maille de fer.",
+          "txt": "Forge : Flèche en acier, Cotte de mailles en fer.",
           "t": "≈ 6:00"
         },
         {
@@ -758,7 +751,8 @@
           ],
           "txt": "Société d'ingénierie étrangère : nids d'abeilles et huihui pao contre de l'huile."
         }
-      ]
+      ],
+      "controle": "17.1"
     }
   ]
 }

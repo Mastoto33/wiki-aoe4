@@ -195,7 +195,6 @@
         "rus",
         "templiers"
       ],
-      "eval": "+",
       "comment": "Chameliers et archers sur chameau : l'aura de -20 % retourne les combats de cavalerie."
     },
     {
@@ -204,7 +203,6 @@
         "mongols",
         "horde-or"
       ],
-      "eval": "-",
       "comment": "Leurs raids visent ta base concentrée et ton début lent : palissades tôt, chameaux pour reprendre la carte."
     },
     {
@@ -214,7 +212,6 @@
         "lancastre",
         "ecossais"
       ],
-      "eval": "=",
       "comment": "Ne pas attaquer de face : croissance, ghulams, puis trébuchets."
     },
     {
@@ -225,7 +222,6 @@
         "japonais",
         "vikings"
       ],
-      "eval": "=",
       "comment": "Archers avec Arcs composites puis arbalétriers ; les chameaux servent moins ici."
     },
     {
@@ -235,7 +231,6 @@
         "delhi",
         "chinois"
       ],
-      "eval": "-",
       "comment": "Sans bombarde, les sièges sont longs : trébuchets en nombre et pression économique."
     },
     {
@@ -244,7 +239,6 @@
         "abbassides",
         "ayyubides"
       ],
-      "eval": "=",
       "comment": "Les chameaux s'annulent : tout se joue sur l'infanterie et la vitesse de l'Âge d'or."
     }
   ],
@@ -276,56 +270,33 @@
       "nom": "Aile économique et 2 forums",
       "niveau": 2,
       "but": "eco",
-      "objectif": "Aile économique à 2:10, 4 sur la pierre, 2e forum sur le bois vers 4:50, puis Féodal ou château rapide.",
+      "objectif": "Aile économique vers 2:10, 4 villageois à la pierre, 2e forum sur le bois vers 4:50.",
       "quand": "la carte est calme.",
-      "patch": null,
-      "plan": [
-        {
-          "age": 1,
-          "items": [
-            "Moulin collé aux baies pour le verger",
-            "Maison de la sagesse au centre, maisons et camps dans son influence"
-          ]
-        },
-        {
-          "age": 2,
-          "items": [
-            "Aile économique, Croissant fertile et Aliments frais",
-            "Viser 10 puis 20 bâtiments sous influence, second forum",
-            "Lanciers, archers et palissades sur les accès"
-          ]
-        },
-        {
-          "age": 3,
-          "items": [
-            "Aile culturelle, puis chameliers et ghulams"
-          ]
-        }
-      ],
+      "patch": "17.1",
       "detail": true,
       "etapes": [
         {
           "age": 1,
           "pop": 6,
           "vils": [
-            6,
+            5,
             0,
             0,
             0
           ],
-          "txt": "5 sur les baies (moulin et maison), 1 construit la Maison de la sagesse puis va aux moutons."
+          "txt": "5 villageois aux moutons, 1 construit un moulin sur les baies."
         },
         {
           "age": 1,
-          "pop": 7,
+          "pop": 8,
           "vils": [
-            6,
+            5,
             0,
-            1,
+            2,
             0
           ],
-          "txt": "2 à l'or avec un camp de mineurs.",
-          "t": "≈ 0:20"
+          "txt": "2 suivants à l'or. Un autre pose la Maison de la sagesse et une maison, puis revient à la nourriture.",
+          "t": "≈ 0:05"
         },
         {
           "age": 1,
@@ -336,7 +307,7 @@
             2,
             0
           ],
-          "txt": "Ralliement moutons jusqu'à l'Âge II.",
+          "txt": "Ralliement moutons jusqu'à l'Aile économique.",
           "t": "≈ 1:00"
         },
         {
@@ -348,7 +319,7 @@
             2,
             0
           ],
-          "txt": "Aile économique.",
+          "txt": "Lance l'Aile économique.",
           "t": "≈ 2:10",
           "cle": true
         },
@@ -361,20 +332,20 @@
             2,
             0
           ],
-          "txt": "Les bergers vont sur les arbres isolés (ne touche pas la forêt avant le 2e forum, ni les 3 arbres sous le forum).",
-          "t": "≈ 2:12"
+          "txt": "Tous les bergers passent au bois. Ralliement pierre jusqu'à 4.",
+          "t": "≈ 2:20"
         },
         {
           "age": 1,
-          "pop": 13,
+          "pop": 16,
           "vils": [
             5,
             5,
-            2,
-            1
+            1,
+            4
           ],
-          "txt": "Ralliement pierre jusqu'à 4, avec un camp de mineurs.",
-          "t": "≈ 2:20"
+          "txt": "Un mineur d'or construit une maison. Ralliement bois jusqu'au 2e forum.",
+          "t": "≈ 3:00"
         },
         {
           "age": 2,
@@ -385,32 +356,33 @@
             2,
             4
           ],
-          "txt": "Âge II : Croissant fertile et Aliments frais. Ralliement bois.",
+          "txt": "Âge II : Croissant fertile et Aliments frais en file.",
           "t": "≈ 4:00"
         },
         {
           "age": 2,
-          "pop": 19,
+          "pop": 21,
           "vils": [
             5,
-            8,
-            2,
-            4
+            0,
+            0,
+            0
           ],
-          "txt": "2e forum sur le bois. Les mineurs d'or passent au bois quand la mine est à 3 750.",
+          "txt": "Quand la mine d'or descend à 3 750, tout le monde sauf la nourriture construit le 2e forum sur la lisière du bois.",
           "t": "≈ 4:50",
           "cle": true
         },
         {
           "age": 2,
-          "pop": 26,
+          "pop": 24,
           "vils": [
-            9,
-            9,
+            5,
+            15,
             4,
-            2
+            0
           ],
-          "txt": "Décide : rester Féodal ou monter vite au Château."
+          "txt": "Rééquilibre : 4 à l'or, le reste au bois. Ralliement moutons.",
+          "t": "≈ 6:00"
         }
       ],
       "conseils": [
@@ -418,43 +390,21 @@
         "Pas de sanglier pour toi : moutons, puis baies en verger."
       ],
       "source": {
-        "url": "https://aoe4guides.com/builds/q7ShhrWaVgMCyDjPQX9F",
-        "auteur": "Valdemar1902",
-        "titre": "Eco Wing 2TC (2026)",
-        "saison": "Saison 12",
-        "maj": "2025-12-30"
+        "url": "https://aoe4guides.com/builds/wuOQpTlNsw6um56kePH1",
+        "auteur": "Staneman",
+        "titre": "2TC ECO",
+        "saison": "Saison 13",
+        "maj": "2026-08-10"
       }
     },
     {
       "id": "pression-feodale",
-      "nom": "Aile militaire, cavalerie et 2 forums",
+      "nom": "Aile militaire : archers, lanciers et cavaliers",
       "niveau": 2,
       "but": "agressif",
-      "objectif": "Aile militaire à 2:15, cavaliers en continu depuis l'écurie, puis 2e forum vers 6:00 sur la pierre ramassée.",
+      "objectif": "Aile militaire vers 2:05 (2 archers et 2 lanciers offerts), écurie vers 4:50, camp de tir, puis pression continue pendant que l'économie grandit.",
       "quand": "l'adversaire part sur un boom.",
-      "patch": null,
-      "plan": [
-        {
-          "age": 1,
-          "items": [
-            "Économie standard, caserne tôt"
-          ]
-        },
-        {
-          "age": 2,
-          "items": [
-            "Aile militaire, Camp d'entraînement",
-            "Lanciers et archers, béliers construits par l'infanterie devant la base adverse",
-            "Archers sur chameau si l'adversaire sort de la cavalerie"
-          ]
-        },
-        {
-          "age": 3,
-          "items": [
-            "Arcs composites, chameliers contre les chevaliers"
-          ]
-        }
-      ],
+      "patch": "17.1",
       "detail": true,
       "etapes": [
         {
@@ -466,43 +416,55 @@
             0,
             0
           ],
-          "txt": "6 sur les baies (moulin et maison)."
+          "txt": "6 villageois sur les baies avec un moulin. L'éclaireur cherche les moutons."
         },
         {
           "age": 1,
           "pop": 7,
           "vils": [
-            7,
+            6,
             0,
-            0,
+            1,
             0
           ],
-          "txt": "1 aux moutons, il construit la Maison de la sagesse.",
-          "t": "≈ 0:20"
+          "txt": "Le suivant construit la Maison de la sagesse, puis va à l'or.",
+          "t": "≈ 0:25"
         },
         {
           "age": 1,
-          "pop": 10,
+          "pop": 9,
           "vils": [
-            7,
+            6,
             0,
             3,
             0
           ],
-          "txt": "3 à l'or avec un camp de mineurs.",
-          "t": "≈ 0:40"
+          "txt": "Une maison, puis un camp de mineurs : 3 à l'or. Ils paieront Brouette et Aliments frais.",
+          "t": "≈ 0:50"
         },
         {
           "age": 1,
-          "pop": 12,
+          "pop": 11,
           "vils": [
-            9,
+            8,
             0,
             3,
             0
           ],
-          "txt": "Aile militaire.",
-          "t": "≈ 2:15",
+          "txt": "Ralliement moutons jusqu'au passage d'âge.",
+          "t": "≈ 1:45"
+        },
+        {
+          "age": 1,
+          "pop": 13,
+          "vils": [
+            10,
+            0,
+            3,
+            0
+          ],
+          "txt": "Lance l'Aile militaire : 2 archers et 2 lanciers gratuits à l'Âge II.",
+          "t": "≈ 2:05",
           "cle": true
         },
         {
@@ -514,79 +476,130 @@
             3,
             0
           ],
-          "txt": "Ralliement bois. Les bergers vont aux arbres isolés puis à la forêt.",
-          "t": "≈ 2:20"
+          "txt": "Les bergers passent au bois, 5 par arbre au maximum. Ralliement bois.",
+          "t": "≈ 2:10"
         },
         {
           "age": 1,
-          "pop": 14,
-          "vils": [
-            6,
-            5,
-            0,
-            3
-          ],
-          "txt": "Les 3 mineurs d'or passent à la pierre.",
-          "t": "≈ 2:50"
-        },
-        {
-          "age": 2,
           "pop": 16,
           "vils": [
             6,
             7,
-            0,
-            3
+            3,
+            0
           ],
-          "txt": "Écurie, 2 maisons et camp de bûcherons (palier d'Âge d'or). Aliments frais.",
+          "txt": "Une maison dans l'influence de la Maison de la sagesse : 10 bâtiments ouvrent l'Âge d'or (+15 % de récolte).",
+          "t": "≈ 3:05"
+        },
+        {
+          "age": 1,
+          "pop": 18,
+          "vils": [
+            6,
+            9,
+            3,
+            0
+          ],
+          "txt": "Camp de bûcherons et maison.",
           "t": "≈ 4:00"
         },
         {
           "age": 2,
-          "pop": 20,
+          "pop": 19,
           "vils": [
             6,
-            11,
-            0,
-            3
+            10,
+            3,
+            0
           ],
-          "txt": "Cavaliers en continu.",
-          "t": "≈ 4:30",
+          "txt": "Écurie construite à 4 : cavaliers contre les archers adverses.",
+          "t": "≈ 4:50",
           "cle": true
+        },
+        {
+          "age": 2,
+          "pop": 19,
+          "vils": [
+            10,
+            6,
+            3,
+            0
+          ],
+          "txt": "Les 4 bâtisseurs vont à la nourriture. Brouette puis Aliments frais.",
+          "t": "≈ 5:15"
+        },
+        {
+          "age": 2,
+          "pop": 21,
+          "vils": [
+            11,
+            7,
+            3,
+            0
+          ],
+          "txt": "Horticulture, puis Double doloire.",
+          "t": "≈ 5:50"
+        },
+        {
+          "age": 2,
+          "pop": 23,
+          "vils": [
+            11,
+            9,
+            3,
+            0
+          ],
+          "txt": "Camp de tir et maison pour déclencher l'Âge d'or.",
+          "t": "≈ 6:30"
         },
         {
           "age": 2,
           "pop": 24,
           "vils": [
-            6,
-            15,
-            0,
-            3
-          ],
-          "txt": "À 850 de pierre, 2e forum.",
-          "t": "≈ 6:05"
-        },
-        {
-          "age": 2,
-          "pop": 30,
-          "vils": [
+            11,
             10,
-            15,
             3,
             0
           ],
-          "txt": "Production en plus : caserne, camp de tir, forge si le Féodal dure."
+          "txt": "Pression : cavaliers et archers, protégés par les lanciers offerts.",
+          "t": "≈ 6:55",
+          "cle": true
+        },
+        {
+          "age": 2,
+          "pop": 26,
+          "vils": [
+            11,
+            11,
+            4,
+            0
+          ],
+          "txt": "Forge : Cotte de mailles en fer avant Flèche en acier si l'adversaire a des tireurs.",
+          "t": "≈ 8:05"
+        },
+        {
+          "age": 2,
+          "pop": 31,
+          "vils": [
+            12,
+            14,
+            5,
+            0
+          ],
+          "txt": "Trop de bois ? Avant-poste, moulins sur la nourriture extérieure ou technologies éco. Garde la pression.",
+          "t": "≈ 10:10"
         }
       ],
       "conseils": [
-        "Le siège construit sur place est ta surprise : peu de joueurs l'attendent au Féodal."
+        "L'infanterie construit un bélier sur place sans Expertise de siège : utile si l'adversaire répond mal.",
+        "Contre la cavalerie lourde : écurie, camp de tir, puis une caserne au besoin."
       ],
       "source": {
-        "url": "https://aoe4guides.com/builds/7NhTCEH8cuzlYchz9g7O",
-        "auteur": "Valdemar1902",
-        "titre": "Miliwing Stable 2TC (2026)",
-        "saison": "Saison 12",
-        "maj": "2025-12-30"
+        "url": "https://aoe4guides.com/builds/VZRarnhPihZnx7QD9UYh",
+        "auteur": "Xodus",
+        "titre": "Abba Jeando",
+        "saison": "Saison 13",
+        "maj": "2026-11-07"
       }
     },
     {
@@ -651,7 +664,7 @@
             3,
             0
           ],
-          "txt": "Aile militaire pour sortir les chameaux plus vite."
+          "txt": "Aile militaire : 2 archers et 2 lanciers offerts à l'Âge II."
         },
         {
           "age": 2,
@@ -724,7 +737,8 @@
       ],
       "conseils": [
         "Contre Français, Rus', Templiers et Jeanne : c'est ton build."
-      ]
+      ],
+      "controle": "17.1"
     }
   ]
 }

@@ -167,12 +167,12 @@ function ao3Home() {
       ${tile('#/aoe3/outils', 'target', 'Préparer une partie', 'Builds, contres et comparateurs')}
       ${tile('#/aoe3/sources', 'info', 'Sources et fiabilité', 'D’où viennent les infos, et ce qui manque')}
     </div></div>
-    <div class="card minecard"><div class="mclabel">Ma civ</div>
+    <div class="card minecard ${X ? '' : 'vide'}"><div class="mclabel">Ma civ</div>
       ${X ? `<a href="#/aoe3/civ/${c}" class="mchead">${cico3(c, 'lg')}<div><h2 class="display" style="font-size:22px">${esc(X.nom)}</h2><span class="muted">${esc(X.focus)}</span></div></a>
         <p class="muted" style="margin:0 0 12px;font-size:14px">${esc(X.phrase)}</p>
         <div style="display:flex;gap:8px;flex-wrap:wrap"><a class="btn sm" href="#/aoe3/civ/${c}/metropole">Sa métropole</a><a class="btn sm" href="#/aoe3/civ/${c}/histoire">Son histoire</a></div>
         <div class="mclinks"><details class="chg"><summary>Changer de civ principale</summary>${picker3()}</details></div>`
-      : `<p style="margin:6px 0 10px;font-size:14px">Épingle ta civ pour la retrouver ici et dans le menu.</p><details class="home-pick"><summary class="btn">Choisir ma civ</summary>${picker3()}</details>`}
+      : `<p>Épingle ta civ pour la retrouver ici et dans le menu.</p><details class="home-pick"><summary class="btn">Choisir ma civ</summary>${picker3()}</details>`}
     </div></div>
   <div class="sec-title"><h2>En ce moment</h2><a href="#/aoe3/meta">Taux de victoire →</a></div>
   <div class="patchband"><div><span class="pill acc">Mise à jour ${esc(O3.base.maj.nom)}</span><b>Équilibrage du ${fmtDate(O3.base.maj.date)}</b></div><ul><li>Definitive Edition, avec ses 24 civs : les Danois et les Polonais, arrivés en septembre 2026, sont dedans.</li><li>Les nations obtenues par révolution et les maisons royales ne sont pas couvertes.</li></ul></div>
@@ -205,7 +205,7 @@ const O3_STYLES = [['europe', 'Europe', c => O3_EUR.includes(c)], ['ameriques', 
 const cCard3 = c => { const X = C3(c), n = ao3Bo(c).length; return `<a class="gcard" href="#/aoe3/civ/${c}"><div class="gc v3" style="background-image:url(${ville3(c)})"><span class="dot ${cls3(wr3(c))}">${fr1(wr3(c))} %${n ? ` · ${n} plan${n > 1 ? 's' : ''}` : ''}</span>${cico3(c, 'gf1')}</div><div class="gb"><b>${esc(X.nom)}</b><p>${esc(X.focus)}</p></div></a>`; };
 function ao3Civs(st) {
   const S = O3_STYLES.find(x => x[0] === st), l = ao3Slugs().filter(c => !S || S[2](c)), liste = store.get('aoe3.vue', 'ville') === 'liste';
-  return `<h1 style="font-size:34px">Civilisations</h1><p class="lead">24 civs qui se jouent vraiment différemment : troupes propres, <b>métropole</b> qui envoie des renforts, et façon à elle de changer d’âge. Le pourcentage est le taux de victoire du moment.</p>
+  return `<h1 class="ptitre">Civilisations</h1><p class="lead">24 civs qui se jouent vraiment différemment : troupes propres, <b>métropole</b> qui envoie des renforts, et façon à elle de changer d’âge. Le pourcentage est le taux de victoire du moment.</p>
   <div class="vue3" role="group" aria-label="Affichage"><button class="${liste ? '' : 'on'}" data-aoe3-vue="ville">Métropoles</button><button class="${liste ? 'on' : ''}" data-aoe3-vue="liste">Liste</button></div>
   <div class="filters"><a class="chip ${S ? '' : 'on'}" href="#/aoe3/civs">Toutes (${ao3Slugs().length})</a>${O3_STYLES.map(([k, n]) => `<a class="chip ${k === st ? 'on' : ''}" href="#/aoe3/civs/${k}">${n}</a>`).join('')}</div>
   ${liste ? `<div class="gallery aomg c1g">${l.map(cCard3).join('')}</div>` : comptoir3(l)}`;
@@ -344,7 +344,7 @@ function ao3BO(x) {
     <div class="sec-title"><h2>Dans la même famille</h2></div><div class="hits">${O3.bo.bo.filter(b => b.cat === B.cat && b !== B).map(b => `<a class="hit" href="#/aoe3/bo/${b.id}">${cico3(b.civs[0], 'sm')}<span class="ht"><b>${esc(b.nom)}</b><span>${esc(b.but)}</span></span></a>`).join('')}</div>`;
   if (x && !K) return C3(x) ? head3(x, 'Build orders', esc(C3(x).nom), esc(C3(x).focus)) + `<div style="margin-top:18px">${boCiv3(x)}</div>` : ao3404();
   const cats = K ? [K] : O3.bo.cats, avec = ao3Slugs().filter(c => ao3Bo(c).length);
-  return `<h1 style="font-size:34px">Build orders</h1><p class="lead">${O3.bo.bo.length} plans tirés de guides publiés, avec leur auteur et le lien. Ils couvrent ${avec.length} civs sur 24 : pour les autres, je n’ai rien trouvé d’assez détaillé.</p>
+  return `<h1 class="ptitre">Build orders</h1><p class="lead">${O3.bo.bo.length} plans tirés de guides publiés, avec leur auteur et le lien. Ils couvrent ${avec.length} civs sur 24 : pour les autres, je n’ai rien trouvé d’assez détaillé.</p>
     <div class="filters"><a class="chip ${K ? '' : 'on'}" href="#/aoe3/bo">Tous</a>${O3.bo.cats.map(([k, n]) => `<a class="chip ${k === x ? 'on' : ''}" href="#/aoe3/bo/${k}">${n}</a>`).join('')}</div>
     ${cats.map(([k, n, t]) => `<div class="sec-title"><h2>${n}</h2><span class="muted" style="font-size:13px">${t}</span></div><div class="grid g2 bo1">${O3.bo.bo.filter(b => b.cat === k).map(b => `<a class="card" href="#/aoe3/bo/${b.id}"><div class="bs-l">${pill3(b)}</div><h3>${esc(b.nom)}</h3><p>${esc(b.but)}</p><div class="exs">${b.civs.map(c => `<span class="glink">${cico3(c, 'sm')}${esc(C3(c).nom)}</span>`).join('')}</div></a>`).join('')}</div>`).join('')}
     <div class="sec-title"><h2>Par civ</h2></div><div class="exs">${avec.map(c => `<a class="glink" href="#/aoe3/bo/${c}">${cico3(c, 'sm')}${esc(C3(c).nom)} <small class="muted">${ao3Bo(c).length}</small></a>`).join('')}</div>`;
@@ -356,8 +356,8 @@ function ao3Contres(age = '3', mode, ca, cb) {
   const u = (x, m = nb) => `#/aoe3/contres/${x}/${m ? 'nombre' : 'depense'}${ca || cb ? '/' + (ca || 'toutes') : ''}${cb ? '/' + cb : ''}`;
   const base = ao3Ids('u').filter(id => guerre3(id) && !O3.o[id].q && !['revolutionary', 'uhlan', 'hospitaller'].includes(id)), liste = c => (c ? ao3Ids('u').filter(id => guerre3(id) && ao3A(c, id) && !O3.o[id].env) : base).filter(id => age3(c, id) <= a);
   const L = liste(ca), K = liste(cb), opt = s => `<option value="toutes">Unités communes</option>${ao3Slugs().map(c => `<option value="${c}" ${c === s ? 'selected' : ''}>${esc(C3(c).nom)}</option>`).join('')}`;
-  return `<h1 style="font-size:34px">Tableau des contres</h1><p class="lead">Lis la ligne : que vaut cette unité contre celle de la colonne, <b>${nb ? 'à nombre égal' : 'à dépense égale'}</b> ?</p>
-  <div class="picker"><label>En ligne<select data-aoe3ct="a">${opt(ca)}</select></label><span class="vs">contre</span><label>En colonne<select data-aoe3ct="b">${opt(cb)}</select></label></div>
+  return `<h1 class="ptitre">Tableau des contres</h1><p class="lead">Lis la ligne : que vaut cette unité contre celle de la colonne, <b>${nb ? 'à nombre égal' : 'à dépense égale'}</b> ?</p>
+  <div class="picker"><label>En ligne<select data-aoe3ct="a">${opt(ca)}</select></label>${ca || cb ? boutonInverser(`#/aoe3/contres/${a}/${nb ? 'nombre' : 'depense'}/${cb || 'toutes'}/${ca || 'toutes'}`) : '<span class="vs">contre</span>'}<label>En colonne<select data-aoe3ct="b">${opt(cb)}</select></label></div>
   <div class="filters" style="margin-top:14px" data-aoe3ctx="${a}/${nb ? 'nombre' : 'depense'}">${[2, 3, 4].map(n => `<a class="chip ${n === a ? 'on' : ''}" href="${u(n)}">${O3_AGES[n]}</a>`).join('')}<span class="sep1"></span><a class="chip ${nb ? '' : 'on'}" href="${u(a, false)}">À dépense égale</a><a class="chip ${nb ? 'on' : ''}" href="${u(a, true)}">À nombre égal</a></div>
   <div class="ctmx"><table><tr><th class="cn">Attaquant</th>${K.map(id => `<th><a href="#/aoe3/e/${id}">${ico3(id, 'sm')}<small>${esc(O3.o[id].n)}</small></a></th>`).join('')}</tr>
     ${L.map(x => `<tr><th class="rn"><a href="#/aoe3/e/${x}">${ico3(x, 'sm')}<span>${esc(O3.o[x].n)}</span></a></th>${K.map(y => { if (x === y) return '<td class="na">·</td>'; const d = duel3(x, y, nb), v = V3(d.r); return `<td class="v-${v[0]}" title="${esc(O3.o[x].n)} contre ${esc(O3.o[y].n)} : ${v[2]}${d.fuit > 0 ? ', et peut reculer en tirant' : d.fuit < 0 ? ', mais la cible peut reculer en tirant' : ''}">${v[1]}${d.fuit > 0 ? '<sup>›</sup>' : ''}</td>`; }).join('')}</tr>`).join('')}</table></div>
@@ -410,8 +410,8 @@ function ao3Comparer(a, b, c) {
   const X = O3.o[a], Y = O3.o[b];
   const row = (l, f, dir = 1, s = '') => { const x = f(X), y = f(Y); return `<tr><td>${l}</td>${[[x, y], [y, x]].map(([m, o]) => `<td class="${dir && m !== o && m != null && o != null && (m > o) === (dir > 0) ? 'win' : ''}">${m == null ? '-' : fr1(m) + s}</td>`).join('')}</tr>`; };
   const D = guerre3(a) && guerre3(b) && a !== b && [duel3(a, b), duel3(b, a)], v = D && V3(D[0].r);
-  return `<h1 style="font-size:34px">Comparateur</h1>${tabs('u')}
-  <div class="picker"><label>Unité 1<select data-aoe3cmp="a">${opt(a)}</select></label><span class="vs">contre</span><label>Unité 2<select data-aoe3cmp="b">${opt(b)}</select></label></div>
+  return `<h1 class="ptitre">Comparateur</h1>${tabs('u')}
+  <div class="picker"><label>Unité 1<select data-aoe3cmp="a">${opt(a)}</select></label>${boutonInverser(`#/aoe3/comparer/${b}/${a}`, 'les deux unités')}<label>Unité 2<select data-aoe3cmp="b">${opt(b)}</select></label></div>
   <div class="tw" style="margin-top:16px"><table class="cmpt"><tr><th></th>${[a, b].map(id => `<th><a class="mcell" href="#/aoe3/e/${id}">${ico3(id)}<span><b>${esc(O3.o[id].n)}</b><small>${O3_AGES[O3.o[id].a]}</small></span></a></th>`).join('')}</tr>
     <tr><td>Coût</td><td>${cost3(X, false)}</td><td>${cost3(Y, false)}</td></tr>${row('Formation (s)', u => u.tt, -1)}${row('Population', u => u.pop, -1)}${row('Points de vie', u => u.hp)}${row('Dégâts à distance', u => u.at?.r?.v)}${row('Portée', u => u.at?.r?.r)}${row('Dégâts au contact', u => u.at?.m?.v)}${row('Résistance, contact', u => u.res?.m || 0, 1, ' %')}${row('Résistance, tir', u => u.res?.r || 0, 1, ' %')}${row('Vitesse', u => u.sp || 0)}${row('Vue', u => u.los)}
     ${D ? `<tr><td>Dégâts par coup sur l’autre</td>${D.map(d => `<td>${fr1(+d.d.toFixed(1))}</td>`).join('')}</tr><tr><td>Coups pour l’abattre</td>${D.map((d, i) => `<td class="${d.coups < D[1 - i].coups ? 'win' : ''}">${d.coups}</td>`).join('')}</tr><tr><td>Temps pour l’abattre (s)</td>${D.map((d, i) => `<td class="${d.t < D[1 - i].t ? 'win' : ''}">${fr1(+d.t.toFixed(1))}</td>`).join('')}</tr>` : ''}</table></div>
@@ -424,8 +424,8 @@ function cmpCivs3(a, b, tabs) {
   const seul = (c, d, k) => ao3Ids(k).filter(id => ao3A(c, id) && !ao3A(d, id));
   const col = (c, d) => { const Z = C3(c); return `<div class="card">${cLink3(c)}<p style="margin:10px 0"><b>${esc(Z.phrase)}</b></p><p>${tag3(wr3(c))} <span class="muted">de victoires, toutes civs confondues</span></p><h3>Particularités</h3><ul class="list">${Z.bonus.map(p => `<li class="fb"><span>${txt3(p)}</span></li>`).join('')}</ul><h3 style="margin-top:14px">Départ</h3><p style="margin:0">${esc(Z.debut)}.</p>
     ${['u', 'b'].map(k => { const m = seul(c, d, k); return m.length ? `<h3 style="margin-top:14px">${O3_T[k][1]} que l’autre n’a pas <small class="muted">${m.length}</small></h3><div class="uql">${m.map(id => dbi3(id, O3.o[id].env ? 'Par envoi' : O3_AGES[age3(c, id)])).join('')}</div>` : ''; }).join('')}</div>`; };
-  return `<h1 style="font-size:34px">Comparateur</h1>${tabs}
-  <div class="picker"><label>Civ 1<select data-aoe3cmpc="a">${opt(a)}</select></label><span class="vs">contre</span><label>Civ 2<select data-aoe3cmpc="b">${opt(b)}</select></label></div>
+  return `<h1 class="ptitre">Comparateur</h1>${tabs}
+  <div class="picker"><label>Civ 1<select data-aoe3cmpc="a">${opt(a)}</select></label>${boutonInverser(`#/aoe3/comparer/civs/${b}/${a}`)}<label>Civ 2<select data-aoe3cmpc="b">${opt(b)}</select></label></div>
   ${a === b ? '' : `<p style="margin:14px 0 0"><a class="btn" href="#/aoe3/contres/3/depense/${a}/${b}">Leurs troupes face à face →</a></p>`}
   <div class="grid g2" style="margin-top:16px">${col(a, b)}${a === b ? '<div class="card"><p class="muted" style="margin:0">Choisis une deuxième civ.</p></div>' : col(b, a)}</div>`;
 }
@@ -475,11 +475,11 @@ function ao3Bases() {
 const ao3Apprendre = () => head3('hub', 'Apprendre', 'Apprendre à jouer', 'Les règles propres à Age of Empires III, puis les civs et leur histoire.') + `<div class="quick" style="margin-top:18px">${tile('#/aoe3/bases', 'guide', 'Les bases', 'Âges, contres, technologies clés')}${tile('#/aoe3/metropole', 'star', 'La métropole', 'Cartes, envois, et quoi mettre dans ton paquet')}${tile('#/aoe3/histoire', 'scroll', 'Histoire des civs', 'Du XVe au XXe siècle, avec carte et dates')}${tile('#/aoe3/bo', 'bo', 'Build orders', 'Des plans étape par étape')}${tile('#/aoe3/civs', 'civs', 'Choisir sa civ', 'Les 24, par continent et par style')}</div>`;
 const ao3Outils = () => head3('hub', 'Stratégie', 'Préparer une partie', 'Choisis ton plan, vérifie tes contres.') + `<div class="quick" style="margin-top:18px">${tile('#/aoe3/bo', 'bo', 'Build orders', `${O3.bo.bo.length} plans sourcés`)}${tile('#/aoe3/contres', 'vs', 'Tableau des contres', 'Tes troupes contre celles d’en face')}${tile('#/aoe3/comparer', 'scale', 'Comparer deux unités', 'Statistiques et duel')}${tile('#/aoe3/comparer/civs', 'civs', 'Comparer deux civs', 'Troupes et particularités côte à côte')}${tile('#/aoe3/meta', 'up', 'Taux de victoire', 'Les 24 civs en ce moment')}</div>`;
 const ao3Encyclo = () => head3('hub', 'Encyclopédie', 'Encyclopédie', 'Le contenu du jeu, tiré de ses fichiers de données.') + `<form class="psearch" data-qsearch style="margin-top:18px"><input name="q" type="search" placeholder="Une unité, une carte, une civ, en français ou en anglais…" aria-label="Rechercher dans l'encyclopédie"><button class="btn primary" type="submit">Chercher</button></form><div class="quick" style="margin-top:18px">${tile('#/aoe3/db/unites', 'helmet', 'Unités', `${ao3Ids('u').length}, avec multiplicateurs et contres`)}${tile('#/aoe3/db/batiments', 'castle', 'Bâtiments', `${ao3Ids('b').length}, et ce qu’on y fait`)}${tile('#/aoe3/db/technos', 'bulb', 'Technologies', `${ao3Ids('t').length}, effet et coût`)}${tile('#/aoe3/civs', 'civs', 'Civilisations', 'Les 24, par continent et par style')}${tile('#/aoe3/histoire', 'scroll', 'Histoire', 'Ce que raconte chaque civ')}</div>`;
-const ao3Plus = () => `<h1 style="font-size:30px">Plus</h1>${AO3_NAV.filter(([t]) => t && t !== 'Apprendre').map(([t, hub, items]) => `<div class="sec-title"><h2>${t}</h2>${hub ? `<a href="#/${hub}">Tout voir →</a>` : ''}</div><div class="hits">${items.map(([, h, ic, l]) => `<a class="hit" href="#/${h}"><span class="mi bat">${icon(ic)}</span><span class="ht"><b>${l}</b></span></a>`).join('')}</div>`).join('')}<div class="sec-title"><h2>Hub</h2></div><div class="hits"><a class="hit" href="#/jeux"><span class="mi bat">${icon('more')}</span><span class="ht"><b>Changer de jeu</b></span></a></div>`;
+const ao3Plus = () => `<h1 class="ptitre">Plus</h1>${AO3_NAV.filter(([t]) => t && t !== 'Apprendre').map(([t, hub, items]) => `<div class="sec-title"><h2>${t}</h2>${hub ? `<a href="#/${hub}">Tout voir →</a>` : ''}</div><div class="hits">${items.map(([, h, ic, l]) => `<a class="hit" href="#/${h}"><span class="mi bat">${icon(ic)}</span><span class="ht"><b>${l}</b></span></a>`).join('')}</div>`).join('')}<div class="sec-title"><h2>Hub</h2></div><div class="hits"><a class="hit" href="#/jeux"><span class="mi bat">${icon('more')}</span><span class="ht"><b>Changer de jeu</b></span></a></div>`;
 function ao3Sources() {
   const sans = ao3Slugs().filter(c => !ao3Bo(c).length), li = (ev, t, d) => `<tr><td><span class="ev ${ev[0]}">${ev[1]}</span></td><td><b>${t}</b></td><td>${d}</td></tr>`;
   const S = ['p', 'Sourcé'], M = ['e', 'À nuancer'], N = ['m', 'Manquant'];
-  return `<h1 style="font-size:34px">Sources et fiabilité</h1><p class="lead">Ce qui est solide, ce qui l’est moins, et ce qui manque.</p>
+  return `<h1 class="ptitre">Sources et fiabilité</h1><p class="lead">Ce qui est solide, ce qui l’est moins, et ce qui manque.</p>
   <div class="tw"><table><tr><th>État</th><th>Contenu</th><th>D’où ça vient</th></tr>
     ${li(S, 'Coûts, statistiques, cartes et envois', `Fichiers du jeu, version ${O3.base.maj.base}, mis en tableaux par un <a href="https://github.com/ikaros-ch/aoe3-de-skill" target="_blank" rel="noopener">projet libre ↗</a>.`)}
     ${li(M, `Équilibrage ${O3.base.maj.nom}`, `Les changements de statistiques du ${fmtDate(O3.base.maj.date)} que j’ai relevés dans les notes officielles sont reportés à la main. Ceux qui touchent des cartes ne le sont pas tous.`)}
@@ -538,7 +538,7 @@ document.addEventListener('click', e => {
 });
 document.addEventListener('input', e => { if (e.target.matches('[data-aoe3q]')) $('[data-aoe3list]').innerHTML = ao3Rows(e.target.dataset.aoe3q, e.target.value); });
 document.addEventListener('change', e => {
-  if (e.target.matches('[data-aoe3cmp]')) location.hash = `#/aoe3/comparer/${$('[data-aoe3cmp="a"]').value}/${$('[data-aoe3cmp="b"]').value}`;
-  if (e.target.matches('[data-aoe3cmpc]')) location.hash = `#/aoe3/comparer/civs/${$('[data-aoe3cmpc="a"]').value}/${$('[data-aoe3cmpc="b"]').value}`;
-  if (e.target.matches('[data-aoe3ct]')) location.hash = `#/aoe3/contres/${$('[data-aoe3ctx]').dataset.aoe3ctx}/${$('[data-aoe3ct="a"]').value}/${$('[data-aoe3ct="b"]').value}`;
+  if (e.target.matches('[data-aoe3cmp]')) remplacer(`#/aoe3/comparer/${$('[data-aoe3cmp="a"]').value}/${$('[data-aoe3cmp="b"]').value}`);
+  if (e.target.matches('[data-aoe3cmpc]')) remplacer(`#/aoe3/comparer/civs/${$('[data-aoe3cmpc="a"]').value}/${$('[data-aoe3cmpc="b"]').value}`);
+  if (e.target.matches('[data-aoe3ct]')) remplacer(`#/aoe3/contres/${$('[data-aoe3ctx]').dataset.aoe3ctx}/${$('[data-aoe3ct="a"]').value}/${$('[data-aoe3ct="b"]').value}`);
 });

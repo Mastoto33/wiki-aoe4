@@ -202,7 +202,6 @@
         "rus",
         "templiers"
       ],
-      "eval": "-",
       "comment": "Lanciers et pieux devant les archers longs, combats près des tours, palissades tôt."
     },
     {
@@ -211,7 +210,6 @@
         "mongols",
         "horde-or"
       ],
-      "eval": "-",
       "comment": "Ne pas les poursuivre : défense en profondeur, tours sur les zones de récolte."
     },
     {
@@ -221,7 +219,6 @@
         "ordre-dragon",
         "japonais"
       ],
-      "eval": "=",
       "comment": "Les flèches rebondissent sur l'armure : arbalétriers, hommes d'armes et trébuchets en complément."
     },
     {
@@ -232,7 +229,6 @@
         "chinois",
         "abbassides"
       ],
-      "eval": "+",
       "comment": "Pression aux archers longs dès le Féodal, avant que leur machine soit lancée."
     },
     {
@@ -242,7 +238,6 @@
         "maliens",
         "ecossais"
       ],
-      "eval": "=",
       "comment": "Les archers longs sont efficaces contre l'infanterie sans armure ; surveiller les embuscades."
     },
     {
@@ -251,7 +246,6 @@
         "ottomans",
         "zhu-xi"
       ],
-      "eval": "=",
       "comment": "Ne pas laisser s'installer un duel de siège : trébuchets tôt, pression sur l'économie."
     },
     {
@@ -260,7 +254,6 @@
         "anglais",
         "lancastre"
       ],
-      "eval": "=",
       "comment": "Duel d'archers : la portée, les pieux et le Réseau de châteaux font la différence."
     }
   ],
@@ -293,59 +286,24 @@
   "bo": [
     {
       "id": "archers-feodal",
-      "nom": "Rush archers longs",
+      "nom": "Archers longs et lanciers à 1 forum (Vortix)",
       "niveau": 1,
       "but": "agressif",
-      "objectif": "Âge II avec la Salle du conseil, archers longs et lanciers en continu, puis béliers vers 11 min ou pression avec fermes.",
-      "quand": "tu débutes, ou contre une civ lente à démarrer (Delhi, Chinois, Abbassides).",
-      "patch": null,
-      "notesPatch": {
-        "patch": "17.1",
-        "notes": [
-          "Salle du conseil : -10 % sur toutes les unités qu'elle produit (avant -5 %) ; feu de camp : +15 % de vitesse de chasse (avant +10 %)."
-        ]
-      },
-      "plan": [
-        {
-          "age": 1,
-          "items": [
-            "Économie standard sur les moutons, puis or pour le passage d'âge",
-            "Un ou deux hommes d'armes d'avant-garde si l'adversaire est agressif"
-          ]
-        },
-        {
-          "age": 2,
-          "items": [
-            "Salle de conseil, production continue d'archers longs",
-            "Lanciers en protection contre la cavalerie, pieux avant chaque combat",
-            "Viser les villageois sur le bois et l'or, pas les bâtiments"
-          ]
-        }
-      ],
+      "objectif": "Abbaye des rois vers 2:15, fermes dès l'Âge II, caserne et camp de tir vers 4:35, puis 5 lanciers, 5 archers longs et le roi vers 7:00.",
+      "quand": "tu débutes, ou contre une civ contre laquelle le 2 forums passe mal (Delhi par exemple).",
+      "patch": "17.1",
       "detail": true,
       "etapes": [
         {
           "age": 1,
           "pop": 6,
           "vils": [
-            5,
-            0,
-            0,
-            0
-          ],
-          "txt": "1 villageois construit une maison, puis nourriture. 2 suivants à l'or."
-        },
-        {
-          "age": 1,
-          "pop": 7,
-          "vils": [
             6,
             0,
             0,
             0
           ],
-          "txt": "Camp de mineurs.",
-          "t": "≈ 0:20"
+          "txt": "6 aux moutons. Ralliement or jusqu'à 2, avec un camp de mineurs et une maison."
         },
         {
           "age": 1,
@@ -356,105 +314,130 @@
             2,
             0
           ],
-          "txt": "Ralliement nourriture jusqu'au passage.",
+          "txt": "Ralliement nourriture.",
           "t": "≈ 1:00"
         },
         {
           "age": 1,
           "pop": 12,
           "vils": [
-            6,
+            4,
+            3,
             2,
-            0,
             0
           ],
-          "txt": "4 villageois de la nourriture construisent la Salle du conseil ; les 2 mineurs posent un camp de bûcherons.",
-          "t": "≈ 2:10",
+          "txt": "3 bergers construisent l'Abbaye des rois, 3 autres vont au bois.",
+          "t": "≈ 2:15",
           "cle": true
         },
         {
           "age": 1,
-          "pop": 12,
+          "pop": 13,
           "vils": [
-            6,
+            4,
+            4,
             2,
-            0,
             0
           ],
-          "txt": "Ralliement bois jusqu'à 11.",
+          "txt": "Ralliement bois avec un camp de bûcherons.",
           "t": "≈ 2:20"
         },
         {
           "age": 1,
-          "pop": 16,
+          "pop": 17,
           "vils": [
-            6,
-            6,
-            0,
+            4,
+            8,
+            2,
             0
           ],
-          "txt": "Un bâtisseur pose la caserne, un autre une maison, puis nourriture.",
-          "t": "≈ 3:25"
+          "txt": "2e maison.",
+          "t": "≈ 3:55"
         },
         {
           "age": 2,
           "pop": 18,
           "vils": [
-            10,
-            8,
-            0,
+            7,
+            9,
+            2,
             0
           ],
-          "txt": "Archers longs et lanciers en continu.",
-          "t": "≈ 4:05",
+          "txt": "Âge II : les bâtisseurs posent un moulin et 3 fermes. Double doloire.",
+          "t": "≈ 4:15",
           "cle": true
+        },
+        {
+          "age": 2,
+          "pop": 19,
+          "vils": [
+            7,
+            8,
+            2,
+            0
+          ],
+          "txt": "Caserne et camp de tir.",
+          "t": "≈ 4:35",
+          "cle": true
+        },
+        {
+          "age": 2,
+          "pop": 20,
+          "vils": [
+            7,
+            9,
+            2,
+            0
+          ],
+          "txt": "Horticulture.",
+          "t": "≈ 4:55"
+        },
+        {
+          "age": 2,
+          "pop": 21,
+          "vils": [
+            9,
+            10,
+            2,
+            0
+          ],
+          "txt": "Les bâtisseurs posent 2 fermes. Lanciers et archers longs en continu.",
+          "t": "≈ 5:15"
         },
         {
           "age": 2,
           "pop": 25,
           "vils": [
+            12,
             11,
-            11,
-            3,
-            0
-          ],
-          "txt": "11 nourriture / 11 bois, puis 3 à l'or.",
-          "t": "≈ 5:30"
-        },
-        {
-          "age": 2,
-          "pop": 28,
-          "vils": [
-            11,
-            14,
             2,
             0
           ],
-          "txt": "Avant-poste, forge : Flèches en acier, Sous-maille de fer, Ingénierie de siège si tu fais des béliers.",
-          "t": "≈ 7:30"
+          "txt": "3e maison, forge, puis 3 fermes de plus avec les bûcherons.",
+          "t": "≈ 6:30"
         },
         {
           "age": 2,
-          "pop": 32,
+          "pop": 27,
           "vils": [
+            12,
             13,
-            15,
-            4,
+            2,
             0
           ],
-          "txt": "Béliers et attaque, ou pression continue en équilibrant avec des fermes.",
-          "t": "≈ 11:00"
+          "txt": "Flèche en acier, puis Cotte de mailles en fer. Repère : 5 lanciers, 5 archers longs et le roi.",
+          "t": "≈ 7:05"
         }
       ],
       "conseils": [
         "Les archers longs se placent derrière les lanciers ; recule dès que des chevaliers arrivent sans lances."
       ],
       "source": {
-        "url": "https://aoe4guides.com/builds/oyUm3JIGLMqp2rxP34Qi",
-        "auteur": "Valdemar1902",
-        "titre": "Longbow Rush Standard",
-        "saison": "Saison 9",
-        "maj": "2024-12-30"
+        "url": "https://aoe4guides.com/builds/9D7gNeDouh6amusnVQYb",
+        "auteur": "murtuk",
+        "titre": "Vortix's 1TC Eco/Aggro English",
+        "saison": "Saison 13",
+        "maj": "2026-08-17"
       }
     },
     {
@@ -707,7 +690,8 @@
       ],
       "conseils": [
         "Avance tes défenses par bonds : chaque donjon protège le suivant."
-      ]
+      ],
+      "controle": "17.1"
     }
   ]
 }

@@ -21,6 +21,7 @@ jobs:
         run: |
           for f in js/*.js; do node --check "$f"; done
           node tools/check.mjs
+          node tools/check-verdicts.mjs
           node tools/check-training.mjs
           node tools/check-search.mjs
           node tools/check-partie.mjs
@@ -35,4 +36,7 @@ jobs:
       - name: Tests navigateur (ordinateur et mobile)
         run: |
           python3 -m http.server 8000 > /tmp/codex-server.log 2>&1 &
+          node tools/parcours.mjs
+          node tools/check-horsligne.mjs
+          node tools/check-liens.mjs
           node tools/smoke.mjs
