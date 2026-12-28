@@ -1,5 +1,5 @@
 /* Codex AoE II — Age of Empires II: Definitive Edition, dans le même cadre que le Codex AoE IV.
-   Routes : #/aoe2, #/aoe2/civs/<style>, #/aoe2/civ/<civ>/<onglet>, #/aoe2/meta, #/aoe2/bo, #/aoe2/bo/<civ>, #/aoe2/bo/<build>, #/aoe2/contres/<âge>/<mode>/<unités>,
+   Routes : #/aoe2, #/aoe2/civs/<continent>, #/aoe2/civ/<civ>/<onglet>, #/aoe2/meta, #/aoe2/bo, #/aoe2/bo/<civ>, #/aoe2/bo/<build>, #/aoe2/contres/<âge>/<mode>/<unités>,
    #/aoe2/comparer/<a>/<b>, #/aoe2/comparer/civs/<a>/<b>, #/aoe2/bases, #/aoe2/histoire/<civ>, #/aoe2/db/<type>, #/aoe2/e/<objet>,
    #/aoe2/sources, #/aoe2/recherche/<texte>.
    Données : data/aoe2/ (base.json et db.json sont générés par tools/build_aoe2.py ; meta.json, bo.json et histoire/ sont écrits à la main).
@@ -17,7 +17,8 @@ const AO2_PILLAR = { home: 'home', civs: 'civs', bo: 'outils', contres: 'outils'
 const ao2NavKey = (r, a) => r === '' ? 'home' : r === 'comparer' ? (a === 'civs' ? 'cmpc' : 'cmpu') : { civ: 'civs', e: 'db', outils: 'aoe2/outils', apprendre: 'aoe2/apprendre', encyclopedie: 'aoe2/encyclopedie' }[r] || r;
 const AO2_LIENS = [{ nom: 'Arbre techno interactif', url: 'https://aoe2techtree.net/' }, { nom: 'Taux de victoire (AoE2Ladder)', url: 'https://aoe2ladder.com/civilizations' }, { nom: 'Nouvelles officielles', url: 'https://www.ageofempires.com/games/aoeiide/' }];
 function ao2Parent([r = '', a, b] = []) {
-  if (r === 'civ') return '#/aoe2/civs';
+  if (r === 'civ') return '#/aoe2/civs' + (C2(a) ? '/' + region2(a) : '');
+  if (r === 'civs' && a) return '#/aoe2/civs';
   if (r === 'bo') return a ? '#/aoe2/bo' : '#/aoe2/outils';
   if (r === 'e') return a && O2.o[a] ? '#/aoe2/db/' + O2_T[O2.o[a].k][2] : '#/aoe2/db';
   if (r === 'db') return '#/aoe2/encyclopedie';
@@ -135,17 +136,21 @@ const vue2 = (c, tab = '') => `<div class="vil3 vil2"><div class="vil3-in" style
 const mini2 = c => { const [n, lon, lat] = C2(c).cap, L = 200, k = L / (64 * 5); return `<figure class="mini2"><div style="background-size:${1800 * k}px ${900 * k}px;background-position:${(L / 2 - (lon + 180) * 5 * k).toFixed(1)}px ${(L / 4 - (90 - lat) * 5 * k).toFixed(1)}px"><i></i></div><figcaption>${esc(n)}</figcaption></figure>`; };
 
 /* ---------- civilisations ---------- */
+/* spécialités : servent à proposer des build orders adaptés, plus à filtrer les civs */
 const O2_STYLES = [['arc', 'Archers', /^archers/i], ['inf', 'Infanterie', /infanterie/i], ['cav', 'Cavalerie', /cavalerie|chameaux/i], ['ele', 'Éléphants', /éléphants/i], ['siege', 'Siège', /siège/i], ['poudre', 'Poudre', /poudre/i], ['moine', 'Moines', /moines/i], ['def', 'Défense', /défense/i], ['eau', 'Mer', /mer$|mer et/i]];
-const cCard2 = c => { const X = C2(c), n = ao2Bo(c).length; return `<a class="gcard" href="#/aoe2/civ/${c}"><div class="gc" style="background-image:url(${art2(c)})"><span class="dot ${cls2(wr2(c))}">${fr1(wr2(c))} %${n ? ` · ${n} plan${n > 1 ? 's' : ''}` : ''}</span>${cico2(c, 'gf1')}</div><div class="gb"><b>${esc(X.nom)}</b><p>${esc(X.focus)}</p></div></a>`; };
-/* régions du monde, d'après la capitale */
-const O2_REGIONS = [['europe', 'Europe', (x, y) => x > -30 && y > 35.5 && x < 43 && !(x > 28.99 && y < 41.5)], ['orient', 'Moyen-Orient et Afrique', (x, y) => x > -30 && x < 60], ['asie', 'Asie', x => x >= 60], ['ameriques', 'Amériques', x => x < -30]];
+const cCard2 = c => { const X = C2(c), n = ao2Bo(c).length; return `<a class="gcard" href="#/aoe2/civ/${c}"><div class="gc" style="background-image:url(${art2(c)})"><span class="dot ${cls2(wr2(c))}">${fr1(wr2(c))} %${n ? ` · ${n} plan${n > 1 ? 's' : ''}` : ''}</span>${cico2(c, 'gf1')}</div><div class="gb"><b>${esc(X.nom)}</b><p>${X.per[0]} à ${X.per[1]}</p></div></a>`; };
+/* continents, d'après la capitale ; en dernier, la civ dont le village illustre la carte */
+const O2_REGIONS = [['europe', 'Europe', (x, y) => x > -30 && y > 35.5 && x < 43 && !(x > 28.99 && y < 41.5), 'francs'], ['afrique', 'Afrique', (x, y) => x > -30 && x < 60 && (x < 25 || y < 20), 'maliens'], ['orient', 'Moyen-Orient', x => x > -30 && x < 60, 'sarrasins'], ['asie', 'Asie', x => x >= 60, 'japonais'], ['ameriques', 'Amériques', x => x < -30, 'mayas']];
 const region2 = c => O2_REGIONS.find(r => r[2](C2(c).cap[1], C2(c).cap[2]))[0];
+/* d'abord le continent, puis ses civs en dessous ; #/aoe2/civs/toutes : la liste des 56 */
 function ao2Civs(st) {
-  const S = O2_STYLES.find(x => x[0] === st), R = O2_REGIONS.find(x => x[0] === st), l = ao2Slugs().filter(c => S ? S[2].test(C2(c).focus) : !R || region2(c) === st), liste = store.get('aoe2.vue', 'village') === 'liste';
-  return `<h1 style="font-size:34px">Civilisations</h1><p class="lead">56 civs, un arbre technologique presque commun. Ce qui change : les bonus, une ou deux <b>unités uniques</b>, deux technologies uniques, et ce qui <b>manque</b> à chacune. Le pourcentage est le taux de victoire du moment.</p>
-  <div class="vue3" role="group" aria-label="Affichage"><button class="${liste ? '' : 'on'}" data-aoe2-vue="village">Villages</button><button class="${liste ? 'on' : ''}" data-aoe2-vue="liste">Liste</button></div>
-  <div class="filters"><a class="chip ${S || R ? '' : 'on'}" href="#/aoe2/civs">Toutes (${ao2Slugs().length})</a>${[...O2_REGIONS, ...O2_STYLES].map(([k, n]) => `<a class="chip ${k === st ? 'on' : ''}" href="#/aoe2/civs/${k}">${n}</a>`).join('')}</div>
-  ${liste ? `<div class="gallery aomg c1g">${l.map(cCard2).join('')}</div>` : comptoir2(l)}`;
+  const R = O2_REGIONS.find(x => x[0] === st), tout = st === 'toutes', l = tout ? ao2Slugs() : R ? ao2Slugs().filter(c => region2(c) === st) : [], liste = tout || store.get('aoe2.vue', 'village') === 'liste';
+  const carte = ([k, n, , ex]) => { const cs = ao2Slugs().filter(c => region2(c) === k); return `<a class="reg2 ${k === st ? 'on' : ''}" href="#/aoe2/civs/${k}" ${k === st ? 'aria-current="true"' : ''}><i style="background-image:url(img/aoe2/village-${ex}.svg)"></i><span><b>${n}</b><small>${cs.length} civs</small></span></a>`; };
+  return `<h1 style="font-size:34px">Civilisations</h1>${l.length ? '' : `<p class="lead">56 civs, un arbre technologique presque commun. Ce qui change : les bonus, une ou deux <b>unités uniques</b>, deux technologies uniques, et ce qui <b>manque</b> à chacune.</p>
+  <div class="sec-title"><h2>Choisis un continent</h2><a href="#/aoe2/civs/toutes">Voir les 56 d’un coup →</a></div>`}
+  <nav class="regs2 ${l.length ? 'petit' : ''}" aria-label="Continents">${O2_REGIONS.map(carte).join('')}</nav>
+  ${l.length ? `<div class="deroule2"><div class="sec-title"><h2>${tout ? 'Toutes les civs' : R[1]} <small class="muted">${l.length}</small></h2>${tout ? '' : `<div class="vue3" role="group" aria-label="Affichage"><button class="${liste ? '' : 'on'}" data-aoe2-vue="village">Villages</button><button class="${liste ? 'on' : ''}" data-aoe2-vue="liste">Liste</button></div>`}</div>
+  ${liste ? `<div class="gallery aomg c1g">${l.map(cCard2).join('')}</div>` : comptoir2(l)}</div>` : ''}`;
 }
 /* un village à la fois, sous lui un panneau comme l'interface du jeu (blason, unités uniques, mini-carte), puis les blasons pour en changer */
 function comptoir2(l) {
@@ -153,7 +158,7 @@ function comptoir2(l) {
   const va = (d, t) => `<button class="cpt-f ${d < 0 ? 'g' : 'd'}" data-aoe2-village="${l[(i + d + l.length) % l.length]}" aria-label="${t}">${d < 0 ? '‹' : '›'}</button>`;
   return `<div class="cpt3 cpt2" data-cpt2="${esc(l.join(' '))}">
     <div class="cpt-v">${vue2(c)}${l.length > 1 ? va(-1, 'Village précédent') + va(1, 'Village suivant') : ''}</div>
-    <div class="hud2"><div class="hud-c">${cico2(c, 'lg')}<div><h2>${esc(X.nom)}</h2><span>${esc(X.focus)}</span>${tag2(wr2(c))}</div></div>
+    <div class="hud2"><div class="hud-c">${cico2(c, 'lg')}<div><h2>${esc(X.nom)}</h2><span>${X.per[0]} à ${X.per[1]}</span>${tag2(wr2(c))} <small>de victoires</small></div></div>
       <div class="hud-t"><p>${esc(X.phrase)}</p><div class="cpt-a"><a class="btn primary" href="#/aoe2/civ/${c}">Entrer dans le village</a><a class="btn" href="#/aoe2/${n ? `bo/${c}` : `civ/${c}/histoire`}">${n ? `${n} build order${n > 1 ? 's' : ''}` : 'Son histoire'}</a></div></div>
       <div class="hud-u">${X.uniq.slice(0, 3).map(id => `<a href="#/aoe2/e/${id}">${ico2(id)}<span>${esc(O2.o[id].n)}</span></a>`).join('')}</div>
       ${mini2(c)}</div>
@@ -165,7 +170,7 @@ async function ao2Civ(c, tab = 'apercu') {
   if (!C2_TABS.some(t => t[0] === tab)) tab = 'apercu';
   const mine = mesCivs2(), bos = ao2Bo(c);
   const head = `<div class="cover">${vue2(c, tab)}</div><div class="civhead">${cico2(c, 'lg')}<div><h1>${esc(X.nom)}</h1>
-      <div class="meta">${enTag(X.en, X.nom)}<span class="pill acc">${esc(X.focus)}</span>${tag2(wr2(c))}</div></div>
+      <div class="meta">${enTag(X.en, X.nom)}<span class="pill acc">Spécialité : ${esc(X.focus[0].toLowerCase() + X.focus.slice(1))}</span>${tag2(wr2(c))}</div></div>
     <div class="acts">${mine[0] === c ? `<span class="pill">${icon('star')}Ma civ principale</span><button class="btn sm" data-aoe2-pin="${c}">Retirer</button>` : mine.includes(c) ? `<button class="btn sm" data-aoe2-main="${c}">${icon('star')}Mettre en principale</button><button class="btn sm" data-aoe2-pin="${c}">Retirer</button>` : `<button class="btn sm" data-aoe2-pin="${c}">${icon('star')}Ajouter à mes civs</button>`}</div></div>
     <nav class="tabs">${C2_TABS.map(([k, l]) => `<a href="#/aoe2/civ/${c}${k === 'apercu' ? '' : '/' + k}" class="${k === tab ? 'on' : ''}">${l}${k === 'bo' ? ` (${bos.length})` : ''}</a>`).join('')}</nav>`;
   if (tab === 'histoire') return head + await civHistoire2(c);
