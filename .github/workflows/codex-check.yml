@@ -36,4 +36,5 @@ jobs:
       - name: Tests navigateur (ordinateur et mobile)
         run: |
           python3 -m http.server 8000 > /tmp/codex-server.log 2>&1 &
+          node tools/parcours.mjs
           node tools/smoke.mjs
