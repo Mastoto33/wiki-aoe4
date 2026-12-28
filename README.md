@@ -112,7 +112,7 @@ node tools/check.mjs          # cohérence des données (fichiers, noms d'unité
 python3 -m http.server 8000   # dans un autre terminal
 node tools/smoke.mjs          # toutes les routes, PC et mobile : zéro erreur JavaScript attendue
 node tools/parcours.mjs       # parcours utilisateur, tablette et thème sombre compris
-node tools/check-horsligne.mjs # hors ligne, sur 127.0.0.1
+node tools/check-horsligne.mjs # hors ligne, avec son propre serveur
 node tools/check-liens.mjs    # environ 10 000 pages, une minute
 ```
 
