@@ -74,12 +74,14 @@ function lireChiffres(get, duree) {
 }
 
 /* ---------- analyse ---------- */
-/* chaque constat : sens p (pour toi), m (contre toi), e (neutre) ; mesuré ou piste à vérifier */
+/* trois niveaux, jamais mélangés à l'affichage :
+   - fait : une valeur lue sur AoE4 World ou recopiée par le joueur, avec son sens : p (pour toi), m (contre toi), e (neutre) ;
+   - hypothèse (h) : ce que ce fait peut vouloir dire, à confirmer dans le replay ;
+   - conseil : une seule priorité, après une défaite. */
 function analysePartie(x, S = {}, before = [], C = {}) {
   const { gm, me, opp, mc, oc, win } = x, F = [], V = [], o = opp[0];
-  const add = (s, ic, t, d, sur = true) => F.push({ s, ic, t, d, sur });
+  const add = (s, ic, t, d, h = '') => F.push({ s, ic, t, d, h });
   const min = Math.round(gm.duration / 60);
-  const oui = win ? 'gagné' : 'perdu';
   let p = null, tete;
 
   if (x.solo) {
@@ -95,7 +97,7 @@ function analysePartie(x, S = {}, before = [], C = {}) {
       if (!s || !Number.isFinite(s.wr) || s.n < MIN_PARTIES) return;
       const marge = 98 / Math.sqrt(s.n), e = s.wr - 50, net = Math.abs(e) > marge && Math.abs(e) >= 2;
       add(net ? (e > 0 ? 'p' : 'm') : 'e', ic, `${quoi} ${net ? (e > 0 ? 'favorable' : 'défavorable') : 'équilibré'}${fin}`,
-        `${s.wr.toFixed(1).replace('.', ',')} % de victoires pour ${esc(nomCourt(mc))} sur ${s.n} parties (${trancheFr(s.tr)}, patch en cours).${net ? (Math.abs(e) < 5 ? ' Un petit coup de pouce, pas de quoi décider une partie à lui seul.' : '') : ' Rien qui explique le résultat.'}`);
+        `${s.wr.toFixed(1).replace('.', ',')} % de victoires pour ${esc(nomCourt(mc))} sur ${s.n} parties (${trancheFr(s.tr)}, patch en cours).${net ? (Math.abs(e) < 5 ? ' Un petit écart, pas de quoi décider une partie à lui seul.' : '') : ' L’écart reste dans la marge d’erreur.'}`);
     };
     if (mc && oc && mc !== oc) stat(S.mu, 'vs', 'Matchup', ` contre ${esc(nomCourt(oc))}`);
     if (mc) stat(S.map, 'compass', 'Terrain', ` sur ${esc(gm.map || 'cette carte')}`);
@@ -105,20 +107,20 @@ function analysePartie(x, S = {}, before = [], C = {}) {
   const ref = S.mu?.n >= MIN_PARTIES && S.mu.med ? [S.mu.med, 'ce matchup'] : S.civ?.med ? [S.civ.med, 'ta civ'] : null;
   const court = ref ? gm.duration < ref[0] * .7 : gm.duration < 15 * 60, longue = ref ? gm.duration > ref[0] * 1.35 : gm.duration > 35 * 60;
   const cmp = ref ? ` La moitié des parties avec ${ref[1]} finissent avant ${Math.round(ref[0] / 60)} min.` : '';
-  if (court) add(win ? 'p' : 'm', 'clock', `Partie courte : ${min} min`, `${cmp} ${win ? 'Tu as fait la différence tôt : ton ouverture ou ta première attaque a suffi.' : 'La partie s’est jouée tôt. Première piste : l’ouverture, le repérage ou la défense de la première attaque.'}`.trim(), false);
-  else if (longue) add(win ? 'p' : 'm', 'clock', `Partie longue : ${min} min`, `${cmp} ${win ? 'Tu as tenu la distance : économie et transitions ont suivi.' : 'Tu n’as pas craqué tôt. Première piste : les transitions, les améliorations et l’économie de fin de partie.'}`.trim(), false);
-  else add('e', 'clock', `Durée habituelle : ${min} min`, `${cmp} ${win ? 'Victoire' : 'Défaite'} en milieu de partie : c’est souvent l’économie accumulée et la composition d’armée qui tranchent.`.trim(), false);
+  if (court) add('e', 'clock', `Partie courte : ${min} min`, cmp.trim(), win ? 'Ton ouverture ou ta première attaque a peut-être suffi.' : 'Une partie courte se joue souvent sur l’ouverture, le repérage ou la défense de la première attaque.');
+  else if (longue) add('e', 'clock', `Partie longue : ${min} min`, cmp.trim(), win ? 'Ton économie et tes transitions ont sans doute tenu la distance.' : 'Tu n’as pas craqué tôt : regarde du côté des transitions, des améliorations et de l’économie de fin de partie.');
+  else add('e', 'clock', `Durée habituelle : ${min} min`, cmp.trim(), 'La durée ne dit rien de particulier ici. En milieu de partie, l’économie accumulée et la composition d’armée tranchent souvent.');
 
   /* contexte : série, habitude de la civ */
   const at = Date.parse(gm.started_at), session = [];
   for (const y of before) { const ref2 = session.length ? Date.parse(session[session.length - 1].gm.started_at) : at; if (ref2 - Date.parse(y.gm.started_at) > 90 * 60e3) break; session.push(y); }
   const serieL = before.findIndex(y => y.me.result !== 'loss'), perdues = Math.min(serieL < 0 ? before.length : serieL, session.length);
-  if (!win && perdues >= 2) add('m', 'down', `${perdues} défaites juste avant, dans la même session`, 'À ce stade, on joue souvent plus vite et moins bien. Une pause vaut parfois mieux qu’une revanche.', false);
+  if (!win && perdues >= 2) add('m', 'down', `${perdues} défaites juste avant, dans la même session`, 'Parties jouées à moins d’une heure et demie d’intervalle.', 'La fatigue ou l’agacement ont pu jouer. Une pause vaut parfois mieux qu’une revanche.');
   if (mc && before.length >= 10) {
     const meme = before.filter(y => y.mc === mc && y.known), w = meme.filter(y => y.win).length;
-    if (meme.length <= 2) add(win ? 'p' : 'm', 'star', `Civ peu jouée récemment`, `${meme.length ? `Seulement ${meme.length} partie${meme.length > 1 ? 's' : ''}` : 'Aucune partie'} avec ${esc(nomCourt(mc))} dans tes ${before.length} précédentes. ${win ? 'D’autant plus encourageant.' : 'Une partie des erreurs vient peut-être juste du manque d’habitude.'}`, false);
+    if (meme.length <= 2) add(win ? 'p' : 'm', 'star', `Civ peu jouée récemment`, `${meme.length ? `Seulement ${meme.length} partie${meme.length > 1 ? 's' : ''}` : 'Aucune partie'} avec ${esc(nomCourt(mc))} dans tes ${before.length} précédentes.`, win ? '' : 'Une partie des erreurs vient peut-être juste du manque d’habitude.');
     const mu = x.solo && oc ? before.filter(y => y.solo && y.known && y.mc === mc && y.oc === oc) : [];
-    if (mu.length >= 3) { const mw = mu.filter(y => y.win).length; add(mw / mu.length >= .6 ? 'p' : mw / mu.length <= .4 ? 'm' : 'e', 'scroll', `Ton historique contre ${esc(nomCourt(oc))}`, `${mw} victoire${mw > 1 ? 's' : ''} sur tes ${mu.length} parties récentes dans ce matchup.${mw / mu.length <= .4 && !win ? ' Ça se répète : c’est le matchup à travailler en priorité.' : ''}`); }
+    if (mu.length >= 3) { const mw = mu.filter(y => y.win).length; add(mw / mu.length >= .6 ? 'p' : mw / mu.length <= .4 ? 'm' : 'e', 'scroll', `Ton historique contre ${esc(nomCourt(oc))}`, `${mw} victoire${mw > 1 ? 's' : ''} sur tes ${mu.length} parties récentes dans ce matchup.`, mw / mu.length <= .4 && !win ? `Ça se répète, mais ${mu.length} parties restent un petit échantillon.` : ''); }
     else if (meme.length >= 5) add('e', 'scroll', `Ton historique avec ${esc(nomCourt(mc))}`, `${w} victoire${w > 1 ? 's' : ''} sur tes ${meme.length} parties récentes.`);
   }
 
@@ -128,25 +130,25 @@ function analysePartie(x, S = {}, before = [], C = {}) {
   [['a2', 'II', 45], ['a3', 'III', 75], ['a4', 'IV', 120]].forEach(([k, n, seuil]) => {
     const v = pair(k); if (!v) return; const d = v[0] - v[1];
     const s = Math.abs(d) < seuil ? 'e' : d > 0 ? 'm' : 'p';
-    add(s, 'castle', `Âge ${n} : ${s === 'e' ? 'presque en même temps' : `${mmss(Math.abs(d))} ${d > 0 ? 'après lui' : 'avant lui'}`}`, `Toi à ${mmss(v[0])}, lui à ${mmss(v[1])}.${s === 'm' ? ' Pendant ce temps, il a accès à des unités et des améliorations que tu n’as pas.' : ''}`);
+    add(s, 'castle', `Âge ${n} : ${s === 'e' ? 'presque en même temps' : `${mmss(Math.abs(d))} ${d > 0 ? 'après lui' : 'avant lui'}`}`, `Toi à ${mmss(v[0])}, lui à ${mmss(v[1])}.`, s === 'm' ? 'Il a eu accès avant toi à de nouvelles unités et améliorations : vérifie s’il s’en est servi pour attaquer.' : '');
     if (s !== 'e') ecarts.push({ k: 'age', s, f: Math.abs(d) / seuil, n });
   });
   const vil = pair('vil');
-  if (vil) { const d = vil[0] - vil[1], s = Math.abs(d) < 10 ? 'e' : d < 0 ? 'm' : 'p'; add(s, 'up', `Villageois : ${vil[0]} contre ${vil[1]}`, s === 'e' ? 'Économies de taille comparable.' : d < 0 ? `${-d} de moins que lui : il a pu produire plus, plus longtemps.` : `${d} de plus que lui : c’est ce qui finance une armée plus grosse.`); if (s !== 'e') ecarts.push({ k: 'vil', s, f: Math.abs(d) / 10 }); }
+  if (vil) { const d = vil[0] - vil[1], s = Math.abs(d) < 10 ? 'e' : d < 0 ? 'm' : 'p'; add(s, 'up', `Villageois : ${vil[0]} contre ${vil[1]}`, s === 'e' ? 'Économies de taille comparable.' : `${Math.abs(d)} de ${d < 0 ? 'moins' : 'plus'} que lui.`, s === 'm' ? 'Il a pu produire plus, plus longtemps. Reste à voir si tu as moins produit ou si tu en as perdu dans des raids.' : ''); if (s !== 'e') ecarts.push({ k: 'vil', s, f: Math.abs(d) / 10 }); }
   const per = pair('pertes');
-  if (per && Math.max(...per) >= 10) { const r = (per[0] + 1) / (per[1] + 1), s = r > 1.3 ? 'm' : r < 1 / 1.3 ? 'p' : 'e'; add(s, 'helmet', `Pertes : ${per[0]} contre ${per[1]}`, s === 'e' ? 'Combats équilibrés en nombre d’unités.' : s === 'm' ? 'Tu as perdu nettement plus d’unités : composition, position ou combats pris sous ses défenses.' : 'Tu as mieux échangé que lui dans les combats.'); if (s !== 'e') ecarts.push({ k: 'pertes', s, f: Math.max(r, 1 / r) / 1.3 }); }
+  if (per && Math.max(...per) >= 10) { const r = (per[0] + 1) / (per[1] + 1), s = r > 1.3 ? 'm' : r < 1 / 1.3 ? 'p' : 'e'; add(s, 'helmet', `Pertes : ${per[0]} contre ${per[1]}`, s === 'e' ? 'Pertes comparables en nombre d’unités.' : s === 'm' ? 'Tu as perdu nettement plus d’unités que lui.' : 'Tu as perdu nettement moins d’unités que lui.', s === 'm' ? 'Composition, position ou combats pris sous ses défenses : les chiffres ne disent pas laquelle des trois. Un compte d’unités ne dit pas non plus ce qu’elles coûtaient.' : ''); if (s !== 'e') ecarts.push({ k: 'pertes', s, f: Math.max(r, 1 / r) / 1.3 }); }
 
   /* phrase de tête : ce que le résultat vaut au vu des niveaux, puis la première cause mesurée ou la première piste */
   if (p != null) tete = win
-    ? (p < .43 ? 'Belle victoire : sur le papier, tu partais derrière.' : p > .57 ? 'Victoire attendue : tu partais favori.' : 'Victoire dans une partie équilibrée : c’est ton jeu qui a fait la différence.')
-    : (p < .43 ? 'Défaite logique au vu des niveaux : tu partais derrière.' : p > .57 ? 'Défaite évitable : tu partais favori.' : 'Défaite dans une partie équilibrée : elle était à ta portée.');
+    ? (p < .43 ? 'Belle victoire : sur le papier, tu partais derrière.' : p > .57 ? 'Victoire attendue : tu partais favori.' : 'Victoire entre joueurs de niveau proche.')
+    : (p < .43 ? 'Défaite probable au vu des niveaux : tu partais derrière.' : p > .57 ? 'Défaite malgré un avantage de niveau : tu partais favori.' : 'Défaite entre joueurs de niveau proche : elle pouvait basculer des deux côtés.');
   else tete = win ? 'Victoire.' : 'Défaite.';
   const cause = ecarts.filter(e => e.s === (win ? 'p' : 'm')).sort((a, b) => b.f - a.f)[0];
   const CAUSE = {
     age: n => win ? `Ce qui ressort le plus de tes chiffres : ton avance à l’Âge ${n}.` : `Ce qui ressort le plus de tes chiffres : ton retard à l’Âge ${n}.`,
     vil: () => win ? 'Ce qui ressort le plus de tes chiffres : une économie plus grosse que la sienne.' : 'Ce qui ressort le plus de tes chiffres : une économie trop petite.',
     pertes: () => win ? 'Ce qui ressort le plus de tes chiffres : de meilleurs combats.' : 'Ce qui ressort le plus de tes chiffres : trop d’unités perdues.' };
-  const suite = cause ? CAUSE[cause.k](cause.n) : court ? (win ? 'Elle s’est décidée tôt.' : 'Elle s’est décidée tôt : regarde d’abord ton ouverture et ta défense.') : longue ? (win ? 'Tu l’as emporté sur la durée.' : 'Elle s’est décidée tard : regarde d’abord tes transitions.') : '';
+  const suite = cause ? CAUSE[cause.k](cause.n) : `Les données publiques ne montrent pas ce qui l’a décidée${court ? ', seulement qu’elle a été plus courte que d’habitude' : longue ? ', seulement qu’elle a été plus longue que d’habitude' : ''}.`;
 
   /* une seule priorité, puis les questions pour le replay */
   const R = cause && !win ? cause.k : court ? 'court' : longue ? 'long' : 'milieu';
@@ -160,7 +162,9 @@ function analysePartie(x, S = {}, before = [], C = {}) {
   V.push(...(court ? ['À quelle minute arrive la première attaque, et l’avais-tu vue venir ?', 'Combien d’unités militaires avais-tu à ce moment-là ?', 'Ton forum a-t-il arrêté de produire des villageois avant ?']
     : longue ? ['Qui avait le plus de villageois et de forums vers 20 minutes ?', 'Avais-tu des ressources qui dormaient pendant les gros combats ?', 'Qui tenait les reliques et les sites sacrés ?']
     : ['Quel combat a fait basculer la partie, et avec quelles unités de chaque côté ?', 'Avais-tu des ressources qui dormaient à ce moment-là ?', 'À quelle minute es-tu passé à l’âge suivant, et lui ?']));
-  return { tete, suite, p, faits: F, prio: win ? null : PRIO[R], questions: V };
+  /* sur quoi repose la priorité : un écart mesuré, ou seulement la durée */
+  const base = cause ? 'Tirée du plus gros écart de tes chiffres.' : `Tirée d’une hypothèse, faute de mieux : ${court ? 'la partie a été courte' : longue ? 'la partie a été longue' : 'rien ne ressort des données disponibles'}.${x.solo ? ' Ajoute les chiffres de la partie plus bas pour l’affiner.' : ''}`;
+  return { tete, suite, p, mesuree: !!cause, faits: F, prio: win ? null : PRIO[R], base, questions: V };
 }
 
 /* ---------- affichage ---------- */
@@ -190,18 +194,22 @@ function chiffresForm(x, pid, C) {
 }
 function analyseHtml(x, A, S) {
   const { win, mc, oc, gm } = x, n = { p: 0, m: 1, e: 2 }, ordre = win ? ['p', 'm', 'e'] : ['m', 'p', 'e'];
-  const T = { p: 'En ta faveur', m: 'Contre toi', e: 'Neutre' };
+  const T = { p: 'En ta faveur', m: 'Contre toi', e: 'Neutre' }, hyp = A.faits.filter(f => f.h);
+  const niv = (k, t) => `<span class="pt-niv ${k}">${t}</span>`;
   const vs = x.solo && oc && (D.matchups.civs[oc.slug] || D.matchups.civs[oc.base]);
   const bo = x.solo && mc && oc ? muBO(mc.slug, verdict(mc.slug, oc.slug)?.k || '=') : null;
   const vieux = S.civ && gm.patch && !S.civ.patchs.includes(String(gm.patch));
-  return `<div class="card pt-verdict ${win ? 'w' : 'l'}"><h2>${win ? 'Pourquoi tu as gagné' : 'Pourquoi tu as perdu'}</h2><p class="big">${A.tete} ${A.suite}</p></div>
-  <div class="pt-cols">${ordre.map(s => { const L = A.faits.filter(f => f.s === s); return L.length ? `<section class="card"><h3>${T[s]}</h3><ul class="pt-f ${s}">${L.map(f => `<li>${icon(f.ic)}<div><b>${f.t}</b><p>${f.d}</p>${f.sur ? '' : '<small>Piste, à confirmer dans le replay</small>'}</div></li>`).join('')}</ul></section>` : ''; }).join('')}</div>
-  ${A.prio ? `<div class="card pt-prio"><h3>${icon('target')}La priorité pour la prochaine</h3><p class="big">${A.prio[0]}</p><p>${A.prio[1]}</p><a class="btn sm" href="${A.prio[2]}">${A.prio[3]} →</a></div>` : ''}
+  return `<div class="card pt-verdict ${win ? 'w' : 'l'}"><h2>${A.mesuree ? (win ? 'Ce qui a pesé dans ta victoire' : 'Ce qui a pesé dans ta défaite') : (win ? 'Ce que l’on sait de ta victoire' : 'Ce que l’on sait de ta défaite')}</h2><p class="big">${A.tete} ${A.suite}</p></div>
+  <div class="pt-cols">
+    <section class="card pt-faits">${niv('fait', 'Mesuré')}<h3>Les faits</h3><ul class="pt-f">${ordre.flatMap(s => A.faits.filter(f => f.s === s)).map(f => `<li class="${f.s}">${icon(f.ic)}<div><b>${f.t}</b> <em>${T[f.s]}</em>${f.d ? `<p>${f.d}</p>` : ''}</div></li>`).join('')}</ul></section>
+    ${hyp.length ? `<section class="card pt-hyp">${niv('hyp', 'À confirmer')}<h3>Les hypothèses</h3><ul class="pt-f">${hyp.map(f => `<li>${icon('quiz')}<div><b>${f.t}</b><p>${f.h}</p></div></li>`).join('')}</ul><p class="muted fine">Le Codex ne voit pas la partie : seul le replay peut trancher.</p></section>` : ''}
+  </div>
+  ${A.prio ? `<div class="card pt-prio">${niv('conseil', 'Conseil')}<h3>${icon('target')}La priorité pour la prochaine</h3><p class="big">${A.prio[0]}</p><p>${A.prio[1]}</p><p class="muted fine">${A.base}</p><a class="btn sm" href="${A.prio[2]}">${A.prio[3]} →</a></div>` : ''}
   <div class="pt-cols">
     ${vs ? `<section class="card"><h3>${icon('vs')}${win ? 'Le plan à garder' : 'Le plan à tenter'} contre ${esc(nomCourt(oc))}</h3><p><b>${esc(vs.jouer)}.</b> ${esc(vs.comment)}</p><p class="muted">Le piège : ${esc(vs.eviter)}.</p><div class="game-links pt-l"><a href="#/matchups/${mc ? mc.slug : '_'}/${oc.slug}">Voir le matchup →</a>${bo ? `<a href="${buildUrl(mc.slug, bo.id)}">Build conseillé : ${esc(bo.nom)} →</a>` : ''}</div></section>` : ''}
     <section class="card"><h3>${icon('play')}À vérifier dans le replay</h3><ol class="pt-q">${A.questions.map(q => `<li>${q}</li>`).join('')}</ol></section>
   </div>
-  <p class="muted fine">Le résultat, les niveaux, la carte et la durée viennent d’AoE4 World. Les causes marquées « piste » sont déduites de la durée et de ton historique : le Codex ne voit pas ce qui s’est passé dans la partie.${vieux ? ' La partie date d’un patch précédent, alors que les taux de victoire sont ceux du patch en cours.' : ''}${x.solo && !S.mu && !S.civ ? ' Les taux de victoire n’ont pas pu être chargés.' : ''}</p>`;
+  <p class="muted fine">Le résultat, les niveaux, la carte et la durée viennent d’AoE4 World. Tout le reste est déduit.${vieux ? ' La partie date d’un patch précédent, alors que les taux de victoire sont ceux du patch en cours.' : ''}${x.solo && !S.mu && !S.civ ? ' Les taux de victoire n’ont pas pu être chargés.' : ''}</p>`;
 }
 let partie = null; // partie affichée : { pid, x, before, S }
 async function viewPartie(gid, an) {

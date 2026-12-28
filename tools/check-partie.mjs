@@ -15,19 +15,22 @@ const fait = (A, r) => A.faits.find(f => r.test(f.t));
 
 /* niveau : ordre de grandeur Elo et phrase de tête */
 assert.equal(Math.round(analysePartie(jeu({ opp: 1100 })).p * 100), 24);
-assert.match(analysePartie(jeu({ opp: 1100 })).tete, /logique/);
-assert.match(analysePartie(jeu({ opp: 700 })).tete, /évitable/);
+assert.match(analysePartie(jeu({ opp: 1100 })).tete, /probable/);
+assert.match(analysePartie(jeu({ opp: 700 })).tete, /malgré un avantage/);
 assert.match(analysePartie(jeu({ win: true, opp: 1100 })).tete, /Belle victoire/);
 /* un taux de victoire dans la marge d'erreur ou sur trop peu de parties n'explique rien */
 assert.equal(fait(analysePartie(jeu(), st(46, 100)), /Matchup/).s, 'e');
 assert.equal(fait(analysePartie(jeu(), st(44, 2000)), /Matchup/).s, 'm');
 assert.equal(fait(analysePartie(jeu(), st(20, 30)), /Matchup/), undefined);
-/* durée : toujours une piste, jamais une cause mesurée */
-for (const dur of [500, 1400, 2600]) assert.equal(fait(analysePartie(jeu({ dur }), st(50, 500)), /min$/).sur, false);
+/* durée : le fait reste brut, son interprétation est rangée dans les hypothèses */
+for (const dur of [500, 1400, 2600]) { const f = fait(analysePartie(jeu({ dur }), st(50, 500)), /min$/); assert(f.h); assert.doesNotMatch(f.d, /piste|ouverture|transition|souvent/); }
+/* sans chiffres recopiés, aucune cause n'est annoncée et la priorité dit qu'elle repose sur une hypothèse */
+for (const o of [{}, { dur: 500 }, { win: true }]) { const A = analysePartie(jeu(o), st(50, 500)); assert.equal(A.mesuree, false); assert.match(A.suite, /ne montrent pas/); assert.match(A.base, /hypothèse/); }
 /* chiffres recopiés : le plus gros écart contre le joueur donne la priorité, et une ligne incomplète est ignorée */
 const C = { 'a2.me': 450, 'a2.opp': 300, 'vil.me': 60, 'vil.opp': 72 };
 assert.match(analysePartie(jeu(), {}, [], C).suite, /retard à l’Âge II/);
 assert.match(analysePartie(jeu(), {}, [], C).prio[0], /âge/);
+assert.match(analysePartie(jeu(), {}, [], C).base, /chiffres/);
 assert.equal(fait(analysePartie(jeu(), {}, [], { 'a2.me': 450 }), /^Âge/), undefined);
 assert.equal(analysePartie(jeu({ win: true }), {}, [], C).prio, null);
 /* défaites d'affilée : seulement dans la même session */
